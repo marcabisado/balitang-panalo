@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balitang Panalo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, hopeful, like a friendly morning paper — calm, never shouty
+   IDEA: the sunrise edition — a morning bulletin of good news
+   PICTURE: a sun rising over island silhouettes in the masthead; the feed itself is the main thing
+   COLOUR and TYPE: sun yellow band, deep sea blue ink, coral accent; Archivo 800 / 400
+   LAYOUT: masthead band, sticky filter row, lead story wide, then a two-column feed and a sources panel */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0c1a2c);--ink:light-dark(#0f2a4a,#eef3f9);--soft:light-dark(#4a5d75,#a9b8cb);
+--sun:#ffc93c;--sun2:light-dark(#ffe28a,#3a3220);--sea:light-dark(#0f2a4a,#091422);--coral:#e8553d;
+--card:light-dark(#ffffff,#13243a);--line:light-dark(#e3e8ef,#22364f);--chip:light-dark(#f2f5f9,#1a2e47)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--sun);color:#0f2a4a;position:relative;overflow:hidden}
+header .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:end}
+h1{font-weight:800;font-size:clamp(36px,6vw,56px);line-height:1.02;margin:0;text-wrap:balance}
+.tag{font-size:17px;max-width:34em;margin:12px 0 0}
+.meta{font-size:14px;margin-top:14px;opacity:.85}
+.scene{height:clamp(150px,22vw,230px);position:relative}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.rays{transform-origin:200px 150px;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.rays{animation:none}}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chips{display:flex;gap:6px;overflow-x:auto;flex:1 1 420px;padding-bottom:2px}
+.chip{flex:none;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:0 14px;min-height:40px;font:600 14px Archivo,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,input:focus-visible,select:focus-visible,.btn:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+input,select{font:16px Archivo,sans-serif;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--card);color:var(--ink)}
+input{flex:1 1 200px}
+main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px}
+.lead{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:22px;border-radius:16px;background:var(--sun2);margin-bottom:24px}
+.lead h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:4px 0 8px;text-wrap:balance}
+.feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:19px;line-height:1.2;margin:0}
+.card h3 a,.lead h2 a{text-decoration:none}
+.card h3 a:hover,.lead h2 a:hover{text-decoration:underline}
+.sum{color:var(--soft);margin:0;font-size:15.5px}
+.row{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:13px;color:var(--soft)}
+.cat{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:var(--ink)}
+.dot{width:10px;height:10px;border-radius:50%}
+.gov{background:var(--ink);color:var(--bg);border-radius:6px;padding:1px 7px;font-weight:600;font-size:12px}
+.icon{width:100%;aspect-ratio:1;border-radius:14px;display:grid;place-items:center}
+.icon svg{width:56%;height:56%}
+.acts{display:flex;gap:8px;margin-top:auto;padding-top:4px}
+.btn{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:10px;min-height:44px;padding:0 12px;font:600 14px Archivo,sans-serif;cursor:pointer}
+.btn[aria-pressed=true]{background:var(--coral);border-color:var(--coral);color:#fff}
+aside h2{font-size:20px;margin:0 0 8px}
+aside section{border-top:3px solid var(--ink);padding-top:12px;margin-bottom:28px}
+aside ul{list-style:none;padding:0;margin:0}
+aside li{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+aside small{color:var(--soft);display:block}
+.empty{padding:40px 20px;text-align:center;border:2px dashed var(--line);border-radius:14px;color:var(--soft)}
+.count{font-size:14px;color:var(--soft);margin:0 0 12px}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+.top{background:var(--sea);color:#fff}
+.top .wrap{display:block}
+.tophead{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:end;margin-bottom:18px}
+.top h2{font-size:clamp(26px,3.4vw,38px);line-height:1.05;margin:0;color:var(--sun)}
+.top .sum{color:#c9d6e6;margin:6px 0 0}
+.btn.solid{background:var(--sun);color:#0f2a4a;border-color:var(--sun)}
+.toplist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:4px 32px;counter-reset:t}
+.toplist li{counter-increment:t;display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid #24405f}
+.toplist li::before{content:counter(t);font-weight:800;font-size:34px;line-height:1;color:var(--sun)}
+.toplist a{color:#fff;font-weight:600;font-size:17px;line-height:1.25;text-decoration:none}
+.toplist a:hover{text-decoration:underline}
+.toplist small{display:block;color:#9fb3c9;font-size:13px;margin-top:4px}
+.feedh{font-size:24px;margin:0 0 16px}
+@media(max-width:900px){main .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){header .wrap{grid-template-columns:minmax(0,1fr)}.scene{height:130px}.lead{grid-template-columns:minmax(0,1fr)}.lead .icon{width:64px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div>
+      <h1>Balitang Panalo</h1>
+      <p class="tag">Araw-araw na good news para sa bawat Pilipino, galing sa news outlets at official government pages. Bawat kuwento ay may link sa original source.</p>
+      <p class="meta" id="meta">Nilo-load ang latest edition…</p>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <svg viewBox="0 0 400 230" preserveAspectRatio="xMidYMax meet">
+        <g class="rays" fill="#fff" opacity=".35">
+          <path id="ray" d="M196 40 L204 40 L201 0 L199 0Z"/>
+          <use href="#ray" transform="rotate(30 200 150)"/><use href="#ray" transform="rotate(60 200 150)"/>
+          <use href="#ray" transform="rotate(-30 200 150)"/><use href="#ray" transform="rotate(-60 200 150)"/>
+          <use href="#ray" transform="rotate(90 200 150)"/><use href="#ray" transform="rotate(-90 200 150)"/>
+        </g>
+        <circle cx="200" cy="150" r="70" fill="#fff4c9"/>
+        <circle cx="200" cy="150" r="56" fill="#ffffff"/>
+        <path d="M0 170 Q60 120 120 165 Q150 140 180 172 L0 172Z" fill="#2e9e6b"/>
+        <path d="M250 172 Q300 110 360 160 Q385 145 400 150 L400 172Z" fill="#23805a"/>
+        <rect x="0" y="170" width="400" height="60" fill="#0f2a4a"/>
+        <path d="M30 188 h60 M150 200 h90 M280 186 h70 M60 214 h50 M220 218 h80" stroke="#ffc93c" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="chips" id="chips" role="group" aria-label="Filter by topic"></div>
+    <select id="src" aria-label="Source type">
+      <option value="all">Lahat ng sources</option>
+      <option value="news">News outlets</option>
+      <option value="gov">Gobyerno</option>
+    </select>
+    <input id="q" type="search" placeholder="Hanapin ang kuwento o lugar" aria-label="Search stories">
+  </div>
+</div>
+
+<section class="band top" id="top10" hidden>
+  <div class="wrap">
+    <div class="tophead">
+      <div>
+        <h2>Top 10 good news ngayong linggo</h2>
+        <p class="sum" id="weeklabel"></p>
+      </div>
+      <button class="btn solid" id="copyfb">Copy as Facebook post</button>
+    </div>
+    <ol class="toplist" id="toplist"></ol>
+  </div>
+</section>
+
+<main class="band">
+  <div class="wrap">
+    <div>
+      <h2 class="feedh">Lahat ng balita</h2>
+      <div id="lead"></div>
+      <p class="count" id="count"></p>
+      <div class="feed" id="feed"></div>
+    </div>
+    <aside>
+      <section>
+        <h2>Sources we watch</h2>
+        <ul id="sources"></ul>
+      </section>
+      <section>
+        <h2>Ano ang good news dito?</h2>
+        <p class="sum">Mga balitang may pakinabang o inspirasyon para sa Pilipino: bagong benefits at ayuda, trabaho at investments, bagong ospital, paaralan at kalsada, panalo ng ating atleta at artists, conservation wins, at bayanihan sa komunidad. Galing man sa gobyerno, private sector o ordinaryong mamamayan. Bawat kuwento ay chine-check sa original report bago idagdag.</p>
+      </section>
+    </aside>
+  </div>
+</main>
+
+<footer class="band"><div class="wrap">Bagong sulat ang summaries; basahin ang buong kuwento sa source. Ang saved stories ay nasa device mo lang. Nag-a-update araw-araw. <a href="feed.xml">RSS feed</a></div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const CATS={Benefits:"#e0752d","Jobs & Economy":"#1f8a8a",Sports:"#e8553d",Nature:"#2e9e6b",Health:"#2a7bd6",Achievers:"#d29a00",Community:"#c2477e",Arts:"#7a5cc4",Infrastructure:"#5b6b80",Education:"#1b9aaa"};
+const ICONS={
+Benefits:'<rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8c-2-4-6-4-6-1s6 1 6 1c0 0 6 2 6-1s-4-3-6 1"/>',
+"Jobs & Economy":'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/>',
+Sports:'<circle cx="12" cy="9" r="6"/><path d="M8 14l-2 8 6-3 6 3-2-8"/>',
+Nature:'<path d="M4 16c0-6 5-10 16-10-1 9-5 14-11 14-3 0-5-2-5-4z"/><path d="M4 20c4-5 8-8 12-10"/>',
+Health:'<path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11z"/>',
+Achievers:'<path d="M7 3h10v5a5 5 0 0 1-10 0z"/><path d="M12 13v4M8 21h8M7 5H3a4 4 0 0 0 4 4M17 5h4a4 4 0 0 1-4 4"/>',
+Community:'<circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M10 20c0-4 3-6 6-6s6 2 6 6"/>',
+Arts:'<circle cx="12" cy="12" r="9"/><circle cx="8" cy="10" r="1.5"/><circle cx="12" cy="7" r="1.5"/><circle cx="16" cy="10" r="1.5"/>',
+Infrastructure:'<path d="M2 16h20M4 16V9M20 16V9M4 9q8-8 16 0M8 16v-5M12 16v-6M16 16v-5"/>',
+Education:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 3 9 3 12 0v-5"/>'};
+const SOURCES=[
+["Philippine News Agency","State newswire","https://pna.gov.ph/"],
+["PTV News","State broadcaster","https://ptvnews.ph/"],
+["Presidential Communications Office","Official releases","https://pco.gov.ph/"],
+["DENR, DOH, DSWD, DepEd, DOST","Official pages and Facebook posts","https://www.denr.gov.ph/"],
+["GMA News, Inquirer, Philstar","National outlets","https://www.gmanetwork.com/news/"],
+["Manila Bulletin, Daily Tribune","National outlets","https://mb.com.ph/"],
+["SunStar, The Freeman","Regional outlets","https://www.sunstar.com.ph/"]];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>typeof u==="string"&&u.startsWith("https://")?u:"#";
+const fmt=d=>{const t=new Date(d+"T00:00:00");return isNaN(t)?"":t.toLocaleDateString("en-PH",{month:"short",day:"numeric",year:"numeric"})};
+let saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem("mb-saved")||"[]"))}catch(e){}
+const persist=()=>{try{localStorage.setItem("mb-saved",JSON.stringify([...saved]))}catch(e){}};
+let stories=[],cat="All",src="all",q="";
+const icon=c=>`<div class="icon" style="background:${CATS[c]||"#5b6b80"}"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICONS[c]||ICONS.Community}</svg></div>`;
+const rowHtml=s=>`<div class="row"><span class="cat"><span class="dot" style="background:${CATS[s.category]||"#5b6b80"}"></span>${esc(s.category)}</span>${s.sourceType==="gov"?'<span class="gov">Gov</span>':""}<span>${esc(s.source)}</span><span>${esc(fmt(s.date))}</span>${s.region?`<span>${esc(s.region)}</span>`:""}</div>`;
+const acts=s=>`<div class="acts"><button class="btn" data-save="${esc(s.id)}" aria-pressed="${saved.has(s.id)}">${saved.has(s.id)?"Saved":"Save"}</button><button class="btn" data-copy="${esc(s.id)}">Copy link</button></div>`;
+function chips(){
+  const cats=["All",...Object.keys(CATS).filter(c=>stories.some(s=>s.category===c)),"Saved"];
+  const LBL={All:"Lahat",Saved:"Saved"};
+  $("chips").innerHTML=cats.map(c=>`<button class="chip" data-cat="${esc(c)}" aria-pressed="${c===cat}">${esc(LBL[c]||c)}</button>`).join("");
+}
+function render(){
+  const term=q.trim().toLowerCase();
+  const list=stories.filter(s=>(cat==="All"||(cat==="Saved"?saved.has(s.id):s.category===cat))&&(src==="all"||s.sourceType===src)&&(!term||[s.title,s.summary,s.source,s.region].join(" ").toLowerCase().includes(term)));
+  const [first,...rest]=list;
+  $("lead").innerHTML=first?`<article class="lead">${icon(first.category)}<div>${rowHtml(first)}<h2><a href="${esc(safeUrl(first.url))}" target="_blank" rel="noopener">${esc(first.title)}</a></h2><p class="sum">${esc(first.summary)}</p>${acts(first)}</div></article>`:"";
+  $("count").textContent=list.length?`${list.length} ${list.length===1?"story":"stories"}`:"";
+  $("feed").innerHTML=list.length?rest.map(s=>`<article class="card">${rowHtml(s)}<h3><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.title)}</a></h3><p class="sum">${esc(s.summary)}</p>${acts(s)}</article>`).join(""):`<div class="empty">${cat==="Saved"?"Wala ka pang saved stories. I-tap ang Save sa kahit anong kuwento.":"Walang tugma. Subukan ang ibang topic o i-clear ang search."}</div>`;
+}
+let topItems=[],weekLabel="";
+function renderTop(w){
+  if(!w||!Array.isArray(w.top))return;
+  topItems=w.top.map(id=>stories.find(s=>s.id===id)).filter(Boolean).slice(0,10);
+  if(!topItems.length)return;
+  weekLabel=String(w.label||"");
+  $("weeklabel").textContent=weekLabel;
+  $("toplist").innerHTML=topItems.map(s=>`<li><div><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.title)}</a><small>${esc(s.category)} · ${esc(s.source)}</small></div></li>`).join("");
+  $("top10").hidden=false;
+}
+$("copyfb").addEventListener("click",async()=>{
+  const lines=topItems.map((s,i)=>`${i+1}. ${s.title}\n${s.summary}\n${safeUrl(s.url)}`);
+  const txt=`☀️ TOP 10 GOOD NEWS NGAYONG LINGGO (${weekLabel})\n\n${lines.join("\n\n")}\n\nBalitang Panalo — araw-araw na good news para sa bawat Pilipino.\n#BalitangPanalo #GoodNewsPH`;
+  try{await navigator.clipboard.writeText(txt);toast("Na-copy ang Facebook post")}catch(e){toast("Hindi ma-copy dito")}
+});
+let tt;const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),1800)};
+$("chips").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(!b)return;cat=b.dataset.cat;chips();render()});
+$("src").addEventListener("change",e=>{src=e.target.value;render()});
+$("q").addEventListener("input",e=>{q=e.target.value;render()});
+document.addEventListener("click",async e=>{
+  const sv=e.target.closest("[data-save]");
+  if(sv){const id=sv.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);persist();render();return}
+  const cp=e.target.closest("[data-copy]");
+  if(cp){const s=stories.find(x=>x.id===cp.dataset.copy);if(!s)return;
+    try{await navigator.clipboard.writeText(`${s.title} — ${safeUrl(s.url)}`);toast("Na-copy ang link")}catch(err){toast("Hindi ma-copy dito")}}
+});
+$("sources").innerHTML=SOURCES.map(([n,d,u])=>`<li><a href="${u}" target="_blank" rel="noopener">${esc(n)}</a><small>${esc(d)}</small></li>`).join("");
+fetch("stories.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  stories=(Array.isArray(d.stories)?d.stories:[]).filter(s=>s&&s.title).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+  const up=new Date(d.updated);
+  $("meta").textContent=isNaN(up)?`${stories.length} stories`:`Updated ${up.toLocaleString("en-PH",{dateStyle:"medium",timeStyle:"short"})} · ${stories.length} stories`;
+  renderTop(d.weekly);
+  chips();render();
+}).catch(()=>{$("meta").textContent="Hindi ma-load ang stories ngayon.";$("feed").innerHTML='<div class="empty">The story list didn\'t load. Please refresh in a moment.</div>'});
+}
+</script>
+</body>
+</html>
