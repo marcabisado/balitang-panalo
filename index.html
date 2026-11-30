@@ -81,6 +81,16 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
 .toplist a:hover{text-decoration:underline}
 .toplist small{display:block;color:#9fb3c9;font-size:13px;margin-top:4px}
 .feedh{font-size:24px;margin:0 0 16px}
+.howto{border:1px solid var(--line);border-radius:12px;background:var(--chip);font-size:15px}
+.howto summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;padding:0 14px;font-weight:600;list-style:none}
+.howto summary::-webkit-details-marker{display:none}
+.howto summary::before{content:"+";font-weight:800;color:var(--coral);width:14px}
+.howto[open] summary::before{content:"\2212"}
+.howto ol{margin:0;padding:0 14px 4px 34px}
+.howto li{margin:0 0 6px}
+.howto .note{margin:6px 14px 8px;color:var(--soft);font-size:14px}
+.howto .src{margin:0 14px 12px;font-size:13px;display:flex;flex-wrap:wrap;gap:4px 12px}
+.badge{background:var(--coral);color:#fff;border-radius:6px;padding:1px 7px;font-weight:600;font-size:12px}
 @media(max-width:900px){main .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){header .wrap{grid-template-columns:minmax(0,1fr)}.scene{height:130px}.lead{grid-template-columns:minmax(0,1fr)}.lead .icon{width:64px}}
 </style>
@@ -192,19 +202,20 @@ const persist=()=>{try{localStorage.setItem("mb-saved",JSON.stringify([...saved]
 let stories=[],cat="All",src="all",q="";
 const icon=c=>`<div class="icon" style="background:${CATS[c]||"#5b6b80"}"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICONS[c]||ICONS.Community}</svg></div>`;
 const rowHtml=s=>`<div class="row"><span class="cat"><span class="dot" style="background:${CATS[s.category]||"#5b6b80"}"></span>${esc(s.category)}</span>${s.sourceType==="gov"?'<span class="gov">Gov</span>':""}<span>${esc(s.source)}</span><span>${esc(fmt(s.date))}</span>${s.region?`<span>${esc(s.region)}</span>`:""}</div>`;
+const howto=s=>{const h=s.howto;if(!h||!Array.isArray(h.steps)||!h.steps.length)return"";return`<details class="howto"><summary>Paano i-claim</summary><ol>${h.steps.map(x=>`<li>${esc(x)}</li>`).join("")}</ol>${h.note?`<p class="note">${esc(h.note)}</p>`:""}${Array.isArray(h.links)&&h.links.length?`<p class="src">${h.links.map(l=>`<a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("")}</p>`:""}</details>`};
 const acts=s=>`<div class="acts"><button class="btn" data-save="${esc(s.id)}" aria-pressed="${saved.has(s.id)}">${saved.has(s.id)?"Saved":"Save"}</button><button class="btn" data-copy="${esc(s.id)}">Copy link</button></div>`;
 function chips(){
-  const cats=["All",...Object.keys(CATS).filter(c=>stories.some(s=>s.category===c)),"Saved"];
+  const cats=["All","Paano i-claim",...Object.keys(CATS).filter(c=>stories.some(s=>s.category===c)),"Saved"];
   const LBL={All:"Lahat",Saved:"Saved"};
   $("chips").innerHTML=cats.map(c=>`<button class="chip" data-cat="${esc(c)}" aria-pressed="${c===cat}">${esc(LBL[c]||c)}</button>`).join("");
 }
 function render(){
   const term=q.trim().toLowerCase();
-  const list=stories.filter(s=>(cat==="All"||(cat==="Saved"?saved.has(s.id):s.category===cat))&&(src==="all"||s.sourceType===src)&&(!term||[s.title,s.summary,s.source,s.region].join(" ").toLowerCase().includes(term)));
+  const list=stories.filter(s=>(cat==="All"||(cat==="Saved"?saved.has(s.id):cat==="Paano i-claim"?!!s.howto:s.category===cat))&&(src==="all"||s.sourceType===src)&&(!term||[s.title,s.summary,s.source,s.region].join(" ").toLowerCase().includes(term)));
   const [first,...rest]=list;
-  $("lead").innerHTML=first?`<article class="lead">${icon(first.category)}<div>${rowHtml(first)}<h2><a href="${esc(safeUrl(first.url))}" target="_blank" rel="noopener">${esc(first.title)}</a></h2><p class="sum">${esc(first.summary)}</p>${acts(first)}</div></article>`:"";
+  $("lead").innerHTML=first?`<article class="lead">${icon(first.category)}<div>${rowHtml(first)}<h2><a href="${esc(safeUrl(first.url))}" target="_blank" rel="noopener">${esc(first.title)}</a></h2><p class="sum">${esc(first.summary)}</p>${howto(first)}${acts(first)}</div></article>`:"";
   $("count").textContent=list.length?`${list.length} ${list.length===1?"story":"stories"}`:"";
-  $("feed").innerHTML=list.length?rest.map(s=>`<article class="card">${rowHtml(s)}<h3><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.title)}</a></h3><p class="sum">${esc(s.summary)}</p>${acts(s)}</article>`).join(""):`<div class="empty">${cat==="Saved"?"Wala ka pang saved stories. I-tap ang Save sa kahit anong kuwento.":"Walang tugma. Subukan ang ibang topic o i-clear ang search."}</div>`;
+  $("feed").innerHTML=list.length?rest.map(s=>`<article class="card">${rowHtml(s)}<h3><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.title)}</a></h3><p class="sum">${esc(s.summary)}</p>${howto(s)}${acts(s)}</article>`).join(""):`<div class="empty">${cat==="Saved"?"Wala ka pang saved stories. I-tap ang Save sa kahit anong kuwento.":"Walang tugma. Subukan ang ibang topic o i-clear ang search."}</div>`;
 }
 let topItems=[],weekLabel="";
 function renderTop(w){
@@ -213,7 +224,7 @@ function renderTop(w){
   if(!topItems.length)return;
   weekLabel=String(w.label||"");
   $("weeklabel").textContent=weekLabel;
-  $("toplist").innerHTML=topItems.map(s=>`<li><div><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.title)}</a><small>${esc(s.category)} · ${esc(s.source)}</small></div></li>`).join("");
+  $("toplist").innerHTML=topItems.map(s=>`<li><div><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.title)}</a><small>${s.howto?'<span class="badge">May Paano i-claim</span> ':''}${esc(s.category)} · ${esc(s.source)}</small></div></li>`).join("");
   $("top10").hidden=false;
 }
 $("copyfb").addEventListener("click",async()=>{
