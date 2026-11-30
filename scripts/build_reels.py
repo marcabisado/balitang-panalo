@@ -1,0 +1,139 @@
+#!/usr/bin/env python3
+"""Make vertical (9:16) Facebook Reels from stories.json. Silent on purpose: add music in Facebook's
+reel editor (its licensed library), so there are no copyright problems.
+
+Usage (from the repo root):
+  python3 scripts/build_reels.py top10            -> reels/top10-latest.mp4 (weekly Top 10, ~30 s)
+  python3 scripts/build_reels.py story s019 s020  -> reels/story-<id>.mp4 (one story, ~15-20 s)
+"""
+import json, os, subprocess, sys, tempfile
+from PIL import Image, ImageDraw
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from build_weekly import font, wrap, ROOT, SUN, SEA, WHITE, CORAL
+
+W, H = 720, 1280          # Reels size; keep text above y~980 (Facebook's buttons cover the bottom)
+X = 48                    # left margin; the right edge also gets covered by icons, so keep width modest
+TW = W - X - 110          # text width
+CAT = {"Benefits":"#e0752d","Jobs & Economy":"#1f8a8a","Sports":"#e8553d","Nature":"#2e9e6b","Health":"#2a7bd6",
+       "Achievers":"#d29a00","Community":"#c2477e","Arts":"#7a5cc4","Infrastructure":"#5b6b80","Education":"#1b9aaa"}
+
+def base(bg=SEA):
+    img = Image.new("RGB", (W, H), bg); return img, ImageDraw.Draw(img)
+
+def brand(d, color=SUN):
+    d.text((X, 70), "BALITANG PANALO", font=font(26, 800), fill=color)
+
+def sun(d, cx, cy, r):
+    d.ellipse([cx-r-22, cy-r-22, cx+r+22, cy+r+22], fill="#fff4c9"); d.ellipse([cx-r, cy-r, cx+r, cy+r], fill=WHITE)
+
+def lines(d, text, f, y, step, max_lines, fill, width=TW):
+    for ln in wrap(d, text, f, width, max_lines):
+        d.text((X, y), ln, font=f, fill=fill); y += step
+    return y
+
+def chip(d, text, y, color):
+    f = font(24, 700); w = d.textlength(text, font=f)
+    d.rounded_rectangle([X, y, X + w + 30, y + 44], radius=10, fill=color); d.text((X + 15, y + 8), text, font=f, fill=WHITE)
+
+def slide_intro(label):
+    img, d = base(SUN); sun(d, W - 60, 960, 190)
+    d.rectangle([0, 1000, W, H], fill=SEA)
+    d.text((X, 70), "BALITANG PANALO", font=font(26, 800), fill=SEA)
+    y = lines(d, "Top 10 good news", font(84, 800), 300, 92, 2, SEA)
+    y = lines(d, "ngayong linggo", font(58, 700), y + 6, 66, 1, SEA)
+    d.text((X, y + 30), label, font=font(36, 600), fill=SEA)
+    return img
+
+def slide_item(n, s):
+    img, d = base(); brand(d)
+    d.text((X, 190), str(n), font=font(190, 800), fill=SUN)
+    chip(d, s.get("category", ""), 440, CAT.get(s.get("category"), "#5b6b80"))
+    y = lines(d, s["title"], font(52, 800), 520, 62, 5, WHITE)
+    if s.get("region"):
+        d.text((X, y + 20), s["region"], font=font(28, 600), fill="#9fb3c9")
+    d.text((X, 930), "balita.dunong.org", font=font(28, 700), fill=SUN)
+    return img
+
+def slide_outro(line1="I-follow ang Balitang Panalo", line2="para sa araw-araw na good news"):
+    img, d = base(CORAL); sun(d, W // 2, 330, 120)
+    y = lines(d, line1, font(56, 800), 560, 64, 2, WHITE)
+    y = lines(d, line2, font(36, 600), y + 10, 46, 2, WHITE)
+    d.text((X, y + 50), "Basahin lahat:", font=font(30, 600), fill=WHITE)
+    d.text((X, y + 92), "balita.dunong.org", font=font(44, 800), fill=WHITE)
+    return img
+
+def slide_story_title(s):
+    img, d = base(); brand(d)
+    chip(d, s.get("category", ""), 220, CAT.get(s.get("category"), "#5b6b80"))
+    y = lines(d, s["title"], font(62, 800), 300, 72, 6, WHITE)
+    d.line([X, y + 30, X + 140, y + 30], fill=SUN, width=7)
+    if s.get("region"):
+        d.text((X, y + 60), s["region"], font=font(30, 600), fill="#9fb3c9")
+    return img
+
+def slide_story_text(heading, text_or_steps):
+    img, d = base(); brand(d)
+    d.text((X, 200), heading, font=font(44, 800), fill=SUN)
+    y = 290
+    if isinstance(text_or_steps, list):
+        for i, st in enumerate(text_or_steps[:3], 1):
+            d.text((X, y), f"{i}.", font=font(34, 800), fill=SUN)
+            yy = y
+            for ln in wrap(d, st, font(32, 500), TW - 46, 4):
+                d.text((X + 46, yy), ln, font=font(32, 500), fill=WHITE); yy += 42
+            y = yy + 26
+            if y > 900: break
+    else:
+        lines(d, text_or_steps, font(40, 500), y, 54, 11, WHITE)
+    return img
+
+def render(slides, out):
+    """slides: list of (PIL image, seconds). Gentle crossfades; H.264 + silent AAC track."""
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        args, fade = ["ffmpeg", "-y", "-loglevel", "error"], 0.4
+        for i, (img, dur) in enumerate(slides):
+            p = os.path.join(tmp, f"{i}.png"); img.save(p)
+            args += ["-loop", "1", "-t", f"{dur + fade:.2f}", "-i", p]
+        total = sum(dur for _, dur in slides) + fade
+        args += ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]
+        chain, last, offset = [], "0:v", 0.0
+        for i in range(1, len(slides)):
+            offset += slides[i - 1][1]
+            lab = f"v{i}"
+            chain.append(f"[{last}][{i}:v]xfade=transition=fade:duration={fade}:offset={offset:.2f}[{lab}]")
+            last = lab
+        chain.append(f"[{last}]format=yuv420p,fps=30[vout]")
+        args += ["-filter_complex", ";".join(chain), "-map", "[vout]", "-map", f"{len(slides)}:a",
+                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-c:a", "aac", "-b:a", "64k",
+                 "-shortest", "-movflags", "+faststart", out]
+        subprocess.run(args, check=True)
+    print("wrote", out)
+
+def main():
+    data = json.load(open(os.path.join(ROOT, "stories.json"), encoding="utf-8"))
+    by = {s["id"]: s for s in data["stories"]}
+    mode = sys.argv[1] if len(sys.argv) > 1 else ""
+    if mode == "top10":
+        wk = data.get("weekly") or {}
+        items = [by[i] for i in wk.get("top", []) if i in by][:10]
+        if not items: print("no weekly top 10"); return
+        slides = [(slide_intro(wk.get("label", "")), 2.6)] + [(slide_item(n, s), 2.6) for n, s in enumerate(items, 1)] + [(slide_outro(), 3.2)]
+        render(slides, os.path.join(ROOT, "reels", "top10-latest.mp4"))
+    elif mode == "story":
+        for sid in sys.argv[2:]:
+            s = by.get(sid)
+            if not s: print("unknown id", sid); continue
+            slides = [(slide_story_title(s), 4.0), (slide_story_text("Ang balita", s["summary"]), 5.5)]
+            h = s.get("howto") or {}
+            if h.get("steps"):
+                slides.append((slide_story_text("Paano i-claim", h["steps"]), 6.5))
+                slides.append((slide_outro("Buong detalye at paano i-claim:", "nasa link sa caption"), 3.2))
+            else:
+                slides.append((slide_outro(), 3.2))
+            render(slides, os.path.join(ROOT, "reels", f"story-{sid}.mp4"))
+    else:
+        print(__doc__)
+
+if __name__ == "__main__":
+    main()

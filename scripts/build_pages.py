@@ -14,6 +14,7 @@ from xml.sax.saxutils import escape as xesc
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://balita.dunong.org"
+FB = "https://www.facebook.com/profile.php?id=61596695147756"
 MNL = timezone(timedelta(hours=8))
 e = lambda s: html.escape(str(s or ""), quote=True)
 safe = lambda u: u if isinstance(u, str) and u.startswith("https://") else "#"
@@ -32,7 +33,7 @@ def fmt_date(d):
 
 CSS = """:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a2c);--ink:light-dark(#0f2a4a,#eef3f9);--soft:light-dark(#4a5d75,#a9b8cb);--sun:#ffc93c;--line:light-dark(#e3e8ef,#22364f);--chip:light-dark(#f2f5f9,#1a2e47);--coral:#e8553d}
 *{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif}
-a{color:inherit}header{background:var(--sun);color:#0f2a4a;padding:18px max(5vw,16px)}header a{font-weight:800;text-decoration:none;font-size:20px}
+a{color:inherit}header{background:var(--sun);color:#0f2a4a;padding:18px max(5vw,16px)}header{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}header a{font-weight:800;text-decoration:none;font-size:20px}header a.fb{font-size:15px;background:#0f2a4a;color:#fff;border-radius:10px;padding:10px 14px}
 main{max-width:760px;margin:0 auto;padding:32px max(5vw,16px) 48px}.meta{font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:6px 14px}
 .cat{font-weight:700;color:var(--ink)}h1{font-size:clamp(30px,5vw,42px);line-height:1.1;margin:10px 0 16px;text-wrap:balance}
 .sum{font-size:19px}.box{border:1px solid var(--line);background:var(--chip);border-radius:14px;padding:18px 20px;margin:28px 0}
@@ -67,7 +68,7 @@ def story_page(s, related):
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")}</script>
 <style>{CSS}</style></head><body>
-<header><a href="../">☀ Balitang Panalo</a></header>
+<header><a href="../">☀ Balitang Panalo</a><a class="fb" href="{FB}" rel="noopener">I-follow sa Facebook</a></header>
 <main><article>
 <div class="meta"><span class="cat">{e(s.get('category'))}</span><span>{e(fmt_date(s['date']))}</span>{f"<span>{e(s['region'])}</span>" if s.get('region') else ""}<span>Source: {e(s.get('source'))}</span></div>
 <h1>{e(s['title'])}</h1>
@@ -76,6 +77,7 @@ def story_page(s, related):
 <p><a class="btn" href="{e(safe(s.get('url')))}" rel="noopener">Basahin ang buong report sa {e(s.get('source'))}</a></p>
 </article>
 {f'<section class="rel"><h2>Iba pang {e(s.get("category"))} na balita</h2><ul>{rel}</ul></section>' if rel else ""}
+<section class="box"><h2>Gusto mo pa ng good news?</h2><p>I-follow ang Balitang Panalo sa Facebook para sa Top 10 tuwing Lunes at mga bagong &quot;Paano i-claim&quot; guide.</p><p><a class="btn" href="{FB}" rel="noopener">I-follow sa Facebook</a></p></section>
 <p><a href="../">← Lahat ng good news</a></p></main>
 <footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · Bagong sulat ang summary; ang buong kuwento ay nasa source.</footer>
 </body></html>
