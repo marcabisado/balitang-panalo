@@ -38,7 +38,8 @@
       "url": "https://www.pna.gov.ph/article/41m-sss-pensioners-to-get-p4526-b-holiday-payout-dec-1"
      }
     ]
-   }
+   },
+   "slug": "4-1m-sss-pensioners-may-45-26-b-holiday-s019"
   },
   {
    "id": "s020",
@@ -66,7 +67,8 @@
       "url": "https://ptvnews.ph/pro-rata-portability-law-pensioners-now-included-in-gsis-christmas-cash-gifts/"
      }
     ]
-   }
+   },
+   "slug": "gsis-christmas-cash-gift-itinaas-hanggang-15-000-s020"
   },
   {
    "id": "s021",
@@ -91,7 +93,8 @@
       "url": "https://www.pna.gov.ph/article/philhealth-to-roll-out-20-tapat-benefit-top-up-on-jan-1"
      }
     ]
-   }
+   },
+   "slug": "philhealth-may-dagdag-na-20-benefit-top-up-simula-s021"
   },
   {
    "id": "s022",
@@ -116,7 +119,8 @@
       "url": "https://www.pna.gov.ph/article/owwa-opens-welfare-seafarers-centers-in-iloilo"
      }
     ]
-   }
+   },
+   "slug": "owwa-nagbukas-ng-welfare-at-seafarers-centers-sa-iloilo-s022"
   },
   {
    "id": "s023",
@@ -127,7 +131,8 @@
    "title": "Bagong port sa Camarines Norte, magiging offshore wind hub ng bansa",
    "summary": "Nag-groundbreaking ang Philippine Ports Authority para sa Pambuhan Offshore Wind Port sa Mercedes. Dito ihahanda ang malalaking turbine parts bago dalhin sa offshore wind sites, at inaasahang magbubukas ito ng trabaho sa Bicol.",
    "url": "https://www.pna.gov.ph/article/new-camarines-norte-port-to-serve-as-ph-offshore-wind-hub",
-   "region": "Camarines Norte"
+   "region": "Camarines Norte",
+   "slug": "bagong-port-sa-camarines-norte-magiging-offshore-wind-hub-s023"
   },
   {
    "id": "s024",
@@ -138,7 +143,8 @@
    "title": "93 maliliit na negosyo sa Canlaon, tinulungang makabangon ng DTI",
    "summary": "Tig-₱15,000 na vouchers ang ibinigay ng DTI sa 93 micro-enterprises sa Canlaon City na nasira ng Super Typhoon Tino at ng lindol, para makapagsimula silang muli.",
    "url": "https://www.pna.gov.ph/article/dti-aids-93-disaster-hit-canlaon-businesses-with-p14m",
-   "region": "Negros Oriental"
+   "region": "Negros Oriental",
+   "slug": "93-maliliit-na-negosyo-sa-canlaon-tinulungang-makabangon-ng-s024"
   },
   {
    "id": "s025",
@@ -148,7 +154,8 @@
    "source": "Philippine News Agency",
    "title": "Farm Fresh, pasok sa kauna-unahang PVL Finals",
    "summary": "Tinalo ng Farm Fresh ang Nxled, 3-2, para sa unang Finals appearance ng Foxies, isang team na sumali lang sa liga noong 2023. Kalaban nila ngayon ang Creamline.",
-   "url": "https://www.pna.gov.ph/article/farm-fresh-secures-historic-pvl-finals-berth"
+   "url": "https://www.pna.gov.ph/article/farm-fresh-secures-historic-pvl-finals-berth",
+   "slug": "farm-fresh-pasok-sa-kauna-unahang-pvl-finals-s025"
   },
   {
    "id": "s026",
@@ -173,7 +180,8 @@
       "url": "https://www.pna.gov.ph/article/232-tobacco-farmers-in-ilocos-norte-town-gets-p49-m-cash-incentive"
      }
     ]
-   }
+   },
+   "slug": "232-tobacco-farmers-sa-currimao-nakatanggap-ng-4-9-s026"
   },
   {
    "id": "s027",
@@ -184,7 +192,8 @@
    "title": "IP groups sa Benguet at Mt. Province, may ₱42.76-M royalties",
    "summary": "Tumanggap ang Indigenous Peoples organizations na katabi ng hydro plants ng Aboitiz ng royalties at development support. Karamihan nito ay mapupunta sa scholarships at sa mga proyektong sila mismo ang pumili.",
    "url": "https://www.pna.gov.ph/article/benguet-mt-province-ip-groups-get-p4276-m-aboitiz-royalties",
-   "region": "Benguet"
+   "region": "Benguet",
+   "slug": "ip-groups-sa-benguet-at-mt-province-may-42-s027"
   },
   {
    "id": "s028",
@@ -195,7 +204,8 @@
    "title": "Pangalawang bronze ng Pilipinas sa Asian U19 Sepaktakraw",
    "summary": "Nag-uwi ulit ng bronze ang Pilipinas, ngayon sa boys' regu event ng 1st ASTAF U19 Asian Sepaktakraw Championships sa Rizal Memorial Coliseum.",
    "url": "https://www.bernama.com/en/world/news.php?id=2641377",
-   "region": "Manila"
+   "region": "Manila",
+   "slug": "pangalawang-bronze-ng-pilipinas-sa-asian-u19-sepaktakraw-s028"
   },
   {
    "id": "s001",
@@ -205,7 +215,8 @@
    "source": "Daily Tribune",
    "title": "October to remember para sa Filipino para swimmers at boxer",
    "summary": "Malakas ang simula ng huling quarter ng 2026 para sa ating mga atleta, sunod-sunod ang panalo at feel-good stories, sa pangunguna ng para swimmers.",
-   "url": "https://tribune.net.ph/2026/11/13/october-to-remember-for-para-swimmers-boxer"
+   "url": "https://tribune.net.ph/2026/11/13/october-to-remember-for-para-swimmers-boxer",
+   "slug": "october-to-remember-para-sa-filipino-para-swimmers-at-s001"
   },
   {
    "id": "s002",
@@ -216,7 +227,8 @@
    "title": "170 green sea turtle hatchlings, pinakawalan sa Aurora",
    "summary": "Ibinalik ng DENR at partners sa dagat ang mga hatchling sa Barangay Zabali, Baler. Lahat sila ay galing sa nests sa loob ng Aurora Watershed Forest Reserve.",
    "url": "https://tribune.net.ph/2026/10/11/170-green-sea-turtle-hatchlings-released-in-aurora",
-   "region": "Aurora"
+   "region": "Aurora",
+   "slug": "170-green-sea-turtle-hatchlings-pinakawalan-sa-aurora-s002"
   },
   {
    "id": "s003",
@@ -226,7 +238,8 @@
    "source": "Daily Tribune",
    "title": "Pinoy inventor, nag-gold sa Silicon Valley invention festival",
    "summary": "Gold ang nakuha ni Alejandro V. de Leon para sa interlocking concrete block system na nagpapabilis at nagpapatibay ng construction. Tinalo niya ang entries mula sa mahigit 40 bansa.",
-   "url": "https://tribune.net.ph/2026/10/09/filipino-inventor-wins-gold-at-silicon-valley-invention-festival"
+   "url": "https://tribune.net.ph/2026/10/09/filipino-inventor-wins-gold-at-silicon-valley-invention-festival",
+   "slug": "pinoy-inventor-nag-gold-sa-silicon-valley-invention-festival-s003"
   },
   {
    "id": "s004",
@@ -236,7 +249,8 @@
    "source": "SunStar",
    "title": "Team PH, nalampasan ang Hangzhou haul sa ika-apat na Asian Games gold",
    "summary": "Nanalo si Jesus Gabriel Derick Yape sa virtual taekwondo final sa Aichi-Nagoya, kaya pang-apat na gold na ng bansa at mas maganda pa sa nakaraang Asian Games.",
-   "url": "https://www.sunstar.com.ph/cebu/yape-gives-ph-gold-no-4"
+   "url": "https://www.sunstar.com.ph/cebu/yape-gives-ph-gold-no-4",
+   "slug": "team-ph-nalampasan-ang-hangzhou-haul-sa-ika-apat-s004"
   },
   {
    "id": "s005",
@@ -246,7 +260,8 @@
    "source": "Interaksyon / Philstar",
    "title": "Carlos Yulo, pangalawang Asian Games gold; kumpleto na ang titles",
    "summary": "Pagkatapos ng floor exercise, panalo rin si Yulo sa vault. Siya at si Hidilyn Diaz pa lang ang Pilipinong nakakuha ng lahat ng major titles sa kanilang sport.",
-   "url": "https://interaksyon.philstar.com/?p=319722"
+   "url": "https://interaksyon.philstar.com/?p=319722",
+   "slug": "carlos-yulo-pangalawang-asian-games-gold-kumpleto-na-ang-s005"
   },
   {
    "id": "s006",
@@ -257,7 +272,8 @@
    "title": "127 green sea turtle hatchlings, nakabalik sa Baler Bay",
    "summary": "Pinakawalan ng DENR at ng LGU ng Baler ang mga hatchling malapit sa protected forest reserve matapos bantayan ang nest. Unang ibinalita ito sa Facebook page ng DENR Central Luzon.",
    "url": "https://tribune.net.ph/2026/09/13/127-green-sea-turtle-hatchlings-released-in-baler",
-   "region": "Aurora"
+   "region": "Aurora",
+   "slug": "127-green-sea-turtle-hatchlings-nakabalik-sa-baler-bay-s006"
   },
   {
    "id": "s007",
@@ -267,7 +283,8 @@
    "source": "Daily Tribune",
    "title": "\"Happiest Pinoy\" advocacy, nanalo ng Stevie Award",
    "summary": "Nakakuha ng Bronze Stevie para sa corporate social responsibility ang community program ng Cebuana Lhuillier sa International Business Awards.",
-   "url": "https://tribune.net.ph/2026/08/29/happiest-pinoy-advocacy-earns-global-recognition"
+   "url": "https://tribune.net.ph/2026/08/29/happiest-pinoy-advocacy-earns-global-recognition",
+   "slug": "happiest-pinoy-advocacy-nanalo-ng-stevie-award-s007"
   },
   {
    "id": "s008",
@@ -278,7 +295,8 @@
    "title": "Batang Pinoy duo, gold sa aerobic gymnastics Asian meet",
    "summary": "Gold sa youth mixed pairs sina Rhimel Daniel Cabides at Antonette Amante dito mismo sa Tagaytay, at bronze naman ang isa pang Filipino pair.",
    "url": "https://mb.com.ph/2026/08/06/ph-bets-strike-gold-bronze-in-10th-aero-gymnastics-asian-meet",
-   "region": "Cavite"
+   "region": "Cavite",
+   "slug": "batang-pinoy-duo-gold-sa-aerobic-gymnastics-asian-meet-s008"
   },
   {
    "id": "s009",
@@ -289,7 +307,8 @@
    "title": "Bagong children's hospital, bukas na sa Clark",
    "summary": "Magbibigay ng specialized care ang DOH-Jose B. Lingad Children's Medical Center sa mga bata mula Ilocos, Cagayan Valley at Central Luzon, kasama ang AI-enabled X-ray at 128-slice CT scanner.",
    "url": "https://ptvnews.ph/?p=251130",
-   "region": "Pampanga"
+   "region": "Pampanga",
+   "slug": "bagong-children-s-hospital-bukas-na-sa-clark-s009"
   },
   {
    "id": "s010",
@@ -300,7 +319,8 @@
    "title": "162 green sea turtle hatchlings, nakarating sa dagat ng Panglao",
    "summary": "Unti-unting pinakawalan ang mga hatchling mula sa protected nest sa Alona Beach, Bohol. Pinadilim ng responders ang paligid at inilayo ang tao para ligtas silang makarating sa dagat.",
    "url": "https://www.philstar.com/the-freeman/cebu-news/2026/07/19/2543174/162-sea-turtle-hatchlings-released/amp/",
-   "region": "Bohol"
+   "region": "Bohol",
+   "slug": "162-green-sea-turtle-hatchlings-nakarating-sa-dagat-ng-s010"
   },
   {
    "id": "s011",
@@ -310,7 +330,8 @@
    "source": "Daily Tribune",
    "title": "Buhay ang bayanihan: daan-daang volunteers sa Brigada Eskwela",
    "summary": "Mahigit 600 employee volunteers ang tumulong sa parents at teachers sa buong bansa para linisin at ayusin ang public schools bago magbukas ang klase.",
-   "url": "https://tribune.net.ph/2026/07/17/bdo-mobilizes-630-volunteers-for-brigada-eskwela-2026-nationwide-2"
+   "url": "https://tribune.net.ph/2026/07/17/bdo-mobilizes-630-volunteers-for-brigada-eskwela-2026-nationwide-2",
+   "slug": "buhay-ang-bayanihan-daan-daang-volunteers-sa-brigada-eskwela-s011"
   },
   {
    "id": "s012",
@@ -320,7 +341,8 @@
    "source": "Manila Bulletin",
    "title": "Pinoy drama, Best Asian Content sa Korea",
    "summary": "Tinalo ng \"The Silent Noise\" ng ABS-CBN ang entries mula sa buong Asia sa 2026 Global OTT Awards sa Busan.",
-   "url": "https://mb.com.ph/2026/06/20/angelica-panganiban-starrer-the-silent-noise-triumphs-in-korea-wins-top-asian-content-award"
+   "url": "https://mb.com.ph/2026/06/20/angelica-panganiban-starrer-the-silent-noise-triumphs-in-korea-wins-top-asian-content-award",
+   "slug": "pinoy-drama-best-asian-content-sa-korea-s012"
   },
   {
    "id": "s013",
@@ -330,7 +352,8 @@
    "source": "Philstar",
    "title": "Dalawang Pinoy photojournalists, kinilala ng World Press Photo",
    "summary": "Tinanggap nila ang awards sa isang seremonya sa Amsterdam, patunay na kabilang ang kanilang trabaho sa pinakamagagaling na news photography ng taon.",
-   "url": "https://www.philstar.com/headlines/2026/06/08/2533584/filipino-photojournalists-among-worlds-best"
+   "url": "https://www.philstar.com/headlines/2026/06/08/2533584/filipino-photojournalists-among-worlds-best",
+   "slug": "dalawang-pinoy-photojournalists-kinilala-ng-world-press-photo-s013"
   },
   {
    "id": "s014",
@@ -341,7 +364,8 @@
    "title": "Brain and Spine Center, bukas na sa Tuguegarao",
    "summary": "Mas malapit na ang specialized care para sa mga pasyente ng Region 2 at Northern Luzon dahil sa bagong center sa Cagayan Valley Medical Center.",
    "url": "https://ptvnews.ph/?p=249538",
-   "region": "Cagayan"
+   "region": "Cagayan",
+   "slug": "brain-and-spine-center-bukas-na-sa-tuguegarao-s014"
   },
   {
    "id": "s015",
@@ -352,7 +376,8 @@
    "title": "Bagong parallel bridges, nagdudugtong sa Mindanao regions",
    "summary": "Mas mabilis na ang biyahe sa pagitan ng Regions 10, 11, 12 at kalapit na Bangsamoro areas dahil sa Carmen at Lumayong bridges sa Kabacan, North Cotabato.",
    "url": "https://gulfnews.com/world/asia/philippines/look-500-million-parallel-bridges-to-boost-connectivity-in-mindanao-1.500530136",
-   "region": "Cotabato"
+   "region": "Cotabato",
+   "slug": "bagong-parallel-bridges-nagdudugtong-sa-mindanao-regions-s015"
   },
   {
    "id": "s016",
@@ -362,7 +387,8 @@
    "source": "Daily Tribune",
    "title": "Filipino-Singaporean filmmaker, wagi sa Sundance",
    "summary": "Nakuha ng \"Filipiñana\" ni Rafael Manuel ang Special Jury Award for Creative Vision sa World Cinema Dramatic section.",
-   "url": "https://tribune.net.ph/2026/04/15/filipino-singaporean-filmmaker-rafael-manuel-wins-big-at-sundance"
+   "url": "https://tribune.net.ph/2026/04/15/filipino-singaporean-filmmaker-rafael-manuel-wins-big-at-sundance",
+   "slug": "filipino-singaporean-filmmaker-wagi-sa-sundance-s016"
   },
   {
    "id": "s017",
@@ -373,7 +399,8 @@
    "title": "336 Olive Ridley hatchlings, pinakawalan sa Morong",
    "summary": "Nagsagawa ng ceremonial release ang provincial environment office at partners sa Sagip Pawikan hatchery, isa sa pinakamahalagang nesting sites sa Bataan.",
    "url": "https://bataan.gov.ph/ceremonial-releasing-of-pawikan-hatchlings/",
-   "region": "Bataan"
+   "region": "Bataan",
+   "slug": "336-olive-ridley-hatchlings-pinakawalan-sa-morong-s017"
   },
   {
    "id": "s018",
@@ -384,7 +411,8 @@
    "title": "Pinakamahabang cable-stayed bridge sa Norte, bukas na",
    "summary": "Inaasahang paiikliin ng 1.4-km Camalaniugan Bridge sa ibabaw ng Cagayan River ang biyahe at palalakasin ang kalakalan sa northern provinces.",
    "url": "https://gulfnews.com/world/asia/philippines/philippines-longest-cable-stayed-bridge-in-the-north-opens-1.500402783",
-   "region": "Cagayan"
+   "region": "Cagayan",
+   "slug": "pinakamahabang-cable-stayed-bridge-sa-norte-bukas-na-s018"
   }
  ]
 }
