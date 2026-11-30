@@ -73,6 +73,8 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
 .tophead{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:end;margin-bottom:18px}
 .top h2{font-size:clamp(26px,3.4vw,38px);line-height:1.05;margin:0;color:var(--sun)}
 .top .sum{color:#c9d6e6;margin:6px 0 0}
+.topacts{display:flex;flex-wrap:wrap;gap:8px}
+.btn.ghost{color:#fff;border-color:#4a6585;display:inline-flex;align-items:center;text-decoration:none}
 .btn.solid{background:var(--sun);color:#0f2a4a;border-color:var(--sun)}
 .toplist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:4px 32px;counter-reset:t}
 .toplist li{counter-increment:t;display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid #24405f}
@@ -141,7 +143,7 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
         <h2>Top 10 good news ngayong linggo</h2>
         <p class="sum" id="weeklabel"></p>
       </div>
-      <button class="btn solid" id="copyfb">Copy as Facebook post</button>
+      <div class="topacts"><a class="btn ghost" href="assets/top10-latest.png" target="_blank" rel="noopener">Tingnan ang graphic</a><button class="btn solid" id="copyfb">Copy as Facebook post</button></div>
     </div>
     <ol class="toplist" id="toplist"></ol>
   </div>
@@ -228,8 +230,8 @@ function renderTop(w){
   $("top10").hidden=false;
 }
 $("copyfb").addEventListener("click",async()=>{
-  const lines=topItems.map((s,i)=>`${i+1}. ${s.title}\n${s.summary}\n${safeUrl(s.url)}`);
-  const txt=`☀️ TOP 10 GOOD NEWS NGAYONG LINGGO (${weekLabel})\n\n${lines.join("\n\n")}\n\nBalitang Panalo — araw-araw na good news para sa bawat Pilipino.\n#BalitangPanalo #GoodNewsPH`;
+  const lines=topItems.map((s,i)=>`${i+1}. ${s.title}`);
+  const txt=`☀️ TOP 10 GOOD NEWS NGAYONG LINGGO (${weekLabel})\n\n${lines.join("\n")}\n\nBasahin lahat at alamin kung paano i-claim: https://balita.dunong.org/\n\n#BalitangPanalo #GoodNewsPH`;
   try{await navigator.clipboard.writeText(txt);toast("Na-copy ang Facebook post")}catch(e){toast("Hindi ma-copy dito")}
 });
 let tt;const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),1800)};

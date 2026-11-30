@@ -4,4 +4,6 @@ Araw-araw na good news para sa bawat Pilipino. Live at https://balita.dunong.org
 
 - `index.html`: the page
 - `stories.json`: the stories, updated daily by a scheduled Claude task
-- `feed.xml`: RSS feed (for Facebook auto-posting tools like IFTTT, Zapier or Make)
+- `feed.xml`: RSS feed of all stories
+- `weekly.xml`: one post per week (Top 10 caption + graphic) for Facebook auto-posting
+- `assets/top10-*.png`: weekly Top 10 graphics, made by `scripts/build_weekly.py`
