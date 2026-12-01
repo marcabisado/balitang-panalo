@@ -17,6 +17,7 @@ SITE = "https://balita.dunong.org"
 FB = "https://www.facebook.com/profile.php?id=61596695147756"
 TT = "https://www.tiktok.com/@balitang.panalo"
 YT = "https://www.youtube.com/@BalitangPanalo"
+IG = "https://www.instagram.com/balitangpanalo/"
 MNL = timezone(timedelta(hours=8))
 e = lambda s: html.escape(str(s or ""), quote=True)
 safe = lambda u: u if isinstance(u, str) and u.startswith("https://") else "#"
@@ -57,7 +58,7 @@ def story_page(s, related):
                  + "</section>")
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": s["title"], "description": desc,
           "datePublished": s["date"], "image": [img], "inLanguage": "fil", "mainEntityOfPage": url,
-          "publisher": {"@type": "Organization", "name": "Balitang Panalo", "url": SITE + "/", "sameAs": [FB, TT, YT]},
+          "publisher": {"@type": "Organization", "name": "Balitang Panalo", "url": SITE + "/", "sameAs": [FB, TT, YT, IG]},
           "isBasedOn": safe(s.get("url"))}
     rel = "".join(f'<li><a href="{e(r["slug"])}.html">{e(r["title"])}</a></li>' for r in related)
     return f"""<!DOCTYPE html>
@@ -70,7 +71,7 @@ def story_page(s, related):
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")}</script>
 <style>{CSS}</style></head><body>
-<header><a href="../">☀ Balitang Panalo</a><span class="soc"><a class="fb" href="{FB}" rel="noopener">Facebook</a> <a class="fb" href="{TT}" rel="noopener">TikTok</a> <a class="fb" href="{YT}" rel="noopener">YouTube</a></span></header>
+<header><a href="../">☀ Balitang Panalo</a><span class="soc"><a class="fb" href="{FB}" rel="noopener">Facebook</a> <a class="fb" href="{TT}" rel="noopener">TikTok</a> <a class="fb" href="{YT}" rel="noopener">YouTube</a> <a class="fb" href="{IG}" rel="noopener">Instagram</a></span></header>
 <main><article>
 <div class="meta"><span class="cat">{e(s.get('category'))}</span><span>{e(fmt_date(s['date']))}</span>{f"<span>{e(s['region'])}</span>" if s.get('region') else ""}<span>Source: {e(s.get('source'))}</span></div>
 <h1>{e(s['title'])}</h1>
@@ -79,7 +80,7 @@ def story_page(s, related):
 <p><a class="btn" href="{e(safe(s.get('url')))}" rel="noopener">Basahin ang buong report sa {e(s.get('source'))}</a></p>
 </article>
 {f'<section class="rel"><h2>Iba pang {e(s.get("category"))} na balita</h2><ul>{rel}</ul></section>' if rel else ""}
-<section class="box"><h2>Gusto mo pa ng good news?</h2><p>I-follow ang Balitang Panalo sa Facebook, TikTok o YouTube para sa Top 10 tuwing Lunes at mga bagong &quot;Paano i-claim&quot; guide.</p><p class="follow"><a class="btn" href="{FB}" rel="noopener">Facebook</a> <a class="btn" href="{TT}" rel="noopener">TikTok</a> <a class="btn" href="{YT}" rel="noopener">YouTube</a></p></section>
+<section class="box"><h2>Gusto mo pa ng good news?</h2><p>I-follow ang Balitang Panalo sa Facebook, TikTok, YouTube o Instagram para sa Top 10 tuwing Lunes at mga bagong &quot;Paano i-claim&quot; guide.</p><p class="follow"><a class="btn" href="{FB}" rel="noopener">Facebook</a> <a class="btn" href="{TT}" rel="noopener">TikTok</a> <a class="btn" href="{YT}" rel="noopener">YouTube</a> <a class="btn" href="{IG}" rel="noopener">Instagram</a></p></section>
 <p><a href="../">← Lahat ng good news</a></p></main>
 <footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · Bagong sulat ang summary; ang buong kuwento ay nasa source. · <a href="../tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="../tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a></footer>
 </body></html>
