@@ -106,6 +106,13 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
       if(p.ytDesc)h+=field('Description',p.ytDesc);
       h+='<div class="playlist"><b>Playlist:</b> '+esc(p.playlist||'wala')+'</div></div>';
     }
+    if(p.emailSubject||p.emailBody){
+      h+='<div class="ch em"><div class="ch-h">Email newsletter <small>· Kit → Send → Broadcasts → New broadcast</small></div>';
+      if(p.emailSubject)h+=field('Subject',p.emailSubject);
+      if(p.emailPreview)h+=field('Preview text',p.emailPreview);
+      if(p.emailBody)h+=field('Email body',p.emailBody);
+      h+='</div>';
+    }
     if(p.note)h+='<div class="note">'+esc(p.note)+'</div>';
     h+='<label class="donebox"><input type="checkbox" data-k="'+esc(key)+'"'+(done?' checked':'')+'> Na-post na</label></div>';
     return h;
