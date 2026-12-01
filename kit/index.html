@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Posting Kit · Balitang Panalo</title>
+<style>
+@font-face{font-family:Archivo;src:url(../assets/fonts/Archivo.ttf) format("truetype");font-weight:100 900}
+:root{--ink:#1d2433;--muted:#667085;--line:#e4e7ec;--bg:#f6f4ef;--card:#fff;--gold:#f4b400;--green:#1f7a4d;
+--fb:#1877f2;--tt:#111;--yt:#e62117;--ig:#c13584}
+*{box-sizing:border-box}
+body{margin:0;font-family:Archivo,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
+header{background:#13294b;color:#fff;padding:18px 16px 14px}
+header h1{margin:0;font-size:22px;font-weight:800}
+header p{margin:4px 0 0;font-size:14px;opacity:.85}
+main{max-width:720px;margin:0 auto;padding:12px 12px 60px}
+.how{background:#fff8e1;border:1px solid #f4dd94;border-radius:12px;padding:10px 14px;font-size:14px;margin:6px 0 14px}
+.how ol{margin:6px 0 0 18px;padding:0}
+details.day{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:12px 0;overflow:hidden}
+details.day>summary{list-style:none;cursor:pointer;padding:14px 16px;font-weight:800;font-size:18px;display:flex;align-items:center;gap:8px}
+details.day>summary::-webkit-details-marker{display:none}
+details.day>summary .count{margin-left:auto;font-size:13px;font-weight:600;color:var(--muted)}
+.today-tag{background:var(--gold);color:#13294b;font-size:12px;padding:2px 8px;border-radius:99px}
+.post{border-top:1px solid var(--line);padding:14px 16px}
+.post.done{opacity:.55}
+.post-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.time{font-weight:800;font-size:16px}
+.kind{font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;background:#e8eefc;color:#1d4ed8}
+.kind.reel{background:#fde8e8;color:#b42318}
+.ptitle{width:100%;margin:4px 0 0;font-size:15px;color:var(--muted)}
+.media{display:flex;gap:12px;align-items:center;margin:12px 0}
+.media img,.media video{width:110px;border-radius:10px;border:1px solid var(--line);background:#000}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:10px;padding:11px 14px;font:inherit;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none}
+.dl{background:var(--green);color:#fff}
+.ch{border:1px solid var(--line);border-radius:12px;margin:10px 0;overflow:hidden}
+.ch-h{display:flex;align-items:center;gap:8px;padding:8px 12px;font-weight:800;font-size:14px;color:#fff}
+.ch-h small{font-weight:600;opacity:.9}
+.ch.fb .ch-h{background:linear-gradient(90deg,var(--fb),var(--ig))}
+.ch.tt .ch-h{background:var(--tt)}
+.ch.yt .ch-h{background:var(--yt)}
+.field{padding:8px 12px;border-top:1px solid var(--line)}
+.field:first-of-type{border-top:0}
+.flabel{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}
+.copy{background:#13294b;color:#fff;padding:6px 12px;font-size:13px;border-radius:8px}
+.copy.ok{background:var(--green)}
+pre{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:14px;margin:6px 0 2px;background:#fafafa;border-radius:8px;padding:8px}
+.playlist{font-size:14px;padding:8px 12px;border-top:1px solid var(--line)}
+.note{font-size:14px;background:#f2f4f7;border-radius:8px;padding:8px 10px;margin-top:8px}
+.donebox{display:flex;align-items:center;gap:8px;margin-top:10px;font-weight:700;font-size:15px}
+.donebox input{width:22px;height:22px}
+.empty{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:24px;text-align:center;color:var(--muted)}
+footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Balitang Panalo · Posting Kit</h1>
+  <p id="upd">Loading…</p>
+</header>
+<main>
+  <div class="how">
+    <b>Paano gamitin:</b>
+    <ol>
+      <li>Buksan ang araw ngayon. Bawat card ay isang post, naka-ayos ayon sa oras.</li>
+      <li>I-tap ang <b>Download</b> para sa reel o image.</li>
+      <li>Sa bawat channel, i-tap ang <b>Copy</b> at i-paste sa app. Facebook + Instagram: isang post lang sa Meta Business Suite, naka-tick ang dalawa.</li>
+      <li>Reels: walang tunog ang file, kaya magdagdag ng music mula sa library ng bawat app.</li>
+      <li>I-tick ang <b>Na-post na</b> pagkatapos.</li>
+    </ol>
+  </div>
+  <div id="days"></div>
+  <footer>Ginagawa ito ni Claude tuwing Lunes at Miyerkules · <a href="../">balita.dunong.org</a></footer>
+</main>
+<script>
+(function(){
+  var DAYS=['Linggo','Lunes','Martes','Miyerkules','Huwebes','Biyernes','Sabado'];
+  var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function manilaToday(){var d=new Date(Date.now()+8*3600e3);return d.toISOString().slice(0,10);}
+  function fmtDay(s){var p=s.split('-');var d=new Date(Date.UTC(+p[0],+p[1]-1,+p[2]));return DAYS[d.getUTCDay()]+', '+MON[d.getUTCMonth()]+' '+d.getUTCDate();}
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function store(k,v){try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v);}catch(e){return null;}}
+  var texts=[];
+  function field(label,text){
+    var i=texts.push(text)-1;
+    return '<div class="field"><div class="flabel">'+esc(label)+' <button class="btn copy" data-i="'+i+'">Copy</button></div><pre>'+esc(text)+'</pre></div>';
+  }
+  function card(p,idx){
+    var reel=/\.mp4$/i.test(p.file||'');
+    var key='bp-kit-done:'+p.date+':'+(p.time||'')+':'+(p.file||idx);
+    var done=store(key)==='1';
+    var fname=(p.date+'-'+(p.file||'').split('/').pop());
+    var h='<div class="post'+(done?' done':'')+'">';
+    h+='<div class="post-head"><span class="time">'+esc(p.time||'')+'</span><span class="kind'+(reel?' reel':'')+'">'+esc(p.kind||(reel?'Reel':'Graphic'))+'</span>';
+    if(p.title)h+='<p class="ptitle">'+esc(p.title)+'</p>';
+    h+='</div>';
+    if(p.file){
+      h+='<div class="media">'+(reel?'<video src="../'+esc(p.file)+'" preload="metadata" muted playsinline controls></video>':'<img src="../'+esc(p.file)+'" alt="">')+
+         '<a class="btn dl" href="../'+esc(p.file)+'" download="'+esc(fname)+'">⬇ Download '+(reel?'reel':'image')+'</a></div>';
+    }
+    if(p.fbig)h+='<div class="ch fb"><div class="ch-h">Facebook + Instagram <small>· isang post, tick both</small></div>'+field('Caption',p.fbig)+'</div>';
+    if(p.tiktok)h+='<div class="ch tt"><div class="ch-h">TikTok</div>'+field('Caption',p.tiktok)+'</div>';
+    if(p.ytTitle||p.ytDesc){
+      h+='<div class="ch yt"><div class="ch-h">YouTube Shorts</div>';
+      if(p.ytTitle)h+=field('Title',p.ytTitle);
+      if(p.ytDesc)h+=field('Description',p.ytDesc);
+      h+='<div class="playlist"><b>Playlist:</b> '+esc(p.playlist||'wala')+'</div></div>';
+    }
+    if(p.note)h+='<div class="note">'+esc(p.note)+'</div>';
+    h+='<label class="donebox"><input type="checkbox" data-k="'+esc(key)+'"'+(done?' checked':'')+'> Na-post na</label></div>';
+    return h;
+  }
+  fetch('../kit.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(k){
+    document.getElementById('upd').textContent='Huling update: '+(k.updated||'—').replace('T',' ').slice(0,16)+(k.label?' · '+k.label:'');
+    var posts=(k.posts||[]).slice().sort(function(a,b){return (a.date+(a.order||0)).localeCompare(b.date+(b.order||0));});
+    var today=manilaToday(),by={},order=[];
+    posts.forEach(function(p){if(!by[p.date]){by[p.date]=[];order.push(p.date);}by[p.date].push(p);});
+    var out='';
+    if(!order.length)out='<div class="empty">Wala pang posts dito. Lalabas ang susunod na set pagkatapos ng Lunes 7:13 AM o Miyerkules 10:47 AM na update.</div>';
+    var i=0;
+    order.forEach(function(d){
+      var past=d<today,isToday=d===today;
+      out+='<details class="day"'+(past?'':' open')+'><summary>'+fmtDay(d)+(isToday?' <span class="today-tag">Ngayon</span>':'')+'<span class="count">'+by[d].length+' post'+(by[d].length>1?'s':'')+'</span></summary>';
+      by[d].forEach(function(p){out+=card(p,i++);});
+      out+='</details>';
+    });
+    document.getElementById('days').innerHTML=out;
+  }).catch(function(){document.getElementById('days').innerHTML='<div class="empty">Hindi ma-load ang kit. I-refresh ang page.</div>';document.getElementById('upd').textContent='';});
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('.copy');if(!b)return;
+    var t=texts[+b.dataset.i];
+    function ok(){b.textContent='Copied ✓';b.classList.add('ok');setTimeout(function(){b.textContent='Copy';b.classList.remove('ok');},1800);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){fallback(t);ok();});}else{fallback(t);ok();}
+  });
+  function fallback(t){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');}catch(e){}a.remove();}
+  document.addEventListener('change',function(e){
+    var c=e.target;if(!c.dataset||!c.dataset.k)return;
+    store(c.dataset.k,c.checked?'1':null);c.closest('.post').classList.toggle('done',c.checked);
+  });
+})();
+</script>
+</body>
+</html>
