@@ -58,6 +58,7 @@ def story_page(s, related):
                  + "</section>")
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": s["title"], "description": desc,
           "datePublished": s["date"], "image": [img], "inLanguage": "fil", "mainEntityOfPage": url,
+          "author": {"@type": "Organization", "name": "Balitang Panalo", "url": SITE + "/tungkol.html"},
           "publisher": {"@type": "Organization", "name": "Balitang Panalo", "url": SITE + "/", "sameAs": [FB, TT, YT, IG]},
           "isBasedOn": safe(s.get("url"))}
     rel = "".join(f'<li><a href="{e(r["slug"])}.html">{e(r["title"])}</a></li>' for r in related)
@@ -73,7 +74,7 @@ def story_page(s, related):
 <style>{CSS}</style><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "1e44b1f675a64f3a876abb4aa68a72d7"}}'></script><!-- End Cloudflare Web Analytics --></head><body>
 <header><a href="../">☀ Balitang Panalo</a><span class="soc"><a class="fb" href="{FB}" rel="noopener">Facebook</a> <a class="fb" href="{TT}" rel="noopener">TikTok</a> <a class="fb" href="{YT}" rel="noopener">YouTube</a> <a class="fb" href="{IG}" rel="noopener">Instagram</a></span></header>
 <main><article>
-<div class="meta"><span class="cat">{e(s.get('category'))}</span><span>{e(fmt_date(s['date']))}</span>{f"<span>{e(s['region'])}</span>" if s.get('region') else ""}<span>Source: {e(s.get('source'))}</span></div>
+<div class="meta"><span class="cat">{e(s.get('category'))}</span><span>Ni <a href="../tungkol.html">Balitang Panalo</a></span><span>{e(fmt_date(s['date']))}</span>{f"<span>{e(s['region'])}</span>" if s.get('region') else ""}<span>Source: {e(s.get('source'))}</span></div>
 <h1>{e(s['title'])}</h1>
 <p class="sum">{e(s['summary'])}</p>
 {howto}
