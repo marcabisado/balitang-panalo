@@ -35,7 +35,7 @@ header .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);ga
 h1{font-weight:800;font-size:clamp(36px,6vw,56px);line-height:1.02;margin:0;text-wrap:balance}
 .tag{font-size:17px;max-width:34em;margin:12px 0 0}
 .meta{font-size:14px;margin-top:10px;opacity:.85}
-.fbrow{margin:16px 0 0}
+.fbrow{margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px}
 .fbbtn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:#0f2a4a;color:#fff;font-weight:700;text-decoration:none;font-size:15px}
 .fbbtn:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
 .scene{height:clamp(150px,22vw,230px);position:relative}
@@ -114,7 +114,7 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
     <div>
       <h1>Balitang Panalo</h1>
       <p class="tag">Araw-araw na good news para sa bawat Pilipino, galing sa news outlets at official government pages. Bawat kuwento ay may link sa original source.</p>
-      <p class="fbrow"><a class="fbbtn" href="https://www.facebook.com/profile.php?id=61596695147756" target="_blank" rel="noopener">I-follow kami sa Facebook</a></p>
+      <p class="fbrow"><a class="fbbtn" href="https://www.facebook.com/profile.php?id=61596695147756" target="_blank" rel="noopener">Facebook</a><a class="fbbtn" href="https://www.tiktok.com/@balitang.panalo" target="_blank" rel="noopener">TikTok</a><a class="fbbtn" href="https://www.youtube.com/@BalitangPanalo" target="_blank" rel="noopener">YouTube</a></p>
       <p class="meta" id="meta">Nilo-load ang latest edition…</p>
     </div>
     <div class="scene" aria-hidden="true">
@@ -182,7 +182,7 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
   </div>
 </main>
 
-<footer class="band"><div class="wrap">Bagong sulat ang summaries; basahin ang buong kuwento sa source. Ang saved stories ay nasa device mo lang. Nag-a-update araw-araw. <a href="https://www.facebook.com/profile.php?id=61596695147756" target="_blank" rel="noopener">Facebook</a> · <a href="feed.xml">RSS feed</a></div></footer>
+<footer class="band"><div class="wrap">Bagong sulat ang summaries; basahin ang buong kuwento sa source. Ang saved stories ay nasa device mo lang. Nag-a-update araw-araw. <a href="https://www.facebook.com/profile.php?id=61596695147756" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.tiktok.com/@balitang.panalo" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.youtube.com/@BalitangPanalo" target="_blank" rel="noopener">YouTube</a> · <a href="feed.xml">RSS feed</a></div></footer>
 <div class="toast" id="toast" role="status"></div>
 
 <script>

@@ -15,6 +15,8 @@ from xml.sax.saxutils import escape as xesc
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://balita.dunong.org"
 FB = "https://www.facebook.com/profile.php?id=61596695147756"
+TT = "https://www.tiktok.com/@balitang.panalo"
+YT = "https://www.youtube.com/@BalitangPanalo"
 MNL = timezone(timedelta(hours=8))
 e = lambda s: html.escape(str(s or ""), quote=True)
 safe = lambda u: u if isinstance(u, str) and u.startswith("https://") else "#"
@@ -38,7 +40,7 @@ main{max-width:760px;margin:0 auto;padding:32px max(5vw,16px) 48px}.meta{font-si
 .cat{font-weight:700;color:var(--ink)}h1{font-size:clamp(30px,5vw,42px);line-height:1.1;margin:10px 0 16px;text-wrap:balance}
 .sum{font-size:19px}.box{border:1px solid var(--line);background:var(--chip);border-radius:14px;padding:18px 20px;margin:28px 0}
 .box h2{margin:0 0 10px;font-size:22px}.box ol{margin:0;padding-left:22px}.box li{margin-bottom:8px}.note{color:var(--soft);font-size:15px}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--coral);color:#fff;font-weight:700;text-decoration:none}
+.follow{display:flex;flex-wrap:wrap;gap:8px}.soc{display:flex;flex-wrap:wrap;gap:6px}.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--coral);color:#fff;font-weight:700;text-decoration:none}
 .rel{border-top:3px solid var(--ink);margin-top:36px;padding-top:12px}.rel h2{font-size:20px;margin:0 0 8px}.rel ul{list-style:none;padding:0;margin:0}
 .rel li{padding:10px 0;border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line);padding:20px max(5vw,16px);font-size:14px;color:var(--soft);text-align:center}"""
 
@@ -55,7 +57,7 @@ def story_page(s, related):
                  + "</section>")
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": s["title"], "description": desc,
           "datePublished": s["date"], "image": [img], "inLanguage": "fil", "mainEntityOfPage": url,
-          "publisher": {"@type": "Organization", "name": "Balitang Panalo", "url": SITE + "/"},
+          "publisher": {"@type": "Organization", "name": "Balitang Panalo", "url": SITE + "/", "sameAs": [FB, TT, YT]},
           "isBasedOn": safe(s.get("url"))}
     rel = "".join(f'<li><a href="{e(r["slug"])}.html">{e(r["title"])}</a></li>' for r in related)
     return f"""<!DOCTYPE html>
@@ -68,7 +70,7 @@ def story_page(s, related):
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")}</script>
 <style>{CSS}</style></head><body>
-<header><a href="../">☀ Balitang Panalo</a><a class="fb" href="{FB}" rel="noopener">I-follow sa Facebook</a></header>
+<header><a href="../">☀ Balitang Panalo</a><span class="soc"><a class="fb" href="{FB}" rel="noopener">Facebook</a> <a class="fb" href="{TT}" rel="noopener">TikTok</a> <a class="fb" href="{YT}" rel="noopener">YouTube</a></span></header>
 <main><article>
 <div class="meta"><span class="cat">{e(s.get('category'))}</span><span>{e(fmt_date(s['date']))}</span>{f"<span>{e(s['region'])}</span>" if s.get('region') else ""}<span>Source: {e(s.get('source'))}</span></div>
 <h1>{e(s['title'])}</h1>
@@ -77,7 +79,7 @@ def story_page(s, related):
 <p><a class="btn" href="{e(safe(s.get('url')))}" rel="noopener">Basahin ang buong report sa {e(s.get('source'))}</a></p>
 </article>
 {f'<section class="rel"><h2>Iba pang {e(s.get("category"))} na balita</h2><ul>{rel}</ul></section>' if rel else ""}
-<section class="box"><h2>Gusto mo pa ng good news?</h2><p>I-follow ang Balitang Panalo sa Facebook para sa Top 10 tuwing Lunes at mga bagong &quot;Paano i-claim&quot; guide.</p><p><a class="btn" href="{FB}" rel="noopener">I-follow sa Facebook</a></p></section>
+<section class="box"><h2>Gusto mo pa ng good news?</h2><p>I-follow ang Balitang Panalo sa Facebook, TikTok o YouTube para sa Top 10 tuwing Lunes at mga bagong &quot;Paano i-claim&quot; guide.</p><p class="follow"><a class="btn" href="{FB}" rel="noopener">Facebook</a> <a class="btn" href="{TT}" rel="noopener">TikTok</a> <a class="btn" href="{YT}" rel="noopener">YouTube</a></p></section>
 <p><a href="../">← Lahat ng good news</a></p></main>
 <footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · Bagong sulat ang summary; ang buong kuwento ay nasa source.</footer>
 </body></html>
