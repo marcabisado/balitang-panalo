@@ -34,7 +34,7 @@ def fmt_date(d):
     except Exception:
         return d
 
-CSS = """:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a2c);--ink:light-dark(#0f2a4a,#eef3f9);--soft:light-dark(#4a5d75,#a9b8cb);--sun:#ffc93c;--line:light-dark(#e3e8ef,#22364f);--chip:light-dark(#f2f5f9,#1a2e47);--coral:#e8553d}
+CSS = """.nlbox{margin:28px 0}:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a2c);--ink:light-dark(#0f2a4a,#eef3f9);--soft:light-dark(#4a5d75,#a9b8cb);--sun:#ffc93c;--line:light-dark(#e3e8ef,#22364f);--chip:light-dark(#f2f5f9,#1a2e47);--coral:#e8553d}
 *{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif}
 a{color:inherit}header{background:var(--sun);color:#0f2a4a;padding:18px max(5vw,16px)}header{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}header a{font-weight:800;text-decoration:none;font-size:20px}header a.fb{font-size:15px;background:#0f2a4a;color:#fff;border-radius:10px;padding:10px 14px}
 main{max-width:760px;margin:0 auto;padding:32px max(5vw,16px) 48px}.meta{font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:6px 14px}
@@ -81,7 +81,7 @@ def story_page(s, related):
 <p><a class="btn" href="{e(safe(s.get('url')))}" rel="noopener">Basahin ang buong report sa {e(s.get('source'))}</a></p>
 </article>
 {f'<section class="rel"><h2>Iba pang {e(s.get("category"))} na balita</h2><ul>{rel}</ul></section>' if rel else ""}
-<section class="box"><h2>📧 Top 10 good news sa email tuwing Lunes</h2><p>Libre, isang email bawat linggo, may &quot;Paano i-claim&quot; guide.</p><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script></section>
+<section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script></section>
 <section class="box"><h2>Gusto mo pa ng good news?</h2><p>I-follow ang Balitang Panalo sa Facebook, TikTok, YouTube o Instagram para sa Top 10 tuwing Lunes at mga bagong &quot;Paano i-claim&quot; guide.</p><p class="follow"><a class="btn" href="{FB}" rel="noopener">Facebook</a> <a class="btn" href="{TT}" rel="noopener">TikTok</a> <a class="btn" href="{YT}" rel="noopener">YouTube</a> <a class="btn" href="{IG}" rel="noopener">Instagram</a></p></section>
 <p><a href="../">← Lahat ng good news</a></p></main>
 <footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · Bagong sulat ang summary; ang buong kuwento ay nasa source. · <a href="../tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="../tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a> · <a href="../privacy.html">Privacy policy</a></footer>
