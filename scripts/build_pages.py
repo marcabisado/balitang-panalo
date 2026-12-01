@@ -62,7 +62,7 @@ def story_page(s, related):
           "isBasedOn": safe(s.get("url"))}
     rel = "".join(f'<li><a href="{e(r["slug"])}.html">{e(r["title"])}</a></li>' for r in related)
     return f"""<!DOCTYPE html>
-<html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="max-image-preview:large">
 <title>{e(s['title'])} | Balitang Panalo</title>
 <meta name="description" content="{e(desc)}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="article"><meta property="og:site_name" content="Balitang Panalo">
@@ -82,7 +82,7 @@ def story_page(s, related):
 {f'<section class="rel"><h2>Iba pang {e(s.get("category"))} na balita</h2><ul>{rel}</ul></section>' if rel else ""}
 <section class="box"><h2>Gusto mo pa ng good news?</h2><p>I-follow ang Balitang Panalo sa Facebook, TikTok, YouTube o Instagram para sa Top 10 tuwing Lunes at mga bagong &quot;Paano i-claim&quot; guide.</p><p class="follow"><a class="btn" href="{FB}" rel="noopener">Facebook</a> <a class="btn" href="{TT}" rel="noopener">TikTok</a> <a class="btn" href="{YT}" rel="noopener">YouTube</a> <a class="btn" href="{IG}" rel="noopener">Instagram</a></p></section>
 <p><a href="../">← Lahat ng good news</a></p></main>
-<footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · Bagong sulat ang summary; ang buong kuwento ay nasa source. · <a href="../tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="../tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a></footer>
+<footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · Bagong sulat ang summary; ang buong kuwento ay nasa source. · <a href="../tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="../tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a> · <a href="../privacy.html">Privacy policy</a></footer>
 </body></html>
 """
 
@@ -129,6 +129,7 @@ def main():
     urls = [f"<url><loc>{SITE}/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
     urls.append(f"<url><loc>{SITE}/tungkol.html</loc><lastmod>{today}</lastmod></url>")
     urls.append(f"<url><loc>{SITE}/sundan/</loc><lastmod>{today}</lastmod></url>")
+    urls.append(f"<url><loc>{SITE}/privacy.html</loc><lastmod>{today}</lastmod></url>")
     for f in sorted(glob.glob(os.path.join(ROOT, "kuwento", "*.html"))):
         sl = os.path.basename(f)[:-5]
         urls.append(f"<url><loc>{SITE}/kuwento/{sl}.html</loc>" + (f"<lastmod>{dates[sl]}</lastmod>" if sl in dates else "") + "</url>")
