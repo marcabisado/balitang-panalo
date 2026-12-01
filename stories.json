@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:46:03+08:00",
+ "updated": "2026-12-01T13:56:03+08:00",
  "weekly": {
   "label": "Nov 30–Dec 6, 2026",
   "top": [
@@ -8,14 +8,39 @@
    "s030",
    "s032",
    "s019",
+   "s035",
    "s021",
    "s020",
    "s033",
-   "s034",
-   "s022"
+   "s034"
   ]
  },
  "stories": [
+  {
+   "id": "s035",
+   "date": "2026-12-01",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "DOLE job fairs sa 30 lugar sa bansa, Dec. 1 hanggang 15",
+   "summary": "Simula ngayong araw hanggang Dec. 15, may job fairs ang DOLE sa 30 lugar sa buong bansa, kasama ang Quezon City, Ilocos Norte, Tacloban City at Cagayan de Oro. Magandang pagkakataon ito para sa job seekers bago mag-Pasko.",
+   "url": "https://tribune.net.ph/2026/12/01/marcos-announces-nationwide-job-fairs-holiday-assistance-measures",
+   "howto": {
+    "steps": [
+     "Bukas ang job fairs mula Dec. 1 hanggang Dec. 15, 2026, sa 30 lugar sa bansa.",
+     "Kabilang sa mga lugar ang Quezon City, Ilocos Norte, Tacloban City at Cagayan de Oro; hindi pa nakalista sa report ang buong 30 venues.",
+     "Alamin sa pinakamalapit na DOLE regional o field office kung kailan at saan ang job fair sa inyong lugar."
+    ],
+    "note": "Walang sinabing exact venues, oras o requirements sa report, kaya mag-confirm muna sa DOLE o sa PESO ng inyong LGU bago pumunta.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/01/marcos-announces-nationwide-job-fairs-holiday-assistance-measures"
+     }
+    ]
+   },
+   "slug": "dole-job-fairs-sa-30-lugar-sa-bansa-dec-s035"
+  },
   {
    "id": "s029",
    "date": "2026-12-01",
