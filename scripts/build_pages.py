@@ -128,6 +128,7 @@ def main():
     dates = {s["slug"]: s["date"] for s in stories}
     urls = [f"<url><loc>{SITE}/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
     urls.append(f"<url><loc>{SITE}/tungkol.html</loc><lastmod>{today}</lastmod></url>")
+    urls.append(f"<url><loc>{SITE}/sundan/</loc><lastmod>{today}</lastmod></url>")
     for f in sorted(glob.glob(os.path.join(ROOT, "kuwento", "*.html"))):
         sl = os.path.basename(f)[:-5]
         urls.append(f"<url><loc>{SITE}/kuwento/{sl}.html</loc>" + (f"<lastmod>{dates[sl]}</lastmod>" if sl in dates else "") + "</url>")
