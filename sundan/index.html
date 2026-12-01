@@ -104,10 +104,13 @@ a.home{color:var(--navy)}
     e.preventDefault();
     var h=document.getElementById('howto');
     if(deferred){deferred.prompt();deferred.userChoice.then(function(){set('web');refresh();});deferred=null;return;}
-    if(isIOS)h.innerHTML='<b>Sa iPhone (Safari):</b> i-tap ang <b>Share</b> button (kahon na may arrow pataas) sa ibaba, tapos piliin ang <b>Add to Home Screen</b> → <b>Add</b>.';
+    var inApp=/FBAN|FBAV|FB_IAB|Messenger|Instagram|Line\/|TikTok|musical_ly|Viber/i.test(ua);
+    if(inApp&&isIOS)h.innerHTML='<b>Buksan muna sa Safari:</b> i-tap ang <b>⋯</b> o <b>⋮</b> sa itaas (o ibaba) ng screen, piliin ang <b>Open in Safari</b> (o <b>Open in browser</b>), tapos i-tap ulit ang <b>I-save</b> dito.';
+    else if(inApp)h.innerHTML='<b>Buksan muna sa Chrome:</b> i-tap ang <b>⋮</b> sa itaas ng screen, piliin ang <b>Open in Chrome</b> (o <b>Open in browser</b>), tapos i-tap ulit ang <b>I-save</b> dito.';
+    else if(isIOS)h.innerHTML='<b>Sa iPhone:</b> i-tap ang <b>Share</b> button (kahon na may arrow pataas), mag-scroll pababa at piliin ang <b>Add to Home Screen</b> → <b>Add</b>. Kung wala, i-tap muna ang <b>View More</b>.';
     else if(isAndroid)h.innerHTML='<b>Sa Android (Chrome):</b> i-tap ang <b>⋮</b> sa kanang itaas, tapos piliin ang <b>Add to Home screen</b> (o <b>Install app</b>) → <b>Add</b>.';
     else h.innerHTML='<b>Sa computer:</b> pindutin ang <b>Ctrl + D</b> (Windows) o <b>⌘ + D</b> (Mac) para i-bookmark ang page.';
-    h.classList.add('show');set('web');refresh();
+    h.classList.add('show');if(!inApp){set('web');refresh();}
   });
   document.getElementById('share').addEventListener('click',function(){
     var d={title:'Balitang Panalo',text:'Araw-araw na good news para sa bawat Pilipino ☀️ I-follow natin ang Balitang Panalo:',url:'https://balita.dunong.org/sundan/'};
