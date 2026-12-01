@@ -1,21 +1,117 @@
 {
- "updated": "2026-11-30T20:00:00+08:00",
+ "updated": "2026-12-01T05:46:03+08:00",
  "weekly": {
-  "label": "Nov 24–30, 2026",
+  "label": "Nov 30–Dec 6, 2026",
   "top": [
+   "s031",
+   "s029",
+   "s030",
+   "s032",
    "s019",
-   "s020",
    "s021",
-   "s022",
-   "s023",
-   "s024",
-   "s025",
-   "s026",
-   "s027",
-   "s028"
+   "s020",
+   "s033",
+   "s034",
+   "s022"
   ]
  },
  "stories": [
+  {
+   "id": "s029",
+   "date": "2026-12-01",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "The Freeman (Philstar)",
+   "title": "Libreng sports training sa 13 sports, para sa Mandaue kids",
+   "summary": "Pormal nang inilunsad ng Mandaue City ang centralized grassroots sports program nito: libreng training sa 13 sports, mula basketball at football hanggang jiu-jitsu at weightlifting, para sa mga batang 15 pababa, kasama ang out-of-school youth.",
+   "url": "https://www.philstar.com/cebu-sports/2026/12/01/2573801/mandaue-launches-centralized-grassroots-sports-program",
+   "region": "Mandaue City",
+   "howto": {
+    "steps": [
+     "Para sa mga batang lalaki at babae sa Mandaue na edad 15 pababa, kasama ang out-of-school youth.",
+     "13 ang sports: basketball, volleyball, football/futsal, sepak takraw, badminton, pickleball, lawn tennis, table tennis, boxing, jiu-jitsu, karate, running at weightlifting.",
+     "Ang Mandaue City Sports Office ang nagpapatakbo nito; ang launch ay ginawa sa Mandaue City Sports Complex."
+    ],
+    "note": "Walang sinabing proseso ng sign-up, requirements o schedule sa report, kaya mag-confirm muna sa Mandaue City Sports Office bago pumunta.",
+    "links": [
+     {
+      "label": "The Freeman report",
+      "url": "https://www.philstar.com/cebu-sports/2026/12/01/2573801/mandaue-launches-centralized-grassroots-sports-program"
+     }
+    ]
+   },
+   "slug": "libreng-sports-training-sa-13-sports-para-sa-mandaue-s029"
+  },
+  {
+   "id": "s030",
+   "date": "2026-11-30",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "SunStar Cebu",
+   "title": "Lapu-Lapu City, tutuparin ang Christmas wishes ng residents",
+   "summary": "Naglunsad ang Lapu-Lapu City ng Christmas wish program na nagbibigay ng social at health assistance sa residents ngayong Pasko, gaya ng pamasahe para sa isang dialysis patient na bibisita sa pamilya at dentures. May gift packs at groceries din.",
+   "url": "https://www.sunstar.com.ph/cebu/lapu-lapu-city-to-grant-residents-wishes",
+   "region": "Lapu-Lapu City",
+   "howto": {
+    "steps": [
+     "Para sa residents ng Lapu-Lapu City na may kailangang social o health assistance ngayong Christmas season.",
+     "Magpadala ng sulat o message sa Office of the Mayor; tinitipon din ang wishes mula sa private messages at social media pages ng mayor."
+    ],
+    "note": "Sinabi ng city na tutuparin ang pinakamaraming wishes hangga't kaya, pero walang nakasaad na qualifications o deadline. Mag-confirm sa Lapu-Lapu City Hall.",
+    "links": [
+     {
+      "label": "SunStar Cebu report",
+      "url": "https://www.sunstar.com.ph/cebu/lapu-lapu-city-to-grant-residents-wishes"
+     }
+    ]
+   },
+   "slug": "lapu-lapu-city-tutuparin-ang-christmas-wishes-ng-residents-s030"
+  },
+  {
+   "id": "s031",
+   "date": "2026-11-30",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "PNA via SunStar Cebu",
+   "title": "PH exports, record na $10.57 billion noong October",
+   "summary": "Umabot sa $10.57 billion ang exports ng Pilipinas noong October, tumaas nang 41.8% at pinakamataas ayon sa PSA. Electronics ang nanguna, at lagpas na sa buong 2025 ang exports mula January hanggang October.",
+   "url": "https://www.sunstar.com.ph/cebu/ph-exports-surpass-10b-mark-in-october",
+   "slug": "ph-exports-record-na-10-57-billion-noong-october-s031"
+  },
+  {
+   "id": "s032",
+   "date": "2026-11-30",
+   "category": "Achievers",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "Cuyapo, Nueva Ecija, 2nd place sa National Best CEST Award ng DOST",
+   "summary": "Pumangalawa ang Cuyapo sa 2026 National Best CEST Award ng DOST para sa science-based na programa nito sa climate-smart farming, renewable energy, food security at livelihood. Nakuha rin nito ang special award para sa livelihood.",
+   "url": "https://tribune.net.ph/2026/11/30/cuyapo-wins-second-place-at-the-2026-national-best-cest-award",
+   "region": "Nueva Ecija",
+   "slug": "cuyapo-nueva-ecija-2nd-place-sa-national-best-cest-s032"
+  },
+  {
+   "id": "s033",
+   "date": "2026-11-29",
+   "category": "Achievers",
+   "sourceType": "news",
+   "source": "SunStar Cebu",
+   "title": "Pinoy engineer, wagi sa James Dyson global sustainability award",
+   "summary": "Nanalo si Aldrei Ong, DLSU graduate, ng 2026 James Dyson Award Global Sustainability Award para sa 'Sentinel,' isang concrete sensor na nakaka-detect ng cracks sa loob ng buildings. May ₱2.39 million siyang pondo para i-develop pa ito.",
+   "url": "https://www.sunstar.com.ph/cebu/filipino-engineer-wins-global-sustainability-award-for-earthquake-sensor",
+   "slug": "pinoy-engineer-wagi-sa-james-dyson-global-sustainability-award-s033"
+  },
+  {
+   "id": "s034",
+   "date": "2026-11-29",
+   "category": "Arts",
+   "sourceType": "news",
+   "source": "SunStar Cebu",
+   "title": "BINI at BGYO, humakot ng awards sa BreakTudo Awards sa Brazil",
+   "summary": "Panalo ang BINI bilang International Female Group sa 2026 BreakTudo Awards sa Brazil, habang Asian Artist at International Anthem of the Year naman ang BGYO para sa 'Forever Tonight.'",
+   "url": "https://www.sunstar.com.ph/cebu/bini-bgyo-win-big-at-breaktudo-awards-in-brazil",
+   "slug": "bini-at-bgyo-humakot-ng-awards-sa-breaktudo-awards-s034"
+  },
   {
    "id": "s019",
    "date": "2026-11-27",
