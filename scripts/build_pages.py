@@ -202,10 +202,16 @@ def main():
         open(os.path.join(ROOT, "kuwento", f"{s['slug']}.html"), "w", encoding="utf-8").write(story_page(s, related))
     # pre-rendered list in index.html (replaced by the live list when JavaScript runs)
     ip = os.path.join(ROOT, "index.html"); ih = open(ip, encoding="utf-8").read()
+    SHOW = 30   # newest 30 as cards; the rest go under "Iba pang balita" (same as the live list)
     items = "".join((lambda c, d, r: f'<article class="card"><div class="row">{new_tag(s)}{c}<span>{e(s.get("source"))}</span><span>{d}</span>{f"<span>{r}</span>" if r else ""}</div>')(*meta_links(s, "")) +
-                    f'<h3><a href="kuwento/{e(s["slug"])}.html">{e(s["title"])}</a></h3><p class="sum">{e(s["summary"])}</p></article>' for s in srt)
+                    f'<h3><a href="kuwento/{e(s["slug"])}.html">{e(s["title"])}</a></h3><p class="sum">{e(s["summary"])}</p></article>' for s in srt[:SHOW])
+    rest = srt[SHOW:]
+    older = ("" if not rest else f'<details class="older"><summary>Iba pang balita ({len(rest)})</summary><ul>' + "".join(
+        (lambda c, d, r: f'<li><div class="row">{new_tag(s)}{c}<span>{e(s.get("source"))}</span><span>{d}</span>{f"<span>{r}</span>" if r else ""}</div>'
+         f'<a class="t" href="kuwento/{e(s["slug"])}.html">{e(s["title"])}</a></li>')(*meta_links(s, "")) for s in rest) + "</ul></details>")
     lists = build_lists(srt)
     ih = re.sub(r"<!--STATIC-->.*?<!--/STATIC-->", lambda m: "<!--STATIC-->" + items + "<!--/STATIC-->", ih, flags=re.S)
+    ih = re.sub(r"<!--OLDER-->.*?<!--/OLDER-->", lambda m: "<!--OLDER-->" + older + "<!--/OLDER-->", ih, flags=re.S)
     open(ip, "w", encoding="utf-8").write(ih)
     # feed.xml (links go to our story pages)
     out = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0"><channel>', '<title>Balitang Panalo</title>',
