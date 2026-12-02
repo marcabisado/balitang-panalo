@@ -1,0 +1,180 @@
+#!/usr/bin/env python3
+"""Print today's search plan for a Balitang Panalo refresh.
+
+Usage:
+  python3 scripts/search_plan.py daily            # morning run (weekdays and Saturday)
+  python3 scripts/search_plan.py midday           # 1:47 PM run, today-only news
+  python3 scripts/search_plan.py weekly           # Sunday sweep (use instead of daily on Sundays)
+  python3 scripts/search_plan.py daily --date 2026-12-03
+  python3 scripts/search_plan.py daily --json     # machine-readable
+
+Reads search/terms.json. Terms rotate by date, so every term in every
+category comes up over the following days without running hundreds of
+searches in one run. Each line is one WebSearch: the query, the
+allowed_domains to pass, and the mode.
+"""
+import argparse
+import datetime as dt
+import json
+import os
+import zoneinfo
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+MAIN = ["Benefits", "Jobs & Economy", "Health", "Education"]
+OTHER = ["Infrastructure", "Nature", "Sports", "Achievers", "Arts", "Community"]
+
+
+def load():
+    with open(os.path.join(ROOT, "search", "terms.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def pick(items, n, day, salt=0):
+    """Return n items from a list, rotating by day so the window moves daily."""
+    items = [i for i in items if i]
+    if not items:
+        return []
+    start = (day * n + salt) % len(items)
+    return [items[(start + k) % len(items)] for k in range(min(n, len(items)))]
+
+
+def cat_terms(db, cat, lang="en", programs=True):
+    c = db["categories"][cat]
+    terms = list(c.get(lang, []))
+    if lang == "en" and programs:
+        terms += c.get("programs", [])
+        terms += [l["term"] for l in db.get("learned", []) if l.get("category") == cat]
+    return terms
+
+
+STRONG = ["pna.gov.ph", "tribune.net.ph", "mb.com.ph", "philstar.com", "gmanetwork.com", "sunstar.com.ph"]
+
+
+def chunk(domains, n, day, salt=0):
+    return pick(domains, n, day, salt)
+
+
+def mixed(others, day, salt=0):
+    """3 big outlets that index well + 2 rotating smaller sites."""
+    strong = pick(STRONG, 3, day, salt)
+    rest = [x for x in others if x not in strong]
+    return strong + pick(rest, 2, day, salt + 1)
+
+
+def build(kind, date):
+    db = load()
+    d = db["domains"]
+    day = date.toordinal()
+    wd = DAYS[date.weekday()]
+    month = date.strftime("%B %Y")
+    today = f"{date.strftime('%B')} {date.day} {date.year}"
+    stamp = today if kind == "midday" else month
+    mode = "extended"
+    plan = []
+
+    def add(group, query, domains, why=""):
+        plan.append({"group": group, "query": " ".join(query.split()),
+                     "allowed_domains": domains, "mode": mode, "why": why})
+
+    # 1. National, by category
+    per_main = {"daily": 2, "weekly": 3, "midday": 1}[kind]
+    per_other = {"daily": 1, "weekly": 2, "midday": 0}[kind]
+    for i, cat in enumerate(MAIN + OTHER):
+        n = per_main if cat in MAIN else per_other
+        if kind == "midday" and cat in ("Sports", "Achievers"):
+            n = 1 if cat == "Sports" else 0
+        terms = cat_terms(db, cat, programs=(kind != "midday"))
+        for k, term in enumerate(pick(terms, n, day, salt=i * 7)):
+            pool = d["national_news"] + d["agencies"]
+            if wd in ("Mon", "Thu") or kind == "weekly":
+                pool = pool + d["agencies_monthu"]
+            add(f"national/{cat}", f"{term} {stamp}", mixed(pool, day, salt=i * 3 + k),
+                why=f"{cat}: rotating term")
+
+    # 2. Priority local: Metro Manila, Cebu, Davao
+    local_n = {"daily": 2, "weekly": 3, "midday": 1}[kind]
+    for area_i, area in enumerate(["Metro Manila", "Cebu", "Davao"]):
+        places = db["places"][area]
+        names = [p for p in places if p != "MMDA"] if area == "Metro Manila" else list(places)
+        for k, place in enumerate(pick(names, local_n, day, salt=area_i * 5)):
+            term = pick(db["localTerms"], 1, day, salt=area_i * 11 + k * 5)[0]
+            doms = list(d["local_news"])
+            lgu = places.get(place)
+            if lgu:
+                doms = [lgu] + doms[:4]
+            add(f"local/{area}", f"{place} {term} {stamp}", doms[:5], why=f"{area}: local good news")
+    if kind != "midday":
+        add("local/Metro Manila", f"MMDA {month}", ["mmda.gov.ph", "mb.com.ph", "tribune.net.ph", "pna.gov.ph"],
+            why="MMDA services and relief")
+
+    # 3. Regional rotation
+    regions = db["regionRotation"][wd]
+    reg_n = {"daily": 4, "weekly": 8, "midday": 1}[kind]
+    for k, region in enumerate(pick(regions, reg_n, day, salt=3)):
+        place = pick(db["places"]["regions"][region], 1, day, salt=k)[0]
+        cat = "local good news"
+        term = pick(db["localTerms"], 1, day, salt=k * 13 + 1)[0]
+        if region in ("Western Visayas", "Negros Island", "Central Visayas", "Eastern Visayas"):
+            doms = d["visayas"]
+        elif region in ("Zamboanga Peninsula", "Northern Mindanao", "SOCCSKSARGEN", "Caraga", "BARMM"):
+            doms = d["mindanao"]
+        else:
+            doms = d["luzon_regional"]
+        add(f"regional/{region}", f"{place} {term} {stamp}", chunk(doms, 5, day, salt=k), why=f"{region}: {cat}")
+
+    # 4. Filipino and Cebuano wording (catches Balita and Superbalita headlines)
+    if kind != "midday":
+        for k, cat in enumerate(pick(MAIN + ["Community"], 2 if kind == "daily" else 3, day, salt=5)):
+            add("language/Filipino", f"{pick(cat_terms(db, cat, 'fil'), 1, day, salt=k)[0]} {month}",
+                d["filipino_language"], why=f"Tagalog headlines: {cat}")
+        for k, cat in enumerate(pick(MAIN + ["Community"], 1 if kind == "daily" else 2, day, salt=9)):
+            add("language/Cebuano", f"{pick(cat_terms(db, cat, 'ceb'), 1, day, salt=k)[0]} Superbalita {month}",
+                d["cebuano_language"], why=f"Bisaya headlines: {cat}")
+
+    # 5. Seasonal
+    seas = db["seasonal"].get(str(date.month), [])
+    for k, term in enumerate(pick(seas, {"daily": 2, "weekly": 3, "midday": 1}[kind], day, salt=2)):
+        add("seasonal", f"{term} {stamp}", chunk(d["national_news"] + d["local_news"], 5, day, salt=k + 20),
+            why="this month's recurring good news")
+
+    # 6. Faith (ministries only)
+    faith_n = {"daily": 2, "weekly": 4, "midday": 1 if wd == "Sun" else 0}[kind]
+    for k, term in enumerate(pick(cat_terms(db, "Faith", programs=False), faith_n, day, salt=4)):
+        org = pick(db["categories"]["Faith"]["programs"], faith_n, day, salt=7)[k]
+        org = org if "Philippines" in org else f"{org} Philippines"
+        add("faith", f"{org} {term} {month}", chunk(d["ministries"], 5, day, salt=k),
+            why="Born Again / evangelical ministries only")
+
+    # 7. Sunday extras
+    if kind == "weekly":
+        for k, cat in enumerate(["Sports", "Arts", "Achievers"]):
+            term = pick(cat_terms(db, cat), 1, day, salt=k + 40)[0]
+            add("sunday/sports-arts", f"{term} {month}", chunk(d["sunday_sports_arts"], 5, day, salt=k), why=cat)
+        for k, org in enumerate(pick(db["categories"]["Community"]["programs"], 4, day, salt=6)):
+            add("sunday/organizations", f"{org} Philippines {month}", chunk(d["organizations"], 5, day, salt=k),
+                why="foundations and NGOs (never Faith)")
+    return plan
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("kind", choices=["daily", "midday", "weekly"])
+    ap.add_argument("--date", help="YYYY-MM-DD (default: today in Manila)")
+    ap.add_argument("--json", action="store_true")
+    a = ap.parse_args()
+    date = (dt.date.fromisoformat(a.date) if a.date
+            else dt.datetime.now(zoneinfo.ZoneInfo("Asia/Manila")).date())
+    plan = build(a.kind, date)
+    if a.json:
+        print(json.dumps({"kind": a.kind, "date": date.isoformat(), "searches": plan}, ensure_ascii=False, indent=1))
+        return
+    db = load()
+    print(f"{a.kind.upper()} search plan for {date.isoformat()} ({DAYS[date.weekday()]}): {len(plan)} searches")
+    for i, s in enumerate(plan, 1):
+        print(f"{i:2}. [{s['group']}] {s['query']}\n    allowed_domains={s['allowed_domains']}  mode={s['mode']}")
+    print("\nSkip results whose headline is mainly about: " + ", ".join(db["skipIfHeadlineHas"]))
+
+
+if __name__ == "__main__":
+    main()

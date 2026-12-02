@@ -1,0 +1,192 @@
+{
+ "about": "Search-term database for the Balitang Panalo daily, midday and weekly (Sunday) refreshes. Built from wording in real good-news headlines found Dec 2026 (see 'examples'). scripts/search_plan.py turns it into each run's list of searches. Runs may add to 'learned' only; edit everything else by hand.",
+ "updated": "2026-12-02",
+ "categories": {
+  "Benefits": {
+   "en": ["cash aid", "financial assistance", "ayuda payout", "payout schedule", "cash gift", "Christmas bonus", "13th month pay", "pension increase", "social pension", "wage hike", "minimum wage increase", "fuel subsidy", "fare discount", "free ride", "price rollback", "lower prices", "P20 rice", "Kadiwa", "rice assistance", "relief packs", "food packs", "emergency cash assistance", "burial assistance", "medical assistance", "educational assistance", "penalty condonation", "loan condonation", "fee waiver", "free registration", "senior citizens discount", "solo parent benefits", "centenarian cash gift", "housing units turned over", "land titles distributed", "electricity rate cut", "water rate cut", "digital payout"],
+   "programs": ["AICS", "AKAP", "UPLIFT cash aid", "4Ps", "Pantawid", "TUPAD", "Sustainable Livelihood Program", "PAFF cash aid", "Expanded Centenarian Act", "Malasakit Center", "SSS pension", "GSIS cash gift", "PhilHealth", "OWWA assistance", "DMW assistance", "Bigas 29", "Kadiwa ng Bagong Bayaning Magsasaka"],
+   "fil": ["ayuda", "tulong pinansyal", "namahagi ng ayuda", "nakatanggap ng ayuda", "libreng sakay", "bigas", "pamaskong handog", "dagdag-sahod", "umento sa sahod", "bawas-presyo", "rollback", "libreng serbisyo"],
+   "ceb": ["ayuda", "hinabang", "tabang", "gihatagan og ayuda", "nakadawat og hinabang", "libre", "bugas", "umento sa suhol", "pamaskong handog"]
+  },
+  "Jobs & Economy": {
+   "en": ["job fair", "hired on the spot", "vacancies", "job openings", "now hiring", "new jobs", "to create jobs", "employment", "TUPAD workers", "SPES", "Government Internship Program", "livelihood assistance", "starter kits", "negosyo cart", "MSME grant", "capital assistance", "loan program for farmers", "opens new plant", "expansion", "investments approved", "PEZA approves", "BOI approves", "exports record", "remittances", "tourist arrivals", "farmers income", "bumper harvest", "fishing boats turned over", "farm machinery", "cooperative", "coffee processing", "OFW reintegration"],
+   "programs": ["DOLE DILP", "DOLE TUPAD", "DTI Pondo sa Pagbabago", "DA RCEF", "BFAR fishing boats", "DA-PRDP", "Kadiwa", "TESDA training", "PESO job fair"],
+   "fil": ["trabaho", "job fair", "bakanteng trabaho", "nagkatrabaho", "kabuhayan", "negosyo", "magsasaka", "mangingisda", "ani"],
+   "ceb": ["trabaho", "panginabuhian", "mag-uuma", "mangingisda", "abot", "job fair", "negosyo"]
+  },
+  "Health": {
+   "en": ["medical mission", "dental mission", "free check-up", "free consultation", "free surgery", "cataract surgery", "cleft lip surgery", "free vaccination", "vaccination drive", "free dialysis", "dialysis center opens", "new hospital", "opens hospital", "Super Health Center", "health center opens", "blood donation", "PhilHealth coverage", "PhilHealth benefit", "zero balance billing", "mobile clinic", "floating clinic", "ambulance turned over", "free medicines", "free eyeglasses", "hearing aids", "wheelchairs donated", "nutrition program", "feeding program", "cancer center", "heart center", "specialty center", "mental health program"],
+   "programs": ["PhilHealth Konsulta", "PhilHealth YAKAP", "Malasakit Center", "Bagong Urgent Care", "BUCAS", "DOH Super Health Center", "Botika ng Bayan"],
+   "fil": ["libreng konsulta", "libreng gamot", "libreng operasyon", "medical mission", "bakuna", "bagong ospital", "ambulansya"],
+   "ceb": ["libreng konsulta", "libreng tambal", "medical mission", "bag-ong ospital", "bakuna"]
+  },
+  "Education": {
+   "en": ["scholarship", "scholarship applications open", "new scholars", "educational assistance", "school supplies", "new school building", "classrooms turned over", "new classrooms", "library opens", "laptops donated", "tablets donated", "free tuition", "free college", "TES grant", "merit scholarship", "DOST scholarship", "TESDA scholarship", "graduates", "board exam passers", "topnotchers", "top performing school", "ALS graduates", "Alternative Learning System", "literacy program", "Brigada Eskwela", "reading program", "school feeding"],
+   "programs": ["CHED TES", "CHED merit scholarship", "DOST-SEI scholarship", "TESDA TWSP", "GSIS scholarship", "SSS educational loan", "LGU scholarship"],
+   "fil": ["iskolar", "scholarship", "libreng tuition", "bagong silid-aralan", "gamit pang-eskwela", "nagtapos", "pumasa sa board exam"],
+   "ceb": ["iskolar", "eskwelahan", "bag-ong classroom", "nigradwar", "nakapasar"]
+  },
+  "Infrastructure": {
+   "en": ["inaugurates", "inaugurated", "now open", "completed", "bridge opens", "new bridge", "farm-to-market road", "road concreting", "bypass road", "flyover opens", "expressway opens", "new terminal", "port opens", "airport upgrade", "new public market", "evacuation center", "water system", "potable water", "solar power", "electrification", "energized", "free WiFi", "internet connectivity", "housing project", "streetlights", "drainage completed", "school building", "bike lanes", "EV charging station", "rail line", "MRT", "LRT"],
+   "programs": ["DPWH", "4PH housing", "NHA housing", "DICT free WiFi", "NEA electrification"],
+   "fil": ["bagong tulay", "bagong kalsada", "pinasinayaan", "binuksan na", "patubig", "kuryente", "pabahay"],
+   "ceb": ["bag-ong taytayan", "dalan", "giablihan na", "tubig", "kuryente", "balay"]
+  },
+  "Nature": {
+   "en": ["hatchlings released", "sea turtle", "pawikan", "mangrove planting", "tree planting", "reforestation", "coral reef", "marine protected area", "protected area", "new species discovered", "wildlife rescued", "released back to the wild", "Philippine eagle", "tamaraw", "dugong", "whale shark", "coastal cleanup", "river rehabilitation", "Manila Bay", "renewable energy", "solar farm", "forest cover", "bamboo planting", "bird count", "clean air"],
+   "programs": ["DENR", "BFAR", "Biodiversity Management Bureau", "Pawikan Conservation"],
+   "fil": ["pawikan", "bakawan", "pagtatanim ng puno", "nilinis", "kalikasan"],
+   "ceb": ["pawikan", "bakhawan", "pagtanom og kahoy", "kinaiyahan"]
+  },
+  "Sports": {
+   "en": ["wins gold", "bags gold", "gold medal", "silver medal", "bronze medal", "champion", "clinches title", "captures title", "world title", "Asian Games", "SEA Games", "Palarong Pambansa", "Batang Pinoy", "qualifies for Olympics", "breaks record", "national record", "Filipino boxer", "Pinay athlete", "Gilas Pilipinas", "Alas Pilipinas", "Filipinas", "chess grandmaster", "esports champion", "para athletes", "jiu-jitsu gold", "pencak silat gold"],
+   "programs": ["PSC", "POC", "Philippine Sports Commission"],
+   "fil": ["kampeon", "ginto", "nagwagi", "panalo ang Pinoy"],
+   "ceb": ["kampiyon", "bulawan", "midaog"]
+  },
+  "Achievers": {
+   "en": ["Filipino wins award", "Filipino named", "recognized", "honored", "board exam topnotcher", "Filipino scientist", "Filipino inventor", "innovation award", "robotics competition", "math olympiad", "science competition", "world's best", "global award", "Ramon Magsaysay Award", "TOYM", "outstanding", "Hall of Fame", "Filipino nurse", "Filipino teacher", "young achiever", "first Filipino", "Guinness World Record", "students win"],
+   "programs": ["DOST", "NCCT", "DepEd contest", "RMAF"],
+   "fil": ["kauna-unahang Pilipino", "kinilala", "parangal", "nagwagi"],
+   "ceb": ["giila", "pasidungog", "midaog", "naghari"]
+  },
+  "Arts": {
+   "en": ["Filipino film wins", "film festival award", "best actor", "best actress", "OPM", "Filipino choir wins", "dance troupe wins", "dance world championship", "art exhibit", "National Artist", "heritage", "UNESCO", "Creative City", "museum opens", "literature award", "Palanca", "animation award", "documentary award", "Filipino artist recognized"],
+   "programs": ["NCCA", "FDCP", "CCP", "MMFF"],
+   "fil": ["pelikula", "parangal", "koro", "sayaw", "pista"],
+   "ceb": ["salida", "koro", "sayaw", "piyesta"]
+  },
+  "Community": {
+   "en": ["bayanihan", "volunteers", "donated", "donation drive", "returns lost wallet", "honest", "good Samaritan", "rescued", "relief operations", "community kitchen", "community pantry", "free haircut", "gift giving", "toy drive", "wishes granted", "PWD", "senior citizens", "indigenous peoples", "IP community", "typhoon survivors receive", "rebuilt homes", "foundation", "CSR outreach", "outreach program"],
+   "programs": ["Red Cross", "Kapuso Foundation", "ABS-CBN Foundation", "SM Foundation", "Jollibee Group Foundation", "Ayala Foundation", "Aboitiz Foundation", "Habitat for Humanity", "Gawad Kalinga", "PDRF"],
+   "fil": ["bayanihan", "nagbigay", "tumulong", "nagsauli", "tapat", "pamaskong regalo"],
+   "ceb": ["bayanihan", "tabang", "giuli", "matinud-anon", "regalo"]
+  },
+  "Faith": {
+   "en": ["relief", "feeding program", "medical mission", "dental mission", "Bible distribution", "Bible translation", "scholarship", "livelihood", "prison ministry", "hospital ministry", "outreach", "Christmas concert", "gospel concert", "children's home", "typhoon relief", "clean water", "houses built"],
+   "programs": ["FEBC Philippines", "PCEC", "Philippine Bible Society", "Operation Blessing", "CBN Asia", "World Vision Philippines", "Compassion Philippines", "Victory", "CCF", "Food for the Hungry Philippines", "MAF Philippines"],
+   "fil": ["relief", "feeding program", "medical mission"],
+   "ceb": ["relief", "medical mission"]
+  }
+ },
+ "localTerms": ["medical mission", "free check-up", "scholarship", "job fair", "cash aid", "financial assistance", "ayuda", "senior citizens", "gift giving", "feeding program", "livelihood", "turnover", "inaugurates", "opens", "free", "awarded", "wins", "students", "farmers", "fisherfolk", "PWD", "solo parents", "health center", "school", "road", "bridge", "water", "relief", "volunteers", "Christmas"],
+ "actionVerbs": ["distributes", "turns over", "receive", "get", "releases", "rolls out", "opens", "inaugurates", "launches", "completes", "hired on the spot", "wins", "bags", "clinches", "captures", "tops", "named", "honored", "recognized", "rescued", "returns", "donates", "waives", "cuts", "raises", "approves"],
+ "skipIfHeadlineHas": ["killed", "dead", "dies", "slay", "shot", "arrest", "nabbed", "drug", "raid", "kidnap", "rape", "scam", "fraud", "graft", "plunder", "impeachment", "Senate probe", "House probe", "Ombudsman", "protest", "rally", "Comelec", "election", "campaign", "endorse", "death toll", "missing", "fire razes", "collapse", "warns", "eyes", "mulls", "proposes", "plans to", "Iglesia ni Cristo", "INC", "KOJC", "Quiboloy", "Ang Dating Daan", "MCGI", "Jehovah's Witnesses"],
+ "places": {
+  "Metro Manila": {
+   "Manila": "manila.gov.ph", "Quezon City": "quezoncity.gov.ph", "Makati": "makati.gov.ph", "Pasig": "pasigcity.gov.ph", "Taguig": "taguig.gov.ph", "Caloocan": "caloocancity.gov.ph", "Mandaluyong": "mandaluyong.gov.ph", "Muntinlupa": "muntinlupacity.gov.ph", "Parañaque": "paranaque.gov.ph", "Las Piñas": "laspinascity.gov.ph", "Pasay": "pasay.gov.ph", "San Juan": "sanjuancity.gov.ph", "Malabon": "malabon.gov.ph", "Navotas": "navotas.gov.ph", "Pateros": "pateros.gov.ph", "Marikina": "marikina.gov.ph", "Valenzuela": "valenzuela.gov.ph", "MMDA": "mmda.gov.ph"
+  },
+  "Cebu": {
+   "Cebu City": "cebucity.gov.ph", "Cebu Province": "cebu.gov.ph", "Mandaue": "mandauecity.gov.ph", "Lapu-Lapu": "lapulapucity.gov.ph", "Talisay Cebu": "talisaycity.gov.ph", "Danao": "", "Carcar": "", "Toledo": "", "Bogo": "", "Naga Cebu": ""
+  },
+  "Davao": {
+   "Davao City": "davaocity.gov.ph", "Davao del Norte": "", "Davao del Sur": "", "Davao de Oro": "", "Davao Oriental": "", "Davao Occidental": "", "Tagum": "", "Panabo": "", "Digos": "", "Mati": "", "Samal": ""
+  },
+  "regions": {
+   "Ilocos": ["Ilocos Norte", "Ilocos Sur", "La Union", "Pangasinan", "Laoag", "Vigan", "Dagupan"],
+   "Cordillera": ["Baguio", "Benguet", "Ifugao", "Mountain Province", "Kalinga", "Abra", "Apayao"],
+   "Cagayan Valley": ["Cagayan", "Tuguegarao", "Isabela", "Nueva Vizcaya", "Quirino", "Batanes"],
+   "Central Luzon": ["Pampanga", "Bulacan", "Nueva Ecija", "Tarlac", "Zambales", "Bataan", "Aurora", "Olongapo", "Angeles"],
+   "CALABARZON": ["Cavite", "Laguna", "Batangas", "Rizal", "Quezon Province", "Lucena", "Antipolo"],
+   "MIMAROPA": ["Palawan", "Puerto Princesa", "Oriental Mindoro", "Occidental Mindoro", "Marinduque", "Romblon"],
+   "Bicol": ["Albay", "Legazpi", "Naga City", "Camarines Sur", "Camarines Norte", "Sorsogon", "Masbate", "Catanduanes"],
+   "Western Visayas": ["Iloilo", "Iloilo City", "Capiz", "Aklan", "Antique", "Guimaras"],
+   "Negros Island": ["Bacolod", "Negros Occidental", "Negros Oriental", "Dumaguete", "Siquijor"],
+   "Central Visayas": ["Bohol", "Tagbilaran"],
+   "Eastern Visayas": ["Tacloban", "Leyte", "Southern Leyte", "Samar", "Eastern Samar", "Northern Samar", "Biliran"],
+   "Zamboanga Peninsula": ["Zamboanga City", "Zamboanga del Norte", "Zamboanga del Sur", "Zamboanga Sibugay", "Dipolog", "Pagadian"],
+   "Northern Mindanao": ["Cagayan de Oro", "Bukidnon", "Misamis Oriental", "Misamis Occidental", "Iligan", "Camiguin", "Lanao del Norte"],
+   "SOCCSKSARGEN": ["General Santos", "South Cotabato", "Cotabato", "Sultan Kudarat", "Sarangani", "Koronadal", "Kidapawan"],
+   "Caraga": ["Butuan", "Agusan del Norte", "Agusan del Sur", "Surigao del Norte", "Surigao del Sur", "Dinagat"],
+   "BARMM": ["Cotabato City", "Maguindanao", "Lanao del Sur", "Marawi", "Basilan", "Sulu", "Tawi-Tawi"]
+  }
+ },
+ "regionRotation": {
+  "Mon": ["Ilocos", "Cordillera", "Cagayan Valley", "Central Luzon", "CALABARZON", "MIMAROPA", "Bicol"],
+  "Tue": ["Western Visayas", "Negros Island", "Central Visayas", "Eastern Visayas"],
+  "Wed": ["Zamboanga Peninsula", "Northern Mindanao", "SOCCSKSARGEN", "Caraga", "BARMM"],
+  "Thu": ["Ilocos", "Cordillera", "Cagayan Valley", "Central Luzon", "CALABARZON", "MIMAROPA", "Bicol"],
+  "Fri": ["Western Visayas", "Negros Island", "Central Visayas", "Eastern Visayas"],
+  "Sat": ["Zamboanga Peninsula", "Northern Mindanao", "SOCCSKSARGEN", "Caraga", "BARMM"],
+  "Sun": ["Ilocos", "Cordillera", "Cagayan Valley", "Central Luzon", "CALABARZON", "MIMAROPA", "Bicol", "Western Visayas", "Negros Island", "Central Visayas", "Eastern Visayas", "Zamboanga Peninsula", "Northern Mindanao", "SOCCSKSARGEN", "Caraga", "BARMM"]
+ },
+ "domains": {
+  "national_news": ["pna.gov.ph", "tribune.net.ph", "mb.com.ph", "philstar.com", "gmanetwork.com", "newsinfo.inquirer.net", "rappler.com", "manilatimes.net", "abs-cbn.com", "onenews.ph", "bworldonline.com", "ptvnews.ph", "pia.gov.ph", "pco.gov.ph"],
+  "agencies": ["doh.gov.ph", "dswd.gov.ph", "deped.gov.ph", "dole.gov.ph", "dti.gov.ph", "sss.gov.ph", "gsis.gov.ph", "philhealth.gov.ph", "owwa.gov.ph", "tesda.gov.ph", "ched.gov.ph"],
+  "agencies_monthu": ["da.gov.ph", "denr.gov.ph", "dost.gov.ph", "sei.dost.gov.ph", "dpwh.gov.ph", "dotr.gov.ph", "tourism.gov.ph", "dict.gov.ph", "nha.gov.ph", "dhsud.gov.ph", "ncsc.gov.ph", "napc.gov.ph"],
+  "local_news": ["sunstar.com.ph", "pna.gov.ph", "tribune.net.ph", "mb.com.ph", "philstar.com", "pia.gov.ph"],
+  "luzon_regional": ["sunstar.com.ph", "punto.com.ph", "bicolmail.net", "palawandailynews.com", "pna.gov.ph", "pia.gov.ph"],
+  "visayas": ["philstar.com", "cebudailynews.inquirer.net", "sunstar.com.ph", "panaynews.net", "dailyguardian.com.ph", "leytesamardailynews.com", "bomboradyo.com", "brigadanews.ph", "pna.gov.ph"],
+  "mindanao": ["sunstar.com.ph", "mindanaotimes.com.ph", "edgedavao.net", "mindanews.com", "mindanaogoldstardaily.com", "mindanaoexaminer.com", "zamboangacity.gov.ph", "pna.gov.ph"],
+  "filipino_language": ["gmanetwork.com", "abante.com.ph", "bomboradyo.com", "brigadanews.ph", "remate.ph"],
+  "cebuano_language": ["sunstar.com.ph", "bomboradyo.com", "brigadanews.ph"],
+  "sunday_sports_arts": ["psc.gov.ph", "olympic.ph", "ncca.gov.ph", "rmaward.asia", "jciphilippines.com", "tribune.net.ph", "philstar.com", "mb.com.ph"],
+  "organizations": ["redcross.org.ph", "unicef.org", "wfp.org", "undp.org", "who.int", "unhcr.org", "savethechildren.org.ph", "plan-international.org", "habitat.org.ph", "gk1world.com", "jica.go.jp", "corporate.abs-cbn.com", "ayalafoundation.org", "aboitiz.com", "sm-foundation.org", "foundation.jollibeegroup.com", "smart.com.ph", "gokongweibrothersfoundation.org", "globe.com.ph", "tribune.net.ph", "philstar.com"],
+  "ministries": ["febc.ph", "pcec.org.ph", "bible.org.ph", "cbnasia.org", "cbn.com", "worldvision.org.ph", "compassion.com", "victory.org.ph", "ccf.org.ph", "fhphilippines.org", "maf.org", "ob.org"]
+ },
+ "seasonal": {
+  "1": ["wage hike", "scholarship applications open", "Sinulog", "Dinagyang", "new year benefits"],
+  "2": ["Panagbenga", "National Arts Month", "heart month free check-up", "scholarship exam"],
+  "3": ["Women's Month", "graduation", "summer jobs SPES", "board exam passers"],
+  "4": ["summer jobs", "Earth Day", "board exam topnotchers", "sea turtle nesting"],
+  "5": ["Labor Day job fair", "wage increase", "Flores de Mayo", "summer camp"],
+  "6": ["Independence Day job fair", "school opening", "school supplies", "Brigada Eskwela", "scholarship applications"],
+  "7": ["Nutrition Month", "feeding program", "disaster resilience", "Brigada Eskwela"],
+  "8": ["Kadayawan", "Buwan ng Wika", "scholarship", "national heroes"],
+  "9": ["Teachers' Month", "coastal cleanup", "tourism month", "Peñafrancia"],
+  "10": ["Indigenous Peoples Month", "Cooperative Month", "MassKara", "persons with disabilities"],
+  "11": ["Children's Month", "13th month pay", "Christmas bonus", "service recognition incentive", "hog raisers compensation"],
+  "12": ["13th month pay", "Christmas bonus", "Pamaskong Handog", "Noche Buena", "gift giving", "holiday job fair", "cash gift", "free rides holiday", "Christmas village", "year-end bonus", "toy drive"]
+ },
+ "examples": {
+  "Benefits": [
+   {"title": "DSWD distributes cash aid to over 477,000 tricycle drivers nationwide", "url": "https://tribune.net.ph/2026/04/11/dswd-distributes-cash-aid-to-over-477000-tricycle-drivers-nationwide"},
+   {"title": "DSWD-CAR starts UPLIFT payout to 53,000 beneficiaries", "url": "https://mb.com.ph/2026/07/20/dswd-car-starts-uplift-payout-to-53000-beneficiaries"},
+   {"title": "32K ka drayber gihatagan na sa tag-P5K nga ayuda", "url": "https://www.sunstar.com.ph/superbalita-cebu/32k-ka-drayber-gihatagan-na-sa-tag-p5k-nga-ayuda"},
+   {"title": "3 Davao centenarians receive P100K cash gift", "url": "https://www.sunstar.com.ph/davao/3-davao-centenarians-receive-p100k-cash-gift"}
+  ],
+  "Jobs & Economy": [
+   {"title": "Laguna Job Fair 2026: Over 4,600 Vacancies Offered by 29 Employers", "url": "https://tribune.net.ph/2026/11/17/laguna-job-fair-offers-4607-vacancies"},
+   {"title": "442 hired on the spot during Independence Day job fairs in Region 1", "url": "https://www.pna.gov.ph/articles/1277260"},
+   {"title": "PEZA approves P35.3B in new investments", "url": "https://tribune.net.ph/2026/03/06/peza-approves-p353b-in-new-investments"}
+  ],
+  "Health": [
+   {"title": "Medical-dental mission serves over 130 residents in Laoag", "url": "https://tribune.net.ph/amp/story/2026/11/22/medical-dental-mission-serves-over-130-residents-in-laoag"},
+   {"title": "SPMC opens 133-dialysis machine center for Mindanaoans", "url": "https://www.sunstar.com.ph/davao/spmc-opens-133-dialysis-machine-center-for-mindanaoans"},
+   {"title": "Misamis Occidental opens 500-bed medical center", "url": "https://tribune.net.ph/2026/11/26/misamis-occidental-opens-500-bed-medical-center"}
+  ],
+  "Education": [
+   {"title": "Quezon City opens 2026–2027 scholarship applications", "url": "https://mb.com.ph/2026/05/19/quezon-city-opens-20262027-scholarship-applications"},
+   {"title": "Apply Now: 1,000 Cebu College Scholarship Slots Open", "url": "https://www.sunstar.com.ph/cebu/cebu-scholarship-applications-open-until-june-30"},
+   {"title": "Ched-Davao opens merit scholarship applications", "url": "https://www.sunstar.com.ph/amp/story/davao/ched-davao-opens-merit-scholarship-applications"}
+  ],
+  "Infrastructure": [
+   {"title": "New bridge to end isolation of 27 villages", "url": "https://tribune.net.ph/2026/06/19/new-bridge-to-end-isolation-of-27-villages"},
+   {"title": "P407M road to ease market trips for Mindoro farmers", "url": "https://tribune.net.ph/2026/12/01/p407m-road-to-ease-market-trips-for-mindoro-farmers"}
+  ],
+  "Nature": [
+   {"title": "Davao Light Releases 169 Hawksbill Sea Turtle Hatchlings", "url": "https://www.sunstar.com.ph/davao/davao-light-releases-169-hawksbill-hatchlings"},
+   {"title": "94 green sea turtle hatchlings released in Zamboanga del Norte", "url": "https://www.sunstar.com.ph/zamboanga/94-green-sea-turtle-hatchlings-released-in-zamboanga-del-norte"}
+  ],
+  "Sports": [
+   {"title": "Team Pilipinas-Enciende bags gold at IASF Dance Worlds Championships", "url": "https://mb.com.ph/2026/05/02/team-pilipinas-enciende-bags-gold-at-iasf-dance-worlds-championships"},
+   {"title": "Padios wins gold in 10th Asian Pencak Silat tourney", "url": "https://www.philstar.com/sports/2026/07/23/2544165/padios-wins-gold-10th-asian-pencak-silat-tourney"}
+  ],
+  "Achievers": [
+   {"title": "Filipino students bag 4 awards at 67th Int'l Mathematical Olympiad in China", "url": "https://mb.com.ph/2026/07/20/filipino-students-bag-4-awards-at-67th-intl-mathematical-olympiad-in-china"},
+   {"title": "Medellin science school naghari sa National Robotics Olympiad", "url": "https://www.sunstar.com.ph/superbalita-cebu/medellin-science-school-naghari-sa-national-robotics-olympiad"}
+  ],
+  "Arts": [
+   {"title": "Filipino Film 'Ria' Wins Heart of Eurasia Award at Busan International Film Festival", "url": "https://tribune.net.ph/2026/10/15/filipino-film-ria-bags-award-at-busan"},
+   {"title": "Andrea Brillantes wins international acting award for 'Laya'", "url": "https://mb.com.ph/2026/11/14/andrea-brillantes-wins-international-acting-award-for-laya"}
+  ],
+  "Community": [
+   {"title": "El Nido Students Honored for Returning Tourist's Lost Wallet", "url": "https://tribune.net.ph/2026/11/24/honesty-shines-as-el-nido-pupils-return-tourists-wallet"},
+   {"title": "Manila commends street sweeper who returned lost wallet from Quirino Grandstand", "url": "https://mb.com.ph/2026/06/16/manila-street-sweeper-returns-lost-wallet-from-quirino-grandstand"}
+  ],
+  "Faith": [
+   {"title": "Operation Blessing Philippines Celebrates 30 Years of Providing Christ-Centered Humanitarian Relief", "url": "https://cbn.com/news/world/operation-blessing-philippines-celebrates-30-years-providing-christ-centered"}
+  ]
+ },
+ "learned": []
+}
