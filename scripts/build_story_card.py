@@ -19,7 +19,7 @@ def card(s, out):
     d.ellipse([780, 60, 1080, 360], fill="#fff4c9"); d.ellipse([812, 92, 1048, 328], fill=WHITE)
     d.rectangle([0, 210, W, H], fill=SEA)
     d.text((64, 60), "BALITANG PANALO", font=font(30, 800), fill=SEA)
-    d.text((64, 104), "Good news para sa bawat Pilipino", font=font(36, 600), fill=SEA)
+    d.text((64, 104), "Good news naman para good mood", font=font(36, 600), fill=SEA)
     c = s.get("category", ""); cf = font(28, 700); cw = d.textlength(c, font=cf)
     d.rounded_rectangle([64, 270, 64 + cw + 40, 322], radius=12, fill=CAT.get(c, "#5b6b80"))
     d.text((84, 280), c, font=cf, fill=WHITE)
