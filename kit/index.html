@@ -80,6 +80,19 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
   function fmtDay(s){var p=s.split('-');var d=new Date(Date.UTC(+p[0],+p[1]-1,+p[2]));return DAYS[d.getUTCDay()]+', '+MON[d.getUTCMonth()]+' '+d.getUTCDate();}
   function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   function store(k,v){try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v);}catch(e){return null;}}
+  var STOP={sa:1,ng:1,at:1,ang:1,para:1,mga:1,na:1,ay:1,ni:1,si:1,nang:1,updated:1};
+  function words(t){
+    t=String(t||'').split('·')[0].replace(/₱/g,'p').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+    var w=t.replace(/[^a-z0-9]+/g,' ').trim().split(/\s+/).filter(function(x){return x&&!STOP[x];});
+    var out=[],len=0;
+    for(var i=0;i<w.length&&out.length<8;i++){if(len+w[i].length>55)break;out.push(w[i]);len+=w[i].length+1;}
+    return out.join('-');
+  }
+  function dlName(p,path,kind){
+    var ext=(path.split('.').pop()||'').toLowerCase();
+    var w=words(p.title)||path.split('/').pop().replace(/\.[^.]+$/,'');
+    return p.date+'-'+w+'-'+kind+'.'+ext;
+  }
   var texts=[];
   function field(label,text){
     var i=texts.push(text)-1;
@@ -89,7 +102,7 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
     var reel=/\.mp4$/i.test(p.file||'');
     var key='bp-kit-done:'+p.date+':'+(p.time||'')+':'+(p.file||idx);
     var done=store(key)==='1';
-    var fname=(p.date+'-'+(p.file||'').split('/').pop());
+    var fname=p.file?dlName(p,p.file,reel?'reel':'image'):'';
     var h='<div class="post'+(done?' done':'')+'">';
     h+='<div class="post-head"><span class="time">'+esc(p.time||'')+'</span><span class="kind'+(reel?' reel':'')+'">'+esc(p.kind||(reel?'Reel':'Graphic'))+'</span>';
     if(p.title)h+='<p class="ptitle">'+esc(p.title)+'</p>';
@@ -100,7 +113,7 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
     }
     if(p.image){
       h+='<div class="media"><img src="../'+esc(p.image)+'" alt="">'+
-         '<a class="btn dl" href="../'+esc(p.image)+'" download="'+esc(p.date+'-'+p.image.split('/').pop())+'">⬇ Download graphic</a></div>';
+         '<a class="btn dl" href="../'+esc(p.image)+'" download="'+esc(dlName(p,p.image,'graphic'))+'">⬇ Download graphic</a></div>';
     }
     if(p.fbig)h+='<div class="ch fb"><div class="ch-h">Facebook + Instagram <small>· isang post, tick both</small></div>'+field('Caption',p.fbig)+'</div>';
     if(p.tiktok)h+='<div class="ch tt"><div class="ch-h">TikTok</div>'+field('Caption',p.tiktok)+'</div>';
