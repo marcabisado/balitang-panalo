@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:54:31+08:00",
+ "updated": "2026-12-02T10:37:38+08:00",
  "weekly": {
   "label": "Nov 30–Dec 6, 2026",
   "top": [
@@ -9,13 +9,101 @@
    "s037",
    "s031",
    "s039",
+   "s042",
    "s029",
    "s032",
-   "s040",
-   "s030"
+   "s040"
   ]
  },
  "stories": [
+  {
+   "id": "s042",
+   "date": "2026-12-02",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "The Freeman (Philstar)",
+   "title": "Mandaue, magbibigay ng ₱700 Christmas packs simula Dec. 12",
+   "summary": "Mga 80,000 households sa Mandaue City ang inaasahang makakatanggap ng Christmas pack na nagkakahalaga ng humigit-kumulang ₱700 sa ilalim ng Gugma sa Pasko program. Inaprubahan ng City Council noong Dec. 1 ang ordinance na ginagawang regular ang programa, na may ₱60-million budget ngayong taon.",
+   "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/02/2574083/mandaue-give-christmas-packs-starting-december-12",
+   "region": "Mandaue City",
+   "howto": {
+    "steps": [
+     "Para sa qualified na residente ng Mandaue City; uunahin ang marginalized sectors gaya ng PWDs, solo parents at senior citizens.",
+     "Ang final list ng beneficiaries ay inihahanda ng City Social Welfare and Services Office kasama ang Office of the Mayor.",
+     "Magsisimula ang distribution sa Dec. 12; may 10 items ang bawat pack, kasama ang sangkap para sa spaghetti at fruit salad."
+    ],
+    "note": "Hindi nakasaad sa report kung paano at saan ang distribution o anong requirements, kaya alamin muna sa inyong barangay o sa City Social Welfare and Services Office ng Mandaue.",
+    "links": [
+     {
+      "label": "The Freeman report",
+      "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/02/2574083/mandaue-give-christmas-packs-starting-december-12"
+     }
+    ]
+   },
+   "slug": "mandaue-magbibigay-ng-700-christmas-packs-simula-dec-12-s042"
+  },
+  {
+   "id": "s043",
+   "date": "2026-12-02",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Daily Guardian",
+   "title": "Iloilo City teachers, unang mabibigyan ng Uswag condo units",
+   "summary": "Sisimulan ngayong Disyembre ng Iloilo City ang pag-award ng condo units sa Uswag Residential Complex sa Jaro sa qualified teachers, na kasama ang police personnel sa priority sectors. Ang unang batch ay 120 units sa dalawang buildings, sa ilalim ng Pasilong housing program ng lungsod.",
+   "url": "https://www.dailyguardian.com.ph/blog/iloilo-city-teachers-get-first-uswag-condo-units-this-month",
+   "region": "Iloilo City",
+   "howto": {
+    "steps": [
+     "Para sa qualified teacher-applicants sa Iloilo City; priority din ang police personnel.",
+     "Kailangang pumasa sa eligibility criteria ng programa, magsumite ng required documents, at kumuha ng Pag-IBIG Loyalty Card dahil Pag-IBIG Fund ang hahawak sa loan repayments.",
+     "Nire-review na ang applications ng teachers noong Dec. 1, at sisimulan ang awarding ngayong Disyembre."
+    ],
+    "note": "Hindi binanggit sa report ang presyo, monthly amortization, listahan ng documents o kung saan mag-apply, kaya kumpirmahin muna sa Iloilo City Government bago mag-apply.",
+    "links": [
+     {
+      "label": "Daily Guardian report",
+      "url": "https://www.dailyguardian.com.ph/blog/iloilo-city-teachers-get-first-uswag-condo-units-this-month"
+     }
+    ]
+   },
+   "slug": "iloilo-city-teachers-unang-mabibigyan-ng-uswag-condo-units-s043"
+  },
+  {
+   "id": "s044",
+   "date": "2026-12-02",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Daily Guardian",
+   "title": "\"Enchanted\" Christmas display, bubuksan sa Iloilo Capitol sa Dec. 4",
+   "summary": "Bubuksan ng Iloilo Provincial Government sa Dec. 4 ang \"Enchanted\" Christmas display sa Capitol grounds, na may lantern parade mula Dinagyang Grandstand at fireworks nang 6:30 p.m. May Christmas trade fair at food festival din para sa local entrepreneurs.",
+   "url": "https://www.dailyguardian.com.ph/blog/fireworks-lanterns-and-food-fest-enchanted-christmas-lights-up-iloilo-capitol-on-dec-4",
+   "region": "Iloilo",
+   "slug": "enchanted-christmas-display-bubuksan-sa-iloilo-capitol-sa-dec-s044"
+  },
+  {
+   "id": "s045",
+   "date": "2026-12-02",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "DOJ Action Center, nagbigay ng libreng legal aid sa animal rescuers",
+   "summary": "Mga 80 animal rescuers, community feeders, maliliit na shelter operators at pet owners ang nabigyan ng libreng legal help sa workshop ng DOJ Action Center at Animal Kingdom Foundation sa UP Diliman. Tinuruan sila kung paano mag-document at mag-report ng animal cruelty, at may libreng one-on-one consultations.",
+   "url": "https://tribune.net.ph/2026/12/02/doj-offers-free-legal-aid-to-animal-rescuers",
+   "region": "Quezon City",
+   "slug": "doj-action-center-nagbigay-ng-libreng-legal-aid-sa-s045"
+  },
+  {
+   "id": "s046",
+   "date": "2026-11-29",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "SunStar Davao (PNA)",
+   "title": "7 pang gold para sa PH sa BIMP-EAGA Games, may Davao athletes",
+   "summary": "Pitong gold medals pa ang nakuha ng Philippine team sa 12th BIMP-EAGA Friendship Games sa Sabah, Malaysia, mula sa archery at swimming. Kasama sa mga nanalo ang Davao City native na si Mateusz Vaughn Johnson at ang Dabawenyang swimmer na si Stacey Bernice Requiza.",
+   "url": "https://www.sunstar.com.ph/davao/sports/ph-wins-7-more-golds-in-bimp-eaga-games",
+   "region": "Davao City",
+   "slug": "7-pang-gold-para-sa-ph-sa-bimp-eaga-s046"
+  },
   {
    "id": "s036",
    "date": "2026-12-01",
