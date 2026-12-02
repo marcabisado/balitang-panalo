@@ -98,6 +98,10 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
       h+='<div class="media">'+(reel?'<video src="../'+esc(p.file)+'" preload="metadata" muted playsinline controls></video>':'<img src="../'+esc(p.file)+'" alt="">')+
          '<a class="btn dl" href="../'+esc(p.file)+'" download="'+esc(fname)+'">⬇ Download '+(reel?'reel':'image')+'</a></div>';
     }
+    if(p.image){
+      h+='<div class="media"><img src="../'+esc(p.image)+'" alt="">'+
+         '<a class="btn dl" href="../'+esc(p.image)+'" download="'+esc(p.date+'-'+p.image.split('/').pop())+'">⬇ Download graphic</a></div>';
+    }
     if(p.fbig)h+='<div class="ch fb"><div class="ch-h">Facebook + Instagram <small>· isang post, tick both</small></div>'+field('Caption',p.fbig)+'</div>';
     if(p.tiktok)h+='<div class="ch tt"><div class="ch-h">TikTok</div>'+field('Caption',p.tiktok)+'</div>';
     if(p.ytTitle||p.ytDesc){
@@ -123,7 +127,7 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
     var today=manilaToday(),by={},order=[];
     posts.forEach(function(p){if(!by[p.date]){by[p.date]=[];order.push(p.date);}by[p.date].push(p);});
     var out='';
-    if(!order.length)out='<div class="empty">Wala pang posts dito. Lalabas ang susunod na set pagkatapos ng Lunes 7:13 AM o Miyerkules 10:47 AM na update.</div>';
+    if(!order.length)out='<div class="empty">Wala pang posts dito. Lalabas ang susunod na set pagkatapos ng morning (8 AM) o midday (1 PM) update.</div>';
     var i=0;
     order.forEach(function(d){
       var past=d<today,isToday=d===today;
