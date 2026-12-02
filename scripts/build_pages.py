@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Build the SEO pages from stories.json (run from anywhere; run daily after stories.json changes).
 
-- gives each story a stable "slug" (saved back into stories.json)
+- gives each story a stable "slug" and an "added" time (first build that saw it; saved back into stories.json).
+  "added" drives the BAGO tag, which shows for 24 hours after a story is added, then hides itself.
 - kuwento/<slug>.html : one plain-HTML page per story (summary + Paano i-claim + source link)
 - assets/story-<id>.png : share image per story (only made if missing)
 - index.html : refreshes the pre-rendered story list between the STATIC markers (for search engines)
@@ -41,6 +42,13 @@ def tslug(x):
     t = unicodedata.normalize("NFKD", str(x)).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-") or "iba"
 
+NEW_JS = ("<script>document.querySelectorAll('.new[data-added]').forEach(function(el){var t=Date.parse(el.dataset.added);"
+          "if(!isNaN(t)&&Date.now()-t<864e5)el.hidden=false})</script>")
+
+def new_tag(s):
+    """BAGO tag, hidden by default; NEW_JS shows it during the first 24 hours after the story was added."""
+    return f'<span class="new" data-added="{e(s.get("added"))}" hidden>BAGO</span>' if s.get("added") else ""
+
 def meta_links(s, up):
     """Clickable category / date / place for a story. `up` is the path back to the site root ("../" or "")."""
     cat = f'<a class="cat" href="{up}kategorya/{tslug(s.get("category"))}.html">{e(s.get("category"))}</a>'
@@ -52,7 +60,7 @@ CSS = """.nlbox{margin:28px 0}:root{color-scheme:light dark;--bg:light-dark(#fff
 *{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif}
 a{color:inherit}header{background:var(--sun);color:#0f2a4a;padding:18px max(5vw,16px)}header{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}header a{font-weight:800;text-decoration:none;font-size:20px}header a.fb{font-size:15px;background:#0f2a4a;color:#fff;border-radius:10px;padding:10px 14px}
 main{max-width:760px;margin:0 auto;padding:32px max(5vw,16px) 48px}.meta{font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:6px 14px}
-.cat{font-weight:700;color:var(--ink)}.meta a{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}.meta a:hover{text-decoration-color:currentColor}
+.cat{font-weight:700;color:var(--ink)}.new{background:var(--coral);color:#fff;border-radius:6px;padding:1px 7px;font-weight:700;font-size:12px;letter-spacing:.04em;align-self:center}.new[hidden]{display:none}.meta a{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}.meta a:hover{text-decoration-color:currentColor}
 .list{list-style:none;padding:0;margin:0}.list li{padding:16px 0;border-bottom:1px solid var(--line)}.list h2{font-size:21px;line-height:1.25;margin:6px 0}.list p{margin:0}.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}.tags a{display:inline-block;padding:8px 14px;border-radius:999px;background:var(--chip);border:1px solid var(--line);text-decoration:none;font-weight:600}h1{font-size:clamp(30px,5vw,42px);line-height:1.1;margin:10px 0 16px;text-wrap:balance}
 .sum{font-size:19px}.box{border:1px solid var(--line);background:var(--chip);border-radius:14px;padding:18px 20px;margin:28px 0}
 .box h2{margin:0 0 10px;font-size:22px}.box ol{margin:0;padding-left:22px}.box li{margin-bottom:8px}.note{color:var(--soft);font-size:15px}
@@ -90,7 +98,7 @@ def story_page(s, related):
 <style>{CSS}</style><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "1e44b1f675a64f3a876abb4aa68a72d7"}}'></script><!-- End Cloudflare Web Analytics --></head><body>
 <header><a href="../">☀ Balitang Panalo</a><span class="soc"><a class="fb" href="{FB}" rel="noopener">Facebook</a> <a class="fb" href="{TT}" rel="noopener">TikTok</a> <a class="fb" href="{YT}" rel="noopener">YouTube</a> <a class="fb" href="{IG}" rel="noopener">Instagram</a></span></header>
 <main><article>
-<div class="meta">{cat}<span>Ni <a href="../tungkol.html">Balitang Panalo</a></span><span>{date}</span>{f"<span>{reg}</span>" if reg else ""}<span>Source: {e(s.get('source'))}</span></div>
+<div class="meta">{new_tag(s)}{cat}<span>Ni <a href="../tungkol.html">Balitang Panalo</a></span><span>{date}</span>{f"<span>{reg}</span>" if reg else ""}<span>Source: {e(s.get('source'))}</span></div>
 <h1>{e(s['title'])}</h1>
 <p class="sum">{e(s['summary'])}</p>
 {howto}
@@ -99,7 +107,7 @@ def story_page(s, related):
 {f'<section class="rel"><h2>Iba pang {e(s.get("category"))} na balita</h2><ul>{rel}</ul><p><a href="../kategorya/{tslug(s.get("category"))}.html">Tingnan lahat ng {e(s.get("category"))} na balita →</a></p></section>' if rel else ""}
 <section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script></section>
 <section class="box"><h2>Gusto mo pa ng good news?</h2><p>I-follow ang Balitang Panalo sa Facebook, TikTok, YouTube o Instagram para sa Top 10 tuwing Lunes at mga bagong &quot;Paano i-claim&quot; guide.</p><p class="follow"><a class="btn" href="{FB}" rel="noopener">Facebook</a> <a class="btn" href="{TT}" rel="noopener">TikTok</a> <a class="btn" href="{YT}" rel="noopener">YouTube</a> <a class="btn" href="{IG}" rel="noopener">Instagram</a></p></section>
-<p><a href="../">← Lahat ng good news</a></p></main>
+<p><a href="../">← Lahat ng good news</a></p></main>{NEW_JS}
 <footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · Bagong sulat ang summary; ang buong kuwento ay nasa source. · <a href="../tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="../tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a> · <a href="../privacy.html">Privacy policy</a></footer>
 </body></html>
 """
@@ -107,7 +115,7 @@ def story_page(s, related):
 def list_page(path, title, h1, intro, items, up="../", index=True, extra=""):
     url = f"{SITE}/{path}"
     lis = "".join(
-        (lambda c, d, r: f'<li><div class="meta">{c}<span>{d}</span>{f"<span>{r}</span>" if r else ""}<span>{e(x.get("source"))}</span></div>'
+        (lambda c, d, r: f'<li><div class="meta">{new_tag(x)}{c}<span>{d}</span>{f"<span>{r}</span>" if r else ""}<span>{e(x.get("source"))}</span></div>'
          f'<h2><a href="{up}kuwento/{e(x["slug"])}.html">{e(x["title"])}</a></h2><p>{e(x["summary"])}</p></li>')(*meta_links(x, up))
         for x in items)
     body = f'<ul class="list">{lis}</ul>' if items else '<p>Wala pang kuwento rito.</p>'
@@ -123,7 +131,7 @@ def list_page(path, title, h1, intro, items, up="../", index=True, extra=""):
 <main><h1>{e(h1)}</h1><p class="sum">{e(intro)}</p>{extra}
 {body}
 <section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script></section>
-<p><a href="{up}kategorya/">Lahat ng topics</a> · <a href="{up}lugar/">Lahat ng lugar</a> · <a href="{up}">← Lahat ng good news</a></p></main>
+<p><a href="{up}kategorya/">Lahat ng topics</a> · <a href="{up}lugar/">Lahat ng lugar</a> · <a href="{up}">← Lahat ng good news</a></p></main>{NEW_JS}
 <footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · <a href="{up}tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="{up}privacy.html">Privacy policy</a></footer>
 </body></html>
 """
@@ -176,6 +184,8 @@ def main():
     for s in stories:
         if not s.get("slug"):
             s["slug"] = slugify(s["title"], s["id"])
+        if not s.get("added"):
+            s["added"] = datetime.now(MNL).replace(microsecond=0).isoformat()
     json.dump(data, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     os.makedirs(os.path.join(ROOT, "kuwento"), exist_ok=True)
     srt = sorted(stories, key=lambda s: s["date"], reverse=True)
@@ -192,7 +202,7 @@ def main():
         open(os.path.join(ROOT, "kuwento", f"{s['slug']}.html"), "w", encoding="utf-8").write(story_page(s, related))
     # pre-rendered list in index.html (replaced by the live list when JavaScript runs)
     ip = os.path.join(ROOT, "index.html"); ih = open(ip, encoding="utf-8").read()
-    items = "".join((lambda c, d, r: f'<article class="card"><div class="row">{c}<span>{e(s.get("source"))}</span><span>{d}</span>{f"<span>{r}</span>" if r else ""}</div>')(*meta_links(s, "")) +
+    items = "".join((lambda c, d, r: f'<article class="card"><div class="row">{new_tag(s)}{c}<span>{e(s.get("source"))}</span><span>{d}</span>{f"<span>{r}</span>" if r else ""}</div>')(*meta_links(s, "")) +
                     f'<h3><a href="kuwento/{e(s["slug"])}.html">{e(s["title"])}</a></h3><p class="sum">{e(s["summary"])}</p></article>' for s in srt)
     lists = build_lists(srt)
     ih = re.sub(r"<!--STATIC-->.*?<!--/STATIC-->", lambda m: "<!--STATIC-->" + items + "<!--/STATIC-->", ih, flags=re.S)
