@@ -15,7 +15,7 @@ W, H = 720, 1280          # Reels size; keep text above y~980 (Facebook's button
 X = 48                    # left margin; the right edge also gets covered by icons, so keep width modest
 TW = W - X - 110          # text width
 CAT = {"Benefits":"#e0752d","Jobs & Economy":"#1f8a8a","Sports":"#e8553d","Nature":"#2e9e6b","Health":"#2a7bd6",
-       "Achievers":"#d29a00","Community":"#c2477e","Arts":"#7a5cc4","Infrastructure":"#5b6b80","Education":"#1b9aaa","Faith":"#8a6d3b","Inspiring":"#4b56c4"}
+       "Achievers":"#d29a00","Community":"#c2477e","Arts":"#7a5cc4","Infrastructure":"#5b6b80","Education":"#1b9aaa","Faith":"#8a6d3b","Inspiring":"#4b56c4","Sale at Promo":"#a61e4d"}
 
 def base(bg=SEA):
     img = Image.new("RGB", (W, H), bg); return img, ImageDraw.Draw(img)
