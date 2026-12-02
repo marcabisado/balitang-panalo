@@ -55,11 +55,16 @@ def slide_item(n, s):
     return img
 
 def slide_outro(line1="I-follow ang Balitang Panalo", line2="para sa araw-araw na good news"):
-    img, d = base(CORAL); sun(d, W // 2, 330, 120)
-    y = lines(d, line1, font(56, 800), 560, 64, 2, WHITE)
-    y = lines(d, line2, font(36, 600), y + 10, 46, 2, WHITE)
-    d.text((X, y + 50), "Basahin lahat:", font=font(30, 600), fill=WHITE)
-    d.text((X, y + 92), "balita.dunong.org", font=font(44, 800), fill=WHITE)
+    # Main message first (encourages viewers to keep choosing good news), details under it.
+    img, d = base(CORAL); sun(d, W // 2, 250, 100)
+    y = 420
+    for ln in ("Good news naman", "para good mood"):   # fixed break so "good mood" stays together
+        d.text((X, y), ln, font=font(60, 800), fill=WHITE); y += 72
+    d.line([X, y + 22, X + 140, y + 22], fill=SUN, width=7)
+    y = lines(d, line1, font(36, 700), y + 56, 46, 2, WHITE)
+    y = lines(d, line2, font(32, 600), y + 4, 42, 2, WHITE)
+    d.text((X, y + 34), "Basahin lahat:", font=font(28, 600), fill=WHITE)
+    d.text((X, y + 72), "balita.dunong.org", font=font(42, 800), fill=WHITE)
     return img
 
 def slide_story_title(s):
