@@ -3,8 +3,8 @@
 reel editor (its licensed library), so there are no copyright problems.
 
 Usage (from the repo root):
-  python3 scripts/build_reels.py top10            -> reels/top10-latest.mp4 (weekly Top 10, ~30 s)
-  python3 scripts/build_reels.py story s019 s020  -> reels/story-<id>.mp4 (one story, ~15-20 s)
+  python3 scripts/build_reels.py top10            -> reels/top10-latest.mp4 (weekly Top 10, ~50-58 s)
+  python3 scripts/build_reels.py story s019 s020  -> reels/story-<id>.mp4 (one story, ~20-40 s)
 """
 import json, os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw
@@ -92,6 +92,12 @@ def slide_story_text(heading, text_or_steps):
         lines(d, text_or_steps, font(40, 500), y, 54, 11, WHITE)
     return img
 
+def read_secs(text, lo, hi):
+    """Seconds a slide stays on screen: about 3 words per second (an unhurried reader, including the
+    time to notice the slide changed) plus 1.5 s to settle, kept between lo and hi."""
+    words = len(" ".join(text if isinstance(text, list) else [text]).split())
+    return round(min(hi, max(lo, 1.5 + words / 3.0)), 1)
+
 def render(slides, out):
     """slides: list of (PIL image, seconds). Gentle crossfades; H.264 + silent AAC track."""
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -123,19 +129,23 @@ def main():
         wk = data.get("weekly") or {}
         items = [by[i] for i in wk.get("top", []) if i in by][:10]
         if not items: print("no weekly top 10"); return
-        slides = [(slide_intro(wk.get("label", "")), 2.6)] + [(slide_item(n, s), 2.6) for n, s in enumerate(items, 1)] + [(slide_outro(), 3.2)]
+        # Top 10: 4-5 s per story (title + category), so the whole reel stays under 60 s for Shorts
+        slides = ([(slide_intro(wk.get("label", "")), 3.5)]
+                  + [(slide_item(n, s), read_secs(s["title"], 4.0, 5.0)) for n, s in enumerate(items, 1)]
+                  + [(slide_outro(), 4.0)])
         render(slides, os.path.join(ROOT, "reels", "top10-latest.mp4"))
     elif mode == "story":
         for sid in sys.argv[2:]:
             s = by.get(sid)
             if not s: print("unknown id", sid); continue
-            slides = [(slide_story_title(s), 4.0), (slide_story_text("Ang balita", s["summary"]), 5.5)]
+            slides = [(slide_story_title(s), read_secs(s["title"], 4.5, 6.0)),
+                      (slide_story_text("Ang balita", s["summary"]), read_secs(s["summary"], 7.0, 14.0))]
             h = s.get("howto") or {}
             if h.get("steps"):
-                slides.append((slide_story_text("Paano i-claim", h["steps"]), 6.5))
-                slides.append((slide_outro("Buong detalye at paano i-claim:", "nasa link sa caption"), 3.2))
+                slides.append((slide_story_text("Paano i-claim", h["steps"]), read_secs(h["steps"], 8.0, 16.0)))
+                slides.append((slide_outro("Buong detalye at paano i-claim:", "nasa link sa caption"), 4.0))
             else:
-                slides.append((slide_outro(), 3.2))
+                slides.append((slide_outro(), 4.0))
             render(slides, os.path.join(ROOT, "reels", f"story-{sid}.mp4"))
     else:
         print(__doc__)
