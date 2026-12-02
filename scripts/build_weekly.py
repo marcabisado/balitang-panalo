@@ -6,6 +6,8 @@ Usage (from the repo root):
                                            # on Mondays (Manila) it also publishes the
                                            # finished week's post into weekly.xml
   python3 scripts/build_weekly.py --force  # publish the current "weekly" now
+  python3 scripts/build_weekly.py --no-publish  # only refresh top10-latest.png (used on Mondays
+                                           # after switching "weekly" to the new week)
 """
 import json, re, sys, os
 from datetime import datetime, timezone, timedelta
@@ -86,6 +88,7 @@ def slug(label):
 
 def main():
     force = "--force" in sys.argv
+    no_publish = "--no-publish" in sys.argv   # Monday's 2nd run: refresh the graphic for the new week only
     data = json.load(open(os.path.join(ROOT, "stories.json"), encoding="utf-8"))
     wk = data.get("weekly") or {}
     by_id = {s["id"]: s for s in data["stories"]}
@@ -96,7 +99,7 @@ def main():
     os.makedirs(os.path.join(ROOT, "assets"), exist_ok=True)
     render(items, label, os.path.join(ROOT, "assets", "top10-latest.png"))
     now = datetime.now(MNL)
-    if not (force or now.weekday() == 0):
+    if no_publish or not (force or now.weekday() == 0):
         print("refreshed top10-latest.png; weekly post is published on Mondays"); return
     img_name = f"top10-{slug(label)}.png"
     render(items, label, os.path.join(ROOT, "assets", img_name))
