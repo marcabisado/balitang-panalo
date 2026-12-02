@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:37:38+08:00",
+ "updated": "2026-12-02T13:20:00+08:00",
  "weekly": {
   "label": "Nov 30–Dec 6, 2026",
   "top": [
@@ -16,6 +16,32 @@
   ]
  },
  "stories": [
+  {
+   "id": "s047",
+   "date": "2026-12-02",
+   "category": "Infrastructure",
+   "sourceType": "news",
+   "source": "Pilipino Star Ngayon (Philstar)",
+   "title": "Barrier-less dry run sa NLEX at SLEX toll gates, simula Dec. 11",
+   "summary": "Aalisin ng DOTr ang barriers sa NLEX at SLEX toll gates sa anim na buwang dry run simula Dec. 11, para mabawasan ang traffic bago mag-Pasko. Kailangan ng motorists ang RFID tag na may sapat na load para makadaan.",
+   "url": "https://www.philstar.com/pilipino-star-ngayon/metro/2026/12/02/2573958/dotr-barrier-less-sa-nlex-slex-ipatutupad-sa-disyembre-11",
+   "region": "Metro Manila",
+   "slug": "barrier-less-dry-run-sa-nlex-at-slex-toll-s047",
+   "added": "2026-12-02T12:55:36+08:00"
+  },
+  {
+   "id": "s048",
+   "date": "2026-12-02",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "15 dairy cattle para sa farmers' association sa Hermosa, Bataan",
+   "summary": "Nag-turn over ang National Dairy Authority at Bataan provincial government ng 15 dairy cattle, kasama ang makinarya at chest freezer, sa Balsik Agrarian Reform Beneficiaries Association sa Hermosa. Layunin nitong palakasin ang dairy production at kabuhayan ng farmers sa Barangay Balsik.",
+   "url": "https://tribune.net.ph/2026/12/02/nda-provincial-govt-distribute-dairy-cattle-to-hermosa-farmers",
+   "region": "Bataan",
+   "slug": "15-dairy-cattle-para-sa-farmers-association-sa-hermosa-s048",
+   "added": "2026-12-02T12:55:36+08:00"
+  },
   {
    "id": "s042",
    "date": "2026-12-02",
