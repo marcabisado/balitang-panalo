@@ -3,7 +3,7 @@
 
 Usage:
   python3 scripts/search_plan.py daily            # morning run (weekdays and Saturday)
-  python3 scripts/search_plan.py midday           # 1:47 PM run, today-only news
+  python3 scripts/search_plan.py midday           # 12:53 PM run, today-only news
   python3 scripts/search_plan.py weekly           # Sunday sweep (use instead of daily on Sundays)
   python3 scripts/search_plan.py daily --date 2026-12-03
   python3 scripts/search_plan.py daily --json     # machine-readable
@@ -154,6 +154,34 @@ def build(kind, date):
         for k, org in enumerate(pick(db["categories"]["Community"]["programs"], 4, day, salt=6)):
             add("sunday/organizations", f"{org} Philippines {month}", chunk(d["organizations"], 5, day, salt=k),
                 why="foundations and NGOs (never Faith)")
+    # 8. Holidays and long weekends (national) + major local festivals this month and next
+    hol = db.get("holidays", {})
+    hol_n = {"daily": 1, "weekly": 2, "midday": 0}[kind]
+    for k, term in enumerate(pick(hol.get("national", []), hol_n, day, salt=8)):
+        add("holidays", f"{term} {month}", mixed(d["national_news"] + d["agencies"], day, salt=k + 30),
+            why="upcoming national holidays and long weekends")
+    nxt = date.month % 12 + 1
+    fests = [f for f in hol.get("festivals", []) if date.month in f["months"] or nxt in f["months"]]
+    for k, f in enumerate(pick(fests, hol_n, day, salt=9)):
+        yr = date.year + 1 if (date.month == 12 and date.month not in f["months"]) else date.year
+        add("holidays/festival", f"{f['name']} {f['place']} {yr} holiday schedule",
+            chunk(d["local_news"] + d["national_news"], 5, day, salt=k + 33),
+            why="major local festival or city day (declared holiday)")
+
+    # 9. Sales and promos from big malls and companies
+    dl = db.get("deals", {})
+    deal_n = {"daily": 1, "weekly": 2, "midday": 1}[kind]
+    for k, term in enumerate(pick(dl.get("en", []), deal_n, day, salt=10)):
+        brand = pick(dl.get("brands", []), 1, day, salt=k + 12)[0]
+        q = f"{term} {stamp}" if (day + k) % 2 == 0 else f"{brand} {term} {stamp}"
+        add("deals", q, chunk(d.get("deals", d["national_news"]), 5, day, salt=k + 36),
+            why="big mall or company sale/promo")
+
+    # 10. Inspiring features, once in a while: Tue, Thu and Sat mornings, 2 on Sundays
+    insp_n = {"daily": 1 if wd in ("Tue", "Thu", "Sat") else 0, "weekly": 2, "midday": 0}[kind]
+    for k, term in enumerate(pick(cat_terms(db, "Inspiring"), insp_n, day, salt=14)):
+        add("inspiring", f"{term} {month}", chunk(d.get("features", d["national_news"]), 5, day, salt=k + 40),
+            why="Inspiring: feature stories about ordinary Filipinos")
     return plan
 
 

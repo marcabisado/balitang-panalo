@@ -67,11 +67,17 @@
    "programs": ["FEBC Philippines", "PCEC", "Philippine Bible Society", "Operation Blessing", "CBN Asia", "World Vision Philippines", "Compassion Philippines", "Victory", "CCF", "Food for the Hungry Philippines", "MAF Philippines"],
    "fil": ["relief", "feeding program", "medical mission"],
    "ceb": ["relief", "medical mission"]
+  },
+  "Inspiring": {
+   "en": ["inspiring story", "heartwarming", "dream come true", "against all odds", "first in family to graduate", "working student graduates", "viral act of kindness", "teacher goes extra mile", "overcame poverty", "from street vendor to", "lola finishes school", "PWD achiever", "second chance", "never gave up", "feel-good story", "kindness of strangers"],
+   "fil": ["nakaka-inspire", "pangarap natupad", "sipag at tiyaga", "kabutihang-loob", "hindi sumuko", "nakakaantig"],
+   "ceb": ["makapadasig", "damgo natuman", "kalampusan", "wala mohunong"],
+   "programs": []
   }
  },
  "localTerms": ["medical mission", "free check-up", "scholarship", "job fair", "cash aid", "financial assistance", "ayuda", "senior citizens", "gift giving", "feeding program", "livelihood", "turnover", "inaugurates", "opens", "free", "awarded", "wins", "students", "farmers", "fisherfolk", "PWD", "solo parents", "health center", "school", "road", "bridge", "water", "relief", "volunteers", "Christmas"],
  "actionVerbs": ["distributes", "turns over", "receive", "get", "releases", "rolls out", "opens", "inaugurates", "launches", "completes", "hired on the spot", "wins", "bags", "clinches", "captures", "tops", "named", "honored", "recognized", "rescued", "returns", "donates", "waives", "cuts", "raises", "approves"],
- "skipIfHeadlineHas": ["killed", "dead", "dies", "slay", "shot", "arrest", "nabbed", "drug", "raid", "kidnap", "rape", "scam", "fraud", "graft", "plunder", "impeachment", "Senate probe", "House probe", "Ombudsman", "protest", "rally", "Comelec", "election", "campaign", "endorse", "death toll", "missing", "fire razes", "collapse", "warns", "eyes", "mulls", "proposes", "plans to", "Iglesia ni Cristo", "INC", "KOJC", "Quiboloy", "Ang Dating Daan", "MCGI", "Jehovah's Witnesses"],
+ "skipIfHeadlineHas": ["killed", "dead", "dies", "slay", "shot", "arrest", "nabbed", "drug", "raid", "kidnap", "rape", "scam", "fraud", "graft", "plunder", "impeachment", "Senate probe", "House probe", "Ombudsman", "protest", "rally", "Comelec", "election", "campaign", "endorse", "death toll", "missing", "fire razes", "collapse", "warns", "eyes", "mulls", "proposes", "plans to", "Iglesia ni Cristo", "INC", "KOJC", "Quiboloy", "Ang Dating Daan", "MCGI", "Jehovah's Witnesses", "town fiesta", "barangay fiesta", "feast of", "novena", "procession", "patron saint"],
  "places": {
   "Metro Manila": {
    "Manila": "manila.gov.ph", "Quezon City": "quezoncity.gov.ph", "Makati": "makati.gov.ph", "Pasig": "pasigcity.gov.ph", "Taguig": "taguig.gov.ph", "Caloocan": "caloocancity.gov.ph", "Mandaluyong": "mandaluyong.gov.ph", "Muntinlupa": "muntinlupacity.gov.ph", "Parañaque": "paranaque.gov.ph", "Las Piñas": "laspinascity.gov.ph", "Pasay": "pasay.gov.ph", "San Juan": "sanjuancity.gov.ph", "Malabon": "malabon.gov.ph", "Navotas": "navotas.gov.ph", "Pateros": "pateros.gov.ph", "Marikina": "marikina.gov.ph", "Valenzuela": "valenzuela.gov.ph", "MMDA": "mmda.gov.ph"
@@ -122,21 +128,23 @@
   "cebuano_language": ["sunstar.com.ph", "bomboradyo.com", "brigadanews.ph"],
   "sunday_sports_arts": ["psc.gov.ph", "olympic.ph", "ncca.gov.ph", "rmaward.asia", "jciphilippines.com", "tribune.net.ph", "philstar.com", "mb.com.ph"],
   "organizations": ["redcross.org.ph", "unicef.org", "wfp.org", "undp.org", "who.int", "unhcr.org", "savethechildren.org.ph", "plan-international.org", "habitat.org.ph", "gk1world.com", "jica.go.jp", "corporate.abs-cbn.com", "ayalafoundation.org", "aboitiz.com", "sm-foundation.org", "foundation.jollibeegroup.com", "smart.com.ph", "gokongweibrothersfoundation.org", "globe.com.ph", "tribune.net.ph", "philstar.com"],
-  "ministries": ["febc.ph", "pcec.org.ph", "bible.org.ph", "cbnasia.org", "cbn.com", "worldvision.org.ph", "compassion.com", "victory.org.ph", "ccf.org.ph", "fhphilippines.org", "maf.org", "ob.org"]
+  "ministries": ["febc.ph", "pcec.org.ph", "bible.org.ph", "cbnasia.org", "cbn.com", "worldvision.org.ph", "compassion.com", "victory.org.ph", "ccf.org.ph", "fhphilippines.org", "maf.org", "ob.org"],
+  "deals": ["mb.com.ph", "philstar.com", "bworldonline.com", "gmanetwork.com", "inquirer.net", "sunstar.com.ph", "manilatimes.net", "topgear.com.ph", "autoindustriya.com", "rappler.com"],
+  "features": ["gmanetwork.com", "inquirer.net", "philstar.com", "mb.com.ph", "rappler.com", "abs-cbn.com", "sunstar.com.ph", "pna.gov.ph", "tribune.net.ph", "manilatimes.net"]
  },
  "seasonal": {
-  "1": ["wage hike", "scholarship applications open", "Sinulog", "Dinagyang", "new year benefits"],
+  "1": ["wage hike", "scholarship applications open", "Sinulog", "Dinagyang", "new year benefits", "New Year sale", "January sale"],
   "2": ["Panagbenga", "National Arts Month", "heart month free check-up", "scholarship exam"],
-  "3": ["Women's Month", "graduation", "summer jobs SPES", "board exam passers"],
+  "3": ["Women's Month", "graduation", "summer jobs SPES", "board exam passers", "summer sale"],
   "4": ["summer jobs", "Earth Day", "board exam topnotchers", "sea turtle nesting"],
   "5": ["Labor Day job fair", "wage increase", "Flores de Mayo", "summer camp"],
-  "6": ["Independence Day job fair", "school opening", "school supplies", "Brigada Eskwela", "scholarship applications"],
-  "7": ["Nutrition Month", "feeding program", "disaster resilience", "Brigada Eskwela"],
-  "8": ["Kadayawan", "Buwan ng Wika", "scholarship", "national heroes"],
-  "9": ["Teachers' Month", "coastal cleanup", "tourism month", "Peñafrancia"],
-  "10": ["Indigenous Peoples Month", "Cooperative Month", "MassKara", "persons with disabilities"],
-  "11": ["Children's Month", "13th month pay", "Christmas bonus", "service recognition incentive", "hog raisers compensation"],
-  "12": ["13th month pay", "Christmas bonus", "Pamaskong Handog", "Noche Buena", "gift giving", "holiday job fair", "cash gift", "free rides holiday", "Christmas village", "year-end bonus", "toy drive"]
+  "6": ["Independence Day job fair", "school opening", "school supplies", "Brigada Eskwela", "scholarship applications", "mid-year sale", "back-to-school sale"],
+  "7": ["Nutrition Month", "feeding program", "disaster resilience", "Brigada Eskwela", "7.7 sale"],
+  "8": ["Kadayawan", "Buwan ng Wika", "scholarship", "national heroes", "8.8 sale"],
+  "9": ["Teachers' Month", "coastal cleanup", "tourism month", "Peñafrancia", "9.9 sale", "ber months sale"],
+  "10": ["Indigenous Peoples Month", "Cooperative Month", "MassKara", "persons with disabilities", "10.10 sale"],
+  "11": ["Children's Month", "13th month pay", "Christmas bonus", "service recognition incentive", "hog raisers compensation", "Black Friday sale", "11.11 sale"],
+  "12": ["13th month pay", "Christmas bonus", "Pamaskong Handog", "Noche Buena", "gift giving", "holiday job fair", "cash gift", "free rides holiday", "Christmas village", "year-end bonus", "toy drive", "12.12 sale", "Christmas sale", "year-end sale"]
  },
  "examples": {
   "Benefits": [
@@ -186,7 +194,33 @@
   ],
   "Faith": [
    {"title": "Operation Blessing Philippines Celebrates 30 Years of Providing Christ-Centered Humanitarian Relief", "url": "https://cbn.com/news/world/operation-blessing-philippines-celebrates-30-years-providing-christ-centered"}
+  ],
+  "Inspiring": []
+ },
+ "holidays": {
+  "about": "Upcoming national holidays, long weekends and major LOCAL festivals or city days that are declared holidays (no work or no classes). Never Catholic town fiestas, feast days, novenas or processions; a Catholic-rooted festival or holiday counts only if it has a wide cultural following AND a declared holiday or no classes (for example Sinulog, Dinagyang, Ati-Atihan, Christmas, Holy Week, Dec 8). Category: Community (Arts for a festival cultural show).",
+  "national": ["long weekend", "regular holiday", "special non-working day", "holiday proclamation Malacañang", "list of holidays 2027", "no classes holiday", "work suspension holiday", "holiday pay rules DOLE", "Christmas break schools", "DepEd school calendar break"],
+  "festivals": [
+   {"name": "Sinulog Festival", "place": "Cebu City", "months": [1]},
+   {"name": "Ati-Atihan Festival", "place": "Kalibo, Aklan", "months": [1]},
+   {"name": "Dinagyang Festival", "place": "Iloilo City", "months": [1]},
+   {"name": "Panagbenga Festival", "place": "Baguio", "months": [2, 3]},
+   {"name": "Cebu City Charter Day", "place": "Cebu City", "months": [2]},
+   {"name": "Kaamulan Festival", "place": "Bukidnon", "months": [2, 3]},
+   {"name": "Araw ng Dabaw", "place": "Davao City", "months": [3]},
+   {"name": "Bangus Festival", "place": "Dagupan", "months": [4, 5]},
+   {"name": "Pintados-Kasadyaan Festival", "place": "Tacloban, Leyte", "months": [6]},
+   {"name": "Araw ng Maynila", "place": "Manila", "months": [6]},
+   {"name": "Kadayawan Festival", "place": "Davao City", "months": [8]},
+   {"name": "Quezon City Day", "place": "Quezon City", "months": [8]},
+   {"name": "Lanzones Festival", "place": "Camiguin", "months": [10]},
+   {"name": "MassKara Festival", "place": "Bacolod", "months": [10]}
   ]
+ },
+ "deals": {
+  "about": "Major sales and promos from big malls, airlines, online marketplaces and big companies (auto dealers, telcos) that many Filipinos can use. Facts only from the article or the company announcement (dates, discounts, where); no affiliate links, no small sellers. At most 2 per run. Category: Jobs & Economy.",
+  "en": ["mall-wide sale", "3-day sale", "Midnight Madness sale", "payday sale", "seat sale", "piso fare", "low downpayment car promo", "zero interest installment promo", "free delivery promo", "anniversary sale"],
+  "brands": ["SM Supermalls", "Ayala Malls", "Robinsons Malls", "Megaworld Lifestyle Malls", "Vista Mall", "Lazada", "Shopee", "Cebu Pacific", "Philippine Airlines", "AirAsia Philippines", "Toyota Motor Philippines", "Mitsubishi Motors Philippines", "Nissan Philippines", "Honda Cars Philippines", "Ford Philippines", "Suzuki Philippines", "Globe", "Smart"]
  },
  "learned": []
 }
