@@ -74,6 +74,9 @@ def slide_story_title(s):
     d.line([X, y + 30, X + 140, y + 30], fill=SUN, width=7)
     if s.get("region"):
         d.text((X, y + 60), s["region"], font=font(30, 600), fill="#9fb3c9")
+    if s.get("source"):   # source credit at the bottom, above the area Facebook's buttons cover
+        src = wrap(d, "Source: " + s["source"], font(26, 500), TW, 1)[0]
+        d.text((X, 910), src, font=font(26, 500), fill="#9fb3c9")
     return img
 
 def slide_story_text(heading, text_or_steps):
