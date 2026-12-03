@@ -1,0 +1,4 @@
+{
+ "about": "Release announcements found by the daily PRC announcements scan. Each entry turns on the hourly board exam results watch for that exam between 'from' and 'to' (YYYY-MM-DD, Manila). 'slug' must match an exam in exams.json. Add an entry only when PRC, the Supreme Court or a major news outlet announces a specific release date or says results come out within days; always include the source URL. Old entries may be deleted after their 'to' date.",
+ "entries": []
+}
