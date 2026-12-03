@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Make vertical (9:16) Facebook Reels from stories.json.
 
-Music: if assets/music/reel-music.mp3 exists (the owner's royalty-free track, "Breaking News" by
-Afterlight), every reel gets it as background music: looped if the reel is longer, at MUSIC_VOLUME,
+Music: if assets/music/reel-music.mp3 exists (the owner's own track, "Pass the Kindness", trimmed of
+its silent start and end), every reel gets it as background music: looped if the reel is longer, at MUSIC_VOLUME,
 fading in over 0.5 s and out over the last 2 s. Without that file the reels are silent.
 
 Usage (from the repo root):
@@ -170,7 +170,7 @@ def read_secs(text, lo, hi):
     return round(min(hi, max(lo, 1.5 + words / 3.0)), 1)
 
 MUSIC = os.path.join(ROOT, "assets", "music", "reel-music.mp3")
-MUSIC_VOLUME = 0.6
+MUSIC_VOLUME = 0.8
 
 def render(slides, out):
     """slides: list of (PIL image, seconds). Gentle crossfades; H.264 + AAC (music or silence)."""
