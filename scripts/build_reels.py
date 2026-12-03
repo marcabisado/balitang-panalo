@@ -137,16 +137,14 @@ def slide_fulllist(label):
 def top10_plan(now, top, prev):
     """Which Top 10 reel to make today (Manila):
     - Monday: the full Top 10 (a new week's list).
-    - Sunday: the full final Top 10, but only if the list changed since Saturday.
+    - Sunday: the full final Top 10, always (the week's final list).
     - Tuesday-Saturday: only the stories that newly entered the Top 10, then a slide pointing to the
       full list; no reel when nothing new entered.
     Returns ("full" | "new" | "none", list of new ids)."""
     wd = now.weekday()
     new = [i for i in top if prev and i not in prev]
-    if wd == 0:
+    if wd in (0, 6):
         return "full", new
-    if wd == 6:
-        return ("full" if (not prev or top != prev) else "none"), new
     return ("new" if new else "none"), new
 
 def read_secs(text, lo, hi):
