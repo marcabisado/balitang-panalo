@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:25:00+08:00",
+ "updated": "2026-12-03T13:00:00+08:00",
  "weekly": {
   "label": "Nov 30–Dec 6, 2026",
   "top": [
@@ -16,6 +16,45 @@
   ]
  },
  "stories": [
+  {
+   "id": "s057",
+   "date": "2026-12-03",
+   "category": "Infrastructure",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "Bagong ₱5.44-B water plant sa Antipolo, para sa 1M+ residents",
+   "summary": "Pinasinayaan ang Kaysakat Water Treatment Plant sa San Jose, Antipolo City, na kumukuha ng tubig sa Wawa Dam. Kapag full capacity na, dagdag na 220 million liters kada araw ito sa East Zone at aabot sa mahigit isang milyong residents ng Antipolo at karatig-bayan sa Rizal.",
+   "url": "https://tribune.net.ph/2026/12/03/marcos-inaugurates-544b-antipolo-water-treatment-plant-ahead-el-ni%C3%B1o",
+   "region": "Rizal",
+   "slug": "bagong-5-44-b-water-plant-sa-antipolo-para-s057",
+   "added": "2026-12-03T12:56:46+08:00"
+  },
+  {
+   "id": "s058",
+   "date": "2026-12-03",
+   "category": "Arts",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "Repertory Philippines, 60 taon na: Amadeus at Tinkerbell sa 2027",
+   "summary": "Ipinagdiriwang ng Repertory Philippines ang ika-60 anibersaryo sa season na \"Our Diamond Journey\": ang Amadeus sa REP Eastwood Theater, isang one-day musical revue, at ang bagong original musical na Tinkerbell para sa young audiences.",
+   "url": "https://tribune.net.ph/2026/12/03/rep-turns-60-with-amadeus-broadway-hits-and-tinkerbell",
+   "region": "Quezon City",
+   "when": [
+    {
+     "date": "2027-02-19",
+     "end": "2027-03-07",
+     "what": "Amadeus ng Repertory Philippines sa REP Eastwood Theater",
+     "type": "Event"
+    },
+    {
+     "date": "2027-07-06",
+     "what": "REP@60: A Diamond Celebration, one-day musical revue",
+     "type": "Event"
+    }
+   ],
+   "slug": "repertory-philippines-60-taon-na-amadeus-at-tinkerbell-sa-s058",
+   "added": "2026-12-03T12:56:46+08:00"
+  },
   {
    "id": "s049",
    "date": "2026-12-03",
