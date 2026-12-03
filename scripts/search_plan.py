@@ -62,6 +62,36 @@ def mixed(others, day, salt=0):
     return strong + pick(rest, 2, day, salt + 1)
 
 
+def _d(text):
+    """Parse 'May 26, 2027' / 'Sept 10, 2027' from exams.json; None if not a single date."""
+    try:
+        return dt.datetime.strptime(str(text).replace("Sept ", "Sep ").split(" (")[0].strip(), "%b %d, %Y").date()
+    except ValueError:
+        return None
+
+
+def exam_watch(date, kind):
+    """Board exam searches: one general search on most days, plus a targeted search for any exam whose
+    results are due (from 2 days before to 10 days after the target date in exams.json, or an explicit
+    'watch' window)."""
+    try:
+        with open(os.path.join(ROOT, "exams.json"), encoding="utf-8") as f:
+            exams = json.load(f)["exams"]
+    except (OSError, ValueError, KeyError):
+        return []
+    out = []
+    for x in exams:
+        wins = [(r - dt.timedelta(days=2), r + dt.timedelta(days=10)) for r in (_d(n.get("results")) for n in x.get("next", [])) if r]
+        wins += [(dt.date.fromisoformat(w["from"]), dt.date.fromisoformat(w["to"])) for w in x.get("watch", [])]
+        if any(a <= date <= b for a, b in wins):
+            what = "Bar exam results passers" if x["slug"] == "bar" else f"{x['short']} board exam results topnotchers"
+            out.append((f"{what} {date.strftime('%B %Y')}",
+                        f"{x['short']} results are due now (see board-exam-results/{x['slug']}.html); add \"exam\": \"{x['slug']}\" to the story"))
+    if not out and kind != "midday" and date.toordinal() % 2 == 0:
+        out.append((f"board exam passers topnotchers {date.strftime('%B %Y')}", "any PRC board exam results this month"))
+    return out
+
+
 def build(kind, date):
     db = load()
     d = db["domains"]
@@ -76,6 +106,20 @@ def build(kind, date):
     def add(group, query, domains, why=""):
         plan.append({"group": group, "query": " ".join(query.split()),
                      "allowed_domains": domains, "mode": mode, "why": why})
+
+    # 0. Priorities in every run: board exam results (targeted when results are due), fuel price
+    #    rollbacks (DOE price notices come out Monday, take effect Tuesday) and payout schedules.
+    for q, why in exam_watch(date, kind):
+        add("priority/board-exam", q, pick(STRONG + ["rappler.com", "newsinfo.inquirer.net", "prc.gov.ph"], 5, day, salt=50),
+            why=why)
+    if wd in ("Mon", "Tue") or kind == "weekly":
+        add("priority/fuel", f"fuel price rollback {stamp}", pick(STRONG + ["newsinfo.inquirer.net", "abs-cbn.com"], 5, day, salt=51),
+            why="weekly fuel price rollback (good news only when prices go down)")
+    pay_terms = ["payout schedule", "pension release schedule", "ayuda payout", "4Ps payout", "SSS pension release",
+                 "GSIS pension release", "cash aid payout", "social pension payout"]
+    for k, term in enumerate(pick(pay_terms, {"daily": 1, "weekly": 2, "midday": 1}[kind], day, salt=52)):
+        add("priority/payout", f"{term} {stamp}", mixed(d["national_news"] + d["agencies"], day, salt=k + 53),
+            why="payout and pension schedules people act on")
 
     # 1. National, by category
     per_main = {"daily": 2, "weekly": 3, "midday": 1}[kind]

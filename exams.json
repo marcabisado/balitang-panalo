@@ -1,5 +1,5 @@
 {
- "about": "Data for balita.dunong.org/board-exam-results/ (built by scripts/build_exams.py, run from build_pages.py). Only verified facts, each with a source URL. Update 'latest' when new results come out and 'next' when PRC or the Supreme Court changes the schedule. Stories about an exam's results get an \"exam\": \"<slug>\" field in stories.json and then appear on that exam's page automatically.",
+ "about": "Data for balita.dunong.org/board-exam-results/ (built by scripts/build_exams.py, run from build_pages.py). Only verified facts, each with a source URL. Update 'latest' when new results come out and 'next' when PRC or the Supreme Court changes the schedule. Stories about an exam's results get an \"exam\": \"<slug>\" field in stories.json and then appear on that exam's page automatically. 'watch' windows (YYYY-MM-DD) make scripts/search_plan.py search for an exam's results on those days, on top of the 'next' results dates.",
  "updated": "2026-12-03",
  "scheduleSource": {
   "label": "PRC Resolution No. 2270 s. 2026: Schedule of Licensure Examinations for 2027",
@@ -245,7 +245,14 @@
      "source": "https://ninetydegreesph.com/sc-sets-2027-bar-exams-on-sept-5-8-12-releases-syllabus/"
     }
    ],
-   "nextNote": "Ayon sa Bar Bulletin No. 1-2027 ng Supreme Court. Kumpirmahin ang detalye sa opisyal na website ng Korte Suprema."
+   "nextNote": "Ayon sa Bar Bulletin No. 1-2027 ng Supreme Court. Kumpirmahin ang detalye sa opisyal na website ng Korte Suprema.",
+   "watch": [
+    {
+     "from": "2027-01-04",
+     "to": "2027-02-15",
+     "why": "2026 Bar results expected January 2027"
+    }
+   ]
   }
  ]
 }

@@ -50,6 +50,29 @@ def page(path, title, desc, body, css, up="../", ld=None):
 """
 
 
+# Stories about an exam's results are matched by keywords when they don't carry an "exam" field.
+KEYWORDS = [
+    ("bar", ["bar exam", "bar passers", "bar topnotcher", "bar examinations", "bar results"]),
+    ("nursing", ["nursing board", "nurse licensure", "nurses licensure", "nle ", "pnle", "nursing licensure"]),
+    ("let", ["licensure examination for professional teachers", "lept", " let ", "teachers board", "teachers' board", "let passers", "let results"]),
+    ("criminology", ["criminolog"]),
+    ("cpa", ["cpale", "cpa board", "certified public accountant", "cpa licensure", "accountancy board"]),
+    ("civil-engineering", ["civil engineer"]),
+    ("physicians", ["physician licensure", "physicians licensure", "ple ", "medical board exam", "physician board"]),
+]
+EXAMWORDS = ["board exam", "licensure", "passers", "topnotcher", "passing rate", "results", "bar exam", "tops"]
+
+
+def guess_exam(s):
+    t = " " + " ".join([s.get("title", ""), s.get("summary", "")]).lower() + " "
+    if not any(w in t for w in EXAMWORDS):
+        return None
+    for slug, words in KEYWORDS:
+        if any(w in t for w in words):
+            return slug
+    return None
+
+
 def sched_table(rows, with_name=False, exams=None):
     head = ("<th>Exam</th>" if with_name else "") + "<th>Petsa ng exam</th><th>Huling araw ng filing</th><th>Target na labas ng resulta</th>"
     trs = []
@@ -71,7 +94,14 @@ def build(stories, css):
     data = json.load(open(os.path.join(ROOT, "exams.json"), encoding="utf-8"))
     exams = data["exams"]
     os.makedirs(os.path.join(ROOT, DIR), exist_ok=True)
-    srt = sorted([s for s in stories if s.get("exam") and s.get("slug")], key=lambda s: s["date"], reverse=True)
+    tagged = []
+    for s in stories:
+        if not s.get("slug"):
+            continue
+        slug = s.get("exam") or guess_exam(s)
+        if slug:
+            tagged.append(dict(s, exam=slug))
+    srt = sorted(tagged, key=lambda s: s["date"], reverse=True)
     out = []
     sch = data.get("scheduleSource") or {}
     sch_note = f'<p class="note">Schedule: <a href="{e(safe(sch.get("url")))}" rel="noopener">{e(sch.get("label"))}</a>. Ang petsa ng resulta ay target ng PRC at puwedeng magbago. Huling na-check: {e(data.get("updated"))}.</p>'
