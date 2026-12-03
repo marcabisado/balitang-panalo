@@ -141,20 +141,39 @@ def build(kind, date):
                 why=f"{cat}: rotating term")
 
     # 2. Priority local: Metro Manila, Cebu, Davao
-    local_n = {"daily": 2, "weekly": 3, "midday": 1}[kind]
+    #  a) news about rotating cities (half the searches use the words LGUs post with: ayuda, job fair, libreng...)
+    #  b) LGU websites ONLY (no news sites mixed in), rotating so every listed LGU site comes up every few days
+    local_n = {"daily": 4, "weekly": 4, "midday": 2}[kind]
+    lgu_n = {"daily": 2, "weekly": 3, "midday": 1}[kind]      # searches per area, 3 LGU sites each
+    news_doms = {"Metro Manila": d.get("metro_manila_news", d["local_news"]),
+                 "Cebu": d.get("cebu_news", d["local_news"]), "Davao": d.get("davao_news", d["local_news"])}
+    lgu_terms = db.get("lguTerms") or db["localTerms"]
     for area_i, area in enumerate(["Metro Manila", "Cebu", "Davao"]):
         places = db["places"][area]
         names = [p for p in places if p != "MMDA"] if area == "Metro Manila" else list(places)
         for k, place in enumerate(pick(names, local_n, day, salt=area_i * 5)):
-            term = pick(db["localTerms"], 1, day, salt=area_i * 11 + k * 5)[0]
-            doms = list(d["local_news"])
+            pool = lgu_terms if k % 2 == 0 else db["localTerms"]
+            term = pick(pool, 1, day, salt=area_i * 11 + k * 5)[0]
+            doms = list(news_doms[area])
             lgu = places.get(place)
             if lgu:
                 doms = [lgu] + doms[:4]
             add(f"local/{area}", f"{place} {term} {stamp}", doms[:5], why=f"{area}: local good news")
+        sites = [v for k, v in places.items() if v and (area != "Metro Manila" or k != "MMDA")]
+        if sites:
+            chosen = pick(sites, min(len(sites), lgu_n * 3), day, salt=area_i * 3)
+            for k in range(lgu_n):
+                group = chosen[k * 3:(k + 1) * 3]
+                if not group:
+                    break
+                term = pick(lgu_terms, 1, day, salt=area_i * 17 + k * 7 + 1)[0]
+                add(f"lgu-sites/{area}", f"{term} {month}", group,
+                    why=f"{area}: LGU websites only ({', '.join(group)})")
     if kind != "midday":
         add("local/Metro Manila", f"MMDA {month}", ["mmda.gov.ph", "mb.com.ph", "tribune.net.ph", "pna.gov.ph"],
             why="MMDA services and relief")
+    for area, q in (("Metro Manila", "Metro Manila news"), ("Cebu", "Cebu local news"), ("Davao", "Davao City local news")):
+        add(f"local/{area}", f"{q} {stamp}", news_doms[area][:5], why=f"{area}: local and metro sections of the outlets")
 
     # 3. Regional rotation
     regions = db["regionRotation"][wd]
