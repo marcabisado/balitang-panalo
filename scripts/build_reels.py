@@ -3,7 +3,7 @@
 reel editor (its licensed library), so there are no copyright problems.
 
 Usage (from the repo root):
-  python3 scripts/build_reels.py top10            -> reels/top10-latest.mp4 (weekly Top 10, ~50-58 s)
+  python3 scripts/build_reels.py top10            -> reels/top10-latest.mp4 (the day's Top 10 reel; see top10_plan)
   python3 scripts/build_reels.py story s019 s020  -> reels/story-<id>.mp4 (one story, ~20-40 s)
 """
 import json, os, subprocess, sys, tempfile
@@ -118,6 +118,37 @@ def slide_story_text(heading, text_or_steps):
         lines(d, text_or_steps, font(40, 500), y, 54, 11, WHITE)
     return img
 
+def slide_fulllist(label):
+    """Tue-Sat 'new entries' reel: send viewers to the full list (the link is also in every caption)."""
+    img, d = base(SUN); sun(d, W - 60, 960, 190)
+    d.rectangle([0, 1000, W, H], fill=SEA)
+    d.text((X, 70), "BALITANG PANALO", font=font(26, 800), fill=SEA)
+    y = lines(d, "Tingnan ang buong Top 10", font(72, 800), 260, 82, 3, SEA)
+    y = lines(d, "good news ngayong linggo", font(42, 700), y + 6, 50, 2, SEA)
+    d.text((X, y + 24), "Linggo ng " + label, font=font(32, 600), fill=SEA)
+    y += 110
+    d.text((X, y), "Buong listahan:", font=font(30, 600), fill=SEA)
+    f = font(40, 800); msg = "balita.dunong.org/#top10"; w = d.textlength(msg, font=f)
+    d.rounded_rectangle([X - 4, y + 44, X + w + 28, y + 108], radius=14, fill=SEA)
+    d.text((X + 12, y + 54), msg, font=f, fill=WHITE)
+    d.text((X, y + 132), "Link din sa caption", font=font(30, 700), fill=SEA)
+    return img
+
+def top10_plan(now, top, prev):
+    """Which Top 10 reel to make today (Manila):
+    - Monday: the full Top 10 (a new week's list).
+    - Sunday: the full final Top 10, but only if the list changed since Saturday.
+    - Tuesday-Saturday: only the stories that newly entered the Top 10, then a slide pointing to the
+      full list; no reel when nothing new entered.
+    Returns ("full" | "new" | "none", list of new ids)."""
+    wd = now.weekday()
+    new = [i for i in top if prev and i not in prev]
+    if wd == 0:
+        return "full", new
+    if wd == 6:
+        return ("full" if (not prev or top != prev) else "none"), new
+    return ("new" if new else "none"), new
+
 def read_secs(text, lo, hi):
     """Seconds a slide stays on screen: about 3 words per second (an unhurried reader, including the
     time to notice the slide changed) plus 1.5 s to settle, kept between lo and hi."""
@@ -155,13 +186,34 @@ def main():
         wk = data.get("weekly") or {}
         items = [by[i] for i in wk.get("top", []) if i in by][:10]
         if not items: print("no weekly top 10"); return
-        # Top 10: 4-5 s per story (title + category), so the whole reel stays under 60 s for Shorts
         now = datetime.now(MNL)
-        new_ids = top10_state([x["id"] for x in items], wk.get("label", ""), now)
-        slides = ([(slide_intro(wk.get("label", ""), now, len(new_ids)), 4.0)]
-                  + [(slide_item(n, s, s["id"] in new_ids), read_secs(s["title"], 4.0, 5.0)) for n, s in enumerate(items, 1)]
-                  + [(slide_outro(), 4.0)])
-        render(slides, os.path.join(ROOT, "reels", "top10-latest.mp4"))
+        label = wk.get("label", "")
+        ids = [x["id"] for x in items]
+        new_ids = top10_state(ids, label, now)
+        st_path = os.path.join(ROOT, "top10-state.json")
+        st = json.load(open(st_path, encoding="utf-8")) if os.path.exists(st_path) else {}
+        prev = st.get("prev", []) if st.get("date") == now.strftime("%Y-%m-%d") and st.get("label") == label else []
+        kind, new_list = top10_plan(now, ids, prev)
+        out = os.path.join(ROOT, "reels", "top10-latest.mp4")
+        if kind == "none":
+            # nothing new today: no Top 10 reel; remove yesterday's so it can't be posted by mistake
+            if os.path.exists(out): os.remove(out)
+            print("no Top 10 reel today (no changes); removed", out); return
+        if kind == "full":
+            # Top 10: 4-5 s per story (title + category), so the whole reel stays under 60 s for Shorts
+            slides = ([(slide_intro(label, now, len(new_ids)), 4.0)]
+                      + [(slide_item(n, s, s["id"] in new_ids), read_secs(s["title"], 4.0, 5.0)) for n, s in enumerate(items, 1)]
+                      + [(slide_outro(), 4.0)])
+        else:
+            # Tue-Sat: only the new entries (rank + title, then what the news is), then the full-list slide
+            slides = [(slide_intro(label, now, len(new_list)), 4.0)]
+            for sid in new_list:
+                s = by[sid]; n = ids.index(sid) + 1
+                slides.append((slide_item(n, s, True), read_secs(s["title"], 4.0, 5.5)))
+                slides.append((slide_story_text("Ang balita", s["summary"]), read_secs(s["summary"], 6.0, 12.0)))
+            slides += [(slide_fulllist(label), 5.0), (slide_outro(), 4.0)]
+        print("Top 10 reel:", kind, "new:", " ".join(new_list) or "-")
+        render(slides, out)
     elif mode == "story":
         for sid in sys.argv[2:]:
             s = by.get(sid)
