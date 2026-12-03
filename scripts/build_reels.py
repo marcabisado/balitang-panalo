@@ -9,7 +9,8 @@ Usage (from the repo root):
 import json, os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from build_weekly import font, wrap, ROOT, SUN, SEA, WHITE, CORAL
+from build_weekly import font, wrap, ROOT, SUN, SEA, WHITE, CORAL, MNL, phase, day_line, top10_state
+from datetime import datetime
 
 W, H = 720, 1280          # Reels size; keep text above y~980 (Facebook's buttons cover the bottom)
 X = 48                    # left margin; the right edge also gets covered by icons, so keep width modest
@@ -35,18 +36,33 @@ def chip(d, text, y, color):
     f = font(24, 700); w = d.textlength(text, font=f)
     d.rounded_rectangle([X, y, X + w + 30, y + 44], radius=10, fill=color); d.text((X + 15, y + 8), text, font=f, fill=WHITE)
 
-def slide_intro(label):
+def slide_intro(label, now=None, n_new=0):
+    """Monday: "Bagong Top 10"; Tue-Sat: "Ano'ng bago sa Top 10" (an update of the same week's list);
+    Sunday: "Final Top 10". The day and the week range are always shown."""
+    now = now or datetime.now(MNL)
+    kind, title, sub = phase(now)
     img, d = base(SUN); sun(d, W - 60, 960, 190)
     d.rectangle([0, 1000, W, H], fill=SEA)
     d.text((X, 70), "BALITANG PANALO", font=font(26, 800), fill=SEA)
-    y = lines(d, "Top 10 good news", font(84, 800), 300, 92, 2, SEA)
-    y = lines(d, "ngayong linggo", font(58, 700), y + 6, 66, 1, SEA)
-    d.text((X, y + 30), label, font=font(36, 600), fill=SEA)
+    y = lines(d, title, font(80, 800), 260, 88, 3, SEA)
+    y = lines(d, sub, font(46, 700), y + 6, 54, 2, SEA)
+    y += 28
+    d.text((X, y), day_line(now), font=font(36, 800), fill=SEA)
+    d.text((X, y + 48), "Linggo ng " + label, font=font(32, 600), fill=SEA)
+    if kind == "update":
+        msg = f"{n_new} bagong pasok ngayon" if n_new else "Walang bagong pasok ngayon"
+        f = font(30, 800); w = d.textlength(msg, font=f)
+        d.rounded_rectangle([X, y + 104, X + w + 32, y + 156], radius=12, fill=CORAL if n_new else SEA)
+        d.text((X + 16, y + 113), msg, font=f, fill=WHITE)
     return img
 
-def slide_item(n, s):
+def slide_item(n, s, is_new=False):
     img, d = base(); brand(d)
     d.text((X, 190), str(n), font=font(190, 800), fill=SUN)
+    if is_new:   # entered the list today
+        f = font(30, 800); w = d.textlength("BAGO", font=f); x0 = X + d.textlength(str(n), font=font(190, 800)) + 30
+        d.rounded_rectangle([x0, 300, x0 + w + 32, 352], radius=12, fill=CORAL)
+        d.text((x0 + 16, 308), "BAGO", font=f, fill=WHITE)
     chip(d, s.get("category", ""), 440, CAT.get(s.get("category"), "#5b6b80"))
     y = lines(d, s["title"], font(52, 800), 520, 62, 5, WHITE)
     if s.get("region"):
@@ -71,7 +87,14 @@ def slide_story_title(s):
     img, d = base(); brand(d)
     chip(d, s.get("category", ""), 220, CAT.get(s.get("category"), "#5b6b80"))
     y = lines(d, s["title"], font(62, 800), 300, 72, 6, WHITE)
-    d.line([X, y + 30, X + 140, y + 30], fill=SUN, width=7)
+    if (s.get("howto") or {}).get("steps"):
+        # first slide tells viewers there is a how-to, so they keep watching (and open the link)
+        f = font(32, 800); msg = "Alamin kung paano i-claim"; w = d.textlength(msg, font=f)
+        d.rounded_rectangle([X, y + 28, X + w + 36, y + 88], radius=14, fill=SUN)
+        d.text((X + 18, y + 39), msg, font=f, fill=SEA)
+        y += 70
+    else:
+        d.line([X, y + 30, X + 140, y + 30], fill=SUN, width=7)
     if s.get("region"):
         d.text((X, y + 60), s["region"], font=font(30, 600), fill="#9fb3c9")
     if s.get("source"):   # source credit at the bottom, above the area Facebook's buttons cover
@@ -133,8 +156,10 @@ def main():
         items = [by[i] for i in wk.get("top", []) if i in by][:10]
         if not items: print("no weekly top 10"); return
         # Top 10: 4-5 s per story (title + category), so the whole reel stays under 60 s for Shorts
-        slides = ([(slide_intro(wk.get("label", "")), 3.5)]
-                  + [(slide_item(n, s), read_secs(s["title"], 4.0, 5.0)) for n, s in enumerate(items, 1)]
+        now = datetime.now(MNL)
+        new_ids = top10_state([x["id"] for x in items], wk.get("label", ""), now)
+        slides = ([(slide_intro(wk.get("label", ""), now, len(new_ids)), 4.0)]
+                  + [(slide_item(n, s, s["id"] in new_ids), read_secs(s["title"], 4.0, 5.0)) for n, s in enumerate(items, 1)]
                   + [(slide_outro(), 4.0)])
         render(slides, os.path.join(ROOT, "reels", "top10-latest.mp4"))
     elif mode == "story":

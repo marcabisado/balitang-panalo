@@ -23,6 +23,10 @@ def card(s, out):
     c = s.get("category", ""); cf = font(28, 700); cw = d.textlength(c, font=cf)
     d.rounded_rectangle([64, 270, 64 + cw + 40, 322], radius=12, fill=CAT.get(c, "#5b6b80"))
     d.text((84, 280), c, font=cf, fill=WHITE)
+    if (s.get("howto") or {}).get("steps"):   # tells readers there is a how-to on the story page
+        msg = "Alamin kung paano i-claim"; x0 = 64 + cw + 56; mw = d.textlength(msg, font=cf)
+        d.rounded_rectangle([x0, 270, x0 + mw + 40, 322], radius=12, fill=SUN)
+        d.text((x0 + 20, 280), msg, font=cf, fill=SEA)
     y = 360; tf = font(64, 800)
     for ln in wrap(d, s["title"], tf, W - 128, 5):
         d.text((64, y), ln, font=tf, fill=WHITE); y += 76

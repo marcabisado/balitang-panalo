@@ -1,0 +1,190 @@
+{
+ "about": "Hand-edited dates for balita.dunong.org/kalendaryo/. Holidays only from the official proclamation; every entry needs a source URL. Story-linked dates go in each story's \"when\" field in stories.json instead. Eid'l Fitr and Eid'l Adha 2027 are added when their separate proclamations come out.",
+ "events": [
+  {
+   "date": "2026-12-08",
+   "title": "Feast of the Immaculate Conception of Mary (special non-working day)",
+   "type": "Special day",
+   "source": "Proclamation No. 1006 (Lawphil)",
+   "url": "https://lawphil.net/executive/proc/proc2025/proc_1006_2025.html"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Deadline ng 13th month pay ng private employees",
+   "type": "Deadline",
+   "source": "Daily Tribune (DOLE)",
+   "url": "https://tribune.net.ph/2026/11/09/dole-reminds-employers-of-deadline-for-13th-month-pay",
+   "note": "Para sa rank-and-file employees na nakapagtrabaho ng kahit isang buwan ngayong taon; i-report sa DOLE kung hindi natanggap."
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Christmas Eve (special non-working day)",
+   "type": "Special day",
+   "source": "Proclamation No. 1006 (Lawphil)",
+   "url": "https://lawphil.net/executive/proc/proc2025/proc_1006_2025.html"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Pasko / Christmas Day (regular holiday)",
+   "type": "Holiday",
+   "source": "Proclamation No. 1006 (Lawphil)",
+   "url": "https://lawphil.net/executive/proc/proc2025/proc_1006_2025.html"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Rizal Day (regular holiday)",
+   "type": "Holiday",
+   "source": "Proclamation No. 1006 (Lawphil)",
+   "url": "https://lawphil.net/executive/proc/proc2025/proc_1006_2025.html"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Last Day of the Year (special non-working day)",
+   "type": "Special day",
+   "source": "Proclamation No. 1006 (Lawphil)",
+   "url": "https://lawphil.net/executive/proc/proc2025/proc_1006_2025.html"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "New Year's Day (regular holiday)",
+   "type": "Holiday",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-01-17",
+   "title": "Sinulog 2027 Grand Parade at Ritual Showdown",
+   "type": "Festival",
+   "region": "Cebu City",
+   "source": "Inquirer (Sinulog Foundation)",
+   "url": "https://newsinfo.inquirer.net/2318982/preparations-underway-for-austere-sinulog-2027"
+  },
+  {
+   "date": "2027-02-06",
+   "title": "Chinese New Year (special non-working day)",
+   "type": "Special day",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-02-25",
+   "title": "EDSA People Power anniversary: special WORKING day (may pasok)",
+   "type": "Paalala",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story",
+   "note": "Hindi holiday: regular na araw ng trabaho at klase."
+  },
+  {
+   "date": "2027-03-25",
+   "title": "Maundy Thursday (regular holiday)",
+   "type": "Holiday",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-03-26",
+   "title": "Good Friday (regular holiday)",
+   "type": "Holiday",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-03-27",
+   "title": "Black Saturday (special non-working day)",
+   "type": "Special day",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-04-09",
+   "title": "Araw ng Kagitingan (regular holiday)",
+   "type": "Holiday",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-05-01",
+   "title": "Labor Day (regular holiday)",
+   "type": "Holiday",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-06-12",
+   "title": "Independence Day (regular holiday)",
+   "type": "Holiday",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-08-21",
+   "title": "Ninoy Aquino Day (special non-working day)",
+   "type": "Special day",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-08-30",
+   "title": "National Heroes Day (regular holiday)",
+   "type": "Holiday",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-11-01",
+   "title": "All Saints' Day (special non-working day)",
+   "type": "Special day",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-11-02",
+   "title": "All Souls' Day (special non-working day)",
+   "type": "Special day",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-11-30",
+   "title": "Bonifacio Day (regular holiday)",
+   "type": "Holiday",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-12-08",
+   "title": "Feast of the Immaculate Conception of Mary (special non-working day)",
+   "type": "Special day",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-12-24",
+   "title": "Christmas Eve (special non-working day)",
+   "type": "Special day",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-12-25",
+   "title": "Pasko / Christmas Day (regular holiday)",
+   "type": "Holiday",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-12-30",
+   "title": "Rizal Day (regular holiday)",
+   "type": "Holiday",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-12-31",
+   "title": "Last Day of the Year (special non-working day)",
+   "type": "Special day",
+   "source": "Proclamation No. 1427 via GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  }
+ ]
+}

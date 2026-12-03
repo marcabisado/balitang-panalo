@@ -1,0 +1,615 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Balitang Panalo//Kalendaryo//FIL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Balitang Panalo
+X-WR-TIMEZONE:Asia/Manila
+X-WR-CALDESC:Holidays\, long weekends\, payouts at events mula sa Balitang Panalo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:s037-0@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261216
+SUMMARY:Paalala: Mas mababang fuel surcharge sa flights
+DESCRIPTION:Basahin: https://balita.dunong.org/kuwento/mas-mababang-fuel-s
+ urcharge-sa-flights-dec-1-hanggang-s037.html balita.dunong.org/kalendaryo
+ /
+URL:https://balita.dunong.org/kuwento/mas-mababang-fuel-surcharge-sa-fligh
+ ts-dec-1-hanggang-s037.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:s035-0@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261216
+SUMMARY:Trabaho: DOLE job fairs sa 30 lugar sa bansa
+DESCRIPTION:Basahin at alamin kung paano i-claim: https://balita.dunong.or
+ g/kuwento/dole-job-fairs-sa-30-lugar-sa-bansa-dec-s035.html balita.dunong
+ .org/kalendaryo/
+URL:https://balita.dunong.org/kuwento/dole-job-fairs-sa-30-lugar-sa-bansa-
+ dec-s035.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:s019-0@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Benefits: SSS 13th-month at December pension: unang batch
+DESCRIPTION:Basahin at alamin kung paano i-claim: https://balita.dunong.or
+ g/kuwento/4-1m-sss-pensioners-may-45-26-b-holiday-s019.html balita.dunong
+ .org/kalendaryo/
+URL:https://balita.dunong.org/kuwento/4-1m-sss-pensioners-may-45-26-b-holi
+ day-s019.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:s020-0@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Benefits: GSIS Christmas cash gift (hanggang ₱15\,000)
+DESCRIPTION:Basahin at alamin kung paano i-claim: https://balita.dunong.or
+ g/kuwento/gsis-christmas-cash-gift-itinaas-hanggang-15-000-s020.html bali
+ ta.dunong.org/kalendaryo/
+URL:https://balita.dunong.org/kuwento/gsis-christmas-cash-gift-itinaas-han
+ ggang-15-000-s020.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:s044-0@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Event: Pagbubukas ng "Enchanted" Christmas display sa Iloilo Capit
+ ol (Iloilo)
+DESCRIPTION:Basahin: https://balita.dunong.org/kuwento/enchanted-christmas
+ -display-bubuksan-sa-iloilo-capitol-sa-dec-s044.html balita.dunong.org/ka
+ lendaryo/
+URL:https://balita.dunong.org/kuwento/enchanted-christmas-display-bubuksan
+ -sa-iloilo-capitol-sa-dec-s044.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:s019-1@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Benefits: SSS 13th-month at December pension: pangalawang batch
+DESCRIPTION:Basahin at alamin kung paano i-claim: https://balita.dunong.or
+ g/kuwento/4-1m-sss-pensioners-may-45-26-b-holiday-s019.html balita.dunong
+ .org/kalendaryo/
+URL:https://balita.dunong.org/kuwento/4-1m-sss-pensioners-may-45-26-b-holi
+ day-s019.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:s020-1@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Benefits: GSIS December pension (mas maaga ngayong taon)
+DESCRIPTION:Basahin at alamin kung paano i-claim: https://balita.dunong.or
+ g/kuwento/gsis-christmas-cash-gift-itinaas-hanggang-15-000-s020.html bali
+ ta.dunong.org/kalendaryo/
+URL:https://balita.dunong.org/kuwento/gsis-christmas-cash-gift-itinaas-han
+ ggang-15-000-s020.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:s050-0@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Trabaho: DOLE job fair sa SM City Tuguegarao (3\,000+ trabaho) (Tu
+ guegarao City)
+DESCRIPTION:Basahin at alamin kung paano i-claim: https://balita.dunong.or
+ g/kuwento/3-000-trabaho-sa-dole-job-fair-sa-tuguegarao-s050.html balita.d
+ unong.org/kalendaryo/
+URL:https://balita.dunong.org/kuwento/3-000-trabaho-sa-dole-job-fair-sa-tu
+ guegarao-s050.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:s051-0@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Event: Parada sa Pasko at Banda Dasig\, Davao Pasko Fiesta (Davao 
+ City)
+DESCRIPTION:Basahin: https://balita.dunong.org/kuwento/davao-pasko-fiesta-
+ parada-sa-pasko-at-50-banda-s051.html balita.dunong.org/kalendaryo/
+URL:https://balita.dunong.org/kuwento/davao-pasko-fiesta-parada-sa-pasko-a
+ t-50-banda-s051.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2026-12-08-9c8bb01242@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Special day: Feast of the Immaculate Conception of Mary (special n
+ on-working day)
+DESCRIPTION:Source: Proclamation No. 1006 (Lawphil): https://lawphil.net/e
+ xecutive/proc/proc2025/proc_1006_2025.html balita.dunong.org/kalendaryo/
+URL:https://lawphil.net/executive/proc/proc2025/proc_1006_2025.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:s047-0@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Paalala: Simula ng barrier-less dry run sa NLEX at SLEX toll gates
+  (Metro Manila)
+DESCRIPTION:Basahin: https://balita.dunong.org/kuwento/barrier-less-dry-ru
+ n-sa-nlex-at-slex-toll-s047.html balita.dunong.org/kalendaryo/
+URL:https://balita.dunong.org/kuwento/barrier-less-dry-run-sa-nlex-at-slex
+ -toll-s047.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:s042-0@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Benefits: Simula ng Gugma sa Pasko Christmas packs sa Mandaue (Man
+ daue City)
+DESCRIPTION:Basahin at alamin kung paano i-claim: https://balita.dunong.or
+ g/kuwento/mandaue-magbibigay-ng-700-christmas-packs-simula-dec-12-s042.ht
+ ml balita.dunong.org/kalendaryo/
+URL:https://balita.dunong.org/kuwento/mandaue-magbibigay-ng-700-christmas-
+ packs-simula-dec-12-s042.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:s051-1@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Event: Davao Pasko Fiesta: Koro finals (Davao City)
+DESCRIPTION:Basahin: https://balita.dunong.org/kuwento/davao-pasko-fiesta-
+ parada-sa-pasko-at-50-banda-s051.html balita.dunong.org/kalendaryo/
+URL:https://balita.dunong.org/kuwento/davao-pasko-fiesta-parada-sa-pasko-a
+ t-50-banda-s051.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:s051-2@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Event: Davao Pasko Fiesta Run (Davao City)
+DESCRIPTION:Basahin: https://balita.dunong.org/kuwento/davao-pasko-fiesta-
+ parada-sa-pasko-at-50-banda-s051.html balita.dunong.org/kalendaryo/
+URL:https://balita.dunong.org/kuwento/davao-pasko-fiesta-parada-sa-pasko-a
+ t-50-banda-s051.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2026-12-24-e4cb47ef94@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Deadline: Deadline ng 13th month pay ng private employees
+DESCRIPTION:Para sa rank-and-file employees na nakapagtrabaho ng kahit isa
+ ng buwan ngayong taon\; i-report sa DOLE kung hindi natanggap. Source: Da
+ ily Tribune (DOLE): https://tribune.net.ph/2026/11/09/dole-reminds-employ
+ ers-of-deadline-for-13th-month-pay balita.dunong.org/kalendaryo/
+URL:https://tribune.net.ph/2026/11/09/dole-reminds-employers-of-deadline-f
+ or-13th-month-pay
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2026-12-24-6d14b0b6e3@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Special day: Christmas Eve (special non-working day)
+DESCRIPTION:Source: Proclamation No. 1006 (Lawphil): https://lawphil.net/e
+ xecutive/proc/proc2025/proc_1006_2025.html balita.dunong.org/kalendaryo/
+URL:https://lawphil.net/executive/proc/proc2025/proc_1006_2025.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lw-2026-12-24@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261228
+SUMMARY:Long weekend: Long weekend: 4 araw na walang pasok sa trabaho
+DESCRIPTION:Batay sa holidays na idineklara ng Malacañang\; para sa priva
+ te workers\, sundin pa rin ang schedule ng employer. balita.dunong.org/ka
+ lendaryo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2026-12-25-c823a2be6d@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Holiday: Pasko / Christmas Day (regular holiday)
+DESCRIPTION:Source: Proclamation No. 1006 (Lawphil): https://lawphil.net/e
+ xecutive/proc/proc2025/proc_1006_2025.html balita.dunong.org/kalendaryo/
+URL:https://lawphil.net/executive/proc/proc2025/proc_1006_2025.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2026-12-30-93224c1cd3@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Holiday: Rizal Day (regular holiday)
+DESCRIPTION:Source: Proclamation No. 1006 (Lawphil): https://lawphil.net/e
+ xecutive/proc/proc2025/proc_1006_2025.html balita.dunong.org/kalendaryo/
+URL:https://lawphil.net/executive/proc/proc2025/proc_1006_2025.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lw-2026-12-30@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270104
+SUMMARY:Long weekend: Long weekend: 5 araw na walang pasok sa trabaho
+DESCRIPTION:Batay sa holidays na idineklara ng Malacañang\; para sa priva
+ te workers\, sundin pa rin ang schedule ng employer. balita.dunong.org/ka
+ lendaryo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2026-12-31-6d9710874f@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Special day: Last Day of the Year (special non-working day)
+DESCRIPTION:Source: Proclamation No. 1006 (Lawphil): https://lawphil.net/e
+ xecutive/proc/proc2025/proc_1006_2025.html balita.dunong.org/kalendaryo/
+URL:https://lawphil.net/executive/proc/proc2025/proc_1006_2025.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-01-01-bbad82127d@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Holiday: New Year's Day (regular holiday)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:s021-0@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Event: Simula ng 20% PhilHealth benefit top-up (TAPAT)
+DESCRIPTION:Basahin at alamin kung paano i-claim: https://balita.dunong.or
+ g/kuwento/philhealth-may-dagdag-na-20-benefit-top-up-simula-s021.html bal
+ ita.dunong.org/kalendaryo/
+URL:https://balita.dunong.org/kuwento/philhealth-may-dagdag-na-20-benefit-
+ top-up-simula-s021.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-01-17-9accd44707@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Festival: Sinulog 2027 Grand Parade at Ritual Showdown (Cebu City)
+DESCRIPTION:Source: Inquirer (Sinulog Foundation): https://newsinfo.inquir
+ er.net/2318982/preparations-underway-for-austere-sinulog-2027 balita.duno
+ ng.org/kalendaryo/
+URL:https://newsinfo.inquirer.net/2318982/preparations-underway-for-auster
+ e-sinulog-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-02-06-be057836bc@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Special day: Chinese New Year (special non-working day)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-02-25-d8553eb003@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Paalala: EDSA People Power anniversary: special WORKING day (may p
+ asok)
+DESCRIPTION:Hindi holiday: regular na araw ng trabaho at klase. Source: Pr
+ oclamation No. 1427 via GMA News: https://www.gmanetwork.com/news/topstor
+ ies/nation/1001999/malaca-ang-bares-holidays-for-2027/story balita.dunong
+ .org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-03-25-c71023225f@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Holiday: Maundy Thursday (regular holiday)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lw-2027-03-25@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270329
+SUMMARY:Long weekend: Long weekend: 4 araw na walang pasok sa trabaho
+DESCRIPTION:Batay sa holidays na idineklara ng Malacañang\; para sa priva
+ te workers\, sundin pa rin ang schedule ng employer. balita.dunong.org/ka
+ lendaryo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-03-26-1b5a2a76c8@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Holiday: Good Friday (regular holiday)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-03-27-2dd7336553@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Special day: Black Saturday (special non-working day)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-04-09-a321a9d7e5@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Holiday: Araw ng Kagitingan (regular holiday)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lw-2027-04-09@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:Long weekend: Long weekend: 3 araw na walang pasok sa trabaho
+DESCRIPTION:Batay sa holidays na idineklara ng Malacañang\; para sa priva
+ te workers\, sundin pa rin ang schedule ng employer. balita.dunong.org/ka
+ lendaryo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-05-01-350d6d5885@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Holiday: Labor Day (regular holiday)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-06-12-5ec06c57ee@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Holiday: Independence Day (regular holiday)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-08-21-5df9e90341@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Special day: Ninoy Aquino Day (special non-working day)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lw-2027-08-28@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270831
+SUMMARY:Long weekend: Long weekend: 3 araw na walang pasok sa trabaho
+DESCRIPTION:Batay sa holidays na idineklara ng Malacañang\; para sa priva
+ te workers\, sundin pa rin ang schedule ng employer. balita.dunong.org/ka
+ lendaryo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-08-30-20606b071c@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:Holiday: National Heroes Day (regular holiday)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lw-2027-10-30@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271103
+SUMMARY:Long weekend: Long weekend: 4 araw na walang pasok sa trabaho
+DESCRIPTION:Batay sa holidays na idineklara ng Malacañang\; para sa priva
+ te workers\, sundin pa rin ang schedule ng employer. balita.dunong.org/ka
+ lendaryo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-11-01-562e82ad73@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Special day: All Saints' Day (special non-working day)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-11-02-debd65de49@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Special day: All Souls' Day (special non-working day)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-11-30-f2e7e91a91@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Holiday: Bonifacio Day (regular holiday)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-12-08-9c8bb01242@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Special day: Feast of the Immaculate Conception of Mary (special n
+ on-working day)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-12-24-6d14b0b6e3@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Special day: Christmas Eve (special non-working day)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lw-2027-12-24@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271227
+SUMMARY:Long weekend: Long weekend: 3 araw na walang pasok sa trabaho
+DESCRIPTION:Batay sa holidays na idineklara ng Malacañang\; para sa priva
+ te workers\, sundin pa rin ang schedule ng employer. balita.dunong.org/ka
+ lendaryo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-12-25-c823a2be6d@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Holiday: Pasko / Christmas Day (regular holiday)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-12-30-93224c1cd3@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:Holiday: Rizal Day (regular holiday)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lw-2027-12-30@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20280103
+SUMMARY:Long weekend: Long weekend: 4 araw na walang pasok sa trabaho
+DESCRIPTION:Batay sa holidays na idineklara ng Malacañang\; para sa priva
+ te workers\, sundin pa rin ang schedule ng employer. balita.dunong.org/ka
+ lendaryo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2027-12-31-6d9710874f@balita.dunong.org
+DTSTAMP:20261203T013314Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Special day: Last Day of the Year (special non-working day)
+DESCRIPTION:Source: Proclamation No. 1427 via GMA News: https://www.gmanet
+ work.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-202
+ 7/story balita.dunong.org/kalendaryo/
+URL:https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-b
+ ares-holidays-for-2027/story
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

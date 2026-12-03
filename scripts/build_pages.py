@@ -8,6 +8,7 @@
 - index.html : refreshes the pre-rendered story list between the STATIC markers (for search engines)
 - kategorya/<topic>.html, lugar/<place>.html, petsa/<YYYY-MM-DD>.html : listing pages that the
   clickable category, place and date on every story link to (plus kategorya/ and lugar/ hub pages)
+- kalendaryo/index.html + kalendaryo.ics : dates to remember (calendar.json + each story's "when"), via build_calendar.py
 - feed.xml, sitemap.xml, robots.txt
 """
 import json, os, re, unicodedata, html, glob
@@ -85,6 +86,15 @@ def story_page(s, related):
           "publisher": {"@type": "Organization", "name": "Balitang Panalo", "url": SITE + "/", "sameAs": [FB, TT, YT, IG]},
           "isBasedOn": safe(s.get("url"))}
     cat, date, reg = meta_links(s, "../")
+    whens = [w for w in (s.get("when") or []) if w.get("date")]
+    dates = ""
+    if whens:
+        def wd(w):
+            a = fmt_date(w["date"]); b = fmt_date(w["end"]) if w.get("end") and w["end"] != w["date"] else ""
+            return f"{a} – {b}" if b else a
+        dates = ('<section class="box"><h2>📅 Mga petsang dapat tandaan</h2><ul>' + "".join(
+            f"<li><b>{e(wd(w))}</b>: {e(w.get('what') or s['title'])}</li>" for w in whens)
+            + '</ul><p class="note"><a href="../kalendaryo/">Tingnan ang buong kalendaryo: holidays, long weekends, payouts at events →</a></p></section>')
     rel = "".join(f'<li><a href="{e(r["slug"])}.html">{e(r["title"])}</a></li>' for r in related)
     return f"""<!DOCTYPE html>
 <html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="max-image-preview:large">
@@ -101,7 +111,7 @@ def story_page(s, related):
 <div class="meta">{new_tag(s)}{cat}<span>Ni <a href="../tungkol.html">Balitang Panalo</a></span><span>{date}</span>{f"<span>{reg}</span>" if reg else ""}<span>Source: {e(s.get('source'))}</span></div>
 <h1>{e(s['title'])}</h1>
 <p class="sum">{e(s['summary'])}</p>
-{howto}
+{howto}{dates}
 <p><a class="btn" href="{e(safe(s.get('url')))}" rel="noopener">Basahin ang buong report sa {e(s.get('source'))}</a></p>
 </article>
 {f'<section class="rel"><h2>Iba pang {e(s.get("category"))} na balita</h2><ul>{rel}</ul><p><a href="../kategorya/{tslug(s.get("category"))}.html">Tingnan lahat ng {e(s.get("category"))} na balita →</a></p></section>' if rel else ""}
@@ -210,6 +220,9 @@ def main():
         (lambda c, d, r: f'<li><div class="row">{new_tag(s)}{c}<span>{e(s.get("source"))}</span><span>{d}</span>{f"<span>{r}</span>" if r else ""}</div>'
          f'<a class="t" href="kuwento/{e(s["slug"])}.html">{e(s["title"])}</a></li>')(*meta_links(s, "")) for s in rest) + "</ul></details>")
     lists = build_lists(srt)
+    import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from build_calendar import build as build_calendar
+    lists.append(build_calendar(stories))
     ih = re.sub(r"<!--STATIC-->.*?<!--/STATIC-->", lambda m: "<!--STATIC-->" + items + "<!--/STATIC-->", ih, flags=re.S)
     ih = re.sub(r"<!--OLDER-->.*?<!--/OLDER-->", lambda m: "<!--OLDER-->" + older + "<!--/OLDER-->", ih, flags=re.S)
     open(ip, "w", encoding="utf-8").write(ih)
