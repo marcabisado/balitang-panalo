@@ -10,6 +10,7 @@
   clickable category, place and date on every story link to (plus kategorya/ and lugar/ hub pages)
 - board-exam-results/ : board exam hub, one page per exam and the passers' guide (exams.json + stories' \"exam\" field), via build_exams.py
 - gabay/ : lasting guide hubs (holidays, SSS/GSIS pensions, ayuda, scholarships...) from guides.json, via build_guides.py
+- every page: the "Bahagi ng Dunong" strip linking the three Dunong sites, via dunong_family.py
 - kalendaryo/index.html + kalendaryo.ics : dates to remember (calendar.json + each story's "when"), via build_calendar.py
 - feed.xml, sitemap.xml, robots.txt
 """
@@ -253,6 +254,9 @@ def main():
     ih = re.sub(r"<!--STATIC-->.*?<!--/STATIC-->", lambda m: "<!--STATIC-->" + items + "<!--/STATIC-->", ih, flags=re.S)
     ih = re.sub(r"<!--OLDER-->.*?<!--/OLDER-->", lambda m: "<!--OLDER-->" + older + "<!--/OLDER-->", ih, flags=re.S)
     open(ip, "w", encoding="utf-8").write(ih)
+    # "Bahagi ng Dunong" strip linking balita, basa and lingkod.dunong.org, on every page (scripts/dunong_family.py)
+    from dunong_family import apply_all
+    apply_all(ROOT, "balita", skip=("kit/", "google"))
     # feed.xml (links go to our story pages)
     out = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0"><channel>', '<title>Balitang Panalo</title>',
            f'<link>{SITE}/</link>', '<description>Araw-araw na good news para sa bawat Pilipino</description>', '<language>fil</language>']

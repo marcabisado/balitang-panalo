@@ -1,0 +1,69 @@
+"""The "Bahagi ng Dunong" strip shared by balita, basa and lingkod.dunong.org.
+
+One self-contained block (its own scoped CSS, no fonts or scripts), placed just before </body>.
+Marked with <!-- dunong-family --> comments so it can be replaced on every build without duplicates.
+"""
+import os, re, sys
+
+SITES = [
+    ("balita", "https://balita.dunong.org/", "☀️", "Balitang Panalo",
+     "Good news para sa bawat Pilipino, araw-araw", "#ffb733"),
+    ("basa", "https://basa.dunong.org/", "📖", "Dunong Basa",
+     "Bible-based reading practice para sa mga bata", "#63cccb"),
+    ("lingkod", "https://lingkod.dunong.org/", "⛪", "Dunong Lingkod",
+     "Libreng tools para sa church at ministry", "#2f8f8e"),
+]
+
+CSS = (".dfam{border-top:1px solid rgba(127,140,150,.28);padding:22px max(5vw,16px) 26px;font:14px/1.45 system-ui,sans-serif;color:inherit}"
+       ".dfam-in{max-width:980px;margin:0 auto}"
+       ".dfam-h{margin:0 0 10px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;opacity:.72}"
+       ".dfam-h a{color:inherit;font-weight:700}"
+       ".dfam ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}"
+       ".dfam li>*{display:block;height:100%;box-sizing:border-box;padding:10px 12px;border:1px solid rgba(127,140,150,.28);border-left:4px solid var(--dfc);border-radius:10px;color:inherit;text-decoration:none}"
+       ".dfam a.dfam-c:hover,.dfam a.dfam-c:focus-visible{background:rgba(127,140,150,.10)}"
+       ".dfam b{display:block;font-size:15px}.dfam span{display:block;opacity:.75}"
+       ".dfam em{font-style:normal;font-size:12px;opacity:.7}"
+       "@media print{.dfam{display:none!important}}")
+
+START, END = "<!-- dunong-family -->", "<!-- /dunong-family -->"
+
+
+def block(current):
+    items = []
+    for key, url, icon, name, line, color in SITES:
+        inner = f'<b>{icon} {name}</b><span>{line}</span>'
+        if key == current:
+            items.append(f'<li style="--dfc:{color}"><div aria-current="page">{inner}<em>Nandito ka</em></div></li>')
+        else:
+            items.append(f'<li style="--dfc:{color}"><a class="dfam-c" href="{url}">{inner}</a></li>')
+    return (f'{START}<nav class="dfam" aria-label="Dunong sites"><style>{CSS}</style><div class="dfam-in">'
+            f'<p class="dfam-h">Bahagi ng <a href="https://dunong.org/">Dunong</a></p><ul>{"".join(items)}</ul></div></nav>{END}')
+
+
+def apply(html, current):
+    """Return html with the strip placed (or refreshed) just before </body>."""
+    html = re.sub(re.escape(START) + r".*?" + re.escape(END) + r"\n?", "", html, flags=re.S)
+    if "</body>" not in html or 'http-equiv="refresh"' in html:
+        return html
+    i = html.rfind("</body>")
+    return html[:i] + block(current) + "\n" + html[i:]
+
+
+def apply_all(root, current, skip=()):
+    n = 0
+    for dp, dns, fns in os.walk(root):
+        dns[:] = [d for d in dns if not d.startswith(".")]
+        for fn in fns:
+            if not fn.endswith(".html"):
+                continue
+            p = os.path.join(dp, fn); rel = os.path.relpath(p, root)
+            if any(rel.startswith(s) for s in skip):
+                continue
+            old = open(p, encoding="utf-8").read(); new = apply(old, current)
+            if new != old:
+                open(p, "w", encoding="utf-8").write(new); n += 1
+    return n
+
+
+if __name__ == "__main__":
+    print(apply_all(sys.argv[1], sys.argv[2], sys.argv[3:]))
