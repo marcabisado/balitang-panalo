@@ -127,9 +127,10 @@ def page(events, lws, today):
     intro = ("Mga petsang dapat tandaan: holidays at long weekends, payout at deadline ng benefits, job fairs, "
              "festivals at malalaking sale. Lahat may source, at may link sa buong kuwento.")
     extra_css = """.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.chips button{font:inherit;font-size:15px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer}.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.mon h2{font-size:24px;margin:30px 0 4px;border-bottom:3px solid var(--ink);padding-bottom:6px}.cal{list-style:none;padding:0;margin:0}.ev{display:grid;grid-template-columns:58px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.mon h2{font-size:24px;margin:30px 0 4px;border-bottom:3px solid var(--ink);padding-bottom:6px}.cal{list-style:none;padding:0;margin:0}.ev{display:grid;grid-template-columns:72px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
 .dt{text-align:center;border:1px solid var(--line);border-radius:12px;padding:6px 0;height:max-content;background:var(--chip)}.dt b{display:block;font-size:24px;line-height:1.1}.dt span{font-size:13px;color:var(--soft)}
 .ev h3{font-size:19px;line-height:1.3;margin:4px 0}.ev p{margin:2px 0}.tag{color:#fff;border-radius:6px;padding:1px 8px;font-weight:700;font-size:13px}.how{background:var(--sun);color:#0f2a4a;border-radius:6px;padding:1px 8px;font-weight:700;font-size:13px}.lnk a{font-weight:700}
+[hidden]{display:none!important}
 .lw{margin:0;padding-left:20px}.sub{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}"""
     return f"""<!DOCTYPE html>
 <html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -145,7 +146,7 @@ def page(events, lws, today):
 <p class="sub"><a class="btn" href="webcal://balita.dunong.org/kalendaryo.ics">Idagdag sa phone calendar</a> <a class="btn" style="background:var(--ink);color:var(--bg)" href="../kalendaryo.ics" download>I-download (.ics)</a></p>
 <p class="note">I-share ito sa family group chat para walang makaligtaan. Na-update: {fmt(today)}, {today.year}.</p>
 {lwbox}{chips}
-{''.join(body) if body else '<p>Wala pang nakalistang petsa.</p>'}
+{''.join(body)}<p id="empty" class="note"{'' if not body else ' hidden'}>Wala pang nakalistang petsa dito sa ngayon. Bumalik ulit; araw-araw itong nadadagdagan.</p>
 <section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script></section>
 <p><a href="../">← Lahat ng good news</a></p></main>
 <script>(function(){{var t=new Date(),k=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);
@@ -154,7 +155,8 @@ document.querySelectorAll('.mon').forEach(function(s){{if(!s.querySelector('.ev'
 var bs=document.querySelectorAll('.chips button');bs.forEach(function(b){{b.addEventListener('click',function(){{
 bs.forEach(function(x){{x.setAttribute('aria-pressed',x===b?'true':'false')}});var f=b.dataset.f;
 document.querySelectorAll('.ev').forEach(function(li){{li.hidden=!(f==='lahat'||li.dataset.g===f)}});
-document.querySelectorAll('.mon').forEach(function(s){{s.hidden=!s.querySelector('.ev:not([hidden])')}})}})}})}})()</script>
+document.querySelectorAll('.mon').forEach(function(s){{s.hidden=!s.querySelector('.ev:not([hidden])')}});
+document.getElementById('empty').hidden=!!document.querySelector('.ev:not([hidden])')}})}})}})()</script>
 <footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · <a href="../tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="../tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a> · <a href="../privacy.html">Privacy policy</a></footer>
 </body></html>
 """
