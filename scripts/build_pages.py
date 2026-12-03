@@ -9,6 +9,7 @@
 - kategorya/<topic>.html, lugar/<place>.html, petsa/<YYYY-MM-DD>.html : listing pages that the
   clickable category, place and date on every story link to (plus kategorya/ and lugar/ hub pages)
 - board-exam-results/ : board exam hub, one page per exam and the passers' guide (exams.json + stories' \"exam\" field), via build_exams.py
+- gabay/ : lasting guide hubs (holidays, SSS/GSIS pensions, ayuda, scholarships...) from guides.json, via build_guides.py
 - kalendaryo/index.html + kalendaryo.ics : dates to remember (calendar.json + each story's "when"), via build_calendar.py
 - feed.xml, sitemap.xml, robots.txt
 """
@@ -70,7 +71,7 @@ main{max-width:760px;margin:0 auto;padding:32px max(5vw,16px) 48px}.meta{font-si
 .rel{border-top:3px solid var(--ink);margin-top:36px;padding-top:12px}.rel h2{font-size:20px;margin:0 0 8px}.rel ul{list-style:none;padding:0;margin:0}
 .rel li{padding:10px 0;border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line);padding:20px max(5vw,16px);font-size:14px;color:var(--soft);text-align:center}"""
 
-def story_page(s, related):
+def story_page(s, related, guide=None):
     url = f"{SITE}/kuwento/{s['slug']}.html"
     img = f"{SITE}/assets/story-{s['id']}.png"
     desc = s["summary"][:300]
@@ -112,7 +113,7 @@ def story_page(s, related):
 <div class="meta">{new_tag(s)}{cat}<span>Ni <a href="../tungkol.html">Balitang Panalo</a></span><span>{date}</span>{f"<span>{reg}</span>" if reg else ""}<span>Source: {e(s.get('source'))}</span></div>
 <h1>{e(s['title'])}</h1>
 <p class="sum">{e(s['summary'])}</p>
-{howto}{dates}
+{howto}{dates}{f'<section class="box"><h2>📘 Buong gabay</h2><p>Kailan, sino ang qualified at paano: <a href="../gabay/{e(guide[0])}.html"><b>{e(guide[1])}</b> →</a></p></section>' if guide else ""}
 <p><a class="btn" href="{e(safe(s.get('url')))}" rel="noopener">Basahin ang buong report sa {e(s.get('source'))}</a></p>
 </article>
 {f'<section class="rel"><h2>Iba pang {e(s.get("category"))} na balita</h2><ul>{rel}</ul><p><a href="../kategorya/{tslug(s.get("category"))}.html">Tingnan lahat ng {e(s.get("category"))} na balita →</a></p></section>' if rel else ""}
@@ -223,9 +224,12 @@ def main():
         for s in stories:
             if s["id"] in missing:
                 card(s, os.path.join(ROOT, "assets", f"story-{s['id']}.png"))
+    import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from build_guides import guide_of
+    gmap = guide_of(stories)
     for s in stories:
         related = [r for r in srt if r["id"] != s["id"] and r.get("category") == s.get("category")][:4]
-        open(os.path.join(ROOT, "kuwento", f"{s['slug']}.html"), "w", encoding="utf-8").write(story_page(s, related))
+        open(os.path.join(ROOT, "kuwento", f"{s['slug']}.html"), "w", encoding="utf-8").write(story_page(s, related, gmap.get(s["id"])))
     # pre-rendered list in index.html (replaced by the live list when JavaScript runs)
     ip = os.path.join(ROOT, "index.html"); ih = open(ip, encoding="utf-8").read()
     SHOW = 30   # newest 30 as cards; the rest go under "Iba pang balita" (same as the live list)
@@ -241,6 +245,8 @@ def main():
     lists.append(build_calendar(stories))
     from build_exams import build as build_exams
     lists += build_exams(stories, CSS)
+    from build_guides import build as build_guides
+    lists += build_guides(stories, CSS)
     ih = re.sub(r"<!--STATIC-->.*?<!--/STATIC-->", lambda m: "<!--STATIC-->" + items + "<!--/STATIC-->", ih, flags=re.S)
     ih = re.sub(r"<!--OLDER-->.*?<!--/OLDER-->", lambda m: "<!--OLDER-->" + older + "<!--/OLDER-->", ih, flags=re.S)
     open(ip, "w", encoding="utf-8").write(ih)

@@ -1,0 +1,360 @@
+{
+ "about": "Gabay hub pages (balita.dunong.org/gabay/), built by scripts/build_guides.py. Hand-edited by the runs: only facts from official sources or major news outlets, each with its source URL. Update 'checked' only after checking every fact. Never change a published slug.",
+ "updated": "2026-12-03",
+ "guides": [
+  {
+   "slug": "holidays-2027",
+   "short": "Holidays at long weekends 2027",
+   "title": "Holidays at long weekends 2027 sa Pilipinas",
+   "icon": "🏖️",
+   "desc": "Kumpletong listahan ng regular holidays, special non-working days at long weekends sa 2027 (Proclamation No. 1427), at kung magkano ang sahod kapag holiday.",
+   "checked": "2026-12-03",
+   "checkEvery": "monthly",
+   "keywords": [
+    "holiday",
+    "long weekend",
+    "special non-working",
+    "non-working day",
+    "walang pasok",
+    "special working day"
+   ],
+   "categories": [
+    "Community"
+   ],
+   "intro": "Lahat ng holidays at long weekends sa 2027 ayon sa Proclamation No. 1427 ng Malacañang, pati ang tamang sahod kapag pumasok ka sa holiday. Planuhin na ang bakasyon at leave!",
+   "sections": [
+    {
+     "h": "Regular holidays 2027",
+     "auto": "holidays",
+     "year": 2027,
+     "p": "Sampu (10) ang regular holidays na may petsa na. Idadagdag ang Eid'l Fitr at Eid'l Adha kapag lumabas na ang hiwalay na proclamation para sa mga ito.",
+     "sources": [
+      {
+       "label": "Inquirer: listahan ng 2027 holidays",
+       "url": "https://newsinfo.inquirer.net/2303491/list-holidays-special-non-working-days-for-2027"
+      }
+     ]
+    },
+    {
+     "h": "Special non-working days at special working day 2027",
+     "auto": "special-days",
+     "year": 2027,
+     "p": "Walo (8) ang special non-working days: apat sa regular na listahan at apat na idinagdag (Chinese New Year, Black Saturday, All Souls' Day at Christmas Eve). Ang EDSA People Power anniversary sa Pebrero 25 ay special WORKING day, kaya may pasok."
+    },
+    {
+     "h": "Long weekends 2027",
+     "auto": "long-weekends",
+     "year": 2027,
+     "p": "Mga sunod-sunod na araw na walang pasok (3 araw o higit pa), batay sa national holidays at weekends. Para sa private workers, sundin pa rin ang schedule ng employer.",
+     "note": "Puwede pang madagdagan ito kapag lumabas ang petsa ng Eid'l Fitr at Eid'l Adha, o kapag may special holiday sa inyong lungsod o probinsya."
+    },
+    {
+     "h": "Magkano ang sahod kapag holiday?",
+     "p": "Ayon sa Labor Advisory No. 17, series of 2026 ng DOLE para sa 2027 (para sa private sector):",
+     "list": [
+      "Regular holiday, pumasok ka: 200% ng daily wage sa unang 8 oras.",
+      "Regular holiday, hindi ka pumasok: 100% ng daily wage, basta pumasok ka o naka-paid leave sa araw bago ang holiday.",
+      "Regular holiday, lampas 8 oras: dagdag na 30% ng hourly rate sa araw na iyon.",
+      "Regular holiday na rest day mo rin, at pumasok ka: dagdag na 30% sa 200% (basic wage x 200% x 130%).",
+      "Special non-working day, pumasok ka: 130% ng basic wage sa unang 8 oras.",
+      "Special non-working day, hindi ka pumasok: \"no work, no pay\", maliban kung may company policy o CBA na nagbibigay ng bayad.",
+      "Special non-working day na rest day mo rin, at pumasok ka: 150% ng basic wage sa unang 8 oras.",
+      "Special working day (Pebrero 25): ordinaryong araw ng trabaho, 100% ng basic wage; overtime ay dagdag na 25% ng hourly rate."
+     ],
+     "sources": [
+      {
+       "label": "GMA News: DOLE Labor Advisory No. 17 s. 2026 (2027 pay rules)",
+       "url": "https://www.gmanetwork.com/news/money/economy/1004230/dole-releases-2027-holiday-pay-rules/story/"
+      },
+      {
+       "label": "GMA News: DOLE Labor Advisory No. 9 s. 2026 (rest day + regular holiday)",
+       "url": "https://www.gmanetwork.com/news_duplicate/money/economy/989093/dole-holiday-pay-guidelines-eidl-adha/story/"
+      },
+      {
+       "label": "SunStar: DOLE Labor Advisory No. 18 s. 2026 (rest day + special day)",
+       "url": "https://www.sunstar.com.ph/cebu/dole-sets-rules-for-november-holidays"
+      }
+     ]
+    },
+    {
+     "h": "Eid'l Fitr, Eid'l Adha at local holidays",
+     "p": [
+      "Regular holidays din ang Eid'l Fitr at Eid'l Adha, pero hiwalay na proclamation ang naglalabas ng petsa nila kapag natukoy na ang tinatayang petsa batay sa Islamic calendar. Idadagdag namin dito at sa Kalendaryo kapag lumabas na.",
+      "May sarili ring special holidays ang maraming lungsod at probinsya (halimbawa, foundation day o malaking festival). Nasa Kalendaryo namin ang malalaking festival na may idineklarang holiday o walang pasok."
+     ],
+     "sources": [
+      {
+       "label": "GMA News: Proclamation No. 1427",
+       "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Ilang long weekend ang meron sa 2027?",
+     "a": "Pito (7) ang long weekends na may araw sa 2027. Ang pinakamahaba ay ang Bagong Taon: limang araw mula Disyembre 30, 2026 hanggang Enero 3, 2027. Tig-apat na araw ang Holy Week (Marso 25 hanggang 28), ang Undas (Oktubre 30 hanggang Nobyembre 2) at ang Rizal Day hanggang Bagong Taon 2028 (Disyembre 30, 2027 hanggang Enero 2, 2028)."
+    },
+    {
+     "q": "Holiday ba ang EDSA People Power anniversary sa 2027?",
+     "a": "Hindi. Ang Pebrero 25, 2027 (Huwebes) ay special working day, kaya may pasok at ordinaryong sahod ang bayad."
+    },
+    {
+     "q": "Kailan ang Holy Week 2027?",
+     "a": "Regular holidays ang Maundy Thursday (Marso 25) at Good Friday (Marso 26). Special non-working day ang Black Saturday (Marso 27)."
+    },
+    {
+     "q": "Kailan ang Chinese New Year 2027?",
+     "a": "Pebrero 6, 2027 (Sabado). Additional special non-working day ito."
+    },
+    {
+     "q": "Magkano ang sahod kapag pumasok sa regular holiday?",
+     "a": "200% ng daily wage sa unang 8 oras. Kung hindi ka pumasok, 100% pa rin basta pumasok ka o naka-paid leave sa araw bago ang holiday."
+    },
+    {
+     "q": "May bayad ba kapag hindi pumasok sa special non-working day?",
+     "a": "Wala, \"no work, no pay\" ang patakaran, maliban kung may company policy, practice o collective bargaining agreement na nagbibigay ng bayad. Kapag pumasok ka, 130% ang bayad sa unang 8 oras."
+    },
+    {
+     "q": "Kailan ang Eid'l Fitr at Eid'l Adha 2027?",
+     "a": "Wala pang petsa. Hiwalay na proclamation ang maglalabas nito kapag natukoy na ang tinatayang petsa batay sa Islamic calendar."
+    }
+   ],
+   "links": [
+    {
+     "label": "Official Gazette (Malacañang proclamations)",
+     "url": "https://www.officialgazette.gov.ph/"
+    },
+    {
+     "label": "DOLE (labor advisories sa holiday pay)",
+     "url": "https://www.dole.gov.ph/"
+    }
+   ]
+  },
+  {
+   "slug": "sss-gsis-pension",
+   "short": "SSS at GSIS pension: petsa ng release",
+   "title": "SSS at GSIS pension: kailan ang release, 13th month at paano hindi ma-suspend",
+   "icon": "👵",
+   "desc": "Kailan pumapasok ang SSS at GSIS pension, 2027 schedule, 13th month pension, GSIS cash gift, dagdag-pension, at paano mag-ACOP o APIR para hindi ma-suspend.",
+   "checked": "2026-12-03",
+   "checkEvery": "monthly",
+   "keywords": [
+    "sss pension",
+    "gsis pension",
+    "pensioner",
+    "pensiyon",
+    "13th month pension",
+    "13th-month pension",
+    "acop",
+    "apir",
+    "dagdag-pension",
+    "pension hike",
+    "pension increase",
+    "christmas cash gift"
+   ],
+   "categories": [
+    "Benefits"
+   ],
+   "intro": "Para sa SSS at GSIS pensioners at sa pamilya nila: kailan pumapasok ang pension bawat buwan, ang inaasahang schedule sa 2027, ang 13th month pension at Christmas cash gift, at ang kailangang gawin taon-taon para hindi ma-suspend ang pension.",
+   "sections": [
+    {
+     "h": "Kailan pumapasok ang SSS pension?",
+     "p": "Dalawang batch ang pag-credit ng SSS pension bawat buwan, depende sa \"date of contingency\" mo (halimbawa, ang petsa ng pag-retire para sa retirement pensioners, o ang petsa ng pagkamatay ng member para sa survivor pensioners):",
+     "list": [
+      "Batch 1, tuwing ika-1 ng buwan: kung ang date of contingency mo ay ika-1 hanggang ika-15.",
+      "Batch 2, tuwing ika-16 ng buwan: kung ang date of contingency mo ay ika-16 hanggang katapusan ng buwan.",
+      "Kapag Sabado, Linggo o holiday ang petsa, sa huling working day bago nito ike-credit.",
+      "Mula 4:00 PM pataas ang release sa araw ng crediting.",
+      "Kung ang bangko mo ay hindi PESONet participating bank, o tseke ang natatanggap mo, sa date of contingency mo ito ike-credit."
+     ],
+     "note": "Ang ilang bangko ay nagki-credit nang mas maaga pa. Makikita mo ang Pension Payments History sa My.SSS account mo.",
+     "sources": [
+      {
+       "label": "PIA: SSS crediting schedule at oras",
+       "url": "https://mirror.pia.gov.ph/news/2021/07/02/sss-announces-new-crediting-time-for-monthly-pensions"
+      },
+      {
+       "label": "Manila Bulletin: SSS pension tuwing ika-1 at ika-16",
+       "url": "https://mb.com.ph/2020/11/07/sss-pensioners-receive-payments-on-1st-16th-days"
+      },
+      {
+       "label": "Daily Guardian: 4 PM crediting time",
+       "url": "https://www.dailyguardian.com.ph/blog/sss-advisory-on-the-crediting-time-for-monthly-pensions-starting-july-2021"
+      },
+      {
+       "label": "Inquirer: non-PESONet banks at tseke",
+       "url": "https://newsinfo.inquirer.net/1520586/sss-year-end-pensions-to-be-released-first-week-of-december"
+      }
+     ]
+    },
+    {
+     "h": "SSS pension schedule 2027 (inaasahang petsa)",
+     "auto": "sss-crediting",
+     "year": 2027,
+     "p": "Kinompyut namin ito gamit ang patakaran ng SSS sa itaas at ang 2027 holidays. Kapag may espesyal na anunsyo ang SSS (halimbawa, maagang release), ia-update namin ang page na ito.",
+     "note": "Para sa PESONet banks, e-wallets at cash payout outlets. Inaasahang petsa lamang ito; ang opisyal na anunsyo ng SSS ang masusunod."
+    },
+    {
+     "h": "13th month pension at December 2026 pension ng SSS",
+     "list": [
+      "Martes, Disyembre 1, 2026: Batch 1, kasama ang December pension.",
+      "Biyernes, Disyembre 4, 2026: Batch 2, at ang mga gumagamit ng non-PESONet banks.",
+      "Retirement at survivor pensioners: katumbas ng regular na monthly pension ang 13th month pension.",
+      "Total disability pensioners: katumbas ng monthly pension, hindi kasama ang medical allowance.",
+      "Partial disability pensioners: kasama kung 12 buwan na o higit pa ang pension nila.",
+      "Kasama rin ang mga batang tumatanggap ng dependent's pension."
+     ],
+     "sources": [
+      {
+       "label": "GMA News: SSS 13th month pension, Dis 1, 2026",
+       "url": "https://www.gmanetwork.com/news/balitambayan/balita/1010984/sss-ilalabas-ang-13th-month-pension-simula-sa-dec-1-2026/story"
+      }
+     ]
+    },
+    {
+     "h": "Dagdag-pension ng SSS (Pension Reform Program)",
+     "list": [
+      "Tuwing Setyembre mula 2025 hanggang 2027 ang dagdag: 10% para sa retirement at disability pensioners, 5% para sa death at survivor pensioners.",
+      "Ang ikalawang dagdag ay inagang ibigay simula Hunyo 1, 2026 para sa mga pensioner hanggang Mayo 31, 2026.",
+      "Ang mga naging pensioner mula Hunyo 1 hanggang Agosto 31, 2026 ay nakakuha ng dagdag simula Setyembre 1, 2026.",
+      "Ang ikatlong dagdag ay nakatakda sa Setyembre 2027."
+     ],
+     "sources": [
+      {
+       "label": "GMA News: SSS 13th month pension at Pension Reform Program",
+       "url": "https://www.gmanetwork.com/news/balitambayan/balita/1010984/sss-ilalabas-ang-13th-month-pension-simula-sa-dec-1-2026/story"
+      },
+      {
+       "label": "GMA News: maagang dagdag-pension simula Hunyo 2026",
+       "url": "https://www.gmanetwork.com/news/money/companies/989905/sss-begins-early-rollout-of-pension-hikes/story/"
+      }
+     ]
+    },
+    {
+     "h": "SSS ACOP: para hindi ma-suspend ang pension",
+     "p": "Ang Annual Confirmation of Pensioners (ACOP) ay taunang pag-report sa SSS para tuloy-tuloy ang pension. Kapag hindi nakapag-comply sa tamang schedule, awtomatikong masu-suspend ang pension isang buwan pagkatapos ng birth month ng pensioner (o ng namatay na member).",
+     "steps": [
+      "Kung PhilSys (National ID) registered ka, puwede kang mag-ACOP online gamit ang face scan: retirement pensioners na 80 pataas, retirement pensioners na nasa abroad, at survivorship (death) pensioners.",
+      "Buksan ang sss.gov.ph/acop-thru-facial-authentication o i-click ang ACOP icon sa homepage ng SSS. Hindi kailangang mag-login sa My.SSS.",
+      "Sundin ang face scan gamit ang cellphone o computer na may camera. Wala pang isang minuto ito, ayon sa SSS.",
+      "Walang camera o hirap online? Pumunta sa E-Center ng SSS branch, mag-personal appearance, o mag-book ng video conference appointment."
+     ],
+     "sources": [
+      {
+       "label": "SSS: ano ang ACOP",
+       "url": "https://www.sss.gov.ph/?p=651"
+      },
+      {
+       "label": "GMA News: online face verification para sa ACOP",
+       "url": "https://www.gmanetwork.com/news/topstories/nation/979669/sss-facial-verification-pensioners-acop/story"
+      }
+     ]
+    },
+    {
+     "h": "Kailan pumapasok ang GSIS pension?",
+     "auto": "gsis-8th",
+     "year": 2027,
+     "p": "Tuwing ika-8 ng buwan ang regular na release ng GSIS pension, sa UMID card o eCard (Land Bank o UnionBank). Kapag weekend o holiday ang ika-8, kadalasang naglalabas ang GSIS ng anunsyo ng ibang petsa; noong Hunyo 2025, inagahan ito sa Hunyo 6 dahil holiday ang ika-8.",
+     "sources": [
+      {
+       "label": "GMA News: GSIS pension tuwing ika-8 ng buwan",
+       "url": "https://www.gmanetwork.com/news/money/companies/902789/gsis-april-pension-payments-to-be-released-ahead-of-schedule/story"
+      },
+      {
+       "label": "Manila Bulletin: June 2025 pension inagahan sa June 6",
+       "url": "https://mb.com.ph/2025/06/04/gsis-to-release-june-pensions-two-days-early-on-june-6"
+      }
+     ]
+    },
+    {
+     "h": "GSIS Christmas cash gift at December 2026 pension",
+     "list": [
+      "Disyembre 1, 2026: ini-credit ang Christmas cash gift ng qualified GSIS pensioners. Itinaas ang maximum mula ₱10,000 hanggang ₱15,000 ngayong 2026.",
+      "Disyembre 4, 2026: inagahan ang December pension (imbes na Disyembre 8).",
+      "Hindi pa sinasabi sa 2026 announcement kung paano kinukuwenta ang halaga ng bawat isa. Noong 2025, katumbas ito ng isang buwang pension o ang maximum, alinman ang mas mababa.",
+      "Ayon sa patakaran noong 2025: para sa old-age, retirement at disability pensioners na active, tumatanggap ng regular o pro-rata pension, at buhay pa hanggang Nobyembre 30; hindi kasama ang survivorship at dependent pensioners.",
+      "Awtomatiko itong pumapasok sa GSIS ATM account (UMID o eCard). Walang kailangang i-file."
+     ],
+     "sources": [
+      {
+       "label": "PNA: GSIS cash gift hanggang ₱15,000 (Nob 27, 2026)",
+       "url": "https://www.pna.gov.ph/article/gsis-raises-pensioners-christmas-cash-gift-to-up-to-15k"
+      },
+      {
+       "label": "GMA News: GSIS Christmas cash gift rules 2025",
+       "url": "https://www.gmanetwork.com/news/money/companies/968442/gsis-releases-p3-93b-istmas-cash-gifts-to-pensioners/story"
+      }
+     ],
+     "note": "Kumpirmahin ang sarili mong halaga at eligibility sa GSIS Touch app, GSIS Facebook page o sa GSIS branch."
+    },
+    {
+     "h": "GSIS APIR: taunang pag-renew ng active status",
+     "p": "Kailangang mag-Annual Pensioners' Information Revalidation (APIR) ang GSIS old-age at survivorship pensioners tuwing birth month nila para tuloy-tuloy ang pension. Puwede na itong gawin sa face recognition ng GSIS Touch mobile app, nang hindi na pumupunta sa GSIS office. Kapag na-suspend dahil sa hindi pag-APIR, puwede pa ring makuha ang cash gift kapag na-reactivate na ang account.",
+     "sources": [
+      {
+       "label": "GMA News: APIR sa GSIS Touch app",
+       "url": "https://gmanetwork.com/news/topstories/nation/928986/gov-t-pensioners-to-receive-p3-7b-istmas-cash-gift-starting-dec-5/story"
+      },
+      {
+       "label": "PTV: APIR at Christmas cash gift",
+       "url": "https://ptvnews.ph/pro-rata-portability-law-pensioners-now-included-in-gsis-christmas-cash-gifts/"
+      },
+      {
+       "label": "GMA News: renew tuwing birth month",
+       "url": "https://www.gmanetwork.com/news/topstories/nation/159596/gsis-announces-new-schedule-for-release-of-pension/story"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Kailan ang SSS pension ngayong buwan?",
+     "a": "Tuwing ika-1 ng buwan kung ang date of contingency mo ay ika-1 hanggang 15, at tuwing ika-16 kung ika-16 hanggang katapusan. Kapag weekend o holiday ang petsa, sa huling working day bago nito. Nasa table sa itaas ang inaasahang petsa para sa 2027."
+    },
+    {
+     "q": "Kailan ang 13th month pension ng SSS ngayong 2026?",
+     "a": "Disyembre 1, 2026 para sa Batch 1 at Disyembre 4, 2026 para sa Batch 2 at sa non-PESONet banks, kasabay ng December pension."
+    },
+    {
+     "q": "Magkano ang GSIS Christmas cash gift ngayong 2026 at kailan?",
+     "a": "Hanggang ₱15,000 na (mula ₱10,000), at ini-credit noong Disyembre 1, 2026. Inagahan din sa Disyembre 4 ang December pension."
+    },
+    {
+     "q": "Kailan pumapasok ang GSIS pension?",
+     "a": "Tuwing ika-8 ng buwan sa UMID card o eCard. Kapag weekend o holiday ang ika-8, abangan ang anunsyo ng GSIS ng ibang petsa."
+    },
+    {
+     "q": "Bakit hindi pa pumapasok ang SSS pension ko?",
+     "a": "Tingnan kung tama ang batch mo (ika-1 o ika-16, depende sa date of contingency), kung na-suspend ito dahil sa ACOP, at ang Pension Payments History sa My.SSS. Kung na-credit na ng SSS, makipag-ugnayan sa bangko mo."
+    },
+    {
+     "q": "Paano mag-ACOP online?",
+     "a": "Kung PhilSys registered ka, buksan ang sss.gov.ph/acop-thru-facial-authentication o ang ACOP icon sa homepage ng SSS at sundin ang face scan. Hindi kailangang mag-login sa My.SSS."
+    },
+    {
+     "q": "Magkano ang dagdag sa SSS pension?",
+     "a": "10% para sa retirement at disability pensioners at 5% para sa death at survivor pensioners, tuwing Setyembre mula 2025 hanggang 2027 sa ilalim ng Pension Reform Program."
+    }
+   ],
+   "links": [
+    {
+     "label": "SSS website",
+     "url": "https://www.sss.gov.ph/"
+    },
+    {
+     "label": "SSS ACOP sa face scan",
+     "url": "https://www.sss.gov.ph/acop-thru-facial-authentication"
+    },
+    {
+     "label": "My.SSS member portal",
+     "url": "https://member.sss.gov.ph/"
+    },
+    {
+     "label": "GSIS website",
+     "url": "https://www.gsis.gov.ph/"
+    }
+   ]
+  }
+ ]
+}
