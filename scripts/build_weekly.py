@@ -97,14 +97,11 @@ def wrap_first(draw, text, f, w_first, w_rest, max_lines):
     return lines
 
 def render(items, label, out, now=None, new_ids=frozenset()):
-    img = Image.new("RGB", (W, H), SEA)
+    from style import navy_bg, sun_bg, soft_sun, band
+    img = navy_bg(W, H, (W - 80, 420))
+    head = sun_bg(W, 300); soft_sun(head, 900, 300, 118)   # header band with a rising sun
+    img.paste(head, (0, 0))
     d = ImageDraw.Draw(img)
-    # header band with sun
-    d.rectangle([0, 0, W, 300], fill=SUN)
-    cx, cy = 900, 300
-    d.ellipse([cx-150, cy-150, cx+150, cy+150], fill="#fff4c9")
-    d.ellipse([cx-118, cy-118, cx+118, cy+118], fill=WHITE)
-    d.rectangle([0, 300, W, H], fill=SEA)
     now = now or datetime.now(MNL)
     kind, title, sub = phase(now)
     d.text((64, 52), "BALITANG PANALO", font=font(30, 800), fill=INK)
@@ -127,9 +124,9 @@ def render(items, label, out, now=None, new_ids=frozenset()):
             d.text((150 + (tw + 12 if tw and j == 0 else 0), y + j * 38), ln, font=t_f, fill=WHITE)
         y += max(1, len(lines)) * 38 + 24
         if i < 10:
-            d.line([150, y - 13, W - 64, y - 13], fill="#24405f", width=2)
+            d.line([150, y - 13, W - 64, y - 13], fill="#2b4b72", width=1)
     # footer
-    d.rectangle([0, H - 96, W, H], fill=CORAL)
+    band(img, (0, H - 96, W, H), "coral"); d = ImageDraw.Draw(img)
     d.text((64, H - 72), "Basahin lahat at alamin kung paano i-claim", font=font(27, 500), fill=WHITE)
     tl = d.textlength("balita.dunong.org", font=font(34, 800))
     d.text((W - 64 - tl, H - 75), "balita.dunong.org", font=font(34, 800), fill=WHITE)

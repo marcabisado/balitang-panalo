@@ -14,10 +14,10 @@ CAT = {"Benefits":"#e0752d","Jobs & Economy":"#1f8a8a","Sports":"#e8553d","Natur
        "Achievers":"#d29a00","Community":"#c2477e","Arts":"#7a5cc4","Infrastructure":"#5b6b80","Education":"#1b9aaa","Faith":"#8a6d3b","Inspiring":"#4b56c4","Sale at Promo":"#a61e4d"}
 
 def card(s, out):
-    img = Image.new("RGB", (W, H), SEA); d = ImageDraw.Draw(img)
-    d.rectangle([0, 0, W, 210], fill=SUN)
-    d.ellipse([780, 60, 1080, 360], fill="#fff4c9"); d.ellipse([812, 92, 1048, 328], fill=WHITE)
-    d.rectangle([0, 210, W, H], fill=SEA)
+    from style import navy_bg, sun_bg, soft_sun, band
+    img = navy_bg(W, H, (W - 60, 330))
+    head = sun_bg(W, 210); soft_sun(head, 930, 210, 118)
+    img.paste(head, (0, 0)); d = ImageDraw.Draw(img)
     d.text((64, 60), "BALITANG PANALO", font=font(30, 800), fill=SEA)
     d.text((64, 104), "Good news naman para good mood", font=font(36, 600), fill=SEA)
     c = s.get("category", ""); cf = font(28, 700); cw = d.textlength(c, font=cf)
@@ -36,7 +36,7 @@ def card(s, out):
         d.text((64, y), ln, font=sf, fill="#c9d6e6"); y += 50
     src = "Source: " + s.get("source", "")
     d.text((64, H - 170), wrap(d, src, font(26, 500), W - 128, 1)[0], font=font(26, 500), fill="#9fb3c9")
-    d.rectangle([0, H - 96, W, H], fill=CORAL)
+    band(img, (0, H - 96, W, H), "coral"); d = ImageDraw.Draw(img)
     msg = "Paano i-claim? Basahin sa" if s.get("howto") else "Basahin ang buong kuwento sa"
     d.text((64, H - 72), msg, font=font(27, 500), fill=WHITE)
     tl = d.textlength("balita.dunong.org", font=font(34, 800))

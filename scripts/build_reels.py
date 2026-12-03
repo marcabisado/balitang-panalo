@@ -19,7 +19,20 @@ CAT = {"Benefits":"#e0752d","Jobs & Economy":"#1f8a8a","Sports":"#e8553d","Natur
        "Achievers":"#d29a00","Community":"#c2477e","Arts":"#7a5cc4","Infrastructure":"#5b6b80","Education":"#1b9aaa","Faith":"#8a6d3b","Inspiring":"#4b56c4","Sale at Promo":"#a61e4d"}
 
 def base(bg=SEA):
-    img = Image.new("RGB", (W, H), bg); return img, ImageDraw.Draw(img)
+    from style import navy_bg, sun_bg, gradient, CORAL_G
+    if bg == SEA: img = navy_bg(W, H, (W - 40, 140))
+    elif bg == SUN: img = sun_bg(W, H)
+    elif bg == CORAL: img = gradient(W, H, *CORAL_G)
+    else: img = Image.new("RGB", (W, H), bg)
+    return img, ImageDraw.Draw(img)
+
+def sun_on(img, cx, cy, r):
+    from style import soft_sun
+    soft_sun(img, cx, cy, r); return ImageDraw.Draw(img)
+
+def navy_floor(img, y0):
+    from style import gradient, NAVY
+    img.paste(gradient(W, H - y0, NAVY[0], NAVY[1], "h"), (0, y0)); return ImageDraw.Draw(img)
 
 def brand(d, color=SUN):
     d.text((X, 70), "BALITANG PANALO", font=font(26, 800), fill=color)
@@ -41,8 +54,8 @@ def slide_intro(label, now=None, n_new=0):
     Sunday: "Final Top 10". The day and the week range are always shown."""
     now = now or datetime.now(MNL)
     kind, title, sub = phase(now)
-    img, d = base(SUN); sun(d, W - 60, 960, 190)
-    d.rectangle([0, 1000, W, H], fill=SEA)
+    img, d = base(SUN); d = sun_on(img, W - 60, 1000, 190)
+    d = navy_floor(img, 1000)
     d.text((X, 70), "BALITANG PANALO", font=font(26, 800), fill=SEA)
     y = lines(d, title, font(80, 800), 260, 88, 3, SEA)
     y = lines(d, sub, font(46, 700), y + 6, 54, 2, SEA)
@@ -72,7 +85,7 @@ def slide_item(n, s, is_new=False):
 
 def slide_outro(line1="I-follow ang Balitang Panalo", line2="para sa araw-araw na good news"):
     # Main message first (encourages viewers to keep choosing good news), details under it.
-    img, d = base(CORAL); sun(d, W // 2, 250, 100)
+    img, d = base(CORAL); d = sun_on(img, W // 2, 250, 100)
     y = 420
     for ln in ("Good news naman", "para good mood"):   # fixed break so "good mood" stays together
         d.text((X, y), ln, font=font(60, 800), fill=WHITE); y += 72
@@ -120,8 +133,8 @@ def slide_story_text(heading, text_or_steps):
 
 def slide_fulllist(label):
     """Tue-Sat 'new entries' reel: send viewers to the full list (the link is also in every caption)."""
-    img, d = base(SUN); sun(d, W - 60, 960, 190)
-    d.rectangle([0, 1000, W, H], fill=SEA)
+    img, d = base(SUN); d = sun_on(img, W - 60, 1000, 190)
+    d = navy_floor(img, 1000)
     d.text((X, 70), "BALITANG PANALO", font=font(26, 800), fill=SEA)
     y = lines(d, "Tingnan ang buong Top 10", font(72, 800), 260, 82, 3, SEA)
     y = lines(d, "good news ngayong linggo", font(42, 700), y + 6, 50, 2, SEA)
