@@ -1,21 +1,154 @@
 {
- "updated": "2026-12-02T13:20:00+08:00",
+ "updated": "2026-12-03T08:05:00+08:00",
  "weekly": {
   "label": "Nov 30–Dec 6, 2026",
   "top": [
    "s035",
    "s038",
    "s036",
+   "s049",
    "s037",
    "s031",
    "s039",
    "s042",
    "s029",
-   "s032",
-   "s040"
+   "s032"
   ]
  },
  "stories": [
+  {
+   "id": "s049",
+   "date": "2026-12-03",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "The Freeman (Philstar)",
+   "title": "PhilHealth YAKAP sa Cebu: libreng konsulta, lab at gamot",
+   "summary": "Hinihikayat ng PhilHealth-7 ang lahat ng members na magpa-register sa YAKAP para sa libreng konsulta, 13 lab tests at gamot hanggang ₱20,000 kada taon. Accredited YAKAP providers na ang lahat ng rural health units sa Cebu province.",
+   "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/03/2574299/philhealth-members-urged-register-under-yakap",
+   "region": "Cebu",
+   "howto": {
+    "steps": [
+     "Para sa lahat ng PhilHealth members, may existing condition man o wala.",
+     "Mag-register sa isang accredited YAKAP provider; accredited na ang lahat ng rural health units sa Cebu province.",
+     "Sa napiling facility, libre ang konsulta (walang limit sa visits) at 13 laboratory procedures.",
+     "Ang resetang gamot, kasama ang maintenance, ay libre hanggang ₱20,000 kada taon sa accredited YAKAP drugstores at GAMOT pharmacies."
+    ],
+    "note": "Walang nakasaad na deadline o hotline sa report; 21 klase ng gamot pa lang ang available ngayon sa YAKAP clinics. Alamin ang detalye sa inyong RHU o sa PhilHealth office.",
+    "links": [
+     {
+      "label": "The Freeman report",
+      "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/03/2574299/philhealth-members-urged-register-under-yakap"
+     }
+    ]
+   },
+   "slug": "philhealth-yakap-sa-cebu-libreng-konsulta-lab-at-gamot-s049",
+   "added": "2026-12-03T08:01:55+08:00"
+  },
+  {
+   "id": "s050",
+   "date": "2026-12-02",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "Bombo Radyo Tuguegarao",
+   "title": "3,000+ trabaho sa DOLE job fair sa Tuguegarao, Dec. 5",
+   "summary": "Mahigit 3,000 bakanteng trabaho mula sa 45 local employers at 5 overseas recruitment agencies ang alok sa job fair ng DOLE Region 2 sa SM City Tuguegarao sa Dec. 5. Kabilang sa may pinakamaraming slots ang casino dealers, nurses, rig operators at service crew.",
+   "url": "https://tuguegarao.bomboradyo.com/dole-region-2-maglulunsad-ng-job-fair-na-may-mahigit-3000-bakanteng-trabaho-sa-pagdiriwang-ng-ika-93-anibersaryo/",
+   "region": "Tuguegarao City",
+   "howto": {
+    "steps": [
+     "Bukas para sa fresh graduates, walang trabaho at gustong magpalit ng career.",
+     "Mag-register online sa jobfair.dolero2.com, kung saan makikita rin ang mga bakanteng posisyon.",
+     "Pumunta sa SM City Tuguegarao sa Dec. 5, 2026; may chance ma-hire on the spot."
+    ],
+    "note": "Hindi nakalista sa report ang oras at kumpletong requirements; magdala ng sapat na kopya ng resume at kumpirmahin sa DOLE Region 2 o Tuguegarao City PESO.",
+    "links": [
+     {
+      "label": "Bombo Radyo Tuguegarao report",
+      "url": "https://tuguegarao.bomboradyo.com/dole-region-2-maglulunsad-ng-job-fair-na-may-mahigit-3000-bakanteng-trabaho-sa-pagdiriwang-ng-ika-93-anibersaryo/"
+     }
+    ]
+   },
+   "slug": "3-000-trabaho-sa-dole-job-fair-sa-tuguegarao-s050",
+   "added": "2026-12-03T08:01:55+08:00"
+  },
+  {
+   "id": "s051",
+   "date": "2026-12-02",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "SunStar Davao",
+   "title": "Davao Pasko Fiesta: Parada sa Pasko at 50 banda sa Dec. 6",
+   "summary": "Tampok sa Pasko Fiesta ng Davao City ang Banda Dasig na may 50 contingents at ang Parada sa Pasko sa downtown sa Linggo, Dec. 6. May Koro finals sa Dec. 13, Pasko Fiesta Run sa Dec. 20 at libreng perya sa Rizal Park hanggang Dec. 25.",
+   "url": "https://www.sunstar.com.ph/davao/davao-city-announces-road-closures-for-pasko-fiesta-parade",
+   "region": "Davao City",
+   "slug": "davao-pasko-fiesta-parada-sa-pasko-at-50-banda-s051",
+   "added": "2026-12-03T08:01:55+08:00"
+  },
+  {
+   "id": "s052",
+   "date": "2026-12-02",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "SunStar Davao",
+   "title": "Pamaskong Handog para sa Davao kids, ika-10 taon na",
+   "summary": "Sinimulan ng Davao City Police Office ang ika-10 taon ng Pamaskong Handog: Alay sa Kabataan, kung saan mamimigay ng regalo at food boxes ang 20 police stations sa mga batang nasa liblib na komunidad. Magtatapos ito sa Dec. 18 sa upland communities ng Paquibato District.",
+   "url": "https://www.sunstar.com.ph/davao/dcpo-launches-10th-christmas-gift-giving-for-kids",
+   "region": "Davao City",
+   "slug": "pamaskong-handog-para-sa-davao-kids-ika-10-taon-s052",
+   "added": "2026-12-03T08:01:55+08:00"
+  },
+  {
+   "id": "s053",
+   "date": "2026-12-02",
+   "category": "Jobs & Economy",
+   "sourceType": "gov",
+   "source": "Philippine News Agency",
+   "title": "₱4.1-M farm at fishing inputs para sa Negros Occidental farmers",
+   "summary": "Namahagi ang Negros Occidental provincial government ng ₱4.1 million na farm tools, binhi, fertilizer, feeds at fishing inputs sa halos 1,800 members ng farmer at fisherfolk associations. Tulong ito para makabangon sila mula sa mga kalamidad at El Niño.",
+   "url": "https://www.pna.gov.ph/article/negocc-farmers-get-p4-m-agro-fishery-inputs",
+   "region": "Negros Occidental",
+   "slug": "4-1-m-farm-at-fishing-inputs-para-sa-s053",
+   "added": "2026-12-03T08:01:55+08:00"
+  },
+  {
+   "id": "s054",
+   "date": "2026-12-02",
+   "category": "Education",
+   "sourceType": "gov",
+   "source": "Philippine News Agency",
+   "title": "Bagong TVET training center sa APECO, Casiguran, Aurora",
+   "summary": "Binuksan ang AuHarvest Training and Assessment Center, ang unang locator sa APECO sa Casiguran, Aurora. Target nitong magsimula ngayong Disyembre ang klase sa electronics at computer servicing para sa unang 50 TVET students, para hindi na kailangang lumuwas ng Maynila ang mga taga-roon.",
+   "url": "https://www.pna.gov.ph/article/apeco-based-tvet-provider-eyes-initial-50-studes-this-month",
+   "region": "Aurora",
+   "slug": "bagong-tvet-training-center-sa-apeco-casiguran-aurora-s054",
+   "added": "2026-12-03T08:01:55+08:00"
+  },
+  {
+   "id": "s055",
+   "date": "2026-12-02",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "SM Nuvali, bukas na: pinakamalaking mall sa Laguna",
+   "summary": "Binuksan ng SM Prime ang SM Nuvali sa Santa Rosa, Laguna, ang ika-91 mall nito sa bansa at pinakamalaki sa probinsya. May one-hectare indoor garden, IMAX cinema, library na may 10,000+ books, at solar panels at EV charging.",
+   "url": "https://tribune.net.ph/2026/12/02/sm-prime-bets-on-south-luzon-with-opening-of-largest-laguna-mall",
+   "region": "Santa Rosa, Laguna",
+   "slug": "sm-nuvali-bukas-na-pinakamalaking-mall-sa-laguna-s055",
+   "added": "2026-12-03T08:01:55+08:00"
+  },
+  {
+   "id": "s056",
+   "date": "2026-12-02",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "La Union Christmas village, may 800+ parol na gawa ng PDLs",
+   "summary": "Bukas na ang Naragsak a Paskua Christmas Village sa La Union, tampok ang 15-meter Christmas tree na may mahigit 800 parol na gawa ng PDLs sa La Union Provincial Jail. May tunnel of lights, carnival rides at mga gabi ng palabas at paligsahan.",
+   "url": "https://tribune.net.ph/2026/12/02/la-union-opens-christmas-village-featuring-800-inmate-made-lanterns",
+   "region": "La Union",
+   "slug": "la-union-christmas-village-may-800-parol-na-gawa-s056",
+   "added": "2026-12-03T08:01:55+08:00"
+  },
   {
    "id": "s047",
    "date": "2026-12-02",
