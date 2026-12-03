@@ -104,6 +104,43 @@ def first_date(text):
         return None
 
 
+def official_link(x):
+    return (PRC_RESULTS, "PRC: listahan ng pumasa") if x["board"] == "PRC" else ("https://sc.judiciary.gov.ph/", "Supreme Court")
+
+
+def results_table(exams, srt, today):
+    """Latest result of EVERY exam: our newest story about it (or the verified summary in exams.json), plus a link
+    to the official list of passers. Exams without a result yet show the next target release date."""
+    done, waiting = [], []
+    for x in exams:
+        st = next((s for s in srt if s.get("exam") == x["slug"]), None)
+        url, label = official_link(x)
+        offl = f'<a href="{url}" rel="noopener">{e(label)}</a>'
+        lt = x.get("latest") or {}
+        if st:
+            res = f'<a href="../kuwento/{e(st["slug"])}.html">{e(st["title"])}</a>'
+            when = datetime.strptime(st["date"], "%Y-%m-%d").date()
+        elif lt.get("facts"):
+            res = f'<a href="{x["slug"]}.html">{e(lt.get("label"))}: {e(lt["facts"][-1 if len(lt["facts"]) < 2 else 1]["text"])}</a>'
+            when = None
+        else:
+            nr = next((r for r in x.get("next", []) if (first_date(r.get("results")) or today) >= today), None)
+            waiting.append((first_date(nr.get("results")) if nr else None, x, nr, offl))
+            continue
+        done.append((when or datetime(2000, 1, 1).date(), x, res, offl))
+    done.sort(key=lambda t: t[0], reverse=True)
+    waiting.sort(key=lambda t: (t[0] is None, t[0] or today))
+    trs = [f'<tr><td data-l="Board exam"><a href="{x["slug"]}.html">{e(x["short"])}</a></td><td data-l="Resulta">{res}</td><td data-l="Opisyal">{offl}</td></tr>'
+           for _, x, res, offl in done]
+    trs += [f'<tr><td data-l="Board exam"><a href="{x["slug"]}.html">{e(x["short"])}</a></td><td data-l="Resulta">Wala pang 2027 na resulta. '
+            f'Target na labas: {e(nr["results"] if nr else "TBA")}</td><td data-l="Opisyal">{offl}</td></tr>' for _, x, nr, offl in waiting]
+    return ('<h2 id="resulta">Pinakabagong resulta ng lahat ng board exams</h2>'
+            '<p class="note">Ang buong listahan ng mga pumasa ay nasa opisyal na website ng PRC (o ng Supreme Court para sa Bar). Dito namin inilalagay ang buod: '
+            'ilan ang pumasa, passing rate, topnotchers at top schools.</p>'
+            '<table class="sched"><thead><tr><th>Board exam</th><th>Pinakabagong resulta</th><th>Opisyal na listahan</th></tr></thead>'
+            f'<tbody>{"".join(trs)}</tbody></table>')
+
+
 GROUPS = ["Pinaka-inaabangan", "Health", "Engineering", "Architecture at Design", "Business at Real Estate",
           "Education at Social Sciences", "Agriculture, Science at Environment"]
 
@@ -147,6 +184,7 @@ def build(stories, css):
                 f'<h1>{e(x["short"])} Board Exam Results at Schedule 2027</h1><p class="sum">{e(x["about"])}</p>'
                 + (f'<section class="box"><h2>Pinakabagong resulta: {e(lt.get("label"))}</h2><ul class="facts">{facts}</ul></section>' if facts else "")
                 + (f'<h2>Mga balita tungkol sa {e(x["short"])} board exam</h2>{story_list(mine)}' if mine else "")
+                + f'<p class="btnrow"><a class="btn" href="{official_link(x)[0]}" rel="noopener">📋 Buong listahan ng mga pumasa ({e(official_link(x)[1].split(":")[0])})</a></p>'
                 + f'<h2>Schedule ng {e(x["short"])} board exam</h2>{sched_table(rows, places=any(r.get("places") for r in rows))}'
                 + (f'<p class="note">{e(x.get("nextNote"))}{srcs}</p>' if x.get("nextNote") or srcs else "")
                 + (sch_note if x["board"] == "PRC" else "")
@@ -188,6 +226,7 @@ def build(stories, css):
             f'<p class="sum">Lahat ng {len(exams)} board exam ng PRC at ang Bar: schedule ng 2027 exams, filing deadline, target na labas ng resulta, testing centers, at mga pinakabagong resulta at topnotchers. Ina-update tuwing may bagong resulta.</p>'
             '<section class="box"><h2>🎉 Pasado ka na?</h2><p><a href="pasado-ka-na.html">Step-by-step: oath-taking, PRC registration at PRC ID →</a></p></section>'
             + (f'<h2>Pinakabagong balita sa board exams</h2>{story_list(srt[:12])}' if srt else "")
+            + results_table(exams, srt, today)
             + (f'<h2>Mga exam sa susunod na 75 araw</h2>{sched_table([r for _, r in soon], with_name=True)}' if soon else "")
             + "".join(secs) + sch_note +
             f'<p>Opisyal na resulta ng PRC: <a href="{PRC_RESULTS}" rel="noopener">prc.gov.ph</a>. Ang Bar results ay mula sa Supreme Court.</p>')

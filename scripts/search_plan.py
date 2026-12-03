@@ -90,8 +90,9 @@ def exam_watch(date, kind):
                         f"{x['short']} results are due now (see board-exam-results/{x['slug']}.html); add \"exam\": \"{x['slug']}\" to the story"))
     # at most 3 targeted searches per run, the exams whose results date is closest first
     out = [(q, why) for _, q, why in sorted(out)[:3]]
-    if not out and kind != "midday" and date.toordinal() % 2 == 0:
-        out.append((f"board exam passers topnotchers {date.strftime('%B %Y')}", "any PRC board exam results this month"))
+    # every run also sweeps for ANY board exam results (catches early or unscheduled releases)
+    sweep = "PRC licensure examination results passers" if date.toordinal() % 2 == 0 else "board exam results topnotchers passing rate"
+    out.append((f"{sweep} {date.strftime('%B %Y')}", "daily sweep for any board exam results; add \"exam\": \"<slug>\" from exams.json"))
     return out
 
 
