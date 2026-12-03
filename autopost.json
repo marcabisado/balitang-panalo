@@ -1,0 +1,12 @@
+{
+ "enabled": false,
+ "facebook": true,
+ "instagram": true,
+ "page_id": "61596695147756",
+ "site": "https://balita.dunong.org",
+ "graph_version": "v23.0",
+ "grace_hours": 3,
+ "max_posts_per_run": 2,
+ "max_tries": 3,
+ "keep_days": 14
+}
