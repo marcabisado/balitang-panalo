@@ -83,10 +83,13 @@ def exam_watch(date, kind):
     for x in exams:
         wins = [(r - dt.timedelta(days=2), r + dt.timedelta(days=10)) for r in (_d(n.get("results")) for n in x.get("next", [])) if r]
         wins += [(dt.date.fromisoformat(w["from"]), dt.date.fromisoformat(w["to"])) for w in x.get("watch", [])]
-        if any(a <= date <= b for a, b in wins):
+        hit = [abs((date - (a + dt.timedelta(days=2))).days) for a, b in wins if a <= date <= b]
+        if hit:
             what = "Bar exam results passers" if x["slug"] == "bar" else f"{x['short']} board exam results topnotchers"
-            out.append((f"{what} {date.strftime('%B %Y')}",
+            out.append(((0 if x.get("group") == "Pinaka-inaabangan" else 1, min(hit)), f"{what} {date.strftime('%B %Y')}",
                         f"{x['short']} results are due now (see board-exam-results/{x['slug']}.html); add \"exam\": \"{x['slug']}\" to the story"))
+    # at most 3 targeted searches per run, the exams whose results date is closest first
+    out = [(q, why) for _, q, why in sorted(out)[:3]]
     if not out and kind != "midday" and date.toordinal() % 2 == 0:
         out.append((f"board exam passers topnotchers {date.strftime('%B %Y')}", "any PRC board exam results this month"))
     return out

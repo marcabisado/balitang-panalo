@@ -37,14 +37,18 @@
     {
      "exam": "May 17–18, 2027",
      "deadline": "Apr 12, 2027",
-     "results": "May 26, 2027"
+     "results": "May 26, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pangasinan, Tacloban, Tuguegarao, Zamboanga, Ilocos Sur, Dumaguete (Negros Oriental), Laguna, Lipa (Batangas), and Tagbilaran (Bohol)"
     },
     {
      "exam": "Nov 20–21, 2027",
      "deadline": "Oct 11, 2027",
-     "results": "Dec 3, 2027"
+     "results": "Dec 3, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Calapan, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pampanga, Pangasinan, Tacloban, Tuguegarao, Zamboanga, Cabanatuan, Dumaguete (Negros Oriental), Ilocos Sur, Laguna, Lipa (Batangas), Santiago (Isabela), and Tagbilaran (Bohol)"
     }
-   ]
+   ],
+   "group": "Pinaka-inaabangan",
+   "keywords": []
   },
   {
    "slug": "let",
@@ -73,14 +77,18 @@
     {
      "exam": "Mar 21, 2027",
      "deadline": "Feb 1, 2027 (filing mula Dec 3, 2026)",
-     "results": "May 14, 2027"
+     "results": "May 14, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Calapan, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pampanga, Pangasinan, Tacloban, Tuguegarao, Zamboanga, Bacolod, Batanes, Bohol, Cauayan, Cotabato, Daet (Camarines Norte), Digos, Dumaguete, General Santos, Ilocos Norte, Ilocos Sur, Kidapawan, Laguna, Lipa (Batangas), Maasin (Southern Leyte), Marinduque, Mati, Nueva Vizcaya, Romblon, Sablayan (Occidental Mindoro), Santiago (Isabela), Sulu (Jolo), Tabuk (Kalinga), Tagum, and Virac (Catanduanes)"
     },
     {
      "exam": "Sept 19, 2027",
      "deadline": "Aug 5, 2027",
-     "results": "Nov 29, 2027"
+     "results": "Nov 29, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Calapan, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pampanga, Pangasinan, Tacloban, Tuguegarao, Zamboanga, Bacolod, Batanes, Bohol, Catarman, Cauayan, Digos, Dumaguete, General Santos, Ilocos Norte, Ilocos Sur, Kidapawan, Laguna, Lipa (Batangas), Marinduque, Mati, Nueva Vizcaya, Oroquieta (Misamis Occidental), Romblon, Roxas (Capiz), San Jose (Occidental Mindoro), Santiago (Isabela), Sulu (Jolo), Tabuk (Kalinga), Tagum, Valencia, and Virac (Catanduanes)"
     }
-   ]
+   ],
+   "group": "Pinaka-inaabangan",
+   "keywords": []
   },
   {
    "slug": "criminology",
@@ -105,14 +113,18 @@
     {
      "exam": "Feb 12–14, 2027",
      "deadline": "Dec 29, 2026",
-     "results": "Mar 23, 2027"
+     "results": "Mar 23, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Calapan, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Palawan, Pagadian, Pampanga, Pangasinan, Tacloban, Tuguegarao, Zamboanga, Bacolod, Bohol, Catarman, Cauayan, Dumaguete, Ilocos Norte, Ilocos Sur, General Santos, Kidapawan, Laguna, Lipa (Batangas), Nueva Vizcaya, Romblon, Roxas (Capiz) and Santiago (Isabela)"
     },
     {
      "exam": "Aug 2–4, 2027",
      "deadline": "Jun 18, 2027",
-     "results": "Sept 10, 2027"
+     "results": "Sept 10, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Palawan, Pagadian, Pampanga, Pangasinan, Tacloban, Tuguegarao, Zamboanga, Bacolod, Bohol, Cauayan, Dumaguete, Ilocos Norte, Ilocos Sur, Kidapawan, Laguna, Lipa (Batangas), Nueva Vizcaya, Sablayan (Occidental Mindoro), and Santiago (Isabela)"
     }
-   ]
+   ],
+   "group": "Pinaka-inaabangan",
+   "keywords": []
   },
   {
    "slug": "cpa",
@@ -133,14 +145,18 @@
     {
      "exam": "May 26–28, 2027",
      "deadline": "Apr 19, 2027",
-     "results": "Jun 4, 2027"
+     "results": "Jun 4, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Calapan, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pampanga, Pangasinan, Tacloban, Tuguegarao, and Zamboanga"
     },
     {
      "exam": "Oct 22–24, 2027",
      "deadline": "Sept 9, 2027",
-     "results": "Oct 29, 2027"
+     "results": "Oct 29, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Calapan, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pangasinan, Tacloban, Tuguegarao, and Zamboanga"
     }
-   ]
+   ],
+   "group": "Pinaka-inaabangan",
+   "keywords": []
   },
   {
    "slug": "civil-engineering",
@@ -169,14 +185,18 @@
     {
      "exam": "Mar 1–2, 2027",
      "deadline": "Jan 25, 2027",
-     "results": "Mar 10, 2027"
+     "results": "Mar 10, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Calapan, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pampanga, Pangasinan, Tacloban, Tuguegarao, Zamboanga, and Ilocos Sur"
     },
     {
      "exam": "Sept 25–26, 2027",
      "deadline": "Aug 16, 2027",
-     "results": "Oct 1, 2027"
+     "results": "Oct 1, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Calapan, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pampanga, Pangasinan, Tacloban, Tuguegarao, Zamboanga and Ilocos Sur"
     }
-   ]
+   ],
+   "group": "Pinaka-inaabangan",
+   "keywords": []
   },
   {
    "slug": "physicians",
@@ -201,14 +221,18 @@
     {
      "exam": "Apr 5, 6, 12 at 13, 2027",
      "deadline": "Feb 19, 2027 (filing mula Dec 21, 2026)",
-     "results": "Apr 19, 2027"
+     "results": "Apr 19, 2027",
+     "places": "NCR, Baguio, Cagayan de Oro, Cebu, Davao, Iloilo, Legazpi, Lucena, Pangasinan, Tacloban, Tuguegarao, and Zamboanga"
     },
     {
      "exam": "Oct 2, 3, 9 at 10, 2027",
      "deadline": "Aug 18, 2027",
-     "results": "Oct 15, 2027"
+     "results": "Oct 15, 2027",
+     "places": "NCR, Baguio, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pampanga, Pangasinan, Tacloban, Tuguegarao and Zamboanga"
     }
-   ]
+   ],
+   "group": "Pinaka-inaabangan",
+   "keywords": []
   },
   {
    "slug": "bar",
@@ -251,6 +275,1383 @@
      "from": "2027-01-04",
      "to": "2027-02-15",
      "why": "2026 Bar results expected January 2027"
+    }
+   ],
+   "group": "Pinaka-inaabangan"
+  },
+  {
+   "slug": "medtech",
+   "name": "Medical Technologists Licensure Exam",
+   "short": "Medical Technology",
+   "board": "PRC",
+   "group": "Health",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong medical technologists. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "medical technolog",
+    "medtech"
+   ],
+   "next": [
+    {
+     "exam": "Mar 10 and 11, 2027",
+     "deadline": "Feb 8, 2027",
+     "results": "Mar 17, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Pangasinan, Tacloban, Tuguegarao, and Zamboanga"
+    },
+    {
+     "exam": "Aug 7 and 8, 2027",
+     "deadline": "Jul 8, 2027",
+     "results": "Aug 16, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Pangasinan, Tacloban, Tuguegarao, and Zamboanga"
+    }
+   ]
+  },
+  {
+   "slug": "pharmacy",
+   "name": "Pharmacists Licensure Exam",
+   "short": "Pharmacy",
+   "board": "PRC",
+   "group": "Health",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong pharmacists. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "pharmacist"
+   ],
+   "next": [
+    {
+     "exam": "Apr 17 and 18, 2027",
+     "deadline": "Mar 18, 2027",
+     "results": "Apr 22, 2027",
+     "places": "NCR, Baguio, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Pangasinan, Tacloban, Tuguegarao, and Zamboanga"
+    },
+    {
+     "exam": "Oct 25 and 26, 2027",
+     "deadline": "Sep 27, 2027",
+     "results": "Nov 4, 2027",
+     "places": "NCR, Baguio, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Pampanga, Pangasinan, Tacloban, Tuguegarao, and Zamboanga"
+    }
+   ]
+  },
+  {
+   "slug": "midwifery",
+   "name": "Midwives Licensure Exam",
+   "short": "Midwifery",
+   "board": "PRC",
+   "group": "Health",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong midwives. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "midwife",
+    "midwives"
+   ],
+   "next": [
+    {
+     "exam": "Apr 22 and 23, 2027",
+     "deadline": "Mar 23, 2027",
+     "results": "Apr 28, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Pangasinan, Tacloban, Tuguegarao, and Zamboanga"
+    },
+    {
+     "exam": "Nov 6 and 7, 2027",
+     "deadline": "Oct 7, 2027",
+     "results": "Nov 11, 2027",
+     "places": "NCR, Baguio, Butuan, Calapan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pangasinan, Tacloban, Tuguegarao, and Zamboanga"
+    }
+   ]
+  },
+  {
+   "slug": "dentistry",
+   "name": "Dentists, Dental Hygienists at Dental Technologists Licensure Exams",
+   "short": "Dentistry",
+   "board": "PRC",
+   "group": "Health",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong dentists, dental hygienists at dental technologists. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "dentist",
+    "dental hygienist",
+    "dental technologist"
+   ],
+   "next": [
+    {
+     "exam": "May 3–5, 2027",
+     "deadline": "Apr 5, 2027",
+     "results": "May 19, 2027",
+     "places": "NCR, Baguio, Cebu, and Davao",
+     "part": "Dentists — Written"
+    },
+    {
+     "exam": "May 6, 2027",
+     "deadline": "Apr 6, 2027",
+     "results": "May 19, 2027",
+     "places": "NCR",
+     "part": "Dental Hygienists"
+    },
+    {
+     "exam": "May 7, 2027",
+     "deadline": "Apr 6, 2027",
+     "results": "May 19, 2027",
+     "places": "NCR",
+     "part": "Dental Hygienists — Practical"
+    },
+    {
+     "exam": "May 9–16, 2027",
+     "deadline": "Apr 5, 2027",
+     "results": "May 19, 2027",
+     "places": "NCR",
+     "part": "Dentists — Practical"
+    },
+    {
+     "exam": "Nov 28–30, 2027",
+     "deadline": "Oct 29, 2027",
+     "results": "Dec 17, 2027",
+     "places": "NCR, Baguio, Cebu, and Davao",
+     "part": "Dentists — Written"
+    },
+    {
+     "exam": "Dec 4–11, 2027",
+     "deadline": "Oct 29, 2027",
+     "results": "Dec 17, 2027",
+     "places": "NCR",
+     "part": "Dentists — Practical"
+    },
+    {
+     "exam": "Dec 13, 2027",
+     "deadline": "Nov 15, 2027",
+     "results": "Dec 17, 2027",
+     "places": "NCR",
+     "part": "Dental Technologists"
+    },
+    {
+     "exam": "Dec 14 and 15, 2027",
+     "deadline": "Nov 15, 2027",
+     "results": "Dec 17, 2027",
+     "places": "NCR",
+     "part": "Dental Technologists — Practical"
+    }
+   ]
+  },
+  {
+   "slug": "physical-therapy",
+   "name": "Physical Therapists Licensure Exam",
+   "short": "Physical Therapy",
+   "board": "PRC",
+   "group": "Health",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong physical therapists. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "physical therapist"
+   ],
+   "next": [
+    {
+     "exam": "Jun 2 and 3, 2027",
+     "deadline": "May 3, 2027",
+     "results": "Jun 7, 2027",
+     "places": "NCR, Baguio, Cebu, Davao, Iloilo, Legazpi, Pangasinan, and Tuguegarao"
+    },
+    {
+     "exam": "Dec 2 and 3, 2027",
+     "deadline": "Nov 3, 2027",
+     "results": "Dec 9, 2027",
+     "places": "NCR, Baguio, Cebu, Davao, Iloilo, Legazpi, Pangasinan, and Tuguegarao"
+    }
+   ]
+  },
+  {
+   "slug": "occupational-therapy",
+   "name": "Occupational Therapists Licensure Exam",
+   "short": "Occupational Therapy",
+   "board": "PRC",
+   "group": "Health",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong occupational therapists. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "occupational therapist"
+   ],
+   "next": [
+    {
+     "exam": "Jun 4, 2027",
+     "deadline": "May 5, 2027",
+     "results": "Jun 8, 2027",
+     "places": "NCR, Baguio, Cebu, Davao, and Legazpi"
+    },
+    {
+     "exam": "Dec 1, 2027",
+     "deadline": "Nov 3, 2027",
+     "results": "Dec 2, 2027",
+     "places": "NCR, Baguio, Cebu, Davao, and Legazpi"
+    }
+   ]
+  },
+  {
+   "slug": "respiratory-therapy",
+   "name": "Respiratory Therapists Licensure Exam",
+   "short": "Respiratory Therapy",
+   "board": "PRC",
+   "group": "Health",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong respiratory therapists. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "respiratory therapist"
+   ],
+   "next": [
+    {
+     "exam": "Feb 3 and 4, 2027",
+     "deadline": "Jan 4, 2027",
+     "results": "Feb 8, 2027",
+     "places": "NCR, Baguio, Cagayan de Oro, Cebu, Davao, Pagadian, and Tuguegarao"
+    },
+    {
+     "exam": "Oct 27 and 28, 2027",
+     "deadline": "Sep 27, 2027",
+     "results": "Nov 5, 2027",
+     "places": "NCR, Baguio, Cagayan de Oro, Cebu, Davao, Pagadian, and Tuguegarao"
+    }
+   ]
+  },
+  {
+   "slug": "radiologic-technology",
+   "name": "Radiologic Technologists at X-Ray Technologists Licensure Exams",
+   "short": "Radiologic at X-Ray Technology",
+   "board": "PRC",
+   "group": "Health",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong radiologic technologists at x-ray technologists. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "radiologic technolog",
+    "x-ray technolog"
+   ],
+   "next": [
+    {
+     "exam": "Dec 9 and 10, 2027",
+     "deadline": "Nov 9, 2027",
+     "results": "Dec 15, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Legazpi, Lucena, Pangasinan, Tacloban, Tuguegarao, and Zamboanga",
+     "part": "Radiologic Technologists"
+    },
+    {
+     "exam": "Dec 9 and 10, 2027",
+     "deadline": "Nov 9, 2027",
+     "results": "Dec 15, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pangasinan, and Tuguegarao",
+     "part": "X-Ray Technologists"
+    }
+   ]
+  },
+  {
+   "slug": "nutrition-dietetics",
+   "name": "Nutritionist-Dietitians Licensure Exam",
+   "short": "Nutrition-Dietetics",
+   "board": "PRC",
+   "group": "Health",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong nutritionist-dietitian. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "nutritionist-dietitian",
+    "nutritionist dietitian"
+   ],
+   "next": [
+    {
+     "exam": "Nov 11 and 12, 2027",
+     "deadline": "Oct 12, 2027",
+     "results": "Nov 16, 2027",
+     "places": "NCR, Baguio, Cagayan de Oro, Cebu, Davao, Iloilo, Legazpi, Lucena, Pagadian, Palawan, Pangasinan, and Tuguegarao"
+    }
+   ]
+  },
+  {
+   "slug": "optometry",
+   "name": "Optometrists at Ocular Pharmacologists Licensure Exams",
+   "short": "Optometry",
+   "board": "PRC",
+   "group": "Health",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong optometrists at ocular pharmacologists. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "optometrist",
+    "ocular pharmacolog"
+   ],
+   "next": [
+    {
+     "exam": "Sep 27, 2027",
+     "deadline": "Aug 31, 2027",
+     "results": "Oct 14, 2027",
+     "places": "NCR and Davao",
+     "part": "Ocular Pharmacologists"
+    },
+    {
+     "exam": "Sep 27–29, 2027",
+     "deadline": "Aug 31, 2027",
+     "results": "Oct 14, 2027",
+     "places": "NCR, Cebu, and Davao",
+     "part": "Optometrists — Theory"
+    },
+    {
+     "exam": "Oct 4–8, and 11, 2027",
+     "deadline": "Aug 31, 2027",
+     "results": "Oct 14, 2027",
+     "places": "NCR",
+     "part": "Optometrists — Practical"
+    }
+   ]
+  },
+  {
+   "slug": "speech-language-pathology",
+   "name": "Speech-Language Pathologists Licensure Exam",
+   "short": "Speech-Language Pathology",
+   "board": "PRC",
+   "group": "Health",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong speech-language pathologists. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "speech-language patholog",
+    "speech language patholog"
+   ],
+   "next": [
+    {
+     "exam": "May 22 and 23, 2027",
+     "deadline": "Apr 22, 2027",
+     "results": "May 24, 2027",
+     "places": "NCR, Cebu, and Davao"
+    },
+    {
+     "exam": "Nov 24 and 25, 2027",
+     "deadline": "Oct 25, 2027",
+     "results": "Dec 1, 2027",
+     "places": "NCR, Cebu, and Davao"
+    }
+   ]
+  },
+  {
+   "slug": "veterinary",
+   "name": "Veterinarians Licensure Exam",
+   "short": "Veterinary Medicine",
+   "board": "PRC",
+   "group": "Health",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong veterinarians. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "veterinarian"
+   ],
+   "next": [
+    {
+     "exam": "Nov 3–5, 2027",
+     "deadline": "Oct 4, 2027",
+     "results": "Nov 9, 2027",
+     "places": "NCR, Baguio, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Palawan, Pampanga, Pangasinan, and Tuguegarao"
+    }
+   ]
+  },
+  {
+   "slug": "foreign-medical-professionals",
+   "name": "Foreign Medical Professionals Licensure Exam",
+   "short": "Foreign Medical Professionals",
+   "board": "PRC",
+   "group": "Health",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong foreign medical professionals. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "foreign medical professional"
+   ],
+   "next": [
+    {
+     "exam": "Sep 1 and 2, 2027",
+     "deadline": "Aug 2, 2027",
+     "results": "Sep 3, 2027",
+     "places": "NCR"
+    }
+   ]
+  },
+  {
+   "slug": "electrical-engineering",
+   "name": "Registered Electrical Engineers at Registered Master Electricians Licensure Exams",
+   "short": "Electrical Engineering (REE/RME)",
+   "board": "PRC",
+   "group": "Engineering",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong registered electrical engineers at registered master electricians. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "electrical engineer",
+    "master electrician",
+    " ree ",
+    " rme "
+   ],
+   "next": [
+    {
+     "exam": "Apr 26 and 27, 2027",
+     "deadline": "Mar 29, 2027",
+     "results": "May 4, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Pangasinan, Tacloban, Tuguegarao, and Zamboanga",
+     "part": "Registered Electrical Engineers"
+    },
+    {
+     "exam": "Apr 28, 2027",
+     "deadline": "Mar 15, 2027",
+     "results": "May 4, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Pangasinan, Tacloban, Tuguegarao, and Zamboanga",
+     "part": "Registered Master Electricians"
+    },
+    {
+     "exam": "Sep 3 and 4, 2027",
+     "deadline": "Aug 4, 2027",
+     "results": "Sep 9, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Calapan, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pangasinan, Tacloban, Tuguegarao and Zamboanga",
+     "part": "Registered Electrical Engineers"
+    },
+    {
+     "exam": "Sep 5, 2027",
+     "deadline": "Jul 22, 2027",
+     "results": "Sep 9, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Calapan, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pangasinan, Tacloban, Tuguegarao and Zamboanga",
+     "part": "Registered Master Electricians"
+    }
+   ]
+  },
+  {
+   "slug": "electronics-engineering",
+   "name": "Electronics Engineers at Electronics Technicians Licensure Exams",
+   "short": "Electronics Engineering (ECE/ECT)",
+   "board": "PRC",
+   "group": "Engineering",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong electronics engineers at electronics technicians. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "electronics engineer",
+    "electronics technician"
+   ],
+   "next": [
+    {
+     "exam": "Apr 19 and 20, 2027",
+     "deadline": "Mar 22, 2027",
+     "results": "Apr 27, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Pangasinan, Tacloban, and Tuguegarao",
+     "part": "Electronics Engineers"
+    },
+    {
+     "exam": "Apr 21, 2027",
+     "deadline": "Mar 22, 2027",
+     "results": "Apr 27, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Pangasinan, Tacloban, and Tuguegarao",
+     "part": "Electronics Technicians"
+    },
+    {
+     "exam": "Oct 16 and 17, 2027",
+     "deadline": "Sep 16, 2027",
+     "results": "Oct 22, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Legazpi, Lucena, Pagadian, Pangasinan, Tacloban, and Tuguegarao",
+     "part": "Electronics Engineers"
+    },
+    {
+     "exam": "Oct 18, 2027",
+     "deadline": "Sep 20, 2027",
+     "results": "Oct 22, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Legazpi, Lucena, Pagadian, Pangasinan, Tacloban, and Tuguegarao",
+     "part": "Electronics Technicians"
+    }
+   ]
+  },
+  {
+   "slug": "mechanical-engineering",
+   "name": "Mechanical Engineers at Certified Plant Mechanics Licensure Exams",
+   "short": "Mechanical Engineering",
+   "board": "PRC",
+   "group": "Engineering",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong mechanical engineers at certified plant mechanics. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "mechanical engineer",
+    "plant mechanic"
+   ],
+   "next": [
+    {
+     "exam": "Feb 17–19, 2027",
+     "deadline": "Jan 18, 2027",
+     "results": "Feb 24, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Palawan, Pangasinan, Tacloban, Tuguegarao, and Zamboanga",
+     "part": "Mechanical Engineers"
+    },
+    {
+     "exam": "Feb 17–19, 2027",
+     "deadline": "Jan 18, 2027",
+     "results": "Feb 24, 2027",
+     "places": "NCR, Baguio, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, and Tuguegarao",
+     "part": "Certified Plant Mechanics"
+    },
+    {
+     "exam": "Aug 13–15, 2027",
+     "deadline": "Jul 14, 2027",
+     "results": "Aug 19, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Legazpi, Lucena, Pangasinan, Tacloban, Tuguegarao, and Zamboanga",
+     "part": "Mechanical Engineers"
+    },
+    {
+     "exam": "Aug 13–15, 2027",
+     "deadline": "Jul 14, 2027",
+     "results": "Aug 19, 2027",
+     "places": "NCR, Baguio, Cagayan de Oro, Cebu, Davao, Iloilo, Legazpi, Lucena, and Pagadian",
+     "part": "Certified Plant Mechanics"
+    }
+   ]
+  },
+  {
+   "slug": "chemical-engineering",
+   "name": "Chemical Engineers Licensure Exam",
+   "short": "Chemical Engineering",
+   "board": "PRC",
+   "group": "Engineering",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong chemical engineers. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "chemical engineer"
+   ],
+   "next": [
+    {
+     "exam": "May 19–21, 2027",
+     "deadline": "Apr 19, 2027",
+     "results": "May 25, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pangasinan, and Tuguegarao"
+    },
+    {
+     "exam": "Nov 13–15, 2027",
+     "deadline": "Oct 15, 2027",
+     "results": "Nov 17, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pangasinan, and Tuguegarao"
+    }
+   ]
+  },
+  {
+   "slug": "geodetic-engineering",
+   "name": "Geodetic Engineers Licensure Exam",
+   "short": "Geodetic Engineering",
+   "board": "PRC",
+   "group": "Engineering",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong geodetic engineers. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "geodetic engineer"
+   ],
+   "next": [
+    {
+     "exam": "Sep 30, 2027 and Oct 1, 2027",
+     "deadline": "Aug 31, 2027",
+     "results": "Oct 5, 2027",
+     "places": "NCR, Baguio, Butuan, Cebu, Davao, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pangasinan, Tacloban and Tuguegarao"
+    }
+   ]
+  },
+  {
+   "slug": "sanitary-engineering",
+   "name": "Sanitary Engineers Licensure Exam",
+   "short": "Sanitary Engineering",
+   "board": "PRC",
+   "group": "Engineering",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong sanitary engineers. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "sanitary engineer"
+   ],
+   "next": [
+    {
+     "exam": "Jan 25–27, 2027",
+     "deadline": "Dec 28, 2026",
+     "results": "Jan 29, 2027",
+     "places": "NCR, Baguio, Cebu, Davao, Pangasinan and Tuguegarao"
+    },
+    {
+     "exam": "Aug 23–25, 2027",
+     "deadline": "Jul 26, 2027",
+     "results": "Aug 27, 2027",
+     "places": "NCR, Baguio, Cebu, Davao, Pangasinan and Tuguegarao"
+    }
+   ]
+  },
+  {
+   "slug": "agricultural-biosystems-engineering",
+   "name": "Agricultural and Biosystems Engineers Licensure Exam",
+   "short": "Agricultural at Biosystems Engineering",
+   "board": "PRC",
+   "group": "Engineering",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong agricultural and biosystems engineers. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "agricultural and biosystems engineer",
+    "agricultural engineer"
+   ],
+   "next": [
+    {
+     "exam": "Nov 22 and 23, 2027",
+     "deadline": "Oct 25, 2027",
+     "results": "Nov 29, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Palawan, Pangasinan, Tacloban, and Tuguegarao"
+    }
+   ]
+  },
+  {
+   "slug": "aeronautical-engineering",
+   "name": "Aeronautical Engineers Licensure Exam",
+   "short": "Aeronautical Engineering",
+   "board": "PRC",
+   "group": "Engineering",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong aeronautical engineers. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "aeronautical engineer"
+   ],
+   "next": [
+    {
+     "exam": "Nov 8–10, 2027",
+     "deadline": "Oct 11, 2027",
+     "results": "Nov 12, 2027",
+     "places": "NCR, Baguio, Cebu, Davao, Legazpi, Lucena, and Pangasinan"
+    }
+   ]
+  },
+  {
+   "slug": "mining-engineering",
+   "name": "Mining Engineers Licensure Exam",
+   "short": "Mining Engineering",
+   "board": "PRC",
+   "group": "Engineering",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong mining engineers. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "mining engineer"
+   ],
+   "next": [
+    {
+     "exam": "Oct 13–15, 2027",
+     "deadline": "Sep 13, 2027",
+     "results": "Oct 19, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Lucena, and Legazpi"
+    }
+   ]
+  },
+  {
+   "slug": "metallurgical-engineering",
+   "name": "Metallurgical Engineers Licensure Exam",
+   "short": "Metallurgical Engineering",
+   "board": "PRC",
+   "group": "Engineering",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong metallurgical engineers. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "metallurgical engineer"
+   ],
+   "next": [
+    {
+     "exam": "Oct 13–15, 2027",
+     "deadline": "Sep 13, 2027",
+     "results": "Oct 19, 2027",
+     "places": "NCR, Cagayan de Oro, Cebu, and Davao"
+    }
+   ]
+  },
+  {
+   "slug": "naval-architecture",
+   "name": "Naval Architects Licensure Exam",
+   "short": "Naval Architecture",
+   "board": "PRC",
+   "group": "Engineering",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong naval architects. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "naval architect"
+   ],
+   "next": [
+    {
+     "exam": "Oct 4–6, 2027",
+     "deadline": "Sep 6, 2027",
+     "results": "Oct 11, 2027",
+     "places": "NCR and Cebu"
+    }
+   ]
+  },
+  {
+   "slug": "master-plumbing",
+   "name": "Master Plumbers Licensure Exam",
+   "short": "Master Plumbers",
+   "board": "PRC",
+   "group": "Engineering",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong master plumbers. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "master plumber"
+   ],
+   "next": [
+    {
+     "exam": "Feb 22 and 23, 2027",
+     "deadline": "Jan 8, 2027",
+     "results": "Mar 1, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Calapan, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pangasinan, Tacloban, and Tuguegarao"
+    },
+    {
+     "exam": "Jul 10 and 11, 2027",
+     "deadline": "May 26, 2027",
+     "results": "Jul 15, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Calapan, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pangasinan, Tacloban, and Tuguegarao"
+    }
+   ]
+  },
+  {
+   "slug": "professional-mechanical-engineers",
+   "name": "Professional Mechanical Engineers Exam (oral)",
+   "short": "Professional Mechanical Engineers",
+   "board": "PRC",
+   "group": "Engineering",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong professional mechanical engineers. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "professional mechanical engineer"
+   ],
+   "next": [
+    {
+     "exam": "Jan 20–22, 2027",
+     "deadline": "Jan 13, 2027",
+     "results": "Feb 24, 2027",
+     "places": "Lucena"
+    },
+    {
+     "exam": "Jan 27–29, 2027",
+     "deadline": "Jan 20, 2027",
+     "results": "Feb 24, 2027",
+     "places": "Cagayan de Oro"
+    },
+    {
+     "exam": "Feb 25 and 26, 2027",
+     "deadline": "Feb 17, 2027",
+     "results": "Aug 19, 2027",
+     "places": "NCR"
+    },
+    {
+     "exam": "Mar 3–5, 2027",
+     "deadline": "Feb 24, 2027",
+     "results": "Aug 19, 2027",
+     "places": "Davao"
+    },
+    {
+     "exam": "Mar 10–12, 2027",
+     "deadline": "Mar 3, 2027",
+     "results": "Aug 19, 2027",
+     "places": "Pangasinan"
+    },
+    {
+     "exam": "Mar 17–19, 2027",
+     "deadline": "Mar 10, 2027",
+     "results": "Aug 19, 2027",
+     "places": "Tuguegarao"
+    },
+    {
+     "exam": "Apr 14–16, 2027",
+     "deadline": "Apr 7, 2027",
+     "results": "Aug 19, 2027",
+     "places": "Pampanga"
+    },
+    {
+     "exam": "Apr 28–30, 2027",
+     "deadline": "Apr 21, 2027",
+     "results": "Aug 19, 2027",
+     "places": "Cebu"
+    },
+    {
+     "exam": "May 4–6, 2027",
+     "deadline": "Apr 27, 2027",
+     "results": "Aug 19, 2027",
+     "places": "Cagayan de Oro"
+    },
+    {
+     "exam": "May 19–21, 2027",
+     "deadline": "May 12, 2027",
+     "results": "Aug 19, 2027",
+     "places": "Legazpi"
+    },
+    {
+     "exam": "Jun 9–11, 2027",
+     "deadline": "Jun 2, 2027",
+     "results": "Aug 19, 2027",
+     "places": "Lucena"
+    },
+    {
+     "exam": "Jun 14–16, 2027",
+     "deadline": "Jun 7, 2027",
+     "results": "Aug 19, 2027",
+     "places": "Calapan"
+    },
+    {
+     "exam": "Jun 23–25, 2027",
+     "deadline": "Jun 16, 2027",
+     "results": "Aug 19, 2027",
+     "places": "Palawan"
+    },
+    {
+     "exam": "Jun 29–Jul 1, 2027",
+     "deadline": "Jun 22, 2027",
+     "results": "Aug 19, 2027",
+     "places": "Ilocos Sur (Candon)"
+    },
+    {
+     "exam": "Jul 6–8, 2027",
+     "deadline": "Jun 29, 2027",
+     "results": "Aug 19, 2027",
+     "places": "Pagadian"
+    },
+    {
+     "exam": "Jul 22–24, 2027",
+     "deadline": "Jul 15, 2027",
+     "results": "Aug 19, 2027",
+     "places": "Pangasinan"
+    },
+    {
+     "exam": "Jul 26–30, 2027",
+     "deadline": "Jul 20, 2027",
+     "results": "Aug 19, 2027",
+     "places": "Baguio"
+    },
+    {
+     "exam": "Aug 4–6, 2027",
+     "deadline": "Jul 28, 2027",
+     "results": "Dec 9, 2027",
+     "places": "NCR"
+    },
+    {
+     "exam": "Aug 23–25, 2027",
+     "deadline": "Aug 16, 2027",
+     "results": "Dec 9, 2027",
+     "places": "Iloilo"
+    },
+    {
+     "exam": "Aug 30–Sep 1, 2027",
+     "deadline": "Aug 23, 2027",
+     "results": "Dec 9, 2027",
+     "places": "Davao"
+    },
+    {
+     "exam": "Sep 13–17, 2027",
+     "deadline": "Sep 6, 2027",
+     "results": "Dec 9, 2027",
+     "places": "Cebu"
+    },
+    {
+     "exam": "Oct 4–8, 2027",
+     "deadline": "Sep 24, 2027",
+     "results": "Dec 9, 2027",
+     "places": "Baguio"
+    },
+    {
+     "exam": "Oct 18–20, 2027",
+     "deadline": "Oct 11, 2027",
+     "results": "Dec 9, 2027",
+     "places": "NCR"
+    },
+    {
+     "exam": "Oct 27–29, 2027",
+     "deadline": "Oct 20, 2027",
+     "results": "Dec 9, 2027",
+     "places": "Koronadal"
+    },
+    {
+     "exam": "Nov 10–12, 2027",
+     "deadline": "Nov 3, 2027",
+     "results": "Dec 9, 2027",
+     "places": "Butuan"
+    },
+    {
+     "exam": "Nov 24–26, 2027",
+     "deadline": "Nov 17, 2027",
+     "results": "Dec 9, 2027",
+     "places": "Tacloban"
+    },
+    {
+     "exam": "Nov 29–Dec 1, 2027",
+     "deadline": "Nov 22, 2027",
+     "results": "Dec 9, 2027",
+     "places": "Cagayan de Oro"
+    },
+    {
+     "exam": "Dec 6–8, 2027",
+     "deadline": "Nov 29, 2027",
+     "results": "Dec 9, 2027",
+     "places": "Cebu"
+    },
+    {
+     "exam": "Dec 13–15, 2027",
+     "deadline": "Dec 6, 2027",
+     "results": "Dec 20, 2027",
+     "places": "NCR"
+    }
+   ]
+  },
+  {
+   "slug": "professional-electrical-engineers",
+   "name": "Professional Electrical Engineers Exam (oral)",
+   "short": "Professional Electrical Engineers",
+   "board": "PRC",
+   "group": "Engineering",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong professional electrical engineers. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "professional electrical engineer"
+   ],
+   "next": [
+    {
+     "exam": "Jan 12–15, 2027",
+     "deadline": "Jan 5, 2027",
+     "results": "May 4, 2027",
+     "places": "NCR",
+     "part": "FOE*"
+    },
+    {
+     "exam": "Feb 23–25, 2027",
+     "deadline": "Feb 16, 2027",
+     "results": "May 4, 2027",
+     "places": "Cebu",
+     "part": "FOE"
+    },
+    {
+     "exam": "Mar 2–4, 2027",
+     "deadline": "Feb 23, 2027",
+     "results": "May 4, 2027",
+     "places": "Lucena",
+     "part": "POI** and FOE"
+    },
+    {
+     "exam": "Mar 17–19, 2027",
+     "deadline": "Mar 10, 2027",
+     "results": "May 4, 2027",
+     "places": "Davao",
+     "part": "FOE"
+    },
+    {
+     "exam": "Apr 17 and 18, 2027",
+     "deadline": "Apr 6, 2027",
+     "results": "May 4, 2027",
+     "places": "NCR",
+     "part": "FOE"
+    },
+    {
+     "exam": "Apr 19, 2027",
+     "deadline": "Apr 6, 2027",
+     "results": "Not Applicable",
+     "places": "NCR",
+     "part": "POI"
+    },
+    {
+     "exam": "Apr 27 and 28, 2027",
+     "deadline": "Apr 20, 2027",
+     "results": "May 4,0 2027",
+     "places": "Legazpi",
+     "part": "FOE and POI"
+    },
+    {
+     "exam": "May 25 and 26, 2027",
+     "deadline": "May 18, 2027",
+     "results": "Sep 9, 2027",
+     "places": "Baguio",
+     "part": "FOE and POI"
+    },
+    {
+     "exam": "Aug 16–18, 2027",
+     "deadline": "Aug 9, 2027",
+     "results": "Sep 9, 2027",
+     "places": "NCR",
+     "part": "FOE"
+    }
+   ]
+  },
+  {
+   "slug": "professional-electronics-engineers",
+   "name": "Professional Electronics Engineers Exam (oral)",
+   "short": "Professional Electronics Engineers",
+   "board": "PRC",
+   "group": "Engineering",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong professional electronics engineers. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "professional electronics engineer"
+   ],
+   "next": [
+    {
+     "exam": "Jan 21 and 22, 2027",
+     "deadline": "Jan 14, 2027",
+     "results": "Apr 27, 2027",
+     "places": "NCR"
+    },
+    {
+     "exam": "Feb 4 and 5, 2027",
+     "deadline": "Jan 28, 2027",
+     "results": "Apr 27, 2027",
+     "places": "Koronadal"
+    },
+    {
+     "exam": "Mar 10, 2027",
+     "deadline": "Mar 3, 2027",
+     "results": "Apr 27, 2027",
+     "places": "Tuguegarao"
+    },
+    {
+     "exam": "Jun 24 and 25, 2026",
+     "deadline": "Jun 17, 2026",
+     "results": "Oct 22, 2027",
+     "places": "Baguio",
+     "note": "Ganito ang nakasulat sa PRC schedule (2026); malamang typo ito at 2027 ang tamang taon. Kumpirmahin sa PRC."
+    },
+    {
+     "exam": "Aug 19 and 20, 2027",
+     "deadline": "Aug 12, 2027",
+     "results": "Oct 22, 2027",
+     "places": "NCR"
+    },
+    {
+     "exam": "Sep 9 and 10, 2027",
+     "deadline": "Sep 2, 2027",
+     "results": "Oct 22, 2027",
+     "places": "Iloilo"
+    },
+    {
+     "exam": "Oct 6, 2027",
+     "deadline": "Sep 29, 2027",
+     "results": "Oct 22, 2027",
+     "places": "Cebu"
+    },
+    {
+     "exam": "Nov 17, 2027",
+     "deadline": "Nov 10, 2027",
+     "results": "Dec 20, 2027",
+     "places": "Cebu"
+    },
+    {
+     "exam": "Dec 8, 2027",
+     "deadline": "Dec 1, 2027",
+     "results": "Dec 20, 2027",
+     "places": "Tacloban"
+    }
+   ]
+  },
+  {
+   "slug": "architecture",
+   "name": "Architects Licensure Exam",
+   "short": "Architecture",
+   "board": "PRC",
+   "group": "Architecture at Design",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong architects. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "architect licensure",
+    "architects licensure",
+    "architecture board",
+    "architects board"
+   ],
+   "next": [
+    {
+     "exam": "Jan 19 and 21, 2027",
+     "deadline": "Dec 14, 2026",
+     "results": "Jan 27, 2027",
+     "places": "NCR, Baguio, Cagayan de Oro, Cebu, Davao, Iloilo, Legazpi, Lucena, Pangasinan, Tacloban, Tuguegarao, and Zamboanga"
+    },
+    {
+     "exam": "Jun 8 and 10, 2027",
+     "deadline": "Apr 26, 2027",
+     "results": "Jun 16, 2027",
+     "places": "NCR, Baguio, Cagayan de Oro, Cebu, Davao, Iloilo, Legazpi, Lucena, Palawan, Pampanga, Pangasinan, Tacloban, Tuguegarao, and Zamboanga"
+    }
+   ]
+  },
+  {
+   "slug": "interior-design",
+   "name": "Interior Designers Licensure Exam",
+   "short": "Interior Design",
+   "board": "PRC",
+   "group": "Architecture at Design",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong interior designers. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "interior designer"
+   ],
+   "next": [
+    {
+     "exam": "Jul 5–7, 2027",
+     "deadline": "Jun 7, 2027",
+     "results": "Jul 26, 2027",
+     "places": "NCR, Cebu, Davao, and Pangasinan"
+    }
+   ]
+  },
+  {
+   "slug": "landscape-architecture",
+   "name": "Landscape Architects Licensure Exam",
+   "short": "Landscape Architecture",
+   "board": "PRC",
+   "group": "Architecture at Design",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong landscape architects. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "landscape architect"
+   ],
+   "next": [
+    {
+     "exam": "Jul 13–15, 2027",
+     "deadline": "Jun 14, 2027",
+     "results": "Jul 19, 2027",
+     "places": "NCR and Cebu"
+    }
+   ]
+  },
+  {
+   "slug": "environmental-planning",
+   "name": "Environmental Planners Licensure Exam",
+   "short": "Environmental Planning",
+   "board": "PRC",
+   "group": "Architecture at Design",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong environmental planners. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "environmental planner"
+   ],
+   "next": [
+    {
+     "exam": "May 24 and 25, 2027",
+     "deadline": "Apr 26, 2027",
+     "results": "May 27, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pangasinan, and Tuguegarao"
+    }
+   ]
+  },
+  {
+   "slug": "real-estate",
+   "name": "Real Estate Brokers, Appraisers at Consultants Licensure Exams",
+   "short": "Real Estate (Broker, Appraiser, Consultant)",
+   "board": "PRC",
+   "group": "Business at Real Estate",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong real estate brokers, real estate appraisers at real estate consultants. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "real estate broker",
+    "real estate appraiser",
+    "real estate consultant"
+   ],
+   "next": [
+    {
+     "exam": "Apr 29, 2027",
+     "deadline": "Mar 30, 2027",
+     "results": "May 5, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pangasinan, Tacloban, and Tuguegarao",
+     "part": "Real Estate Brokers"
+    },
+    {
+     "exam": "Aug 31, 2027",
+     "deadline": "Jul 30, 2027",
+     "results": "Sep 6, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pangasinan, Tacloban, and Tuguegarao",
+     "part": "Real Estate Appraisers"
+    },
+    {
+     "exam": "Sep 6, 2027",
+     "deadline": "Aug 9, 2027",
+     "results": "Sep 27, 2027",
+     "places": "NCR, Cebu, and Davao",
+     "part": "Real Estate Consultants — Written"
+    },
+    {
+     "exam": "Sep 21–23, 2027",
+     "deadline": "Aug 9, 2027",
+     "results": "Sep 27, 2027",
+     "places": "NCR",
+     "part": "Real Estate Consultants — Revalida"
+    }
+   ]
+  },
+  {
+   "slug": "customs-brokers",
+   "name": "Customs Brokers Licensure Exam",
+   "short": "Customs Brokers",
+   "board": "PRC",
+   "group": "Business at Real Estate",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong customs brokers. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "customs broker"
+   ],
+   "next": [
+    {
+     "exam": "Nov 16 and 17, 2027",
+     "deadline": "Oct 18, 2027",
+     "results": "Nov 22, 2027",
+     "places": "NCR, Baguio, Butuan, Cebu, Lucena, Davao, and Koronadal"
+    }
+   ]
+  },
+  {
+   "slug": "psychology",
+   "name": "Psychometricians at Psychologists Licensure Exams",
+   "short": "Psychometricians at Psychologists",
+   "board": "PRC",
+   "group": "Education at Social Sciences",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong psychometricians at psychologists. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "psychometrician",
+    "psychologist"
+   ],
+   "next": [
+    {
+     "exam": "Aug 26 and 27, 2027",
+     "deadline": "Jul 6, 2027",
+     "results": "Sep 1, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Palawan, Pampanga, Pangasinan, and Tuguegarao",
+     "part": "Psychologists"
+    },
+    {
+     "exam": "Aug 26 and 27, 2027",
+     "deadline": "Jul 6, 2027",
+     "results": "Sep 7, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Calapan, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Palawan, Pampanga, Pangasinan, Tacloban, Tuguegarao and Zamboanga",
+     "part": "Psychometricians"
+    }
+   ]
+  },
+  {
+   "slug": "guidance-counseling",
+   "name": "Guidance Counselors Licensure Exam",
+   "short": "Guidance Counseling",
+   "board": "PRC",
+   "group": "Education at Social Sciences",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong guidance counselors. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "guidance counselor"
+   ],
+   "next": [
+    {
+     "exam": "Aug 9 and 10, 2027",
+     "deadline": "Jul 12, 2027",
+     "results": "Aug 12, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Lucena, Pangasinan, and Tuguegarao"
+    }
+   ]
+  },
+  {
+   "slug": "social-work",
+   "name": "Social Workers Licensure Exam",
+   "short": "Social Work",
+   "board": "PRC",
+   "group": "Education at Social Sciences",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong social workers. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "social worker"
+   ],
+   "next": [
+    {
+     "exam": "Sep 8–10, 2027",
+     "deadline": "Aug 9, 2027",
+     "results": "Sep 17, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Calapan, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pampanga, Pangasinan, Tacloban, Tuguegarao, and Zamboanga"
+    }
+   ]
+  },
+  {
+   "slug": "librarians",
+   "name": "Librarians Licensure Exam",
+   "short": "Librarians",
+   "board": "PRC",
+   "group": "Education at Social Sciences",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong librarians. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "librarian"
+   ],
+   "next": [
+    {
+     "exam": "Sep 22 and 23, 2027",
+     "deadline": "Aug 23, 2027",
+     "results": "Sep 28, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pampanga, Pangasinan, Tacloban and Tuguegarao"
+    }
+   ]
+  },
+  {
+   "slug": "agriculture",
+   "name": "Agriculturists Licensure Exam",
+   "short": "Agriculture",
+   "board": "PRC",
+   "group": "Agriculture, Science at Environment",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong agriculturists. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "agriculturist"
+   ],
+   "next": [
+    {
+     "exam": "Dec 6–8, 2027",
+     "deadline": "Nov 8, 2027",
+     "results": "Dec 16, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Calapan, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pangasinan, Tacloban, Tuguegarao, Zamboanga, and Santiago (Isabela)"
+    }
+   ]
+  },
+  {
+   "slug": "forestry",
+   "name": "Professional Foresters Licensure Exam",
+   "short": "Forestry",
+   "board": "PRC",
+   "group": "Agriculture, Science at Environment",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong professional foresters. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "forester"
+   ],
+   "next": [
+    {
+     "exam": "Oct 7 and 8, 2027",
+     "deadline": "Sep 7, 2027",
+     "results": "Oct 13, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pangasinan, Tacloban, and Tuguegarao"
+    }
+   ]
+  },
+  {
+   "slug": "fisheries",
+   "name": "Fisheries Professionals Licensure Exam",
+   "short": "Fisheries",
+   "board": "PRC",
+   "group": "Agriculture, Science at Environment",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong fisheries professionals. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "fisheries professional",
+    "fisheries technologist"
+   ],
+   "next": [
+    {
+     "exam": "Oct 11 and 12, 2027",
+     "deadline": "Sep 13, 2027",
+     "results": "Oct 18, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Calapan, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pangasinan, Tacloban, and Tuguegarao"
+    }
+   ]
+  },
+  {
+   "slug": "chemistry",
+   "name": "Chemists at Chemical Technicians Licensure Exams",
+   "short": "Chemistry",
+   "board": "PRC",
+   "group": "Agriculture, Science at Environment",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong chemists at chemical technicians. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "chemist licensure",
+    "chemists licensure",
+    "chemical technician"
+   ],
+   "next": [
+    {
+     "exam": "Oct 19, 2027",
+     "deadline": "Sep 20, 2027",
+     "results": "Oct 26, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pangasinan, Tacloban, Tuguegarao, and Zamboanga",
+     "part": "Chemical Technicians"
+    },
+    {
+     "exam": "Oct 20 and 21, 2027",
+     "deadline": "Sep 20, 2027",
+     "results": "Oct 26, 2027",
+     "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Palawan, Pangasinan, Tacloban, and Tuguegarao",
+     "part": "Chemists"
+    }
+   ]
+  },
+  {
+   "slug": "geology",
+   "name": "Geologists Licensure Exam",
+   "short": "Geology",
+   "board": "PRC",
+   "group": "Agriculture, Science at Environment",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong geologists. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "geologist"
+   ],
+   "next": [
+    {
+     "exam": "Nov 24–26, 2027",
+     "deadline": "Oct 25, 2027",
+     "results": "Dec 1, 2027",
+     "places": "NCR"
+    }
+   ]
+  },
+  {
+   "slug": "food-technology",
+   "name": "Professional Food Technologists Licensure Exam",
+   "short": "Food Technology",
+   "board": "PRC",
+   "group": "Agriculture, Science at Environment",
+   "about": "Ang PRC board exam para sa mga gustong maging lisensyadong professional food technologists. Narito ang schedule ng 2027 exams, filing deadline, target na labas ng resulta at testing centers, ayon sa PRC.",
+   "keywords": [
+    "food technologist"
+   ],
+   "next": [
+    {
+     "exam": "Aug 11 and 12, 2027",
+     "deadline": "Jul 12, 2027",
+     "results": "Aug 17, 2027",
+     "places": "NCR, Baguio, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pangasinan, and Tuguegarao"
     }
    ]
   }

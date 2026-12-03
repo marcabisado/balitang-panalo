@@ -60,26 +60,52 @@ KEYWORDS = [
     ("civil-engineering", ["civil engineer"]),
     ("physicians", ["physician licensure", "physicians licensure", "ple ", "medical board exam", "physician board"]),
 ]
-EXAMWORDS = ["board exam", "licensure", "passers", "topnotcher", "passing rate", "results", "bar exam", "tops"]
+EXAMWORDS = ["board exam", "licensure exam", "licensure examination", "passers", "topnotcher", "passing rate", "bar exam", "exam results"]
+EXTRA_KW = []   # filled from exams.json "keywords" in build()
 
 
 def guess_exam(s):
     t = " " + " ".join([s.get("title", ""), s.get("summary", "")]).lower() + " "
     if not any(w in t for w in EXAMWORDS):
         return None
-    for slug, words in KEYWORDS:
+    for slug, words in KEYWORDS + EXTRA_KW:
         if any(w in t for w in words):
             return slug
     return None
 
 
-def sched_table(rows, with_name=False, exams=None):
-    head = ("<th>Exam</th>" if with_name else "") + "<th>Petsa ng exam</th><th>Huling araw ng filing</th><th>Target na labas ng resulta</th>"
+def sched_table(rows, with_name=False, places=False):
+    parts = any(r.get("part") for r in rows)
+    head = (("<th>Board exam</th>" if with_name else "") + ("<th>Exam</th>" if parts else "")
+            + "<th>Petsa ng exam</th><th>Huling araw ng filing</th><th>Target na labas ng resulta</th>"
+            + ("<th>Testing centers</th>" if places else ""))
     trs = []
     for r in rows:
         name = f'<td data-l="Board exam"><a href="{r["slug"]}.html">{e(r["name"])}</a></td>' if with_name else ""
-        trs.append(f'<tr>{name}<td data-l="Petsa">{e(r["exam"])}</td><td data-l="Filing">{e(r.get("deadline"))}</td><td data-l="Resulta">{e(r.get("results"))}</td></tr>')
+        pt = f'<td data-l="Exam">{e(r.get("part"))}</td>' if parts else ""
+        note = f'<br><small class="note">{e(r["note"])}</small>' if r.get("note") else ""
+        pl = f'<td data-l="Saan">{e(r.get("places") or "—")}</td>' if places else ""
+        trs.append(f'<tr>{name}{pt}<td data-l="Petsa">{e(r["exam"])}{note}</td><td data-l="Filing">{e(r.get("deadline"))}</td><td data-l="Resulta">{e(r.get("results"))}</td>{pl}</tr>')
     return f'<table class="sched"><thead><tr>{head}</tr></thead><tbody>{"".join(trs)}</tbody></table>'
+
+
+MON = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+
+
+def first_date(text):
+    """First calendar date in strings like 'Jan 19 and 21, 2027', 'Jun 29–Jul 1, 2027', 'Apr 5, 6, 12 at 13, 2027'."""
+    import re
+    m = re.search(r"([A-Za-z]{3})[a-z]*\.? (\d{1,2}).*?(\d{4})", str(text))
+    if not m or m.group(1).lower() not in MON:
+        return None
+    try:
+        return datetime(int(m.group(3)), MON[m.group(1).lower()], int(m.group(2))).date()
+    except ValueError:
+        return None
+
+
+GROUPS = ["Pinaka-inaabangan", "Health", "Engineering", "Architecture at Design", "Business at Real Estate",
+          "Education at Social Sciences", "Agriculture, Science at Environment"]
 
 
 def story_list(items, up="../"):
@@ -94,6 +120,8 @@ def build(stories, css):
     data = json.load(open(os.path.join(ROOT, "exams.json"), encoding="utf-8"))
     exams = data["exams"]
     os.makedirs(os.path.join(ROOT, DIR), exist_ok=True)
+    EXTRA_KW[:] = [(x["slug"], x["keywords"]) for x in exams if x.get("keywords")]
+    today = datetime.now(timezone(timedelta(hours=8))).date()
     tagged = []
     for s in stories:
         if not s.get("slug"):
@@ -119,7 +147,7 @@ def build(stories, css):
                 f'<h1>{e(x["short"])} Board Exam Results at Schedule 2027</h1><p class="sum">{e(x["about"])}</p>'
                 + (f'<section class="box"><h2>Pinakabagong resulta: {e(lt.get("label"))}</h2><ul class="facts">{facts}</ul></section>' if facts else "")
                 + (f'<h2>Mga balita tungkol sa {e(x["short"])} board exam</h2>{story_list(mine)}' if mine else "")
-                + f'<h2>Susunod na {e(x["short"])} board exam</h2>{sched_table(rows)}'
+                + f'<h2>Schedule ng {e(x["short"])} board exam</h2>{sched_table(rows, places=any(r.get("places") for r in rows))}'
                 + (f'<p class="note">{e(x.get("nextNote"))}{srcs}</p>' if x.get("nextNote") or srcs else "")
                 + (sch_note if x["board"] == "PRC" else "")
                 + f'<p>{official}</p>'
@@ -133,17 +161,38 @@ def build(stories, css):
         out.append(f"{DIR}/{x['slug']}.html")
 
     # hub
-    allrows = [dict(r, slug=x["slug"], name=x["short"]) for x in exams for r in x.get("next", [])[:1]]
-    cards = '<ul class="cards">' + "".join(
-        f'<li><a href="{x["slug"]}.html">{e(x["short"])}<small>Susunod: {e((x.get("next") or [{}])[0].get("exam", "TBA"))}</small></a></li>' for x in exams) + "</ul>"
+    def upcoming(x):
+        for r in x.get("next", []):
+            d0 = first_date(r.get("exam"))
+            if d0 and d0 >= today:
+                return r, d0
+        return None, None
+    soon = []
+    for x in exams:
+        for r in x.get("next", []):
+            d0 = first_date(r.get("exam"))
+            if d0 and today <= d0 <= today + timedelta(days=75):
+                soon.append((d0, dict(r, slug=x["slug"], name=x["short"])))
+    soon.sort(key=lambda t: t[0])
+    secs = []
+    for g in GROUPS + sorted({x.get("group", "Iba pa") for x in exams} - set(GROUPS)):
+        xs = [x for x in exams if x.get("group", "Iba pa") == g]
+        if not xs:
+            continue
+        lis = []
+        for x in sorted(xs, key=lambda x: x["short"].lower()) if g != GROUPS[0] else xs:
+            r, _ = upcoming(x)
+            lis.append(f'<li><a href="{x["slug"]}.html">{e(x["short"])}<small>Susunod: {e(r["exam"] if r else "TBA")}</small></a></li>')
+        secs.append(f'<h2>{e(g)}</h2><ul class="cards">{"".join(lis)}</ul>')
     body = ('<h1>Board Exam Results at Schedule 2027</h1>'
-            '<p class="sum">Mga pinakabagong resulta, topnotchers at top schools sa PRC board exams at Bar, kasama ang schedule ng susunod na exam. Ina-update tuwing may bagong resulta.</p>'
-            f'{cards}'
+            f'<p class="sum">Lahat ng {len(exams)} board exam ng PRC at ang Bar: schedule ng 2027 exams, filing deadline, target na labas ng resulta, testing centers, at mga pinakabagong resulta at topnotchers. Ina-update tuwing may bagong resulta.</p>'
             '<section class="box"><h2>🎉 Pasado ka na?</h2><p><a href="pasado-ka-na.html">Step-by-step: oath-taking, PRC registration at PRC ID →</a></p></section>'
             + (f'<h2>Pinakabagong balita sa board exams</h2>{story_list(srt[:12])}' if srt else "")
-            + f'<h2>Susunod na exams</h2>{sched_table(allrows, with_name=True)}{sch_note}'
+            + (f'<h2>Mga exam sa susunod na 75 araw</h2>{sched_table([r for _, r in soon], with_name=True)}' if soon else "")
+            + "".join(secs) + sch_note +
             f'<p>Opisyal na resulta ng PRC: <a href="{PRC_RESULTS}" rel="noopener">prc.gov.ph</a>. Ang Bar results ay mula sa Supreme Court.</p>')
-    desc = "Board exam results at schedule 2027: Nursing, LET, Criminology, CPA, Civil Engineering, Physicians at Bar. Pinakabagong resulta, topnotchers at petsa ng susunod na exam."
+    desc = ("Board exam results at schedule 2027 ng lahat ng PRC board exams at Bar: Nursing, LET, Criminology, CPA, Engineering, "
+            "Medical Technology, Pharmacy, Architecture at iba pa. Petsa ng exam, filing deadline at labas ng resulta.")
     open(os.path.join(ROOT, DIR, "index.html"), "w", encoding="utf-8").write(page(f"{DIR}/", "Board Exam Results at Schedule 2027", desc, body, css))
     out.insert(0, f"{DIR}/")
 
