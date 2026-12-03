@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:00:00+08:00",
+ "updated": "2026-12-03T14:10:00+08:00",
  "weekly": {
   "label": "Nov 30–Dec 6, 2026",
   "top": [
@@ -16,6 +16,18 @@
   ]
  },
  "stories": [
+  {
+   "id": "s059",
+   "date": "2026-12-03",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Infinite Radio Calbayog",
+   "title": "DSWD: ₱10K Tuloy Kolehiyo at Tuloy Trabaho para sa 4Ps students",
+   "summary": "Pinalawig ng DSWD ang tulong sa qualified 4Ps students pagkatapos ng senior high: ₱10,000 Tuloy Kolehiyo para sa papasok sa college, ₱5,000 Tuloy Aral para sa undergraduate, diploma at TVET students, at ₱10,000 Tuloy Trabaho para sa graduates na maghahanap ng trabaho o magnenegosyo.",
+   "url": "https://ircalbayog.com/tulong-sa-4ps-students-pinalawig-ng-dswd/",
+   "slug": "dswd-10k-tuloy-kolehiyo-at-tuloy-trabaho-para-sa-s059",
+   "added": "2026-12-03T14:08:04+08:00"
+  },
   {
    "id": "s057",
    "date": "2026-12-03",
