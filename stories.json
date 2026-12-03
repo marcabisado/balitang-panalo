@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:05:00+08:00",
+ "updated": "2026-12-03T10:25:00+08:00",
  "weekly": {
   "label": "Nov 30–Dec 6, 2026",
   "top": [
@@ -115,7 +115,14 @@
    "url": "https://www.sunstar.com.ph/davao/dcpo-launches-10th-christmas-gift-giving-for-kids",
    "region": "Davao City",
    "slug": "pamaskong-handog-para-sa-davao-kids-ika-10-taon-s052",
-   "added": "2026-12-03T08:01:55+08:00"
+   "added": "2026-12-03T08:01:55+08:00",
+   "when": [
+    {
+     "date": "2026-12-18",
+     "what": "Huling Pamaskong Handog ng DCPO sa Paquibato District",
+     "type": "Event"
+    }
+   ]
   },
   {
    "id": "s053",

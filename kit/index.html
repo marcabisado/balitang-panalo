@@ -62,7 +62,7 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
   <div class="how">
     <b>Paano gamitin:</b>
     <ol>
-      <li>Buksan ang araw ngayon. Bawat card ay isang post, naka-ayos ayon sa oras.</li>
+      <li>Buksan ang araw ngayon. Bawat card ay isang post, naka-ayos ayon sa oras. Ang pinakamahalagang balita ang nauuna (#1, #2…).</li>
       <li>I-tap ang <b>Download</b> para sa reel o image.</li>
       <li>Sa bawat channel, i-tap ang <b>Copy</b> at i-paste sa app. Facebook + Instagram: isang post lang sa Meta Business Suite, naka-tick ang dalawa.</li>
       <li>Reels: walang tunog ang file, kaya magdagdag ng music mula sa library ng bawat app.</li>
@@ -70,7 +70,7 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
     </ol>
   </div>
   <div id="days"></div>
-  <footer>Ginagawa ito ni Claude tuwing Lunes at Miyerkules · <a href="../">balita.dunong.org</a></footer>
+  <footer>Ginagawa ito ni Claude araw-araw: lahat ng bagong balita, naka-iskedyul mula 10 AM hanggang 11 PM ayon sa importance ·<a href="../">balita.dunong.org</a></footer>
 </main>
 <script>
 (function(){
@@ -136,7 +136,17 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
   }
   fetch('../kit.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(k){
     document.getElementById('upd').textContent='Huling update: '+(k.updated||'—').replace('T',' ').slice(0,16)+(k.label?' · '+k.label:'');
-    var posts=(k.posts||[]).slice().sort(function(a,b){return (a.date+(a.order||0)).localeCompare(b.date+(b.order||0));});
+    function mins(t){
+      var s=String(t||'').trim().toLowerCase();
+      if(/^12\s*(nn|noon)/.test(s))return 720;
+      var m=s.match(/^(\d{1,2})(?::(\d{2}))?\s*(?:[–-]\s*\d{1,2}(?::\d{2})?\s*)?(am|pm)/);
+      if(!m)return -1;
+      var h=+m[1]%12+(m[3]==='pm'?12:0);
+      return h*60+(+m[2]||0);
+    }
+    var posts=(k.posts||[]).slice().sort(function(a,b){
+      return a.date<b.date?-1:a.date>b.date?1:(mins(a.time)-mins(b.time))||((a.order||0)-(b.order||0));
+    });
     var today=manilaToday(),by={},order=[];
     posts.forEach(function(p){if(!by[p.date]){by[p.date]=[];order.push(p.date);}by[p.date].push(p);});
     var out='';
