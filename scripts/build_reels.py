@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
-"""Make vertical (9:16) Facebook Reels from stories.json. Silent on purpose: add music in Facebook's
-reel editor (its licensed library), so there are no copyright problems.
+"""Make vertical (9:16) Facebook Reels from stories.json.
+
+Music: if assets/music/reel-music.mp3 exists (the owner's royalty-free track, "Breaking News" by
+Afterlight), every reel gets it as background music: looped if the reel is longer, at MUSIC_VOLUME,
+fading in over 0.5 s and out over the last 2 s. Without that file the reels are silent.
 
 Usage (from the repo root):
   python3 scripts/build_reels.py top10            -> reels/top10-latest.mp4 (the day's Top 10 reel; see top10_plan)
@@ -166,8 +169,11 @@ def read_secs(text, lo, hi):
     words = len(" ".join(text if isinstance(text, list) else [text]).split())
     return round(min(hi, max(lo, 1.5 + words / 3.0)), 1)
 
+MUSIC = os.path.join(ROOT, "assets", "music", "reel-music.mp3")
+MUSIC_VOLUME = 0.6
+
 def render(slides, out):
-    """slides: list of (PIL image, seconds). Gentle crossfades; H.264 + silent AAC track."""
+    """slides: list of (PIL image, seconds). Gentle crossfades; H.264 + AAC (music or silence)."""
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         args, fade = ["ffmpeg", "-y", "-loglevel", "error"], 0.4
@@ -175,16 +181,24 @@ def render(slides, out):
             p = os.path.join(tmp, f"{i}.png"); img.save(p)
             args += ["-loop", "1", "-t", f"{dur + fade:.2f}", "-i", p]
         total = sum(dur for _, dur in slides) + fade
-        args += ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]
         chain, last, offset = [], "0:v", 0.0
+        if os.path.exists(MUSIC):
+            args += ["-stream_loop", "-1", "-i", MUSIC]
+            chain.append(f"[{len(slides)}:a]atrim=0:{total:.2f},asetpts=PTS-STARTPTS,volume={MUSIC_VOLUME},"
+                         f"afade=t=in:d=0.5,afade=t=out:st={max(0, total - 2):.2f}:d=2,"
+                         f"aformat=sample_rates=44100:channel_layouts=stereo[aout]")
+            amap = "[aout]"
+        else:
+            args += ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]
+            amap = f"{len(slides)}:a"
         for i in range(1, len(slides)):
             offset += slides[i - 1][1]
             lab = f"v{i}"
             chain.append(f"[{last}][{i}:v]xfade=transition=fade:duration={fade}:offset={offset:.2f}[{lab}]")
             last = lab
         chain.append(f"[{last}]format=yuv420p,fps=30[vout]")
-        args += ["-filter_complex", ";".join(chain), "-map", "[vout]", "-map", f"{len(slides)}:a",
-                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-c:a", "aac", "-b:a", "64k",
+        args += ["-filter_complex", ";".join(chain), "-map", "[vout]", "-map", amap,
+                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-c:a", "aac", "-b:a", "128k",
                  "-shortest", "-movflags", "+faststart", out]
         subprocess.run(args, check=True)
     print("wrote", out)

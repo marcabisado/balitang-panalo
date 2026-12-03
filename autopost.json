@@ -1,5 +1,6 @@
 {
- "enabled": false,
+ "enabled": true,
+ "start_date": "2026-12-04",
  "facebook": true,
  "instagram": true,
  "page_id": "1529742570216001",

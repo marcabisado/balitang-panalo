@@ -35,6 +35,7 @@ IG_ONLY_LINE = re.compile(r"^\s*\(Link sa bio sa Instagram\)\s*$", re.I | re.M)
 
 DEFAULTS = {
     "enabled": False,
+    "start_date": "",
     "facebook": True,
     "instagram": True,
     "page_id": "",
@@ -264,7 +265,7 @@ def due_posts(kit, log, cfg, now):
     grace = int(float(cfg["grace_hours"]) * 60)
     out = []
     for p in kit.get("posts", []):
-        if p.get("date") != today or not p.get("fbig"):
+        if p.get("date") != today or not p.get("fbig") or today < str(cfg.get("start_date") or ""):
             continue
         t = parse_time(p.get("time"))
         if t is None or t > mins_now or mins_now - t > grace:
@@ -323,7 +324,8 @@ def main():
             pass  # Page tokens can't list permissions; fine
         print("Due right now: " + (", ".join(f"{p.get('time')} {p.get('title', '')[:40]}"
                                               for _, p, *_ in due_posts(kit, log, cfg, now)) or "none"))
-        print("Auto-posting is " + ("ON" if cfg["enabled"] else "OFF (set \"enabled\": true in autopost.json)"))
+        print("Auto-posting is " + ("ON" if cfg["enabled"] else "OFF (set \"enabled\": true in autopost.json)")
+              + (f", starting {cfg['start_date']}" if cfg.get("start_date") else ""))
         return 0
 
     if not cfg["enabled"]:

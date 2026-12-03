@@ -97,7 +97,7 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
   }
   var texts=[],AUTO={enabled:false,fb:true,ig:true},ALOG={};
   function autoLine(p){
-    if(!AUTO.enabled)return '';
+    if(!AUTO.enabled||p.date<AUTO.start)return '';
     var key=[p.date,String(p.time||''),p.file||p.image||p.title||''].join('|'),e=ALOG[key]||{};
     var parts=[],bad=[],t=function(x){return x?String(x).slice(11,16):'';};
     [['fb','Facebook'],['ig','Instagram']].forEach(function(x){
@@ -157,9 +157,9 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
       .catch(function(){return null;});
   }
   Promise.all([getJSON('autopost.json'),getJSON('autopost-log.json')]).then(function(x){
-    var c=x[0]||{};AUTO={enabled:!!c.enabled,fb:c.facebook!==false,ig:c.instagram!==false,tries:c.max_tries||3};
+    var c=x[0]||{};AUTO={enabled:!!c.enabled,fb:c.facebook!==false,ig:c.instagram!==false,tries:c.max_tries||3,start:c.start_date||''};
     ALOG=(x[1]&&x[1].posts)||{};
-    if(AUTO.enabled){var li=document.getElementById('how-fbig');if(li)li.innerHTML='<b>Facebook at Instagram: automatic na.</b> Kusa itong ipo-post sa oras ng bawat card. Ang TikTok at YouTube na lang ang i-post: i-tap ang <b>Copy</b> at i-paste sa app. Kapag may pulang ⚠️ sa card, i-post iyon nang mano-mano sa Facebook o Instagram.';}
+    if(AUTO.enabled&&manilaToday()>=AUTO.start){var li=document.getElementById('how-fbig');if(li)li.innerHTML='<b>Facebook at Instagram: automatic na.</b> Kusa itong ipo-post sa oras ng bawat card. Ang TikTok at YouTube na lang ang i-post: i-tap ang <b>Copy</b> at i-paste sa app. Kapag may pulang ⚠️ sa card, i-post iyon nang mano-mano sa Facebook o Instagram.';}
     return fetch('../kit.json',{cache:'no-store'});
   }).then(function(r){return r.json();}).then(function(k){
     document.getElementById('upd').textContent='Huling update: '+(k.updated||'—').replace('T',' ').slice(0,16)+(k.label?' · '+k.label:'');
