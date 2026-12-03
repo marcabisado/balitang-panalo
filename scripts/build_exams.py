@@ -7,7 +7,9 @@
 Stories in stories.json with "exam": "<slug>" are listed on that exam's page and on the hub.
 Returns the list of page paths for the sitemap.
 """
-import json, os, html
+import json, os, html, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from share import JS as SHARE_JS, bar as share_bar
 from datetime import datetime, timezone, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -43,9 +45,10 @@ def page(path, title, desc, body, css, up="../", ld=None):
 {EXTRA_CSS}</style><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "1e44b1f675a64f3a876abb4aa68a72d7"}}'></script><!-- End Cloudflare Web Analytics --></head><body>
 <header><a href="{up}">☀ Balitang Panalo</a><span class="soc"><a class="fb" href="https://www.facebook.com/profile.php?id=61596695147756" rel="noopener">Facebook</a> <a class="fb" href="https://www.tiktok.com/@balitang.panalo" rel="noopener">TikTok</a> <a class="fb" href="https://www.youtube.com/@BalitangPanalo" rel="noopener">YouTube</a> <a class="fb" href="https://www.instagram.com/balitangpanalo/" rel="noopener">Instagram</a></span></header>
 <main>{body}
+{share_bar(url, title)}
 <section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script><script>(function(s){{function c(){{s.style.display='';var v=[].some.call(s.children,function(n){{return n.tagName!=='SCRIPT'&&n.offsetHeight>0}});s.style.display=v?'':'none'}}setTimeout(c,4000);new MutationObserver(function(){{setTimeout(c,300)}}).observe(s,{{childList:true,subtree:true}})}})(document.currentScript.closest('section')||document.currentScript.parentNode)</script></section>
 <p><a href="{up}{DIR}/">Lahat ng board exam</a> · <a href="{up}kalendaryo/">Kalendaryo</a> · <a href="{up}">← Lahat ng good news</a></p></main>
-<footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · <a href="{up}tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="{up}tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a> · <a href="{up}privacy.html">Privacy policy</a></footer>
+{SHARE_JS}<footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · <a href="{up}tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="{up}tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a> · <a href="{up}privacy.html">Privacy policy</a></footer>
 </body></html>
 """
 

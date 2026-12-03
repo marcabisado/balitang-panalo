@@ -38,6 +38,7 @@ import json, os, html, sys
 from datetime import date, datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from share import JS as SHARE_JS, bar as share_bar
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://balita.dunong.org"
 DIR = "gabay"
@@ -226,9 +227,10 @@ def page(path, title, desc, body, css, up="../", ld=None):
 {EXTRA_CSS}</style><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "1e44b1f675a64f3a876abb4aa68a72d7"}}'></script><!-- End Cloudflare Web Analytics --></head><body>
 <header><a href="{up}">☀ Balitang Panalo</a><span class="soc"><a class="fb" href="https://www.facebook.com/profile.php?id=61596695147756" rel="noopener">Facebook</a> <a class="fb" href="https://www.tiktok.com/@balitang.panalo" rel="noopener">TikTok</a> <a class="fb" href="https://www.youtube.com/@BalitangPanalo" rel="noopener">YouTube</a> <a class="fb" href="https://www.instagram.com/balitangpanalo/" rel="noopener">Instagram</a></span></header>
 <main>{body}
+{share_bar(url, title)}
 <section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script></section>
 <p><a href="{up}{DIR}/">Lahat ng gabay</a> · <a href="{up}kalendaryo/">Kalendaryo</a> · <a href="{up}">← Lahat ng good news</a></p></main>
-<footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · <a href="{up}tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="{up}tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a> · <a href="{up}privacy.html">Privacy policy</a></footer>
+{SHARE_JS}<footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · <a href="{up}tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="{up}tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a> · <a href="{up}privacy.html">Privacy policy</a></footer>
 </body></html>
 """
 
@@ -259,7 +261,7 @@ def guide_page(g, stories, cal, today, css):
             f'<p class="sum">{e(g.get("intro"))}</p>'
             f'<p class="checked">✅ Huling na-check ang lahat ng impormasyon: {e(checked_text(g.get("checked")))}. '
             f'Bawat detalye ay may link sa source. <a href="../tungkol.html#pagwawasto">May mali? Ipaalam sa amin.</a></p>'
-            f"{toc}{''.join(h for _, h in secs)}{news_html}{faq_html}{links_html}"
+            f"{share_bar(SITE + '/' + DIR + '/' + g['slug'] + '.html', g['title'], 'I-share ang gabay na ito:')}{toc}{''.join(h for _, h in secs)}{news_html}{faq_html}{links_html}"
             '<p class="note">Ang Balitang Panalo ay hindi ahensya ng gobyerno. Para sa sarili mong kaso, sundin ang '
             'opisyal na anunsyo at makipag-ugnayan sa ahensya. Hindi kami humihingi ng bayad o personal na impormasyon.</p>')
     url = f"{SITE}/{DIR}/{g['slug']}.html"

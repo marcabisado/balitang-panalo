@@ -19,6 +19,7 @@ import json, os, sys, html, hashlib
 from datetime import date, datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from share import JS as SHARE_JS, bar as share_bar
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://balita.dunong.org"
 MNL = timezone(timedelta(hours=8))
@@ -145,6 +146,7 @@ def page(events, lws, today):
 <main><h1>📅 Kalendaryo</h1><p class="sum">{e(intro)}</p>
 <p class="sub"><a class="btn" href="webcal://balita.dunong.org/kalendaryo.ics">Idagdag sa phone calendar</a> <a class="btn" style="background:var(--ink);color:var(--bg)" href="../kalendaryo.ics" download>I-download (.ics)</a></p>
 <p class="note">I-share ito sa family group chat para walang makaligtaan. Na-update: {fmt(today)}, {today.year}.</p>
+{share_bar(SITE + "/kalendaryo/", "Kalendaryo ng Balitang Panalo: holidays, long weekends, payouts at events", "I-share ang kalendaryo:")}
 {lwbox}{chips}
 {''.join(body)}<p id="empty" class="note"{'' if not body else ' hidden'}>Wala pang nakalistang petsa dito sa ngayon. Bumalik ulit; araw-araw itong nadadagdagan.</p>
 <section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script></section>
@@ -157,7 +159,7 @@ bs.forEach(function(x){{x.setAttribute('aria-pressed',x===b?'true':'false')}});v
 document.querySelectorAll('.ev').forEach(function(li){{li.hidden=!(f==='lahat'||li.dataset.g===f)}});
 document.querySelectorAll('.mon').forEach(function(s){{s.hidden=!s.querySelector('.ev:not([hidden])')}});
 document.getElementById('empty').hidden=!!document.querySelector('.ev:not([hidden])')}})}})}})()</script>
-<footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · <a href="../tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="../tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a> · <a href="../privacy.html">Privacy policy</a></footer>
+{SHARE_JS}<footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · <a href="../tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="../tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a> · <a href="../privacy.html">Privacy policy</a></footer>
 </body></html>
 """
 

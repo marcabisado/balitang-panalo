@@ -13,7 +13,9 @@
 - kalendaryo/index.html + kalendaryo.ics : dates to remember (calendar.json + each story's "when"), via build_calendar.py
 - feed.xml, sitemap.xml, robots.txt
 """
-import json, os, re, unicodedata, html, glob
+import json, os, re, sys, unicodedata, html, glob
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from share import CSS as SHARE_CSS, JS as SHARE_JS, bar as share_bar
 from datetime import datetime, timezone, timedelta
 from email.utils import format_datetime
 from xml.sax.saxutils import escape as xesc
@@ -69,7 +71,7 @@ main{max-width:760px;margin:0 auto;padding:32px max(5vw,16px) 48px}.meta{font-si
 .box h2{margin:0 0 10px;font-size:22px}.box ol{margin:0;padding-left:22px}.box li{margin-bottom:8px}.note{color:var(--soft);font-size:15px}
 .follow{display:flex;flex-wrap:wrap;gap:8px}.soc{display:flex;flex-wrap:wrap;gap:6px}.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--coral);color:#fff;font-weight:700;text-decoration:none}
 .rel{border-top:3px solid var(--ink);margin-top:36px;padding-top:12px}.rel h2{font-size:20px;margin:0 0 8px}.rel ul{list-style:none;padding:0;margin:0}
-.rel li{padding:10px 0;border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line);padding:20px max(5vw,16px);font-size:14px;color:var(--soft);text-align:center}"""
+.rel li{padding:10px 0;border-bottom:1px solid var(--line)}""" + SHARE_CSS + """footer{border-top:1px solid var(--line);padding:20px max(5vw,16px);font-size:14px;color:var(--soft);text-align:center}"""
 
 def story_page(s, related, guide=None):
     url = f"{SITE}/kuwento/{s['slug']}.html"
@@ -115,11 +117,12 @@ def story_page(s, related, guide=None):
 <p class="sum">{e(s['summary'])}</p>
 {howto}{dates}{f'<section class="box"><h2>📘 Buong gabay</h2><p>Kailan, sino ang qualified at paano: <a href="../gabay/{e(guide[0])}.html"><b>{e(guide[1])}</b> →</a></p></section>' if guide else ""}
 <p><a class="btn" href="{e(safe(s.get('url')))}" rel="noopener">Basahin ang buong report sa {e(s.get('source'))}</a></p>
+{share_bar(url, s['title'])}
 </article>
 {f'<section class="rel"><h2>Iba pang {e(s.get("category"))} na balita</h2><ul>{rel}</ul><p><a href="../kategorya/{tslug(s.get("category"))}.html">Tingnan lahat ng {e(s.get("category"))} na balita →</a></p></section>' if rel else ""}
 <section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script><script>(function(s){{function c(){{s.style.display='';var v=[].some.call(s.children,function(n){{return n.tagName!=='SCRIPT'&&n.offsetHeight>0}});s.style.display=v?'':'none'}}setTimeout(c,4000);new MutationObserver(function(){{setTimeout(c,300)}}).observe(s,{{childList:true,subtree:true}})}})(document.currentScript.closest('section')||document.currentScript.parentNode)</script></section>
 <section class="box"><h2>Gusto mo pa ng good news?</h2><p>I-follow ang Balitang Panalo sa Facebook, TikTok, YouTube o Instagram para sa Top 10 tuwing Lunes at mga bagong &quot;Paano i-claim&quot; guide.</p><p class="follow"><a class="btn" href="{FB}" rel="noopener">Facebook</a> <a class="btn" href="{TT}" rel="noopener">TikTok</a> <a class="btn" href="{YT}" rel="noopener">YouTube</a> <a class="btn" href="{IG}" rel="noopener">Instagram</a></p></section>
-<p><a href="../">← Lahat ng good news</a></p></main>{NEW_JS}
+<p><a href="../">← Lahat ng good news</a></p></main>{NEW_JS}{SHARE_JS}
 <footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · Bagong sulat ang summary; ang buong kuwento ay nasa source. · <a href="../tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="../tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a> · <a href="../privacy.html">Privacy policy</a></footer>
 </body></html>
 """
