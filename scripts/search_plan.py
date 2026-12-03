@@ -121,15 +121,18 @@ def build(kind, date):
             why="weekly fuel price rollback (good news only when prices go down)")
     pay_terms = ["payout schedule", "pension release schedule", "ayuda payout", "4Ps payout", "SSS pension release",
                  "GSIS pension release", "cash aid payout", "social pension payout"]
-    for k, term in enumerate(pick(pay_terms, {"daily": 1, "weekly": 2, "midday": 1}[kind], day, salt=52)):
+    for k, term in enumerate(pick(pay_terms, {"daily": 2, "weekly": 3, "midday": 2}[kind], day, salt=52)):
         add("priority/payout", f"{term} {stamp}", mixed(d["national_news"] + d["agencies"], day, salt=k + 53),
             why="payout and pension schedules people act on")
 
     # 1. National, by category
-    per_main = {"daily": 2, "weekly": 3, "midday": 1}[kind]
+    # ACTIONABLE FIRST (see EDITORIAL.md): more searches for benefits, jobs, health and education;
+    # the feel-good categories rotate, 3 of the 6 each morning.
+    per_main = {"daily": 3, "weekly": 3, "midday": 2}[kind]
     per_other = {"daily": 1, "weekly": 2, "midday": 0}[kind]
+    other_today = set(pick(OTHER, 3, day, salt=61)) if kind == "daily" else set(OTHER)
     for i, cat in enumerate(MAIN + OTHER):
-        n = per_main if cat in MAIN else per_other
+        n = per_main if cat in MAIN else (per_other if cat in other_today else 0)
         if kind == "midday" and cat in ("Sports", "Achievers"):
             n = 1 if cat == "Sports" else 0
         terms = cat_terms(db, cat, programs=(kind != "midday"))
@@ -237,7 +240,7 @@ def build(kind, date):
 
     # 9. Sales and promos from big malls and companies
     dl = db.get("deals", {})
-    deal_n = {"daily": 1, "weekly": 2, "midday": 1}[kind]
+    deal_n = {"daily": 2, "weekly": 3, "midday": 2}[kind]
     for k, term in enumerate(pick(dl.get("en", []), deal_n, day, salt=10)):
         brand = pick(dl.get("brands", []), 1, day, salt=k + 12)[0]
         q = f"{term} {stamp}" if (day + k) % 2 == 0 else f"{brand} {term} {stamp}"
