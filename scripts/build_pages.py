@@ -8,6 +8,7 @@
 - index.html : refreshes the pre-rendered story list between the STATIC markers (for search engines)
 - kategorya/<topic>.html, lugar/<place>.html, petsa/<YYYY-MM-DD>.html : listing pages that the
   clickable category, place and date on every story link to (plus kategorya/ and lugar/ hub pages)
+- board-exam-results/ : board exam hub, one page per exam and the passers' guide (exams.json + stories' \"exam\" field), via build_exams.py
 - kalendaryo/index.html + kalendaryo.ics : dates to remember (calendar.json + each story's "when"), via build_calendar.py
 - feed.xml, sitemap.xml, robots.txt
 """
@@ -115,7 +116,7 @@ def story_page(s, related):
 <p><a class="btn" href="{e(safe(s.get('url')))}" rel="noopener">Basahin ang buong report sa {e(s.get('source'))}</a></p>
 </article>
 {f'<section class="rel"><h2>Iba pang {e(s.get("category"))} na balita</h2><ul>{rel}</ul><p><a href="../kategorya/{tslug(s.get("category"))}.html">Tingnan lahat ng {e(s.get("category"))} na balita →</a></p></section>' if rel else ""}
-<section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script></section>
+<section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script><script>(function(s){{function c(){{s.style.display='';var v=[].some.call(s.children,function(n){{return n.tagName!=='SCRIPT'&&n.offsetHeight>0}});s.style.display=v?'':'none'}}setTimeout(c,4000);new MutationObserver(function(){{setTimeout(c,300)}}).observe(s,{{childList:true,subtree:true}})}})(document.currentScript.closest('section')||document.currentScript.parentNode)</script></section>
 <section class="box"><h2>Gusto mo pa ng good news?</h2><p>I-follow ang Balitang Panalo sa Facebook, TikTok, YouTube o Instagram para sa Top 10 tuwing Lunes at mga bagong &quot;Paano i-claim&quot; guide.</p><p class="follow"><a class="btn" href="{FB}" rel="noopener">Facebook</a> <a class="btn" href="{TT}" rel="noopener">TikTok</a> <a class="btn" href="{YT}" rel="noopener">YouTube</a> <a class="btn" href="{IG}" rel="noopener">Instagram</a></p></section>
 <p><a href="../">← Lahat ng good news</a></p></main>{NEW_JS}
 <footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · Bagong sulat ang summary; ang buong kuwento ay nasa source. · <a href="../tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="../tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a> · <a href="../privacy.html">Privacy policy</a></footer>
@@ -140,11 +141,19 @@ def list_page(path, title, h1, intro, items, up="../", index=True, extra=""):
 <header><a href="{up}">☀ Balitang Panalo</a><span class="soc"><a class="fb" href="{FB}" rel="noopener">Facebook</a> <a class="fb" href="{TT}" rel="noopener">TikTok</a> <a class="fb" href="{YT}" rel="noopener">YouTube</a> <a class="fb" href="{IG}" rel="noopener">Instagram</a></span></header>
 <main><h1>{e(h1)}</h1><p class="sum">{e(intro)}</p>{extra}
 {body}
-<section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script></section>
+<section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script><script>(function(s){{function c(){{s.style.display='';var v=[].some.call(s.children,function(n){{return n.tagName!=='SCRIPT'&&n.offsetHeight>0}});s.style.display=v?'':'none'}}setTimeout(c,4000);new MutationObserver(function(){{setTimeout(c,300)}}).observe(s,{{childList:true,subtree:true}})}})(document.currentScript.closest('section')||document.currentScript.parentNode)</script></section>
 <p><a href="{up}kategorya/">Lahat ng topics</a> · <a href="{up}lugar/">Lahat ng lugar</a> · <a href="{up}">← Lahat ng good news</a></p></main>{NEW_JS}
 <footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · <a href="{up}tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="{up}privacy.html">Privacy policy</a></footer>
 </body></html>
 """
+
+AREAS = {
+    "Metro Manila": ["metro manila", "ncr", "manila", "quezon city", "makati", "pasig", "taguig", "valenzuela", "marikina", "caloocan",
+                     "parañaque", "paranaque", "las piñas", "las pinas", "muntinlupa", "mandaluyong", "san juan city", "pasay", "malabon",
+                     "navotas", "pateros"],
+    "Cebu": ["cebu", "mandaue", "lapu-lapu", "talisay city, cebu", "danao", "toledo", "carcar", "naga city, cebu"],
+    "Davao": ["davao", "tagum", "digos", "panabo", "mati city", "samal"],
+}
 
 def build_lists(srt):
     """kategorya/, lugar/ and petsa/ listing pages. Old pages are never deleted, so links on older story pages keep working."""
@@ -159,6 +168,13 @@ def build_lists(srt):
             groups[kind].setdefault(k, []).append(x)
             if kind != "petsa":
                 names[kind].setdefault(k, val)
+    # area pages that group several cities/towns (e.g. every Metro Manila city on lugar/metro-manila.html)
+    for area, keys in AREAS.items():
+        k = tslug(area)
+        hits = [x for x in srt if x.get("region") and any(w in x["region"].lower() for w in keys)]
+        if hits:
+            groups["lugar"][k] = hits
+            names["lugar"][k] = area
     for kind in groups:
         os.makedirs(os.path.join(ROOT, kind), exist_ok=True)
     for k, items in groups["kategorya"].items():
@@ -223,6 +239,8 @@ def main():
     import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from build_calendar import build as build_calendar
     lists.append(build_calendar(stories))
+    from build_exams import build as build_exams
+    lists += build_exams(stories, CSS)
     ih = re.sub(r"<!--STATIC-->.*?<!--/STATIC-->", lambda m: "<!--STATIC-->" + items + "<!--/STATIC-->", ih, flags=re.S)
     ih = re.sub(r"<!--OLDER-->.*?<!--/OLDER-->", lambda m: "<!--OLDER-->" + older + "<!--/OLDER-->", ih, flags=re.S)
     open(ip, "w", encoding="utf-8").write(ih)

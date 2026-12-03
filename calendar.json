@@ -31,6 +31,14 @@
    "url": "https://lawphil.net/executive/proc/proc2025/proc_1006_2025.html"
   },
   {
+   "date": "2026-12-29",
+   "title": "Huling araw ng filing: Criminologists board exam (Feb 2027)",
+   "type": "Deadline",
+   "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
+   "url": "https://www.prc.gov.ph/2027-schedule-examination",
+   "note": "Tingnan ang board exam schedule: https://balita.dunong.org/board-exam-results/"
+  },
+  {
    "date": "2026-12-30",
    "title": "Rizal Day (regular holiday)",
    "type": "Holiday",
@@ -60,11 +68,44 @@
    "url": "https://newsinfo.inquirer.net/2318982/preparations-underway-for-austere-sinulog-2027"
   },
   {
+   "date": "2027-01-25",
+   "title": "Huling araw ng filing: Civil Engineers board exam (Mar 2027)",
+   "type": "Deadline",
+   "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
+   "url": "https://www.prc.gov.ph/2027-schedule-examination",
+   "note": "Tingnan ang board exam schedule: https://balita.dunong.org/board-exam-results/"
+  },
+  {
+   "date": "2027-02-01",
+   "title": "Huling araw ng filing: LET para sa mga guro (Mar 2027)",
+   "type": "Deadline",
+   "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
+   "url": "https://www.prc.gov.ph/2027-schedule-examination",
+   "note": "Tingnan ang board exam schedule: https://balita.dunong.org/board-exam-results/"
+  },
+  {
    "date": "2027-02-06",
    "title": "Chinese New Year (special non-working day)",
    "type": "Special day",
    "source": "Proclamation No. 1427 via GMA News",
    "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-02-12",
+   "title": "Criminologists board exam",
+   "type": "Event",
+   "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
+   "url": "https://www.prc.gov.ph/2027-schedule-examination",
+   "note": "Tingnan ang board exam schedule: https://balita.dunong.org/board-exam-results/",
+   "end": "2027-02-14"
+  },
+  {
+   "date": "2027-02-19",
+   "title": "Huling araw ng filing: Physician board exam (Apr 2027)",
+   "type": "Deadline",
+   "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
+   "url": "https://www.prc.gov.ph/2027-schedule-examination",
+   "note": "Tingnan ang board exam schedule: https://balita.dunong.org/board-exam-results/"
   },
   {
    "date": "2027-02-25",
@@ -73,6 +114,23 @@
    "source": "Proclamation No. 1427 via GMA News",
    "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story",
    "note": "Hindi holiday: regular na araw ng trabaho at klase."
+  },
+  {
+   "date": "2027-03-01",
+   "title": "Civil Engineers board exam",
+   "type": "Event",
+   "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
+   "url": "https://www.prc.gov.ph/2027-schedule-examination",
+   "note": "Tingnan ang board exam schedule: https://balita.dunong.org/board-exam-results/",
+   "end": "2027-03-02"
+  },
+  {
+   "date": "2027-03-21",
+   "title": "LET (board exam para sa mga guro)",
+   "type": "Event",
+   "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
+   "url": "https://www.prc.gov.ph/2027-schedule-examination",
+   "note": "Tingnan ang board exam schedule: https://balita.dunong.org/board-exam-results/"
   },
   {
    "date": "2027-03-25",
@@ -96,6 +154,15 @@
    "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
   },
   {
+   "date": "2027-04-05",
+   "title": "Physician board exam (Apr 5, 6, 12 at 13)",
+   "type": "Event",
+   "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
+   "url": "https://www.prc.gov.ph/2027-schedule-examination",
+   "note": "Tingnan ang board exam schedule: https://balita.dunong.org/board-exam-results/",
+   "end": "2027-04-13"
+  },
+  {
    "date": "2027-04-09",
    "title": "Araw ng Kagitingan (regular holiday)",
    "type": "Holiday",
@@ -103,11 +170,45 @@
    "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
   },
   {
+   "date": "2027-04-12",
+   "title": "Huling araw ng filing: Nursing board exam (May 2027)",
+   "type": "Deadline",
+   "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
+   "url": "https://www.prc.gov.ph/2027-schedule-examination",
+   "note": "Tingnan ang board exam schedule: https://balita.dunong.org/board-exam-results/"
+  },
+  {
+   "date": "2027-04-19",
+   "title": "Huling araw ng filing: CPA board exam (May 2027)",
+   "type": "Deadline",
+   "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
+   "url": "https://www.prc.gov.ph/2027-schedule-examination",
+   "note": "Tingnan ang board exam schedule: https://balita.dunong.org/board-exam-results/"
+  },
+  {
    "date": "2027-05-01",
    "title": "Labor Day (regular holiday)",
    "type": "Holiday",
    "source": "Proclamation No. 1427 via GMA News",
    "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-05-17",
+   "title": "Nursing board exam (NLE)",
+   "type": "Event",
+   "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
+   "url": "https://www.prc.gov.ph/2027-schedule-examination",
+   "note": "Tingnan ang board exam schedule: https://balita.dunong.org/board-exam-results/",
+   "end": "2027-05-18"
+  },
+  {
+   "date": "2027-05-26",
+   "title": "CPA board exam (CPALE)",
+   "type": "Event",
+   "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
+   "url": "https://www.prc.gov.ph/2027-schedule-examination",
+   "note": "Tingnan ang board exam schedule: https://balita.dunong.org/board-exam-results/",
+   "end": "2027-05-28"
   },
   {
    "date": "2027-06-12",

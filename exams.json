@@ -1,0 +1,251 @@
+{
+ "about": "Data for balita.dunong.org/board-exam-results/ (built by scripts/build_exams.py, run from build_pages.py). Only verified facts, each with a source URL. Update 'latest' when new results come out and 'next' when PRC or the Supreme Court changes the schedule. Stories about an exam's results get an \"exam\": \"<slug>\" field in stories.json and then appear on that exam's page automatically.",
+ "updated": "2026-12-03",
+ "scheduleSource": {
+  "label": "PRC Resolution No. 2270 s. 2026: Schedule of Licensure Examinations for 2027",
+  "url": "https://www.prc.gov.ph/2027-schedule-examination"
+ },
+ "exams": [
+  {
+   "slug": "nursing",
+   "name": "Nursing Licensure Exam (NLE)",
+   "short": "Nursing",
+   "board": "PRC",
+   "about": "Ang board exam para sa mga nursing graduate na gustong maging Registered Nurse (RN). Isa ito sa pinakamaraming kumukuha at pinaka-inaabangang resulta taon-taon.",
+   "latest": {
+    "label": "Agosto 2026",
+    "facts": [
+     {
+      "text": "Ginanap noong Agosto 29–30, 2026.",
+      "url": "https://www.prc.gov.ph/sites/default/files/RA2026/RmAssgn-Nurse-Cebu-Aug2026.pdf"
+     },
+     {
+      "text": "28,652 ang pumasa mula sa 37,359 na kumuha.",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1002899/university-of-northern-philippines-vigan-grad-tops-august-september-2026-philippine-nurses-licensure-e/story/"
+     },
+     {
+      "text": "No. 1: Dianne Tacazon Tolentino ng University of Northern Philippines-Vigan (92.20%).",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1002899/university-of-northern-philippines-vigan-grad-tops-august-september-2026-philippine-nurses-licensure-e/story/"
+     },
+     {
+      "text": "Siyam na nursing graduate mula Cebu ang nakapasok sa Top 10.",
+      "url": "https://www.sunstar.com.ph/cebu/9-cebu-nursing-grads-land-in-top-10-of-august-september-2026-pnle"
+     }
+    ]
+   },
+   "next": [
+    {
+     "exam": "May 17–18, 2027",
+     "deadline": "Apr 12, 2027",
+     "results": "May 26, 2027"
+    },
+    {
+     "exam": "Nov 20–21, 2027",
+     "deadline": "Oct 11, 2027",
+     "results": "Dec 3, 2027"
+    }
+   ]
+  },
+  {
+   "slug": "let",
+   "name": "Licensure Examination for Professional Teachers (LEPT / LET)",
+   "short": "Teachers (LET)",
+   "board": "PRC",
+   "about": "Ang board exam para sa mga gustong maging lisensyadong guro, sa Elementary at Secondary level. Ito ang board exam na may pinakamaraming kumukuha sa bansa.",
+   "latest": {
+    "label": "Setyembre 2026",
+    "facts": [
+     {
+      "text": "Ginanap noong Setyembre 20, 2026; lumabas ang resulta noong Nobyembre 25, 2026.",
+      "url": "https://www.prc.gov.ph/article/september-2026-licensure-examination-professional-teachers-results-released-fifty-one-51"
+     },
+     {
+      "text": "Elementary: 29,602 ang pumasa mula sa 45,258 (65.41%).",
+      "url": "https://www.prc.gov.ph/article/september-2026-licensure-examination-professional-teachers-results-released-fifty-one-51"
+     },
+     {
+      "text": "Secondary: 66,063 ang pumasa mula sa 86,953 (75.98%).",
+      "url": "https://www.prc.gov.ph/article/september-2026-licensure-examination-professional-teachers-results-released-fifty-one-51"
+     }
+    ]
+   },
+   "next": [
+    {
+     "exam": "Mar 21, 2027",
+     "deadline": "Feb 1, 2027 (filing mula Dec 3, 2026)",
+     "results": "May 14, 2027"
+    },
+    {
+     "exam": "Sept 19, 2027",
+     "deadline": "Aug 5, 2027",
+     "results": "Nov 29, 2027"
+    }
+   ]
+  },
+  {
+   "slug": "criminology",
+   "name": "Criminologists Licensure Exam (CLE)",
+   "short": "Criminology",
+   "board": "PRC",
+   "about": "Ang board exam para sa mga criminology graduate na gustong maging lisensyadong criminologist, isang hakbang para sa maraming nangangarap pumasok sa PNP, BJMP, BFP at iba pang law enforcement career.",
+   "latest": {
+    "label": "Agosto 2026",
+    "facts": [
+     {
+      "text": "Ginanap noong Agosto 1–3, 2026.",
+      "url": "https://www.prc.gov.ph/sites/default/files/RA2026/RA_CRIMINOLOGIST_LipaCityBatangas_8-2026.pdf"
+     },
+     {
+      "text": "Lumabas ang resulta noong Setyembre 1, 2026: 16,952 ang pumasa mula sa 29,452.",
+      "url": "https://www.prc.gov.ph/article/august-2026-licensure-examination-criminologists-results-released-twenty-one-21-working"
+     }
+    ]
+   },
+   "next": [
+    {
+     "exam": "Feb 12–14, 2027",
+     "deadline": "Dec 29, 2026",
+     "results": "Mar 23, 2027"
+    },
+    {
+     "exam": "Aug 2–4, 2027",
+     "deadline": "Jun 18, 2027",
+     "results": "Sept 10, 2027"
+    }
+   ]
+  },
+  {
+   "slug": "cpa",
+   "name": "Certified Public Accountant Licensure Exam (CPALE)",
+   "short": "CPA",
+   "board": "PRC",
+   "about": "Ang board exam para sa mga accountancy graduate na gustong maging Certified Public Accountant (CPA). Kilala ito bilang isa sa pinakamahirap na board exam sa bansa.",
+   "latest": {
+    "label": "Oktubre 2026",
+    "facts": [
+     {
+      "text": "3,988 ang pumasa mula sa 10,746 na kumuha, ayon sa PRC (inilabas noong Nobyembre 3, 2026).",
+      "url": "https://prc.gov.ph/articles/exam-results?page=1"
+     }
+    ]
+   },
+   "next": [
+    {
+     "exam": "May 26–28, 2027",
+     "deadline": "Apr 19, 2027",
+     "results": "Jun 4, 2027"
+    },
+    {
+     "exam": "Oct 22–24, 2027",
+     "deadline": "Sept 9, 2027",
+     "results": "Oct 29, 2027"
+    }
+   ]
+  },
+  {
+   "slug": "civil-engineering",
+   "name": "Civil Engineers Licensure Exam (CELE)",
+   "short": "Civil Engineering",
+   "board": "PRC",
+   "about": "Ang board exam para sa mga civil engineering graduate. Ang mga pumapasa ay nagiging lisensyadong civil engineer na nagdidisenyo at nagtatayo ng mga kalsada, tulay at gusali.",
+   "latest": {
+    "label": "Setyembre 2026",
+    "facts": [
+     {
+      "text": "Ginanap noong Setyembre 26–27, 2026; inanunsyo ang resulta noong Oktubre 2, 2026.",
+      "url": "https://www.sunstar.com.ph/cebu/cebu-grads-take-top-2-spots-in-civil-engineer-board-exam"
+     },
+     {
+      "text": "No. 1: Jude Bernard Villarba Miñoza ng Cebu Institute of Technology-University (93.95%).",
+      "url": "https://www.sunstar.com.ph/cebu/cebu-grads-take-top-2-spots-in-civil-engineer-board-exam"
+     },
+     {
+      "text": "6,337 ang pumasa mula sa 17,062. Top schools: UP Los Baños (75 sa 75, 100%), DLSU-Manila (82.56%) at University of Pangasinan (81.89%).",
+      "url": "https://gmanetwork.com/news/topstories/nation/1004572/cebu-institute-of-technology-university-grad-tops-civil-engineers-licensure-exam/story"
+     }
+    ]
+   },
+   "next": [
+    {
+     "exam": "Mar 1–2, 2027",
+     "deadline": "Jan 25, 2027",
+     "results": "Mar 10, 2027"
+    },
+    {
+     "exam": "Sept 25–26, 2027",
+     "deadline": "Aug 16, 2027",
+     "results": "Oct 1, 2027"
+    }
+   ]
+  },
+  {
+   "slug": "physicians",
+   "name": "Physician Licensure Exam (PLE)",
+   "short": "Physicians (PLE)",
+   "board": "PRC",
+   "about": "Ang board exam para sa mga medical graduate na gustong maging lisensyadong doktor sa Pilipinas.",
+   "latest": {
+    "label": "Oktubre 2026",
+    "facts": [
+     {
+      "text": "Lumabas ang resulta noong Oktubre 15, 2026; 4,165 ang pumasa.",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1006077/ust-grad-tops-october-2026-physicians-licensure-exam/story/"
+     },
+     {
+      "text": "No. 1: Maxine Francesco Gwyneth Cena Baculo ng University of Santo Tomas (95.50%).",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1006077/ust-grad-tops-october-2026-physicians-licensure-exam/story/"
+     }
+    ]
+   },
+   "next": [
+    {
+     "exam": "Apr 5, 6, 12 at 13, 2027",
+     "deadline": "Feb 19, 2027 (filing mula Dec 21, 2026)",
+     "results": "Apr 19, 2027"
+    },
+    {
+     "exam": "Oct 2, 3, 9 at 10, 2027",
+     "deadline": "Aug 18, 2027",
+     "results": "Oct 15, 2027"
+    }
+   ]
+  },
+  {
+   "slug": "bar",
+   "name": "Philippine Bar Examinations",
+   "short": "Bar",
+   "board": "Supreme Court",
+   "about": "Ang pagsusulit ng Korte Suprema para sa mga law graduate na gustong maging abogado. Hindi ito PRC exam; ang Supreme Court ang nagsasagawa nito at naglalabas ng resulta.",
+   "latest": {
+    "label": "2026 Bar",
+    "facts": [
+     {
+      "text": "Ginanap noong Setyembre 6, 9 at 13, 2026.",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/962722/sc-schedule-coverage-2026-bar/story/"
+     },
+     {
+      "text": "Record na 12,010 ang nakatapos ng exam.",
+      "url": "https://tribune.net.ph/2026/09/15/2026-bar-exams-set-record-with-12010-finishers"
+     },
+     {
+      "text": "Inaasahang lalabas ang resulta sa Enero 2027, pagkatapos ng holidays.",
+      "url": "https://tribune.net.ph/2026/09/14/2026-bar-exam-results-expected-in-january-2027"
+     },
+     {
+      "text": "Para sa konteksto: 5,594 ang pumasa sa 2025 Bar at nanumpa noong Pebrero 6, 2026.",
+      "url": "https://mb.com.ph/2026/02/05/5594-bar-exams-passers-take-oath-sign-roll-of-attorneys-on-friday-feb-6-at-philippine-arena"
+     }
+    ]
+   },
+   "next": [
+    {
+     "exam": "Sept 5, 8 at 12, 2027",
+     "deadline": "Iaanunsyo pa ng Supreme Court",
+     "results": "Iaanunsyo pa",
+     "source": "https://ninetydegreesph.com/sc-sets-2027-bar-exams-on-sept-5-8-12-releases-syllabus/"
+    }
+   ],
+   "nextNote": "Ayon sa Bar Bulletin No. 1-2027 ng Supreme Court. Kumpirmahin ang detalye sa opisyal na website ng Korte Suprema."
+  }
+ ]
+}

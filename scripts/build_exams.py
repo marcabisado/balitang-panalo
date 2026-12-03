@@ -1,0 +1,158 @@
+#!/usr/bin/env python3
+"""Board exam pages from exams.json (called by build_pages.py; can also run alone).
+
+- board-exam-results/index.html : hub with every exam's next schedule + latest exam news
+- board-exam-results/<slug>.html : one page per exam (latest results, news, next schedule)
+- board-exam-results/pasado-ka-na.html : what new passers do next (PRC oath, registration, ID; Bar oath)
+Stories in stories.json with "exam": "<slug>" are listed on that exam's page and on the hub.
+Returns the list of page paths for the sitemap.
+"""
+import json, os, html
+from datetime import datetime, timezone, timedelta
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = "https://balita.dunong.org"
+DIR = "board-exam-results"
+e = lambda s: html.escape(str(s or ""), quote=True)
+safe = lambda u: u if isinstance(u, str) and u.startswith("https://") else "#"
+
+PRC_RESULTS = "https://prc.gov.ph/articles/exam-results?page=1"
+LERIS = "https://online.prc.gov.ph/"
+PRC_FAQ = "https://www.prc.gov.ph/prc-frequently-asked-questions"
+LERIS_GUIDE = "https://www.prc.gov.ph/sites/default/files/LERIS-Online-Step-by-Step-Procedure-v5.pdf"
+BAR_OATH = "https://mb.com.ph/2026/02/05/5594-bar-exams-passers-take-oath-sign-roll-of-attorneys-on-friday-feb-6-at-philippine-arena"
+
+EXTRA_CSS = """table.sched{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 4px}.sched th,.sched td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.sched th{font-size:13px;color:var(--soft);font-weight:600}.facts{padding-left:20px}.facts li{margin-bottom:8px}.src{font-size:13px;color:var(--soft);white-space:nowrap}
+.steps{padding-left:22px}.steps li{margin-bottom:10px}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;list-style:none;padding:0}
+.cards a{display:block;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--chip);text-decoration:none;font-weight:700}.cards small{display:block;font-weight:400;color:var(--soft);margin-top:4px}
+@media(max-width:600px){.sched thead{display:none}.sched tr{display:block;border-bottom:1px solid var(--line);padding:8px 0}.sched td{display:block;border:0;padding:2px 0}.sched td::before{content:attr(data-l) ": ";font-weight:600;color:var(--soft)}}"""
+
+
+def page(path, title, desc, body, css, up="../", ld=None):
+    url = f"{SITE}/{path}"
+    ldj = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")}</script>' if ld else ""
+    return f"""<!DOCTYPE html>
+<html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="max-image-preview:large">
+<title>{e(title)} | Balitang Panalo</title>
+<meta name="description" content="{e(desc)}"><link rel="canonical" href="{url}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Balitang Panalo"><meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/assets/top10-latest.png">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">{ldj}
+<style>{css}
+{EXTRA_CSS}</style><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "1e44b1f675a64f3a876abb4aa68a72d7"}}'></script><!-- End Cloudflare Web Analytics --></head><body>
+<header><a href="{up}">☀ Balitang Panalo</a><span class="soc"><a class="fb" href="https://www.facebook.com/profile.php?id=61596695147756" rel="noopener">Facebook</a> <a class="fb" href="https://www.tiktok.com/@balitang.panalo" rel="noopener">TikTok</a> <a class="fb" href="https://www.youtube.com/@BalitangPanalo" rel="noopener">YouTube</a> <a class="fb" href="https://www.instagram.com/balitangpanalo/" rel="noopener">Instagram</a></span></header>
+<main>{body}
+<section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script><script>(function(s){{function c(){{s.style.display='';var v=[].some.call(s.children,function(n){{return n.tagName!=='SCRIPT'&&n.offsetHeight>0}});s.style.display=v?'':'none'}}setTimeout(c,4000);new MutationObserver(function(){{setTimeout(c,300)}}).observe(s,{{childList:true,subtree:true}})}})(document.currentScript.closest('section')||document.currentScript.parentNode)</script></section>
+<p><a href="{up}{DIR}/">Lahat ng board exam</a> · <a href="{up}kalendaryo/">Kalendaryo</a> · <a href="{up}">← Lahat ng good news</a></p></main>
+<footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · <a href="{up}tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="{up}tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a> · <a href="{up}privacy.html">Privacy policy</a></footer>
+</body></html>
+"""
+
+
+def sched_table(rows, with_name=False, exams=None):
+    head = ("<th>Exam</th>" if with_name else "") + "<th>Petsa ng exam</th><th>Huling araw ng filing</th><th>Target na labas ng resulta</th>"
+    trs = []
+    for r in rows:
+        name = f'<td data-l="Board exam"><a href="{r["slug"]}.html">{e(r["name"])}</a></td>' if with_name else ""
+        trs.append(f'<tr>{name}<td data-l="Petsa">{e(r["exam"])}</td><td data-l="Filing">{e(r.get("deadline"))}</td><td data-l="Resulta">{e(r.get("results"))}</td></tr>')
+    return f'<table class="sched"><thead><tr>{head}</tr></thead><tbody>{"".join(trs)}</tbody></table>'
+
+
+def story_list(items, up="../"):
+    if not items:
+        return ""
+    return '<ul class="list">' + "".join(
+        f'<li><div class="meta"><span>{e(datetime.strptime(s["date"], "%Y-%m-%d").strftime("%b %-d, %Y"))}</span><span>{e(s.get("source"))}</span></div>'
+        f'<h2><a href="{up}kuwento/{e(s["slug"])}.html">{e(s["title"])}</a></h2><p>{e(s["summary"])}</p></li>' for s in items) + "</ul>"
+
+
+def build(stories, css):
+    data = json.load(open(os.path.join(ROOT, "exams.json"), encoding="utf-8"))
+    exams = data["exams"]
+    os.makedirs(os.path.join(ROOT, DIR), exist_ok=True)
+    srt = sorted([s for s in stories if s.get("exam") and s.get("slug")], key=lambda s: s["date"], reverse=True)
+    out = []
+    sch = data.get("scheduleSource") or {}
+    sch_note = f'<p class="note">Schedule: <a href="{e(safe(sch.get("url")))}" rel="noopener">{e(sch.get("label"))}</a>. Ang petsa ng resulta ay target ng PRC at puwedeng magbago. Huling na-check: {e(data.get("updated"))}.</p>'
+
+    # per-exam pages
+    for x in exams:
+        mine = [s for s in srt if s.get("exam") == x["slug"]]
+        lt = x.get("latest") or {}
+        facts = "".join(f'<li>{e(f["text"])} <a class="src" href="{e(safe(f.get("url")))}" rel="noopener">source</a></li>' for f in lt.get("facts", []))
+        official = (f'Opisyal na resulta: <a href="{PRC_RESULTS}" rel="noopener">PRC Exam Results (prc.gov.ph)</a>. Ang application ay sa <a href="{LERIS}" rel="noopener">LERIS (online.prc.gov.ph)</a>.'
+                    if x["board"] == "PRC" else 'Opisyal na resulta: inilalabas ng Supreme Court sa website nito at sa verified social media accounts nito.')
+        rows = x.get("next", [])
+        srcs = "".join(f' <a class="src" href="{e(safe(r["source"]))}" rel="noopener">source</a>' for r in rows if r.get("source"))
+        body = (f'<div class="meta"><a class="cat" href="./">Board Exam Results</a><span>{e(x["board"])}</span></div>'
+                f'<h1>{e(x["short"])} Board Exam Results at Schedule 2027</h1><p class="sum">{e(x["about"])}</p>'
+                + (f'<section class="box"><h2>Pinakabagong resulta: {e(lt.get("label"))}</h2><ul class="facts">{facts}</ul></section>' if facts else "")
+                + (f'<h2>Mga balita tungkol sa {e(x["short"])} board exam</h2>{story_list(mine)}' if mine else "")
+                + f'<h2>Susunod na {e(x["short"])} board exam</h2>{sched_table(rows)}'
+                + (f'<p class="note">{e(x.get("nextNote"))}{srcs}</p>' if x.get("nextNote") or srcs else "")
+                + (sch_note if x["board"] == "PRC" else "")
+                + f'<p>{official}</p>'
+                + '<section class="box"><h2>🎉 Pasado ka na? Ano ang next?</h2><p>Oath-taking, registration at paano kunin ang PRC ID: <a href="pasado-ka-na.html">basahin ang step-by-step guide →</a></p></section>')
+        desc = f'{x["name"]}: pinakabagong resulta, topnotchers, at schedule ng susunod na exam sa 2027 (petsa, filing deadline at target na labas ng resulta).'
+        ld = {"@context": "https://schema.org", "@type": "WebPage", "name": f'{x["short"]} Board Exam Results at Schedule 2027', "description": desc,
+              "inLanguage": "fil", "url": f"{SITE}/{DIR}/{x['slug']}.html", "dateModified": data.get("updated"),
+              "publisher": {"@type": "Organization", "name": "Balitang Panalo", "url": SITE + "/"}}
+        open(os.path.join(ROOT, DIR, f"{x['slug']}.html"), "w", encoding="utf-8").write(
+            page(f"{DIR}/{x['slug']}.html", f'{x["short"]} Board Exam Results at Schedule 2027', desc, body, css, ld=ld))
+        out.append(f"{DIR}/{x['slug']}.html")
+
+    # hub
+    allrows = [dict(r, slug=x["slug"], name=x["short"]) for x in exams for r in x.get("next", [])[:1]]
+    cards = '<ul class="cards">' + "".join(
+        f'<li><a href="{x["slug"]}.html">{e(x["short"])}<small>Susunod: {e((x.get("next") or [{}])[0].get("exam", "TBA"))}</small></a></li>' for x in exams) + "</ul>"
+    body = ('<h1>Board Exam Results at Schedule 2027</h1>'
+            '<p class="sum">Mga pinakabagong resulta, topnotchers at top schools sa PRC board exams at Bar, kasama ang schedule ng susunod na exam. Ina-update tuwing may bagong resulta.</p>'
+            f'{cards}'
+            '<section class="box"><h2>🎉 Pasado ka na?</h2><p><a href="pasado-ka-na.html">Step-by-step: oath-taking, PRC registration at PRC ID →</a></p></section>'
+            + (f'<h2>Pinakabagong balita sa board exams</h2>{story_list(srt[:12])}' if srt else "")
+            + f'<h2>Susunod na exams</h2>{sched_table(allrows, with_name=True)}{sch_note}'
+            f'<p>Opisyal na resulta ng PRC: <a href="{PRC_RESULTS}" rel="noopener">prc.gov.ph</a>. Ang Bar results ay mula sa Supreme Court.</p>')
+    desc = "Board exam results at schedule 2027: Nursing, LET, Criminology, CPA, Civil Engineering, Physicians at Bar. Pinakabagong resulta, topnotchers at petsa ng susunod na exam."
+    open(os.path.join(ROOT, DIR, "index.html"), "w", encoding="utf-8").write(page(f"{DIR}/", "Board Exam Results at Schedule 2027", desc, body, css))
+    out.insert(0, f"{DIR}/")
+
+    # passers guide
+    body = ('<div class="meta"><a class="cat" href="./">Board Exam Results</a><span>Gabay</span></div>'
+            '<h1>Pasado ka na! Ano ang next? Oath-taking, PRC registration at PRC ID</h1>'
+            '<p class="sum">Congratulations! 🎉 Bago ka makapag-practice ng propesyon mo, may ilang hakbang pa: oath-taking, initial registration sa PRC, at pagkuha ng Certificate of Registration at PRC ID.</p>'
+            '<section class="box"><h2>1. Oath-taking</h2><ul class="facts">'
+            f'<li>Kailangan ito bago ka makapag-practice. Mag-register o mag-confirm ng oath-taking online sa LERIS; may &quot;E-Oath&quot; tab kung saan pipiliin mo ang profession at application number, magse-set ng appointment, at magbabayad. <a class="src" href="{LERIS_GUIDE}" rel="noopener">source</a></li>'
+            f'<li>Sa face-to-face oath-taking, sina-scan ang QR-coded Oath Form. Kapag hindi na-tag ang attendance mo, hindi ka makakatuloy sa initial registration. <a class="src" href="{PRC_FAQ}" rel="noopener">source</a></li>'
+            '</ul></section>'
+            '<section class="box"><h2>2. Initial registration (online sa LERIS)</h2><ol class="steps">'
+            f'<li>Gumawa ng account sa <a href="{LERIS}" rel="noopener">online.prc.gov.ph</a> at i-verify ang email mo.</li>'
+            '<li>Punan ang personal at education details at mag-upload ng ID photo (.jpg).</li>'
+            '<li>Piliin ang &quot;Initial Registration&quot;, ang profession mo at ang application number.</li>'
+            '<li>Mag-book ng appointment sa PRC regional office at magbayad online o sa PRC.</li>'
+            '<li>I-print ang form at pumunta sa appointment mo.</li>'
+            f'</ol><p class="note">Source: <a href="{LERIS_GUIDE}" rel="noopener">PRC LERIS step-by-step guide</a></p></section>'
+            '<section class="box"><h2>3. Mga dadalhin at bayad</h2><ul class="facts">'
+            f'<li>Screenshot ng system-generated Registration Form at isang valid government-issued ID. May dagdag na requirements ang ilang propesyon. Kailangang personal na mag-register at pumirma sa Roster. <a class="src" href="{PRC_FAQ}" rel="noopener">source</a></li>'
+            f'<li>Bayad: ₱600 registration + ₱450 annual = ₱1,050 para sa baccalaureate-degree professions; ₱450 + ₱420 = ₱870 para sa non-baccalaureate. <a class="src" href="{PRC_FAQ}" rel="noopener">source</a></li>'
+            '</ul></section>'
+            '<section class="box"><h2>4. PRC ID at Certificate of Registration</h2>'
+            f'<p>Ayon sa PRC, ang Certificate of Registration at/o Professional ID ay ibinibigay sa mismong araw ng registration mo. <a class="src" href="{PRC_FAQ}" rel="noopener">source</a></p></section>'
+            '<section class="box"><h2>Para sa Bar passers</h2>'
+            f'<p>Nanunumpa ang mga bagong abogado sa harap ng Supreme Court sa isang special en banc session, at pagkatapos ay pumipirma sa Roll of Attorneys, ang huling hakbang para maging ganap na abogado. <a class="src" href="{BAR_OATH}" rel="noopener">source</a></p></section>'
+            '<p class="note">Ang schedule ng oath-taking at registration ay inaanunsyo ng PRC kada exam. Laging i-check ang opisyal na anunsyo sa prc.gov.ph bago pumunta, dahil puwedeng magbago ang proseso at bayad.</p>')
+    desc = "Pasado sa board exam? Step-by-step na gabay sa PRC oath-taking, initial registration sa LERIS, mga requirements at bayad, at pagkuha ng PRC ID, pati ang Bar oath."
+    ld = {"@context": "https://schema.org", "@type": "WebPage", "name": "Pasado ka na! Ano ang next?", "description": desc, "inLanguage": "fil",
+          "url": f"{SITE}/{DIR}/pasado-ka-na.html", "dateModified": data.get("updated"), "publisher": {"@type": "Organization", "name": "Balitang Panalo", "url": SITE + "/"}}
+    open(os.path.join(ROOT, DIR, "pasado-ka-na.html"), "w", encoding="utf-8").write(
+        page(f"{DIR}/pasado-ka-na.html", "Pasado ka na! Ano ang next? PRC oath-taking, registration at PRC ID", desc, body, css, ld=ld))
+    out.append(f"{DIR}/pasado-ka-na.html")
+    return out
+
+
+if __name__ == "__main__":
+    import sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from build_pages import CSS
+    st = json.load(open(os.path.join(ROOT, "stories.json"), encoding="utf-8"))["stories"]
+    print("\n".join(build(st, CSS)))
