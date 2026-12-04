@@ -10,8 +10,8 @@ SITES = [
      "Good news para sa bawat Pilipino, araw-araw", "#ffb733"),
     ("basa", "https://basa.dunong.org/", "📖", "Dunong Basa",
      "Bible-based reading practice para sa mga bata", "#63cccb"),
-    ("lingkod", "https://lingkod.dunong.org/", "⛪", "Dunong Lingkod",
-     "Libreng tools para sa church at ministry", "#e3c786"),
+    ("lingkod", "https://lingkod.dunong.org/", "🤝", "Dunong Lingkod",
+     "Libreng tools para sa church, school at iba pang organization", "#e3c786"),
 ]
 
 CSS = (".dfam{border-top:1px solid rgba(127,140,150,.28);padding:22px max(5vw,16px) 26px;font:14px/1.45 system-ui,sans-serif;color:inherit}"
