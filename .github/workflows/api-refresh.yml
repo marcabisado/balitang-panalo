@@ -1,0 +1,95 @@
+# Balitang Panalo refresh through the Claude API (scripts/api_refresh.py).
+# Needs the repository secret ANTHROPIC_API_KEY (from the Console organization
+# linked to the Claude Team plan's monthly API credits).
+#
+# For now it only runs when started by hand (Actions → "API refresh" → Run workflow).
+# "preview" changes nothing on the site and shows the stories it would add in the
+# run's summary page. "publish" adds them, with posting-kit posts, and pushes.
+# Once the previews look right, the schedule below can be switched on.
+name: API refresh
+
+on:
+  workflow_dispatch:
+    inputs:
+      run:
+        description: "midday (today's news, 2–5 stories) or daily (last 48 hours, 6–12 stories; doesn't touch the Top 10 yet)"
+        type: choice
+        options: [midday, daily]
+        default: midday
+      mode:
+        description: "preview = change nothing, just show the stories · publish = add them to the site and posting kit"
+        type: choice
+        options: [preview, publish]
+        default: preview
+      max_searches:
+        description: "most paid web searches this run (about $0.01 each); blank = 10 midday / 20 daily"
+        required: false
+        default: ""
+  # schedule:
+  #   - cron: "53 4 * * *"   # 12:53 PM Manila, midday run (switch on after the previews look right)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-update
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: |
+          pip install --quiet requests trafilatura pillow
+          if [ "${{ github.event.inputs.mode || 'publish' }}" = "publish" ]; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          fi
+
+      - name: Refresh
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RUN: ${{ github.event.inputs.run || 'midday' }}
+          MODE: ${{ github.event.inputs.mode || 'publish' }}
+          MAXS: ${{ github.event.inputs.max_searches }}
+        run: |
+          args="$RUN"
+          [ "$MODE" = "publish" ] && args="$args --publish"
+          [ "$MODE" = "publish" ] && [ "$RUN" = "daily" ] && args="$args --allow-daily"
+          [ -n "$MAXS" ] && args="$args --max-searches $MAXS"
+          python3 scripts/api_refresh.py $args
+
+      - name: Keep the run's report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: api-refresh-report
+          path: api-out/
+          if-no-files-found: ignore
+
+      - name: Commit and push
+        if: github.event.inputs.mode == 'publish' || github.event_name == 'schedule'
+        run: |
+          rm -rf api-out
+          git checkout -- scripts/__pycache__ 2>/dev/null || true
+          if [ -z "$(git status --porcelain)" ]; then echo "Nothing to commit"; exit 0; fi
+          git config user.name "marcabisado"
+          git config user.email "marcabisado@users.noreply.github.com"
+          git add -A
+          git commit -m "API $RUN update $(TZ=Asia/Manila date +'%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            git pull --rebase --quiet origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
+        env:
+          RUN: ${{ github.event.inputs.run || 'midday' }}

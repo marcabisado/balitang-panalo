@@ -1,0 +1,17 @@
+{
+ "about": "News feeds (RSS/Atom) read for free by scripts/api_refresh.py before it spends any paid web searches. A feed that fails is skipped and listed in the run summary; fix or remove it here. 'region' is optional (a hint for local stories).",
+ "feeds": [
+  {"name": "Inquirer News", "url": "https://newsinfo.inquirer.net/feed"},
+  {"name": "Cebu Daily News", "url": "https://cebudailynews.inquirer.net/feed", "region": "Cebu"},
+  {"name": "Philstar Headlines", "url": "https://www.philstar.com/rss/headlines"},
+  {"name": "Philstar Nation", "url": "https://www.philstar.com/rss/nation"},
+  {"name": "GMA News Nation", "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml"},
+  {"name": "GMA News Regions", "url": "https://data.gmanetwork.com/gno/rss/news/regions/feed.xml"},
+  {"name": "Rappler", "url": "https://www.rappler.com/feed/"},
+  {"name": "Manila Times News", "url": "https://www.manilatimes.net/news/feed/"},
+  {"name": "BusinessWorld", "url": "https://www.bworldonline.com/feed/"},
+  {"name": "MindaNews", "url": "https://mindanews.com/feed/", "region": "Mindanao"},
+  {"name": "Daily Tribune", "url": "https://tribune.net.ph/feed"},
+  {"name": "SunStar", "url": "https://www.sunstar.com.ph/rss"}
+ ]
+}
