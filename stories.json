@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:01:19+08:00",
+ "updated": "2026-12-04T13:20:00+08:00",
  "weekly": {
   "label": "Nov 30–Dec 6, 2026",
   "top": [
@@ -16,6 +16,60 @@
   ]
  },
  "stories": [
+  {
+   "id": "s067",
+   "date": "2026-12-04",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "Daily Tribune (DOLE)",
+   "title": "DOLE holiday pay sa Disyembre: 200% kapag pumasok sa Pasko",
+   "summary": "Inilabas ng DOLE ang Labor Advisory No. 25 para sa holiday pay ngayong Disyembre. Kapag pumasok sa regular holiday (Dec. 25 at 30), 200% ng daily wage; sa special non-working days (Dec. 8, 24 at 31), 130% sa unang 8 oras.",
+   "url": "https://tribune.net.ph/2026/12/04/dole-reminds-employers-to-comply-with-december-holiday-pay-rules",
+   "howto": {
+    "steps": [
+     "Para sa empleyadong papasok sa special non-working days (Dec. 8, 24 at 31) at regular holidays (Dec. 25 at 30), ayon sa Labor Advisory No. 25, series of 2026 ng DOLE.",
+     "Special non-working day: 130% ng basic daily wage sa unang 8 oras; 150% kung rest day mo rin; dagdag na 30% ng hourly rate sa overtime.",
+     "Regular holiday: 200% ng basic daily wage sa unang 8 oras; dagdag na 30% kung rest day mo rin; dagdag na 30% ng hourly rate sa overtime.",
+     "I-check ang payslip pagkatapos ng holidays kung tama ang kuwenta."
+    ],
+    "note": "Hindi nakasaad sa report kung saan magre-report kapag kulang ang bayad; kumpirmahin sa pinakamalapit na DOLE office.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/04/dole-reminds-employers-to-comply-with-december-holiday-pay-rules"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-08",
+     "what": "Special non-working day: 130% ang sahod kung papasok",
+     "type": "Paalala"
+    },
+    {
+     "date": "2026-12-24",
+     "what": "Christmas Eve: 130% ang sahod kung papasok",
+     "type": "Paalala"
+    },
+    {
+     "date": "2026-12-25",
+     "what": "Pasko (regular holiday): 200% ang sahod kung papasok",
+     "type": "Paalala"
+    },
+    {
+     "date": "2026-12-30",
+     "what": "Rizal Day (regular holiday): 200% ang sahod kung papasok",
+     "type": "Paalala"
+    },
+    {
+     "date": "2026-12-31",
+     "what": "Dec. 31 special non-working day: 130% kung papasok",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "dole-holiday-pay-sa-disyembre-200-kapag-pumasok-sa-s067",
+   "added": "2026-12-04T12:56:28+08:00"
+  },
   {
    "id": "s060",
    "date": "2026-12-02",
