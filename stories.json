@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:20:00+08:00",
+ "updated": "2026-12-04T13:50:00+08:00",
  "weekly": {
   "label": "Nov 30–Dec 6, 2026",
   "top": [
@@ -16,6 +16,38 @@
   ]
  },
  "stories": [
+  {
+   "id": "s068",
+   "date": "2026-12-04",
+   "category": "Benefits",
+   "sourceType": "gov",
+   "source": "Radyo Pilipinas",
+   "title": "Manila: Pamaskong food box para sa 750,000+ pamilya, simula Dec. 9",
+   "summary": "Mahigit 750,000 pamilyang Manileño ang makatatanggap ng Pamaskong food box mula sa Manila city government. Sisimulan ang paghahatid sa barangays sa Dec. 9, at hinikayat ang barangay officials na ipamigay agad ito pagdating.",
+   "url": "https://radyopilipinas.ph/2026/12/04/mahigit-750000-pamilya-sa-maynila-makatatanggap-ng-pamaskong-food-box-mula-sa-city-government/",
+   "region": "Manila",
+   "howto": {
+    "steps": [
+     "Para sa pamilyang Manileño: idadaan ng city government ang Pamaskong food boxes sa inyong barangay.",
+     "Inaasahang magsisimula ang paghahatid sa barangays sa Dec. 9; abangan ang anunsyo ng inyong barangay kung kailan at paano ito ipamimigay."
+    ],
+    "note": "Hindi nakasaad sa report ang laman ng box, sino ang qualified at kung may requirements; kumpirmahin sa inyong barangay o sa Manila city government.",
+    "links": [
+     {
+      "label": "Radyo Pilipinas report",
+      "url": "https://radyopilipinas.ph/2026/12/04/mahigit-750000-pamilya-sa-maynila-makatatanggap-ng-pamaskong-food-box-mula-sa-city-government/"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-09",
+     "what": "Simula ng paghahatid ng Pamaskong food box sa Manila barangays"
+    }
+   ],
+   "slug": "manila-pamaskong-food-box-para-sa-750-000-pamilya-s068",
+   "added": "2026-12-04T13:01:07+08:00"
+  },
   {
    "id": "s067",
    "date": "2026-12-04",

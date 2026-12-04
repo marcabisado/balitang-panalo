@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:25:00+08:00",
+ "updated": "2026-12-04T13:05:00+08:00",
  "label": "Posts para sa Dec 4",
  "posts": [
   {
@@ -434,8 +434,24 @@
    "date": "2026-12-04",
    "slot": "midday",
    "order": 1,
-   "time": "1:30 PM",
+   "time": "2 PM",
    "kind": "Bagong balita #1",
+   "title": "Manila: Pamaskong food box para sa 750,000+ pamilya, simula Dec. 9",
+   "file": "reels/story-s068.mp4",
+   "image": "assets/story-s068.png",
+   "fbig": "🎁 May Pamaskong food box ang Manila city government para sa mahigit 750,000 pamilyang Manileño!\nSisimulan ang paghahatid sa barangays sa Dec. 9, at pinapaalalahanan ang barangay officials na ipamigay agad ito pagdating. 🎄\nI-share sa mga kapamilya at kapitbahay sa Maynila!\nBasahin at alamin kung paano i-claim: https://balita.dunong.org/kuwento/manila-pamaskong-food-box-para-sa-750-000-pamilya-s068.html\n(Link sa bio sa Instagram)\n📅 Nasa Kalendaryo na rin: https://balita.dunong.org/kalendaryo/\n#BalitangPanalo #GoodNewsPH #Manila #PamilyangPilipino",
+   "tiktok": "Taga-Maynila ka? May Pamaskong food box para sa 750,000+ pamilya, simula Dec. 9! Link sa bio para sa detalye at kung paano i-claim.\n#BalitangPanalo #GoodNewsPH #Pilipinas #Manila #PamilyangPilipino #Pasko",
+   "ytTitle": "Manila Pamaskong food box para sa 750,000+ pamilya: kailan at paano i-claim #Shorts",
+   "ytDesc": "Mahigit 750,000 pamilyang Manileño ang makatatanggap ng Pamaskong food box mula sa Manila city government.\nSisimulan ang paghahatid sa barangays sa Dec. 9.\nhttps://balita.dunong.org/kuwento/manila-pamaskong-food-box-para-sa-750-000-pamilya-s068.html\nFacebook: https://www.facebook.com/profile.php?id=61596695147756\nInstagram: https://www.instagram.com/balitangpanalo/\nTikTok: https://www.tiktok.com/@balitang.panalo\n#Manila #PamilyangPilipino #BalitangPanalo #GoodNewsPH #Shorts",
+   "playlist": "Paano I-claim: Benefits, Ayuda at Libreng Serbisyo",
+   "note": "Para sa pamilyang taga-Maynila; siguradong i-share dahil malaking ayuda bago mag-Pasko."
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "midday",
+   "order": 2,
+   "time": "10:30 PM",
+   "kind": "Bagong balita #2",
    "title": "DOLE holiday pay sa Disyembre: 200% kapag pumasok sa Pasko",
    "file": "reels/story-s067.mp4",
    "image": "assets/story-s067.png",
