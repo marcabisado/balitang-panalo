@@ -51,6 +51,11 @@ pre{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:14px;margi
 .auto.ok{background:#e7f6ee;color:var(--green)}.auto.wait{background:#eef4ff;color:#1d4ed8}.auto.bad{background:#fdecea;color:#b42318}
 .donebox{display:flex;align-items:center;gap:8px;margin-top:10px;font-weight:700;font-size:15px}
 .donebox input{width:22px;height:22px}
+.sect{display:flex;align-items:center;gap:8px;padding:10px 16px;font-weight:800;font-size:14px;border-top:1px solid var(--line)}
+.sect small{margin-left:auto;font-weight:600;color:var(--muted)}
+.sect.mid{background:#fff4d6;color:#8a5a00;border-top:3px solid var(--gold)}
+.sect.rest{background:#eef2f8;color:#13294b}
+.midwrap .post{background:#fffcf2}
 .empty{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:24px;text-align:center;color:var(--muted)}
 footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
 </style>
@@ -182,7 +187,15 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
     order.forEach(function(d){
       var past=d<today,isToday=d===today;
       out+='<details class="day"'+(past?'':' open')+'><summary>'+fmtDay(d)+(isToday?' <span class="today-tag">Ngayon</span>':'')+'<span class="count">'+by[d].length+' post'+(by[d].length>1?'s':'')+'</span></summary>';
-      by[d].forEach(function(p){out+=card(p,i++);});
+      var mid=by[d].filter(function(p){return p.slot==='midday';});
+      var rest=by[d].filter(function(p){return p.slot!=='midday';});
+      if(mid.length){
+        out+='<div class="sect mid">☀️ Midday scan · bagong balita mula sa tanghaling update<small>'+mid.length+' post'+(mid.length>1?'s':'')+'</small></div><div class="midwrap">';
+        mid.forEach(function(p){out+=card(p,i++);});
+        out+='</div>';
+        if(rest.length)out+='<div class="sect rest">🌅 Morning update, Top 10 at iba pang posts<small>'+rest.length+' post'+(rest.length>1?'s':'')+'</small></div>';
+      }
+      rest.forEach(function(p){out+=card(p,i++);});
       out+='</details>';
     });
     document.getElementById('days').innerHTML=out;
