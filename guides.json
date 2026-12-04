@@ -1,6 +1,6 @@
 {
  "about": "Gabay hub pages (balita.dunong.org/gabay/), built by scripts/build_guides.py. Hand-edited by the runs: only facts from official sources or major news outlets, each with its source URL. Update 'checked' only after checking every fact. Never change a published slug.",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "guides": [
   {
    "slug": "holidays-2027",
@@ -353,6 +353,399 @@
     {
      "label": "GSIS website",
      "url": "https://www.gsis.gov.ph/"
+    }
+   ]
+  },
+  {
+   "slug": "4ps",
+   "short": "4Ps (Pantawid Pamilya): grants, kondisyon at paano",
+   "icon": "👨‍👩‍👧",
+   "title": "4Ps o Pantawid Pamilya: magkano ang grants, sino ang qualified at paano magreklamo",
+   "desc": "Gabay sa 4Ps: halaga ng health, education, rice at First 1,000 Days grants, mga kondisyon, paano napipili ang pamilya, grievance hotline at iwas-scam.",
+   "checked": "2026-12-04",
+   "checkEvery": "monthly",
+   "keywords": [
+    "4ps",
+    "pantawid",
+    "f1kd",
+    "first 1,000 days"
+   ],
+   "intro": "Ang Pantawid Pamilyang Pilipino Program (4Ps) ng DSWD ay conditional cash transfer para sa mahihirap na pamilyang may anak na 0 hanggang 18 taong gulang o may buntis. Narito kung magkano ang natatanggap, ano ang mga kondisyon, paano napipili ang pamilya, at saan magreklamo.",
+   "sections": [
+    {
+     "h": "Magkano ang 4Ps grants?",
+     "list": [
+      "Health grant: ₱750 kada household bawat buwan.",
+      "Education grant: ₱300 bawat batang nasa elementary, ₱500 sa junior high school at ₱700 sa senior high school, bawat buwan, hanggang 10 buwan sa isang school year. Hanggang tatlong bata lang bawat household.",
+      "Rice subsidy: ₱600 bawat buwan para sa active at compliant na households.",
+      "First 1,000 Days (F1KD) grant: ₱750 bawat buwan (dati ₱350) para sa qualified na buntis at batang 0 hanggang 24 buwan, simula Pay Period 3 (Mayo–Hunyo 2026) para sa existing beneficiaries.",
+      "Inilalabas ang cash grants kada dalawang buwan, batay sa compliance sa mga kondisyon."
+     ],
+     "note": "Ang halaga ng health, education at rice grants ay ayon sa DSWD noong Setyembre 2024; ia-update namin kapag may opisyal na pagbabago.",
+     "sources": [
+      {
+       "label": "DSWD: mga kondisyon at halaga ng 4Ps grants (Set 2024)",
+       "url": "https://www.dswd.gov.ph/?p=7566"
+      },
+      {
+       "label": "DSWD 4Ps: F1KD grant naging ₱750 (Hul 2026)",
+       "url": "https://pantawid.dswd.gov.ph/2026/07/dswd-rolls-out-expanded-f1kd-cash-grant-package-for-qualified-4ps-beneficiaries/"
+      }
+     ]
+    },
+    {
+     "h": "Mga kondisyon para tuloy-tuloy ang grants",
+     "list": [
+      "Buntis: pre-natal at post-natal checkups.",
+      "Batang 5 taon pababa: regular na checkup at mga bakunang kailangan sa edad nila.",
+      "Batang 14 taon pababa: deworming.",
+      "Batang 3 hanggang 18 taon: naka-enroll sa daycare, preschool o paaralan, at may 85% attendance ang nasa elementary at high school.",
+      "Magulang: dumalo sa buwanang Family Development Sessions (FDS).",
+      "Para sa F1KD: prenatal at postnatal checkups, panganganak sa health facility na may skilled health professional, regular na checkup at bakuna ng batang 0 hanggang 24 buwan."
+     ],
+     "sources": [
+      {
+       "label": "DSWD: mga kondisyon at halaga ng 4Ps grants (Set 2024)",
+       "url": "https://www.dswd.gov.ph/?p=7566"
+      },
+      {
+       "label": "DSWD 4Ps: F1KD grant naging ₱750 (Hul 2026)",
+       "url": "https://pantawid.dswd.gov.ph/2026/07/dswd-rolls-out-expanded-f1kd-cash-grant-package-for-qualified-4ps-beneficiaries/"
+      }
+     ]
+    },
+    {
+     "h": "Paano napapasama sa 4Ps?",
+     "steps": [
+      "Ang DSWD lang ang pumipili ng beneficiaries. Kailangang ma-survey ng Philippine Statistics Authority (PSA) ang household bilang mahirap sa Community-Based Monitoring System (CBMS), na pumalit sa Listahanan.",
+      "Dapat may anak na 0 hanggang 18 taon o may buntis ang household noong survey, at handang sumunod sa mga kondisyon.",
+      "Iniimbitahan sa community assembly ang mga na-identify para mag-register at magsumite ng dokumento (halimbawa, birth certificate at school certificate). Ipinapaskil sa barangay ang listahan, sinusuri ng barangay at ng DSWD Field Office, at ang National Program Management Office ang nagbibigay ng final approval.",
+      "Para malaman kung kasama kayo sa listahan, magtanong sa inyong local social welfare office."
+     ],
+     "note": "Lumalabas ang household sa programa kapag nag-19 o nakatapos ng high school ang huling monitored na anak, umabot na sa 7 taon, o hindi na mahirap ayon sa pinakabagong assessment. Hindi puwedeng ipasok ng mga bagong halal na opisyal ang kanilang mga botante.",
+     "sources": [
+      {
+       "label": "DSWD: CBMS ng PSA at sino ang pumipili (May 2025)",
+       "url": "https://www.dswd.gov.ph/?p=12825"
+      },
+      {
+       "label": "DSWD: paano napipili ang 4Ps beneficiaries (Set 2024)",
+       "url": "https://www.dswd.gov.ph/?p=7699"
+      }
+     ]
+    },
+    {
+     "h": "Saan magreklamo o magtanong (Grievance Redress System)",
+     "p": "May opisyal na Grievance Redress System ang 4Ps para sa inclusion o exclusion errors, kulang o walang payout, requests, appeals at reklamo. Halimbawa ng channels ng DSWD Field Office 7 (Central Visayas), na naglathala nito noong Hulyo 2026:",
+     "list": [
+      "Text hotline: 0918-912-2813 o 0962-540-7011.",
+      "Format para sa 4Ps beneficiaries: 4Ps <space> HOUSEHOLD ID NUMBER <space> PANGALAN <space> ADDRESS <space> MENSAHE.",
+      "Format para sa hindi beneficiary: DSWD <space> 4Ps <space> PANGALAN <space> ADDRESS <space> MENSAHE.",
+      "Walk-in sa 4Ps local operations office sa inyong lungsod o bayan o sa DSWD Field Office, dala ang valid ID o ang 4Ps Household ID.",
+      "Puwede ring idaan sa Client Assistance Desk tuwing Family Development Session."
+     ],
+     "note": "May sariling landline at email ang bawat DSWD Field Office; tingnan ang official Facebook page o website ng Field Office sa inyong rehiyon.",
+     "sources": [
+      {
+       "label": "DSWD Field Office 7: 4Ps grievance channels (Hul 2026)",
+       "url": "https://fo7.dswd.gov.ph/dswd-7-resolves-over-6700-4ps-grievances-in-first-half-of-2026/"
+      }
+     ]
+    },
+    {
+     "h": "Iwas-scam",
+     "list": [
+      "Hindi napipili ang 4Ps beneficiaries sa online registration. Peke ang mga post na may link na \"hanapin ang pangalan mo sa bagong listahan ng 4Ps\".",
+      "Ayon sa DSWD, hindi ito humihingi ng personal na impormasyon online para sa educational assistance, at peke ang mga registration link sa mga hindi opisyal na page.",
+      "Ang opisyal na website ng DSWD ay dswd.gov.ph. Makipag-ugnayan lang sa inyong City/Municipal Link o sa DSWD office."
+     ],
+     "sources": [
+      {
+       "label": "VERA Files: pekeng online na listahan ng 4Ps",
+       "url": "https://verafiles.org/?p=113303"
+      },
+      {
+       "label": "Rappler: pekeng DSWD registration links",
+       "url": "https://rappler.com/newsbreak/fact-check/link-dswd-educational-aid-registration-fake"
+      },
+      {
+       "label": "DSWD: CBMS ng PSA at sino ang pumipili (May 2025)",
+       "url": "https://www.dswd.gov.ph/?p=12825"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Magkano ang natatanggap sa 4Ps bawat buwan?",
+     "a": "₱750 na health grant at ₱600 na rice subsidy bawat household, plus education grant na ₱300 (elementary), ₱500 (junior high) o ₱700 (senior high) bawat bata, hanggang tatlong bata at 10 buwan sa isang school year. May dagdag na ₱750 bawat buwan na F1KD grant para sa qualified na buntis at batang 0 hanggang 24 buwan."
+    },
+    {
+     "q": "Gaano kadalas ang 4Ps payout?",
+     "a": "Kada dalawang buwan inilalabas ang cash grants, batay sa compliance ng pamilya sa mga kondisyon."
+    },
+    {
+     "q": "Paano mag-apply sa 4Ps?",
+     "a": "Walang online application. Ang DSWD ang pumipili batay sa survey ng PSA (CBMS): dapat mahirap ang household at may anak na 0 hanggang 18 taon o buntis. Magtanong sa inyong local social welfare office kung kasama kayo sa listahan."
+    },
+    {
+     "q": "Bakit kulang o wala ang 4Ps payout ko?",
+     "a": "Maaaring dahil sa hindi natupad na kondisyon (attendance, checkup o FDS) sa pay period. Magreklamo o magtanong sa 4Ps Grievance Redress System: text hotline, 4Ps local operations office o DSWD Field Office, dala ang 4Ps Household ID."
+    },
+    {
+     "q": "Hanggang kailan kasama ang pamilya sa 4Ps?",
+     "a": "Hanggang mag-19 o makatapos ng high school ang huling monitored na anak, hanggang 7 taon sa programa, o hanggang hindi na mahirap ang household ayon sa pinakabagong assessment."
+    }
+   ],
+   "links": [
+    {
+     "label": "DSWD website",
+     "url": "https://www.dswd.gov.ph/"
+    },
+    {
+     "label": "Pantawid Pamilya (4Ps) website",
+     "url": "https://pantawid.dswd.gov.ph/"
+    }
+   ]
+  },
+  {
+   "slug": "aics",
+   "short": "AICS ng DSWD: tulong sa medical, burial at iba pa",
+   "icon": "🩺",
+   "title": "AICS ng DSWD: tulong pinansyal sa ospital, gamot, burol, pamasahe at pag-aaral",
+   "desc": "Gabay sa Assistance to Individuals in Crisis Situation (AICS) ng DSWD: sino ang puwede, anong tulong, requirements, proseso at iwas-fixer.",
+   "checked": "2026-12-04",
+   "checkEvery": "monthly",
+   "keywords": [
+    "aics",
+    "crisis situation",
+    "assistance to individuals in crisis"
+   ],
+   "intro": "Ang Assistance to Individuals in Crisis Situation (AICS) ng DSWD ay tulong para sa mga taong biglang nagipit: pambayad sa ospital at gamot, burol, pamasahe, pag-aaral at pagkain. Ayon sa DSWD, hindi lang mahihirap ang puwede, kundi pati middle class na tinamaan ng krisis.",
+   "sections": [
+    {
+     "h": "Sino ang puwede at anong tulong?",
+     "list": [
+      "Sinumang nasa crisis situation, mahirap man o middle class, halimbawa dahil sa sakit, sakuna o biglang gastusin.",
+      "Medical: pambayad sa ospital, gamot, lab tests, procedures, implants at assistive devices; puwede ring professional fees. Ang tulong sa in-patient ay kapag wala sa ospital ang kailangang gamot o treatment o hindi sakop ng PhilHealth.",
+      "Burial: gastos sa burol at kaugnay nito, kasama ang pagdala ng labi sa bahay o libingan.",
+      "Educational: para sa qualified na estudyante, hanggang tatlong anak bawat pamilya; hindi kasama ang graduate at post-graduate studies.",
+      "Transportation, food at iba pang pangangailangan sa krisis."
+     ],
+     "note": "Ang halaga ng tulong ay batay sa assessment ng social worker; walang nakapirming halaga sa mga source na ito.",
+     "sources": [
+      {
+       "label": "GMA News: AICS para rin sa middle class, proseso at requirements (May 2026)",
+       "url": "https://www.gmanetwork.com/news/topstories/nation/988582/dswd-aics-middle-class-filipinos-crisis/story/"
+      },
+      {
+       "label": "DSWD Field Office 11: AICS coverage at requirements",
+       "url": "https://fo11.dswd.gov.ph/aicsinfo/"
+      }
+     ]
+    },
+    {
+     "h": "Paano mag-apply",
+     "steps": [
+      "Pumunta sa pinakamalapit na DSWD office, dala ang mga requirement sa ibaba.",
+      "Pumila (queuing).",
+      "Assessment at interview ng social worker.",
+      "Release ng tulong."
+     ],
+     "sources": [
+      {
+       "label": "GMA News: AICS para rin sa middle class, proseso at requirements (May 2026)",
+       "url": "https://www.gmanetwork.com/news/topstories/nation/988582/dswd-aics-middle-class-filipinos-crisis/story/"
+      },
+      {
+       "label": "Manila Bulletin: DSWD, hindi kailangan ng fixers sa AICS (Ago 2025)",
+       "url": "https://mb.com.ph/2025/08/29/dswd-warns-public-against-using-fixers-for-aics-assistance"
+      }
+     ]
+    },
+    {
+     "h": "Mga requirement",
+     "list": [
+      "Para sa lahat: valid ID ng claimant.",
+      "Para sa medical: medical certificate, medical abstract, o certification mula sa psychiatrist o psychologist.",
+      "Lab o diagnostic procedure, implant o assistive device: lab request at price quotation.",
+      "Therapy o special treatment: doctor's order o treatment protocol at price quotation.",
+      "Gamot: reseta (prescription).",
+      "Hospital bill: statement of account.",
+      "Ibang uri ng tulong: depende sa sitwasyon, halimbawa police report o fire incident report."
+     ],
+     "note": "Maaaring may dagdag na requirement depende sa uri ng tulong at sa field office; magtanong muna sa DSWD office.",
+     "sources": [
+      {
+       "label": "GMA News: AICS para rin sa middle class, proseso at requirements (May 2026)",
+       "url": "https://www.gmanetwork.com/news/topstories/nation/988582/dswd-aics-middle-class-filipinos-crisis/story/"
+      },
+      {
+       "label": "DSWD Field Office 11: AICS coverage at requirements",
+       "url": "https://fo11.dswd.gov.ph/aicsinfo/"
+      }
+     ]
+    },
+    {
+     "h": "Iwas-fixer at iwas-scam",
+     "list": [
+      "Ayon sa DSWD Crisis Intervention Program, hindi kailangan ng fixers; ang mga social worker ang tutulong mismo sa inyo.",
+      "Dumiretso sa awtorisadong DSWD personnel at gamitin lang ang opisyal na website at verified accounts ng DSWD para sa impormasyon.",
+      "Peke ang mga online registration link para sa DSWD cash aid na galing sa hindi opisyal na pages."
+     ],
+     "sources": [
+      {
+       "label": "Manila Bulletin: DSWD, hindi kailangan ng fixers sa AICS (Ago 2025)",
+       "url": "https://mb.com.ph/2025/08/29/dswd-warns-public-against-using-fixers-for-aics-assistance"
+      },
+      {
+       "label": "Rappler: pekeng DSWD registration links",
+       "url": "https://rappler.com/newsbreak/fact-check/link-dswd-educational-aid-registration-fake"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Puwede ba ang middle class sa AICS?",
+     "a": "Oo. Ayon sa DSWD, para sa sinumang nasa crisis situation ang AICS, mahirap man o middle class."
+    },
+    {
+     "q": "Ano ang requirements sa AICS medical assistance?",
+     "a": "Valid ID ng claimant at medical certificate o medical abstract. Dagdag depende sa kailangan: reseta para sa gamot, statement of account para sa hospital bill, o lab request at price quotation para sa lab o procedure."
+    },
+    {
+     "q": "Saan mag-a-apply ng AICS?",
+     "a": "Sa pinakamalapit na DSWD office. Tatlong hakbang: pila, assessment at interview, at release ng tulong."
+    },
+    {
+     "q": "Magkano ang makukuha sa AICS?",
+     "a": "Walang nakapirming halaga; nakadepende ito sa assessment ng social worker at sa uri ng tulong."
+    },
+    {
+     "q": "Kailangan ba ng fixer o bayad?",
+     "a": "Hindi. Sabi ng DSWD, hindi kailangan ng fixers sa AICS. Dumiretso sa DSWD office at sa awtorisadong personnel."
+    }
+   ],
+   "links": [
+    {
+     "label": "DSWD website",
+     "url": "https://www.dswd.gov.ph/"
+    }
+   ]
+  },
+  {
+   "slug": "tupad",
+   "short": "TUPAD ng DOLE: pansamantalang trabaho",
+   "icon": "🧹",
+   "title": "TUPAD ng DOLE: sino ang qualified, magkano ang sahod at paano makasali",
+   "desc": "Gabay sa TUPAD (Tulong Panghanapbuhay sa Ating Disadvantaged/Displaced Workers) ng DOLE: sino ang puwede, sahod, tagal ng trabaho, paano makasali at iwas-scam.",
+   "checked": "2026-12-04",
+   "checkEvery": "monthly",
+   "keywords": [
+    "tupad"
+   ],
+   "intro": "Ang TUPAD ng DOLE ay emergency at pansamantalang trabaho para sa mga displaced, underemployed at seasonal workers. Hindi ito cash aid o scholarship: pinagtatrabahuhan ito, halimbawa sa community clean-up, paglilinis ng debris at pag-aayos ng public infrastructure, at may sahod na katumbas ng regional minimum wage.",
+   "sections": [
+    {
+     "h": "Sino ang qualified?",
+     "list": [
+      "Disadvantaged workers na 18 taong gulang pataas at fit to work, gaya ng displaced, underemployed at seasonal workers.",
+      "Isang beses lang sa isang taon puwedeng maging TUPAD beneficiary, maliban kung may sakuna o kalamidad.",
+      "Ginagamit ng DOLE ang TUPAD Information Management System (TIMS) para hindi madoble ang beneficiaries."
+     ],
+     "sources": [
+      {
+       "label": "PIA: sino ang qualified at gaano katagal ang TUPAD",
+       "url": "https://pia.gov.ph/news/2024/02/14/dole-implements-tracking-system-to-deter-duplicates-of-tupad-beneficiaries"
+      },
+      {
+       "label": "Rappler: TUPAD ay hindi cash aid; paano ito ipinapatupad",
+       "url": "https://www.rappler.com/newsbreak/fact-check/tupad-not-cash-aid-scholarship-program-students/"
+      }
+     ]
+    },
+    {
+     "h": "Sahod at tagal ng trabaho",
+     "list": [
+      "Sahod: ang prevailing regional minimum wage sa lugar ng proyekto.",
+      "Tagal: minimum na 10 araw ng trabaho; puwedeng mas mahaba depende sa uri ng trabaho.",
+      "Mga halimbawang trabaho: community clean-up, paglilinis ng debris at rehabilitation ng public infrastructure."
+     ],
+     "sources": [
+      {
+       "label": "Manila Bulletin: TUPAD sa 2026 budget (Ago 2025)",
+       "url": "https://mb.com.ph/2025/08/16/tupad-program-set-for-p11b-under-2026-budget"
+      },
+      {
+       "label": "PIA: sino ang qualified at gaano katagal ang TUPAD",
+       "url": "https://pia.gov.ph/news/2024/02/14/dole-implements-tracking-system-to-deter-duplicates-of-tupad-beneficiaries"
+      },
+      {
+       "label": "Rappler: TUPAD ay hindi cash aid; paano ito ipinapatupad",
+       "url": "https://www.rappler.com/newsbreak/fact-check/tupad-not-cash-aid-scholarship-program-students/"
+      }
+     ]
+    },
+    {
+     "h": "Paano makasali",
+     "steps": [
+      "Walang online o social media application. Ipinapatupad ito ng DOLE regional, provincial o field offices, o ng accredited partners gaya ng LGU.",
+      "Makipag-ugnayan sa DOLE field office o sa inyong LGU kung may TUPAD project sa inyong lugar.",
+      "May DOLE personnel na nagpo-profile sa mga posibleng beneficiary para matiyak na qualified sila ayon sa guidelines."
+     ],
+     "sources": [
+      {
+       "label": "Rappler: TUPAD ay hindi cash aid; paano ito ipinapatupad",
+       "url": "https://www.rappler.com/newsbreak/fact-check/tupad-not-cash-aid-scholarship-program-students/"
+      }
+     ]
+    },
+    {
+     "h": "Iwas-scam",
+     "list": [
+      "Libre ang DOLE programs na dumadaan sa Accredited Co-Partners: walang facilitation fee o kickback. Ang lumalabag ay puwedeng matanggalan ng accreditation o ma-watchlist.",
+      "Huwag pansinin ang mga post na nag-aalok ng TUPAD cash assistance o scholarship, at huwag i-click ang mga link nila; ginagamit ito para kunin ang personal na impormasyon ninyo.",
+      "I-report ang pang-aabuso sa DOLE Hotline 1349 o sa pinakamalapit na DOLE office."
+     ],
+     "sources": [
+      {
+       "label": "Inquirer: DOLE, walang bayad ang aid programs; Hotline 1349",
+       "url": "https://newsinfo.inquirer.net/1854664/aid-beneficiaries-should-not-be-charged-with-any-fees-says-dole/amp"
+      },
+      {
+       "label": "Rappler: TUPAD ay hindi cash aid; paano ito ipinapatupad",
+       "url": "https://www.rappler.com/newsbreak/fact-check/tupad-not-cash-aid-scholarship-program-students/"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Magkano ang sahod sa TUPAD?",
+     "a": "Ang prevailing regional minimum wage sa lugar ng proyekto, para sa bawat araw ng trabaho."
+    },
+    {
+     "q": "Ilang araw ang trabaho sa TUPAD?",
+     "a": "Minimum na 10 araw, at puwedeng mas mahaba depende sa uri ng trabaho at proyekto."
+    },
+    {
+     "q": "Paano mag-apply sa TUPAD?",
+     "a": "Walang online application. Makipag-ugnayan sa DOLE field office o sa inyong LGU; may DOLE personnel na nagpo-profile ng qualified beneficiaries."
+    },
+    {
+     "q": "Cash aid ba ang TUPAD?",
+     "a": "Hindi. Pansamantalang trabaho ito na may sahod, hindi ayuda o scholarship. Peke ang mga post na nag-aalok ng TUPAD cash assistance."
+    },
+    {
+     "q": "May bayad ba para makasali sa TUPAD?",
+     "a": "Wala. Ayon sa DOLE, libre ang programa at bawal ang facilitation fees at kickbacks. I-report sa DOLE Hotline 1349."
+    }
+   ],
+   "links": [
+    {
+     "label": "DOLE website",
+     "url": "https://www.dole.gov.ph/"
     }
    ]
   }

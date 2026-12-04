@@ -28,4 +28,7 @@ Check the hubs whose `"checkEvery"` is `"monthly"` and whose `"checked"` date is
 ## Hubs and what to watch
 - `holidays-2027`: new proclamations (Eid'l Fitr, Eid'l Adha, added special days), DOLE pay advisories; holidays themselves come from `calendar.json`. In late 2027 add a `holidays-2028` hub when the 2028 proclamation comes out (keep the 2027 page).
 - `sss-gsis-pension`: SSS and GSIS release dates (especially early releases before holidays), December/13th month and cash gift announcements, pension increases, ACOP/APIR rules.
+- `4ps`: grant amounts (watch for an official across-the-board increase), F1KD, conditions, targeting (PSA CBMS), grievance channels, scam warnings.
+- `aics`: who can avail, requirements, process, guarantee letters vs cash, fixer and scam warnings.
+- `tupad`: eligibility, wage (regional minimum wage), work days, how projects are run, DOLE fee and scam advisories, budget changes for the year.
 - Others as they are added (see `guides.json`).
