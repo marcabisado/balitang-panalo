@@ -10,7 +10,7 @@ SITES = [
      "Good news para sa bawat Pilipino, araw-araw", "#ffb733"),
     ("basa", "https://basa.dunong.org/", "📖", "Dunong Basa",
      "Bible-based reading practice para sa mga bata", "#63cccb"),
-    ("lingkod", "https://lingkod.dunong.org/", "⭐", "Dunong Lingkod",
+    ("lingkod", "https://lingkod.dunong.org/", "⭐", "Dunong Agapay",
      "Libreng tools para sa church, school at iba pang organization", "#e3c786"),
 ]
 
