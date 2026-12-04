@@ -2,11 +2,147 @@
  "about": "Hand-edited dates for balita.dunong.org/kalendaryo/. Holidays only from the official proclamation; every entry needs a source URL. Story-linked dates go in each story's \"when\" field in stories.json instead. Eid'l Fitr and Eid'l Adha 2027 are added when their separate proclamations come out.",
  "events": [
   {
+   "date": "2026-12-07",
+   "title": "Virac, Catanduanes: Kaaldawan nin Virac (special non-working day)",
+   "type": "Special day",
+   "region": "Virac, Catanduanes",
+   "source": "Proclamation No. 1530 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
+  },
+  {
    "date": "2026-12-08",
    "title": "Feast of the Immaculate Conception of Mary (special non-working day)",
    "type": "Special day",
    "source": "Proclamation No. 1006 (Lawphil)",
    "url": "https://lawphil.net/executive/proc/proc2025/proc_1006_2025.html"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Burgos, Ilocos Norte (special non-working day)",
+   "type": "Special day",
+   "region": "Burgos, Ilocos Norte",
+   "source": "Proclamation No. 1531 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Meycauayan, Bulacan: founding anniversary (special non-working day)",
+   "type": "Special day",
+   "region": "Meycauayan, Bulacan",
+   "source": "Proclamation No. 1541 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Tuba, Benguet: founding anniversary (special non-working day)",
+   "type": "Special day",
+   "region": "Tuba, Benguet",
+   "source": "Proclamation No. 1532 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Pugo, La Union: founding anniversary (special non-working day)",
+   "type": "Special day",
+   "region": "Pugo, La Union",
+   "source": "Proclamation No. 1542 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Aringay, La Union: founding anniversary (special non-working day)",
+   "type": "Special day",
+   "region": "Aringay, La Union",
+   "source": "Proclamation No. 1535 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "San Jose, Occidental Mindoro: Mindoro Liberation Day (special non-working day)",
+   "type": "Special day",
+   "region": "San Jose, Occidental Mindoro",
+   "source": "Proclamation No. 1533 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Amulung, Cagayan: Aldaw ti Amulung (special non-working day)",
+   "type": "Special day",
+   "region": "Amulung, Cagayan",
+   "source": "Proclamation No. 1545 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Malvar, Batangas: founding anniversary (special non-working day)",
+   "type": "Special day",
+   "region": "Malvar, Batangas",
+   "source": "Proclamation No. 1534 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Calatagan, Batangas: founding anniversary (special non-working day)",
+   "type": "Special day",
+   "region": "Calatagan, Batangas",
+   "source": "Proclamation No. 1548 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Baliwag, Bulacan: charter anniversary (special non-working day)",
+   "type": "Special day",
+   "region": "Baliwag, Bulacan",
+   "source": "Proclamation No. 1536 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Tuguegarao City: charter anniversary (special non-working day)",
+   "type": "Special day",
+   "region": "Tuguegarao City",
+   "source": "Proclamation No. 1537 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Diplahan, Zamboanga Sibugay: founding anniversary (special non-working day)",
+   "type": "Special day",
+   "region": "Diplahan, Zamboanga Sibugay",
+   "source": "Proclamation No. 1546 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Sto. Niño, South Cotabato: Hinublag Festival (special non-working day)",
+   "type": "Special day",
+   "region": "Sto. Niño, South Cotabato",
+   "source": "Proclamation No. 1538 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Sindangan, Zamboanga del Norte: founding anniversary (special non-working day)",
+   "type": "Special day",
+   "region": "Sindangan, Zamboanga del Norte",
+   "source": "Proclamation No. 1539 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Bayawan City: charter anniversary (special non-working day)",
+   "type": "Special day",
+   "region": "Bayawan City",
+   "source": "Proclamation No. 1549 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "San Quintin, Pangasinan: Panagparabor Festival (special non-working day)",
+   "type": "Special day",
+   "region": "San Quintin, Pangasinan",
+   "source": "Proclamation No. 1550 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
   },
   {
    "date": "2026-12-24",
@@ -58,6 +194,14 @@
    "type": "Holiday",
    "source": "Proclamation No. 1427 via GMA News",
    "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-01-11",
+   "title": "Koronadal City: Hinugyaw Festival (special non-working day)",
+   "type": "Special day",
+   "region": "Koronadal City",
+   "source": "Proclamation No. 1547 via PNA",
+   "url": "https://www.pna.gov.ph/article/special-non-working-days-declared-in-22-areas-for-local-celebrations"
   },
   {
    "date": "2027-01-17",

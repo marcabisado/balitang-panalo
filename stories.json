@@ -1,21 +1,190 @@
 {
- "updated": "2026-12-03T14:10:00+08:00",
+ "updated": "2026-12-04T08:01:19+08:00",
  "weekly": {
   "label": "Nov 30–Dec 6, 2026",
   "top": [
    "s035",
+   "s060",
    "s038",
-   "s036",
+   "s050",
    "s049",
-   "s037",
-   "s031",
-   "s039",
+   "s061",
+   "s064",
+   "s036",
    "s042",
-   "s029",
-   "s032"
+   "s039"
   ]
  },
  "stories": [
+  {
+   "id": "s060",
+   "date": "2026-12-02",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Daily Tribune (NFA)",
+   "title": "₱20 rice: hanggang 30 kilos na kada bili simula Disyembre",
+   "summary": "Itinaas ng NFA ang limit sa pagbili ng ₱20 kada kilong bigas mula 10 kilos hanggang 30 kilos kada transaction, o ₱600 para sa buwanang allocation. Para ito mabawasan ang paulit-ulit na pila at makatipid ang pamilya ngayong Pasko.",
+   "url": "https://tribune.net.ph/2026/12/01/limit-sa-pagbili-ng-p20-rice-itinaas",
+   "howto": {
+    "steps": [
+     "Para sa qualified beneficiaries: senior citizens, PWDs, solo parents, minimum wage earners, public transport workers, mahihirap na pamilya, at registered farmers at fishers.",
+     "Simula ngayong Disyembre, puwede nang bumili ng hanggang 30 kilos (₱600) sa isang transaction bilang buwanang allocation.",
+     "Bumili sa outlets na nagbebenta ng ₱20 rice sa inyong lugar."
+    ],
+    "note": "Hindi nakasaad sa report ang listahan ng outlets at ang requirements sa pagbili; kumpirmahin sa pinakamalapit na outlet, sa NFA o sa inyong LGU.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/01/limit-sa-pagbili-ng-p20-rice-itinaas"
+     }
+    ]
+   },
+   "slug": "20-rice-hanggang-30-kilos-na-kada-bili-simula-s060",
+   "added": "2026-12-04T07:58:21+08:00"
+  },
+  {
+   "id": "s061",
+   "date": "2026-12-04",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "PhilHealth No Balance Billing, kasama na ang 11 private hospitals sa NCR",
+   "summary": "Kasali na sa No Balance Billing ng PhilHealth ang 11 private hospitals sa NCR, kabilang ang Cardinal Santos at UERM. Kahit 10% ng kama ay para sa ward patients na members, na wala nang dagdag na bayad sa covered services.",
+   "url": "https://tribune.net.ph/2026/12/03/philhealth-expands-no-balance-billing-access",
+   "region": "Metro Manila",
+   "howto": {
+    "steps": [
+     "Para sa qualified PhilHealth members at dependents na naka-admit sa basic o ward accommodation.",
+     "Kasali ang Antipolo Doctors, Cardinal Santos, Chinese General, De Los Santos, Diliman Doctors, Dr. Jesus C. Delgado Memorial, Our Lady of Lourdes, Parañaque Doctors, Prime Hospital Pasig, Providence at UERM.",
+     "Sa discharge, wala nang copayment para sa services na sakop ng PhilHealth benefit package."
+    ],
+    "note": "Limitado sa ward beds (kahit 10% ng kama ng bawat ospital) at walang nakasaad na hotline o start date; magtanong muna sa PhilHealth desk ng ospital bago magpa-admit.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/03/philhealth-expands-no-balance-billing-access"
+     }
+    ]
+   },
+   "slug": "philhealth-no-balance-billing-kasama-na-ang-11-private-s061",
+   "added": "2026-12-04T07:58:21+08:00"
+  },
+  {
+   "id": "s062",
+   "date": "2026-12-03",
+   "category": "Health",
+   "sourceType": "gov",
+   "source": "Philippine News Agency",
+   "title": "PhilHealth HOPE package: HIV treatment benefit, ₱58K na kada taon",
+   "summary": "Inilunsad ng PhilHealth ang HOPE package: itinaas sa ₱58,000 mula ₱30,000 ang taunang outpatient HIV/AIDS treatment benefit, sakop na ang confirmatory testing, PrEP at PEP. Magkakaroon din ng HIV screening sa YAKAP clinics para sa publiko.",
+   "url": "https://www.pna.gov.ph/article/philhealth-launches-hope-package-to-expand-hiv-testing-sustain-treatment",
+   "howto": {
+    "steps": [
+     "Tuloy ang serbisyo sa PhilHealth-accredited HIV treatment hubs; sakop na ng package ang confirmatory HIV testing.",
+     "Ang taunang outpatient HIV/AIDS treatment benefit ay ₱58,000 na, at may financing para sa PrEP at PEP.",
+     "Sa ilalim ng HOPE-Prevent, magkakaroon ng HIV screening sa YAKAP clinics habang tine-train ang kanilang staff."
+    ],
+    "note": "Maglalabas pa ang PhilHealth ng circular na may implementation guidelines; abangan ito at magtanong sa inyong treatment hub o YAKAP clinic.",
+    "links": [
+     {
+      "label": "PNA report",
+      "url": "https://www.pna.gov.ph/article/philhealth-launches-hope-package-to-expand-hiv-testing-sustain-treatment"
+     }
+    ]
+   },
+   "slug": "philhealth-hope-package-hiv-treatment-benefit-58k-na-kada-s062",
+   "added": "2026-12-04T07:58:21+08:00"
+  },
+  {
+   "id": "s063",
+   "date": "2026-12-02",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "SunStar Davao",
+   "title": "Libreng cleft lip at palate surgery sa Davao City, bukas sa lahat ng edad",
+   "summary": "Libre ang operasyon para sa cleft lip, cleft palate at iba pang craniofacial conditions sa regular program ng Noordhoff Craniofacial Foundation Mindanao sa Davao City, katuwang ang Smile Train. Katatapos lang ng ikatlong Davao Cleft Week kasama ang medical teams mula Taiwan, Manila at Davao.",
+   "url": "https://www.sunstar.com.ph/davao/international-medical-teams-unite-in-davao-to-offer-free-cleft-surgery",
+   "region": "Davao City",
+   "howto": {
+    "steps": [
+     "Para sa pasyente ng anumang edad na may cleft lip, cleft palate o iba pang craniofacial condition; puwede rin ang taga-labas ng Mindanao.",
+     "Mag-message sa Facebook page ng NCF Mindanao o tumawag sa patient coordinator: Davao 0943 537 0822, Ozamiz 0917 114 1360.",
+     "Ang naoperahan na ay puwedeng magtanong tungkol sa follow-up care."
+    ],
+    "note": "Walang nakasaad na eksaktong schedule ng susunod na operasyon; kumpirmahin sa coordinator ang petsa at requirements.",
+    "links": [
+     {
+      "label": "SunStar Davao report",
+      "url": "https://www.sunstar.com.ph/davao/international-medical-teams-unite-in-davao-to-offer-free-cleft-surgery"
+     }
+    ]
+   },
+   "slug": "libreng-cleft-lip-at-palate-surgery-sa-davao-city-s063",
+   "added": "2026-12-04T07:58:21+08:00"
+  },
+  {
+   "id": "s064",
+   "date": "2026-12-02",
+   "category": "Sale at Promo",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "PAL PALkada seat sale: hanggang 55% off para sa grupo, hanggang Dec. 7",
+   "summary": "May seat sale ang Philippine Airlines para sa group travelers: 15% off sa base fare para sa dalawa, 35% para sa tatlo at 55% para sa lima. Para ito sa domestic flights simula April 2027, gaya ng Bohol, Siargao, Cebu, Bacolod at Davao.",
+   "url": "https://tribune.net.ph/2026/12/02/pal-offers-group-travelers-cheaper-flights-ahead-of-summer",
+   "howto": {
+    "steps": [
+     "Mag-book hanggang Dec. 7, 2026 sa PAL website, mobile app, hotline, ticketing offices o accredited travel agents.",
+     "Ang discount ay sa base fare: 15% para sa 2 pasahero, 35% para sa 3, at 55% para sa 5.",
+     "Para sa domestic flights simula April 1, 2027; may 0% installment sa select partner credit cards."
+    ],
+    "note": "Base fare lang ang may discount, hindi ang buong ticket price, at subject to availability ang promo fares.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/02/pal-offers-group-travelers-cheaper-flights-ahead-of-summer"
+     },
+     {
+      "label": "GMA News report",
+      "url": "https://www.gmanetwork.com/news/money/economy/1011198/pal-offers-up-to-55-off-domestic-fares-in-week-long-seat-sale/story/"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-01",
+     "end": "2026-12-07",
+     "what": "PAL PALkada seat sale (hanggang 55% off para sa grupo)"
+    }
+   ],
+   "slug": "pal-palkada-seat-sale-hanggang-55-off-para-sa-s064",
+   "added": "2026-12-04T07:58:21+08:00"
+  },
+  {
+   "id": "s065",
+   "date": "2026-12-03",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "₱4.47-B toy factory sa Clark, inaasahang lilikha ng 10,000 trabaho",
+   "summary": "Magtatayo ang Tanika Philippines ng bagong stuffed toy factory sa 10 ektarya sa Clark Freeport Zone, Pampanga, na inaasahang lilikha ng 10,000 trabaho. Puwedeng umabot sa mahigit 13,000 ang empleyado nito sa Clark kapag fully operational na.",
+   "url": "https://tribune.net.ph/2026/12/03/tanika-to-build-p447b-toy-factory-in-clark",
+   "region": "Pampanga",
+   "slug": "4-47-b-toy-factory-sa-clark-inaasahang-lilikha-s065",
+   "added": "2026-12-04T07:58:21+08:00"
+  },
+  {
+   "id": "s066",
+   "date": "2026-12-03",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "Daily Guardian",
+   "title": "Iloilo youth mental health program PRIME TIME, dinala sa Ajuy",
+   "summary": "Dinala ng Iloilo provincial government sa Ajuy ang PRIME TIME, youth program para sa mental health awareness at responsableng paggamit ng social media. May sessions mula sa Provincial Health Office at DICT, at aabot pa ito sa ibang bayan at sa mga paaralan kasama ang DepEd.",
+   "url": "https://www.dailyguardian.com.ph/blog/iloilo-expands-youth-mental-health-program-to-ajuy",
+   "region": "Iloilo",
+   "slug": "iloilo-youth-mental-health-program-prime-time-dinala-sa-s066",
+   "added": "2026-12-04T07:58:21+08:00"
+  },
   {
    "id": "s059",
    "date": "2026-12-03",
