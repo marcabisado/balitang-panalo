@@ -254,7 +254,7 @@ def main():
     ih = re.sub(r"<!--STATIC-->.*?<!--/STATIC-->", lambda m: "<!--STATIC-->" + items + "<!--/STATIC-->", ih, flags=re.S)
     ih = re.sub(r"<!--OLDER-->.*?<!--/OLDER-->", lambda m: "<!--OLDER-->" + older + "<!--/OLDER-->", ih, flags=re.S)
     open(ip, "w", encoding="utf-8").write(ih)
-    # "Bahagi ng Dunong" strip linking balita, basa and lingkod.dunong.org, on every page (scripts/dunong_family.py)
+    # "Bahagi ng Dunong" strip linking balita, basa and agapay.dunong.org, on every page (scripts/dunong_family.py)
     from dunong_family import apply_all
     apply_all(ROOT, "balita", skip=("kit/", "google"))
     # feed.xml (links go to our story pages)

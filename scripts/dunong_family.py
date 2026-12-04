@@ -1,4 +1,4 @@
-"""The "Bahagi ng Dunong" strip shared by balita, basa and lingkod.dunong.org.
+"""The "Bahagi ng Dunong" strip shared by balita, basa and agapay.dunong.org.
 
 One self-contained block (its own scoped CSS, no fonts or scripts), placed just before </body>.
 Marked with <!-- dunong-family --> comments so it can be replaced on every build without duplicates.
@@ -10,7 +10,7 @@ SITES = [
      "Good news para sa bawat Pilipino, araw-araw", "#ffb733"),
     ("basa", "https://basa.dunong.org/", "📖", "Dunong Basa",
      "Bible-based reading practice para sa mga bata", "#63cccb"),
-    ("lingkod", "https://lingkod.dunong.org/", "⭐", "Dunong Agapay",
+    ("lingkod", "https://agapay.dunong.org/", "⭐", "Dunong Agapay",
      "Libreng tools para sa church, school at iba pang organization", "#e3c786"),
 ]
 
