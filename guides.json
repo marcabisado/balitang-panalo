@@ -1,6 +1,6 @@
 {
  "about": "Gabay hub pages (balita.dunong.org/gabay/), built by scripts/build_guides.py. Hand-edited by the runs: only facts from official sources or major news outlets, each with its source URL. Update 'checked' only after checking every fact. Never change a published slug.",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "guides": [
   {
    "slug": "holidays-2027",
@@ -746,6 +746,228 @@
     {
      "label": "DOLE website",
      "url": "https://www.dole.gov.ph/"
+    }
+   ]
+  },
+  {
+   "slug": "philhealth",
+   "short": "PhilHealth: YAKAP, contributions at hotline",
+   "icon": "🏥",
+   "title": "PhilHealth gabay: libreng YAKAP konsulta, lab at gamot, contributions at paano mag-check",
+   "desc": "Gabay sa PhilHealth: YAKAP (libreng konsulta, 13 lab tests, cancer screening, gamot hanggang ₱20,000 kada taon), contributions, Member Portal at eGovPH, No Balance Billing, hotline at iwas-scam.",
+   "checked": "2026-12-05",
+   "checkEvery": "monthly",
+   "keywords": [
+    "philhealth",
+    "yakap",
+    "konsulta"
+   ],
+   "intro": "Hindi lang pang-ospital ang PhilHealth. Sa YAKAP (Yaman ng Kalusugan Program), puwede kayong magpa-check-up, magpa-lab test at kumuha ng gamot nang libre sa napili ninyong YAKAP clinic. Narito kung sino ang puwede, paano mag-register, magkano ang contribution at paano i-check ang records ninyo.",
+   "sections": [
+    {
+     "h": "Ano ang libre sa YAKAP?",
+     "list": [
+      "Libreng primary care consultation sa accredited YAKAP clinic.",
+      "13 lab tests, gaya ng CBC, fasting blood sugar, lipid profile, creatinine, urinalysis, chest X-ray, ECG at Pap smear.",
+      "Cancer screening tests para sa breast, liver, lung at colorectal cancer, gaya ng mammography, ultrasound, colonoscopy at low-dose chest CT.",
+      "Libreng gamot (75 na gamot) sa ilalim ng GAMOT package, hanggang ₱20,000 kada tao kada taon, sa accredited GAMOT pharmacies.",
+      "Kailangan ng rekomendasyon o reseta ng YAKAP doctor bago ang lab tests at gamot."
+     ],
+     "sources": [
+      {
+       "label": "GMA News: YAKAP services, sino at paano (Mar 2026)",
+       "url": "https://www.gmanetwork.com/news/topstories/nation/978959/philhealth-yakap-s-services-75-free-medicines-who-can-avail-and-how/story"
+      },
+      {
+       "label": "Manila Bulletin: 75 libreng gamot at cancer screening sa YAKAP (Feb 2026)",
+       "url": "https://mb.com.ph/2026/02/18/75-free-medicines-cancer-screening-now-covered-under-expanded-philhealth-yakap"
+      },
+      {
+       "label": "PhilSTAR Life: paano gamitin ang YAKAP (May 2026)",
+       "url": "https://philstarlife.com/news-and-views/260922-get-p20000-worth-meds-free-consults-lab-tests-philhealth-yakap"
+      }
+     ]
+    },
+    {
+     "h": "Sino ang puwede?",
+     "list": [
+      "Lahat ng PhilHealth members at ang qualified dependents nila, kasama ang senior citizens, PWDs, solo parents, OFWs, 4Ps beneficiaries at kasambahay.",
+      "May mahigit 4,000 accredited YAKAP clinics sa buong bansa (4,287 ayon sa PhilHealth noong May 2026)."
+     ],
+     "sources": [
+      {
+       "label": "GMA News: YAKAP services, sino at paano (Mar 2026)",
+       "url": "https://www.gmanetwork.com/news/topstories/nation/978959/philhealth-yakap-s-services-75-free-medicines-who-can-avail-and-how/story"
+      },
+      {
+       "label": "PhilHealth: 4,287 YAKAP clinics (May 2026)",
+       "url": "https://www.philhealth.gov.ph/news/up/article/2026/news_6a0ab07d0e298.php"
+      },
+      {
+       "label": "PhilSTAR Life: paano gamitin ang YAKAP (May 2026)",
+       "url": "https://philstarlife.com/news-and-views/260922-get-p20000-worth-meds-free-consults-lab-tests-philhealth-yakap"
+      }
+     ]
+    },
+    {
+     "h": "Paano mag-register sa YAKAP",
+     "steps": [
+      "Siguraduhing may PhilHealth Identification Number (PIN). Makukuha ito sa Member Portal o sa PhilHealth office (LHIO).",
+      "Pumili at mag-register sa YAKAP clinic gamit ang eGovPH app, ang PhilHealth Member Portal, kahit anong PhilHealth office, o diretso sa YAKAP clinic.",
+      "Pumunta sa clinic para sa First Patient Encounter: health assessment na magsasabi kung anong lab tests, screening o gamot ang kailangan ninyo.",
+      "Kunin ang reseta at i-claim ang gamot sa accredited GAMOT pharmacy."
+     ],
+     "sources": [
+      {
+       "label": "GMA News: YAKAP services, sino at paano (Mar 2026)",
+       "url": "https://www.gmanetwork.com/news/topstories/nation/978959/philhealth-yakap-s-services-75-free-medicines-who-can-avail-and-how/story"
+      },
+      {
+       "label": "PhilSTAR Life: paano gamitin ang YAKAP (May 2026)",
+       "url": "https://philstarlife.com/news-and-views/260922-get-p20000-worth-meds-free-consults-lab-tests-philhealth-yakap"
+      },
+      {
+       "label": "PhilHealth Online Services",
+       "url": "https://www.philhealth.gov.ph/services"
+      }
+     ]
+    },
+    {
+     "h": "Magkano ang contribution?",
+     "list": [
+      "5% ng monthly basic salary, may income floor na ₱10,000 at ceiling na ₱100,000. Kaya ₱500 ang pinakamababa at ₱5,000 ang pinakamataas kada buwan.",
+      "Kung employed: hati kayo ng employer, tig-kalahati.",
+      "Kung self-employed o voluntary: kayo ang magbabayad ng buong 5% ng declared monthly income.",
+      "Nanatili sa 5% ang rate para sa 2026."
+     ],
+     "sources": [
+      {
+       "label": "PhilHealth Advisory 2025-0002: 5% premium, floor at ceiling",
+       "url": "https://www.philhealth.gov.ph/advisories/2025/PA2025-0002.pdf"
+      },
+      {
+       "label": "BusinessWorld: walang contribution rate hike",
+       "url": "https://www.bworldonline.com/?p=685715"
+      },
+      {
+       "label": "Globe: PhilHealth premium nananatiling 5% sa 2026",
+       "url": "https://www.globe.com.ph/blog/updated-philhealth-contribution"
+      }
+     ]
+    },
+    {
+     "h": "Paano i-check ang membership at contributions",
+     "list": [
+      "PhilHealth Member Portal (memberinquiry.philhealth.gov.ph): records, contributions, MDR, online payment ng premium at pagpili ng YAKAP clinic.",
+      "eGovPH app: member profile, beneficiaries, contributions, payment history at claims history."
+     ],
+     "sources": [
+      {
+       "label": "PhilHealth Online Services",
+       "url": "https://www.philhealth.gov.ph/services"
+      },
+      {
+       "label": "PhilHealth: eGovPH app features (2024)",
+       "url": "https://www.philhealth.gov.ph/news/up/article/2024/news_6699f5deafaad.php"
+      }
+     ]
+    },
+    {
+     "h": "No Balance Billing sa ospital",
+     "list": [
+      "Walang copayment at walang balance billing kung naka-admit sa basic o ward accommodation sa accredited na public o private hospital, basta sakop ng PhilHealth ang serbisyo.",
+      "Kasama na sa PhilHealth packages ang professional fees; bawal singilin nang hiwalay ang covered services sa ward.",
+      "Magtanong muna sa PhilHealth desk ng ospital kung may available na ward bed."
+     ],
+     "sources": [
+      {
+       "label": "PhilHealth Tamang Sagot, Circular 2026-0005: No Balance Billing",
+       "url": "https://www.philhealth.gov.ph/circulars/2026/TS-PC-2026-0005-English.pdf"
+      }
+     ]
+    },
+    {
+     "h": "Hotline",
+     "list": [
+      "24/7 hotline: (02) 866-225-88.",
+      "Mobile (call at text, 24/7): Smart 0998-857-2957, 0968-865-4670; Globe 0917-127-5987, 0917-110-9812.",
+      "Para sa callback, i-text: PHICallback [space] mobile number [space] detalye ng concern. 8 AM hanggang 8 PM ang callback, araw-araw.",
+      "Email: actioncenter@philhealth.gov.ph"
+     ],
+     "sources": [
+      {
+       "label": "PhilHealth: hotlines at callback",
+       "url": "https://www.philhealth.gov.ph/about_us/app"
+      },
+      {
+       "label": "PhilHealth: babala sa pekeng websites (Jan 29, 2026)",
+       "url": "https://www.philhealth.gov.ph/news/up/article/2026/news_697c3fea7b458.php"
+      }
+     ]
+    },
+    {
+     "h": "Iwas-scam",
+     "list": [
+      "Iisa lang ang official website: www.philhealth.gov.ph. Mag-ingat sa kamukhang address na .com o .net.",
+      "Hindi hihingi ang PhilHealth ng bayad, bank transfer, donasyon o login details sa unofficial websites.",
+      "Libre ang PhilHealth ID at MDR, at walang authorized agents para dito.",
+      "Peke ang AI video na nangangako ng PhilHealth cash payout (Nov 2026). Huwag ibigay ang pangalan, number at PhilHealth number sa ganitong link.",
+      "I-report ang kahina-hinalang site sa (02) 866-225-88, sa Facebook page na PhilHealthOfficial o sa pinakamalapit na PhilHealth office."
+     ],
+     "sources": [
+      {
+       "label": "PhilHealth: babala sa pekeng websites (Jan 29, 2026)",
+       "url": "https://www.philhealth.gov.ph/news/up/article/2026/news_697c3fea7b458.php"
+      },
+      {
+       "label": "Inquirer: walang bayad ang PhilHealth ID at MDR",
+       "url": "https://newsinfo.inquirer.net/?p=1845746"
+      },
+      {
+       "label": "Insurance Business: pekeng AI video ng PhilHealth payout (Nov 2026)",
+       "url": "https://www.insurancebusinessmag.com/asia/news/cyber/aigenerated-video-falsely-promises-philhealth-cash-payout-597891.aspx"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Libre ba talaga ang check-up at gamot sa YAKAP?",
+     "a": "Oo. Libre ang konsulta, 13 lab tests at cancer screening, at may libreng gamot hanggang ₱20,000 kada tao kada taon, basta naka-register kayo sa YAKAP clinic at may reseta ng YAKAP doctor."
+    },
+    {
+     "q": "Paano mag-register sa YAKAP?",
+     "a": "Kailangan ninyo ng PhilHealth PIN. Mag-register sa YAKAP clinic sa eGovPH app, sa Member Portal, sa PhilHealth office o diretso sa clinic."
+    },
+    {
+     "q": "Magkano ang PhilHealth contribution ngayong 2026?",
+     "a": "5% ng monthly basic salary, mula ₱500 hanggang ₱5,000 kada buwan (floor ₱10,000, ceiling ₱100,000). Hati ang employee at employer kung employed."
+    },
+    {
+     "q": "Paano ko malalaman kung updated ang contributions ko?",
+     "a": "Mag-log in sa PhilHealth Member Portal o sa eGovPH app para makita ang contributions at payment history."
+    },
+    {
+     "q": "Ano ang hotline ng PhilHealth?",
+     "a": "(02) 866-225-88, bukas 24/7. May mobile hotlines din: Smart 0998-857-2957, 0968-865-4670; Globe 0917-127-5987, 0917-110-9812."
+    },
+    {
+     "q": "May babayaran ba kung naka-ward sa ospital?",
+     "a": "Sa ilalim ng No Balance Billing, wala dapat copayment sa basic o ward accommodation ng accredited na ospital para sa covered services."
+    }
+   ],
+   "links": [
+    {
+     "label": "PhilHealth website",
+     "url": "https://www.philhealth.gov.ph/"
+    },
+    {
+     "label": "PhilHealth Member Portal",
+     "url": "https://memberinquiry.philhealth.gov.ph/member/"
+    },
+    {
+     "label": "PhilHealth Online Services",
+     "url": "https://www.philhealth.gov.ph/services"
     }
    ]
   }
