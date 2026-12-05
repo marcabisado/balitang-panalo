@@ -1,21 +1,176 @@
 {
- "updated": "2026-12-04T13:50:00+08:00",
+ "updated": "2026-12-05T07:59:00+08:00",
  "weekly": {
   "label": "Nov 30–Dec 6, 2026",
   "top": [
    "s035",
+   "s068",
    "s060",
-   "s038",
+   "s061",
+   "s067",
    "s050",
    "s049",
-   "s061",
-   "s064",
-   "s036",
    "s042",
-   "s039"
+   "s064",
+   "s069"
   ]
  },
  "stories": [
+  {
+   "id": "s069",
+   "date": "2026-12-04",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "SunStar Davao",
+   "title": "Libreng anti-rabies vaccine at livestock care sa Davao City barangays",
+   "summary": "Inilabas ng Davao City Veterinarian's Office ang December schedule ng libreng anti-rabies vaccination para sa aso at pusa, pati Vibes services para sa livestock at poultry sa iba't ibang barangays.",
+   "url": "https://www.sunstar.com.ph/davao/davao-city-vet-rolling-out-services-in-brgys-december-schedule-bared",
+   "region": "Davao City",
+   "howto": {
+    "steps": [
+     "Pet owners: dalhin ang aso o pusa sa anti-rabies schedule sa barangay ninyo, hal. Dec. 7 sa Wilfredo Aquino at Marilog, Dec. 15 sa Mandug at Baganihan, at Dec. 30 sa Palm Village, Obrero.",
+     "Livestock raisers: may Vibes services (deworming, vitamins, Hemosep vaccination, consultation, artificial insemination para sa baka at kalabaw) sa Catalunan Grande sa Dec. 9 at sa Waan sa Dec. 14 at 17.",
+     "Makipag-coordinate sa barangay o sa CVO district office para sa oras at requirements; CVO: 225-3050, City Hall Annex Building."
+    ],
+    "note": "Hindi nakasaad sa report ang eksaktong oras at venue sa bawat barangay, kaya i-confirm muna sa barangay o sa CVO bago pumunta.",
+    "links": [
+     {
+      "label": "SunStar Davao report",
+      "url": "https://www.sunstar.com.ph/davao/davao-city-vet-rolling-out-services-in-brgys-december-schedule-bared"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-07",
+     "what": "Libreng anti-rabies vaccine: Wilfredo Aquino at Marilog, Davao City",
+     "type": "Event"
+    },
+    {
+     "date": "2026-12-09",
+     "what": "Vibes livestock services sa Catalunan Grande, Davao City",
+     "type": "Event"
+    },
+    {
+     "date": "2026-12-14",
+     "what": "Vibes sa Waan at Paquibato Proper; anti-rabies sa Tamugan",
+     "type": "Event"
+    },
+    {
+     "date": "2026-12-15",
+     "what": "Libreng anti-rabies vaccine: Mandug at Baganihan, Davao City",
+     "type": "Event"
+    },
+    {
+     "date": "2026-12-30",
+     "what": "Libreng anti-rabies vaccine: Palm Village, Obrero, Davao City",
+     "type": "Event"
+    }
+   ],
+   "slug": "libreng-anti-rabies-vaccine-at-livestock-care-sa-davao-s069",
+   "added": "2026-12-05T07:59:28+08:00"
+  },
+  {
+   "id": "s070",
+   "date": "2026-12-04",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "SunStar Davao",
+   "title": "Holiday Bazaar sa Magsaysay Park, Davao City, bukas hanggang Dec. 25",
+   "summary": "Bukas na ang Pasko Fiesta Holiday Bazaar ng City Economic Enterprise sa Magsaysay Park, R. Magsaysay Ave., simula 3 p.m. hanggang Dec. 25, may kakanin, rice meals, street food, kiddie playgrounds at photo booths.",
+   "url": "https://www.sunstar.com.ph/davao/holiday-bazaar-opens-in-magsaysay-park",
+   "region": "Davao City",
+   "when": [
+    {
+     "date": "2026-12-01",
+     "end": "2026-12-25",
+     "what": "Pasko Fiesta Holiday Bazaar sa Magsaysay Park, Davao City (simula 3 p.m.)",
+     "type": "Event"
+    }
+   ],
+   "slug": "holiday-bazaar-sa-magsaysay-park-davao-city-bukas-hanggang-s070",
+   "added": "2026-12-05T07:59:28+08:00"
+  },
+  {
+   "id": "s071",
+   "date": "2026-12-04",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Panay News",
+   "title": "G-Merkado Night Market sa downtown Bacolod, bukas hanggang Dec. 30",
+   "summary": "Bukas ang G-Merkado Night Market sa Gonzaga at Araneta streets mula Dec. 1 hanggang 30 para dagdag-kita ng micro-entrepreneurs ngayong holidays. Sarado sa sasakyan ang area mula 7 p.m. hanggang hatinggabi.",
+   "url": "https://www.panaynews.net/bacolod-opens-downtown-night-market-for-holiday-season/",
+   "region": "Bacolod City",
+   "when": [
+    {
+     "date": "2026-12-01",
+     "end": "2026-12-30",
+     "what": "G-Merkado Night Market, Gonzaga at Araneta streets, Bacolod",
+     "type": "Event"
+    }
+   ],
+   "slug": "g-merkado-night-market-sa-downtown-bacolod-bukas-hanggang-s071",
+   "added": "2026-12-05T07:59:28+08:00"
+  },
+  {
+   "id": "s072",
+   "date": "2026-12-04",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "SunStar Superbalita Cebu",
+   "title": "Lapu-Lapu PESO: 2,857 jobseekers, hired on the spot ngayong 2026",
+   "summary": "Kinilala ng DOLE 7 ang Lapu-Lapu City PESO bilang top LGU sa Central Visayas sa hired-on-the-spot applicants: 2,857 ngayong 2026 mula 1,760 noong nakaraang taon, sa tulong ng 22 job fairs.",
+   "url": "https://www.sunstar.com.ph/superbalita-cebu/2857-ka-aplikante-sa-lapu-peso-ang-hired-on-the-spot-sa-2026",
+   "region": "Lapu-Lapu City",
+   "slug": "lapu-lapu-peso-2-857-jobseekers-hired-on-the-s072",
+   "added": "2026-12-05T07:59:28+08:00"
+  },
+  {
+   "id": "s073",
+   "date": "2026-12-03",
+   "category": "Jobs & Economy",
+   "sourceType": "gov",
+   "source": "Philippine News Agency",
+   "title": "US, naglaan ng $126M para sa PH infrastructure at Luzon corridor",
+   "summary": "Pumirma ang Pilipinas at US ng limang taong economic cooperation agreement na may mahigit $126 million na initial funding para sa infrastructure, kasama ang Luzon Economic Corridor, pati trade, energy, transport at workforce development.",
+   "url": "https://www.pna.gov.ph/article/us-commits-126-m-inks-5-year-economic-cooperation-deal-with-ph",
+   "slug": "us-naglaan-ng-126m-para-sa-ph-infrastructure-at-s073",
+   "added": "2026-12-05T07:59:28+08:00"
+  },
+  {
+   "id": "s074",
+   "date": "2026-12-02",
+   "category": "Sports",
+   "sourceType": "gov",
+   "source": "Philippine News Agency",
+   "title": "Libreng panood sa East Asia Baseball Cup sa Rizal Memorial, Dec. 7",
+   "summary": "Halos tapos na ang renovation ng Rizal Memorial Baseball Stadium sa Manila para sa 15th East Asia Baseball Cup na magbubukas sa Dec. 7, at libre ang admission sa games, ayon sa PSC.",
+   "url": "https://www.pna.gov.ph/article/rizal-baseball-stadium-rehab-to-finish-ahead-of-east-asia-cup",
+   "region": "Manila",
+   "howto": {
+    "steps": [
+     "Pumunta sa Rizal Memorial Baseball Stadium sa Manila; magbubukas ang 15th East Asia Baseball Cup sa Dec. 7, 2026.",
+     "Libre ang admission sa games, ayon sa PSC, kaya puwedeng manood at sumuporta sa Team Philippines.",
+     "Kalaban ng Pilipinas ang Hong Kong, Indonesia, Singapore, Thailand at Vietnam."
+    ],
+    "note": "Hindi nakasaad sa report ang buong game schedule at kung may limit sa upuan; i-check ang anunsyo ng PSC bago pumunta.",
+    "links": [
+     {
+      "label": "PNA report",
+      "url": "https://www.pna.gov.ph/article/rizal-baseball-stadium-rehab-to-finish-ahead-of-east-asia-cup"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-07",
+     "what": "Opening ng East Asia Baseball Cup sa Rizal Memorial (libreng admission)",
+     "type": "Event"
+    }
+   ],
+   "slug": "libreng-panood-sa-east-asia-baseball-cup-sa-rizal-s074",
+   "added": "2026-12-05T07:59:28+08:00"
+  },
   {
    "id": "s068",
    "date": "2026-12-04",
