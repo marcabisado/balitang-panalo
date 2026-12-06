@@ -32,4 +32,5 @@ Check the hubs whose `"checkEvery"` is `"monthly"` and whose `"checked"` date is
 - `aics`: who can avail, requirements, process, guarantee letters vs cash, fixer and scam warnings.
 - `tupad`: eligibility, wage (regional minimum wage), work days, how projects are run, DOLE fee and scam advisories, budget changes for the year.
 - `philhealth`: YAKAP services (lab tests, medicines count, ₱20,000 GAMOT limit, clinic count), registration channels, premium rate/floor/ceiling for the year, Member Portal and eGovPH features, No Balance Billing rules, hotline numbers, PhilHealth scam advisories.
+- `scholarships`: CHED BPMSP call (window, income cap, GWA rules, priority list), CMSP rates and call, Tulong Dunong amount and income cap, TES rules, DOST-SEI undergraduate cycle (application window, exam dates, qualifiers release, stipend), JLSS window and exam, Pisay NCE dates, CHED/DOST scam advisories. Put new official dates in calendar.json.
 - Others as they are added (see `guides.json`).

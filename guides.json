@@ -1,6 +1,6 @@
 {
  "about": "Gabay hub pages (balita.dunong.org/gabay/), built by scripts/build_guides.py. Hand-edited by the runs: only facts from official sources or major news outlets, each with its source URL. Update 'checked' only after checking every fact. Never change a published slug.",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "guides": [
   {
    "slug": "holidays-2027",
@@ -968,6 +968,247 @@
     {
      "label": "PhilHealth Online Services",
      "url": "https://www.philhealth.gov.ph/services"
+    }
+   ]
+  },
+  {
+   "slug": "scholarships",
+   "short": "Scholarships: CHED at DOST",
+   "icon": "🎓",
+   "title": "CHED at DOST scholarships: sino ang qualified, magkano at kailan mag-apply",
+   "desc": "Gabay sa CHED at DOST scholarships: Bagong Pilipinas Merit Scholarship, CHED Merit Scholarship, Tulong Dunong, TES, DOST-SEI undergraduate at JLSS, Pisay. Sino ang puwede, benepisyo, schedule at iwas-scam.",
+   "checked": "2026-12-06",
+   "checkEvery": "monthly",
+   "keywords": [
+    "scholarship",
+    "iskolar",
+    "tulong dunong",
+    "dost-sei",
+    "bpmsp",
+    "ched merit",
+    "jlss"
+   ],
+   "intro": "Para sa estudyanteng papasok o nasa kolehiyo: narito ang pangunahing scholarships ng gobyerno mula sa CHED at DOST. Karamihan ay may takdang buwan ng aplikasyon bawat taon, kaya i-bookmark ito at bantayan ang schedule.",
+   "sections": [
+    {
+     "h": "Ngayong Disyembre 2026: ano ang bukas?",
+     "list": [
+      "DOST-SEI 2027 undergraduate: sarado na ang aplikasyon (Set 17, 2026) at tapos na ang exam (Nob 14 at 15, 2026). Ang listahan ng qualifiers ay tentatively sa Marso 2027.",
+      "CHED BPMSP para sa AY 2026-2027: sarado na (Abr 30 hanggang Hun 30, 2026). Hintayin ang susunod na call, na dati ay bumubukas bandang Abril o Mayo.",
+      "DOST JLSS: noong 2026, nagsara ang aplikasyon noong Mayo 15 at ang exam ay Hunyo 28. Asahan ang katulad na buwan sa 2027, pero hintayin ang opisyal na anunsyo.",
+      "Pisay (Philippine Science High School): ang National Competitive Exam ay sa Enero 30, 2027 para sa mga nag-apply hanggang Nob 7, 2026."
+     ],
+     "sources": [
+      {
+       "label": "Colleges PH: DOST-SEI 2027 schedule",
+       "url": "https://collegesph.com/dost-sei-undergraduate-scholarship/"
+      },
+      {
+       "label": "CHED Region I: call for applications, BPMSP AY 2026-2027",
+       "url": "https://region1.ched.gov.ph/call-for-applications/"
+      },
+      {
+       "label": "University of the Cordilleras: 2026 JLSS schedule",
+       "url": "https://citcs.uc-bcf.edu.ph/2026/05/05/uc-holds-dost-sei-jlss-orientation-for-incoming-3rd-year-students/"
+      },
+      {
+       "label": "Daily Tribune: 2026 JLSS exam, Hunyo 28 (Jun 2026)",
+       "url": "https://tribune.net.ph/2026/06/29/1296-scholarship-hopefuls-take-dost-jlss-exam-in-central-luzon"
+      },
+      {
+       "label": "DOST: Pisay NCE applications at exam (Jan 30, 2027)",
+       "url": "https://www.dost.gov.ph/knowledge-resources/news/4336-pisay-reveals-new-scholars-posts-plans-to-expand-campus-to-2-per-region.html"
+      }
+     ]
+    },
+    {
+     "h": "CHED: Bagong Pilipinas Merit Scholarship (BPMSP)",
+     "list": [
+      "Para sa incoming first-year na Filipino students mula sa household na hanggang ₱2 milyon ang pinagsamang taunang kita.",
+      "Higher education track: top 5 ng graduating SHS class o GWA na hindi bababa sa 95%. TVET track: GWA na hindi bababa sa 90%.",
+      "Kailangang mag-enroll sa priority program (hal. healthcare, engineering, education, agriculture, digital technology, science at math) at wala pang college units.",
+      "Benepisyo: libreng tuition at school fees, stipend at allowances, at incentives para sa top scholars.",
+      "Mag-apply online sa bpms.ched.gov.ph at i-upload ang required documents."
+     ],
+     "sources": [
+      {
+       "label": "GMA News: paano mag-apply sa BPMSP (May 2026)",
+       "url": "https://www.gmanetwork.com/news/topstories/nation/988463/college-scholarship-bagong-pilipinas-ched/story/"
+      },
+      {
+       "label": "CHED Region I: call for applications, BPMSP AY 2026-2027",
+       "url": "https://region1.ched.gov.ph/call-for-applications/"
+      }
+     ]
+    },
+    {
+     "h": "CHED Merit Scholarship Program (CMSP)",
+     "list": [
+      "Para sa academically talented na incoming first-year students; ipinapadala ang application sa CHED Regional Office.",
+      "Rates noong AY 2025-2026: sa private school, Full Merit ₱120,000 kada taon (₱40,000 tuition, ₱70,000 stipend, ₱10,000 book/connectivity); Half Merit ₱60,000.",
+      "Sa SUC o LUC: libre na ang tuition, kaya ₱80,000 kada taon ang Full (₱70,000 stipend at ₱10,000 book/connectivity).",
+      "Ang deadline noong AY 2025-2026 ay Hunyo 20, 2025. Bantayan ang CHED Regional Office ninyo para sa susunod na call."
+     ],
+     "sources": [
+      {
+       "label": "CHED: Merit Scholarship Program (CMSP) AY 2025-2026",
+       "url": "https://legacy.ched.gov.ph/merit-scholarship/"
+      },
+      {
+       "label": "CHED Caraga: CMSP financial packages",
+       "url": "https://caraga.ched.gov.ph/ched-scholarship-program-csp/"
+      }
+     ]
+    },
+    {
+     "h": "CHED Tulong Dunong (TDP) at TES",
+     "list": [
+      "Tulong Dunong: ₱7,500 kada semester para sa estudyanteng ang household ay kumikita ng hindi lalampas sa ₱400,000 kada taon.",
+      "Puwede ito sa SUCs, CHED-recognized LUCs at private schools na nasa CHED Registry.",
+      "Madalas binubuksan ang TDP applications sa paaralan o sa district office ng congressman ninyo, kaya magtanong sa scholarship office ng school.",
+      "TES (Tertiary Education Subsidy): grant sa ilalim ng RA 10931 para sa mga estudyanteng disadvantaged, gaya ng nasa Listahanan at 4Ps. Hindi ito puwedeng isabay sa TDP o CHED scholarship."
+     ],
+     "sources": [
+      {
+       "label": "BusinessWorld: Tulong Dunong, ₱7,500 kada semester (Set 2025)",
+       "url": "https://www.bworldonline.com/the-nation/2025/09/01/695125/ched-seeks-p13-b-boost-to-sustain-subsidies-for-poor-college-students"
+      },
+      {
+       "label": "UniFAST: UAQTE trifold (TDP ₱7,500 kada semester)",
+       "url": "https://www.unifast.gov.ph/assets/pdf/infgrfx/uaqtea2024-trifold.pdf"
+      },
+      {
+       "label": "SunStar Davao: TDP applications sa district office ng congressman",
+       "url": "https://www.sunstar.com.ph/davao/rep-ceniza-opens-applications-for-tulong-dunong-program-scholars"
+      },
+      {
+       "label": "Daily Tribune: TES at TDP sa 2026 budget (Set 2025)",
+       "url": "https://tribune.net.ph/2025/09/12/ched-asks-for-additional-funding-for-fy-2026"
+      },
+      {
+       "label": "PhilScholar: CHED TES guide",
+       "url": "https://philscholar.com/ched-unifast-tertiary-education-subsidy/"
+      }
+     ]
+    },
+    {
+     "h": "DOST-SEI Undergraduate Scholarship",
+     "list": [
+      "Para sa Grade 12 o SHS graduate na wala pang college units, natural-born Filipino, at kukuha ng priority S&T course.",
+      "Dalawang uri: RA 7687 para sa talented na estudyante mula sa low-income families, at Merit para sa may mataas na aptitude sa science at math.",
+      "Benepisyo: ₱8,000 monthly stipend at tuition subsidy hanggang ₱40,000 kada taon kung sa private school, at iba pa.",
+      "Proseso: online application sa E-Application System, test permit, pen-and-paper exam, at saka ang listahan ng qualifiers."
+     ],
+     "sources": [
+      {
+       "label": "PRCBoard: DOST 2027 sino ang qualified at schedule",
+       "url": "https://www.prcboard.com/dost-scholarship-2027-undergraduate-application-requirements-and-exam-schedule"
+      },
+      {
+       "label": "Colleges PH: DOST-SEI 2027 schedule",
+       "url": "https://collegesph.com/dost-sei-undergraduate-scholarship/"
+      },
+      {
+       "label": "Inquirer: DOST ₱8,000 stipend, ₱40,000 tuition (2024)",
+       "url": "https://newsinfo.inquirer.net/?p=1952596"
+      },
+      {
+       "label": "Philstar/Freeman: RA 7687 at Merit, ₱8,000 stipend (Mar 2025)",
+       "url": "https://www.philstar.com/the-freeman/cebu-news/2025/03/26/2431192/dost-7-scholarship-program-sees-record-growth-region"
+      }
+     ]
+    },
+    {
+     "h": "DOST JLSS (Junior Level Science Scholarship)",
+     "list": [
+      "Para sa incoming third-year college students sa priority STEM programs.",
+      "Ayon sa DOST Region 6: grade na 83% o mas mataas sa Math at Science at walang bagsak na academic subject.",
+      "Magandang second chance ito para sa hindi nakapasok sa DOST undergraduate scholarship."
+     ],
+     "sources": [
+      {
+       "label": "Daily Tribune: 2026 JLSS exam, Hunyo 28 (Jun 2026)",
+       "url": "https://tribune.net.ph/2026/06/29/1296-scholarship-hopefuls-take-dost-jlss-exam-in-central-luzon"
+      },
+      {
+       "label": "DOST Region 6: JLSS requirements",
+       "url": "https://region6.dost.gov.ph/?p=2637"
+      },
+      {
+       "label": "GMA News: JLSS para sa hindi nakapasok sa quota (Feb 2026)",
+       "url": "https://www.gmanetwork.com/news/topstories/nation/975447/budget-limits-cap-dost-scholarships-to-8-500/story"
+      }
+     ]
+    },
+    {
+     "h": "Iwas-scam",
+     "list": [
+      "Ang anunsyo ng DOST-SEI ay galing lang sa official website at official Facebook page nito; i-report ang kahina-hinalang page doon.",
+      "Babala ng CHED: mag-ingat sa scholarship posts mula sa unverified sources. I-verify lang sa official CHED website at social media.",
+      "Huwag magbigay ng personal na impormasyon o magbayad sa page na nag-aalok ng scholarship sa DM o shortened link."
+     ],
+     "sources": [
+      {
+       "label": "PNA: DOST-SEI, babala sa pekeng scholarship pages",
+       "url": "https://alpha.pna.gov.ph/articles/1177233"
+      },
+      {
+       "label": "CHED Region I: call for applications, BPMSP AY 2026-2027",
+       "url": "https://region1.ched.gov.ph/call-for-applications/"
+      },
+      {
+       "label": "GMA News: paano mag-apply sa BPMSP (May 2026)",
+       "url": "https://www.gmanetwork.com/news/topstories/nation/988463/college-scholarship-bagong-pilipinas-ched/story/"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Kailan ang susunod na DOST scholarship exam?",
+     "a": "Tapos na ang exam para sa 2027 scholarships (Nob 14 at 15, 2026), at ang qualifiers ay tentatively sa Marso 2027. Ang susunod na aplikasyon para sa 2028 ay hindi pa inaanunsyo; noong 2026 ito ay Agosto 17 hanggang Setyembre 17."
+    },
+    {
+     "q": "Magkano ang DOST scholarship allowance?",
+     "a": "₱8,000 kada buwan na stipend, plus tuition subsidy hanggang ₱40,000 kada taon kung sa private school, at iba pang allowances."
+    },
+    {
+     "q": "Sino ang puwede sa BPMSP ng CHED?",
+     "a": "Incoming first-year students mula sa household na hanggang ₱2 milyon ang taunang kita, top 5 ng SHS class o may GWA na 95% pataas (90% para sa TVET), at kukuha ng priority program."
+    },
+    {
+     "q": "Magkano ang Tulong Dunong?",
+     "a": "₱7,500 kada semester (₱15,000 kada taon) para sa qualified na estudyante na ang household ay kumikita ng hindi lalampas sa ₱400,000 kada taon."
+    },
+    {
+     "q": "Puwede bang sabay ang TES at Tulong Dunong?",
+     "a": "Hindi. Hindi puwedeng tumanggap ng TES ang beneficiary na ng Tulong Dunong o ng CHED scholarship."
+    },
+    {
+     "q": "Hindi ako nakapasok sa DOST noong first year. May pag-asa pa ba?",
+     "a": "Oo. Puwede kayong mag-apply sa DOST JLSS pagdating ng third year kung nasa priority STEM course kayo."
+    }
+   ],
+   "links": [
+    {
+     "label": "CHED BPMSP portal",
+     "url": "https://bpms.ched.gov.ph"
+    },
+    {
+     "label": "CHED website",
+     "url": "https://ched.gov.ph/"
+    },
+    {
+     "label": "UniFAST (TDP at TES)",
+     "url": "https://www.unifast.gov.ph/"
+    },
+    {
+     "label": "DOST-SEI website",
+     "url": "https://sei.dost.gov.ph/"
+    },
+    {
+     "label": "DOST-SEI E-Application",
+     "url": "https://www.science-scholarships.ph/"
     }
    ]
   }
