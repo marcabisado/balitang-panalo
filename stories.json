@@ -1,21 +1,239 @@
 {
- "updated": "2026-12-05T07:59:00+08:00",
+ "updated": "2026-12-06T08:40:00+08:00",
  "weekly": {
   "label": "Nov 30–Dec 6, 2026",
   "top": [
    "s035",
    "s068",
    "s060",
+   "s076",
    "s061",
    "s067",
-   "s050",
+   "s075",
    "s049",
    "s042",
-   "s064",
    "s069"
   ]
  },
  "stories": [
+  {
+   "id": "s075",
+   "date": "2026-12-05",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "Daily Guardian",
+   "title": "5,177 trabaho sa DOLE-6 job fair sa Robinsons Place Iloilo, Dec. 7",
+   "summary": "May 2,298 local at 2,879 overseas na bakanteng trabaho mula sa 57 employers sa DOLE-6 job fair sa Lunes, Dec. 7, sa Robinsons Place Iloilo.",
+   "url": "https://www.dailyguardian.com.ph/blog/dole-6-job-fair-offers-5177-vacancies-in-iloilo",
+   "region": "Iloilo City",
+   "howto": {
+    "steps": [
+     "Pumunta sa Robinsons Place Iloilo (Ledesma Street, City Proper) sa Lunes, Dec. 7, mula 10 a.m. hanggang 5 p.m.",
+     "Magdala ng ilang kopya ng résumé at maghanda para sa karaniwang interview questions.",
+     "Mag-pre-register online kung kaya para iwas mahabang pila, ayon sa DOLE-6."
+    ],
+    "note": "Hindi nakasaad sa report ang link ng online pre-registration; i-check ang official pages ng DOLE-6 o ng PESO bago pumunta.",
+    "links": [
+     {
+      "label": "Daily Guardian report",
+      "url": "https://www.dailyguardian.com.ph/blog/dole-6-job-fair-offers-5177-vacancies-in-iloilo"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-07",
+     "what": "DOLE-6 job fair sa Robinsons Place Iloilo (5,177 trabaho)"
+    }
+   ],
+   "slug": "5-177-trabaho-sa-dole-6-job-fair-sa-s075",
+   "added": "2026-12-06T07:59:03+08:00"
+  },
+  {
+   "id": "s076",
+   "date": "2026-12-05",
+   "category": "Benefits",
+   "sourceType": "gov",
+   "source": "Philippine News Agency",
+   "title": "Gov't workers: CNA incentive na hanggang ₱30K, puwede simula Dec. 15",
+   "summary": "Puwede nang ibigay ng government agencies, kasama ang LGUs, GOCCs, SUCs at water districts, ang CNA incentive na hanggang ₱30,000 kada qualified employee mula Dec. 15 hanggang 31, depende sa savings ng agency.",
+   "url": "https://www.pna.gov.ph/article/govt-agencies-may-release-cna-incentive-starting-dec-15",
+   "howto": {
+    "steps": [
+     "Qualified ang regular, contractual at casual civilian personnel (full- o part-time) sa national agencies, SUCs, GOCCs, local water districts, LGUs at constitutional offices na may fiscal autonomy.",
+     "Kasama ang members ng accredited union, non-members na nagbayad ng agency fee, at managerial personnel.",
+     "Kailangang may valid CNA ang agency na registered sa CSC at may napagkasunduang cost-cutting measures; manggagaling ang pondo sa allowable savings.",
+     "I-release ito ng agency mula Dec. 15 hanggang Dec. 31, 2026."
+    ],
+    "note": "Maximum ang ₱30,000 at hindi guaranteed; depende ang halaga sa savings, performance, length of service at criteria ng agency. Magtanong sa HR o union ninyo.",
+    "links": [
+     {
+      "label": "PNA report",
+      "url": "https://www.pna.gov.ph/article/govt-agencies-may-release-cna-incentive-starting-dec-15"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-15",
+     "end": "2026-12-31",
+     "what": "Release window ng CNA incentive (hanggang ₱30K) sa gov't agencies",
+     "type": "Payout"
+    }
+   ],
+   "slug": "gov-t-workers-cna-incentive-na-hanggang-30k-puwede-s076",
+   "added": "2026-12-06T07:59:03+08:00"
+  },
+  {
+   "id": "s077",
+   "date": "2026-12-05",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Philippine Star",
+   "title": "BSP: sapat ang pera ngayong Pasko, libreng palit ng lumang bills sa banks",
+   "summary": "Tiniyak ng BSP na sapat ang banknotes at coins para sa aguinaldo season, at puwedeng ipapalit nang libre sa banks ang luma o sirang pera sa bago.",
+   "url": "https://www.philstar.com/headlines/2026/12/05/2574686/bsp-assures-public-sufficient-cash-supply-christmas",
+   "howto": {
+    "steps": [
+     "Dalhin sa bangko ang luma, gusot o unfit na banknotes at coins para ipapalit sa bago; libre ito ayon sa BSP.",
+     "I-check ang pera gamit ang feel-look-tilt method para iwas pekeng bills.",
+     "Puwede ring magbigay ng e-aguinaldo sa e-wallet, online banking o QR code."
+    ],
+    "note": "Hindi nakasaad sa report ang listahan ng banks o limit sa dami ng papalitan; i-confirm muna sa branch ninyo.",
+    "links": [
+     {
+      "label": "Philstar report",
+      "url": "https://www.philstar.com/headlines/2026/12/05/2574686/bsp-assures-public-sufficient-cash-supply-christmas"
+     }
+    ]
+   },
+   "slug": "bsp-sapat-ang-pera-ngayong-pasko-libreng-palit-ng-s077",
+   "added": "2026-12-06T07:59:03+08:00"
+  },
+  {
+   "id": "s078",
+   "date": "2026-12-05",
+   "category": "Sale at Promo",
+   "sourceType": "news",
+   "source": "LionhearTV",
+   "title": "Lazada 12.12 All Out Pasko Sale: hanggang 90% off, Dec. 7–14",
+   "summary": "Tatakbo ang 12.12 sale ng Lazada mula Dec. 7 hanggang 14, may LazFlash Deals na hanggang 90% off at vouchers na hanggang ₱3,000 off sa app at website.",
+   "url": "https://www.lionheartv.net/2026/12/more-pasko-more-saya-more-sulit-with-lazadas-12-12-all-out-pasko-sale/",
+   "when": [
+    {
+     "date": "2026-12-07",
+     "end": "2026-12-14",
+     "what": "Lazada 12.12 All Out Pasko Sale (app at lazada.com.ph)",
+     "type": "Sale"
+    }
+   ],
+   "slug": "lazada-12-12-all-out-pasko-sale-hanggang-90-s078",
+   "added": "2026-12-06T07:59:03+08:00"
+  },
+  {
+   "id": "s079",
+   "date": "2026-12-05",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "World Bazaar Festival sa WTC Pasay, Dec. 11–20, may Laguna cocopreneurs",
+   "summary": "Walong Laguna MSMEs na tinulungan ng coconut industry program ang sasali sa World Bazaar Festival 2026 sa World Trade Center, Pasay, bukas 10 a.m. hanggang 9 p.m. araw-araw.",
+   "url": "https://tribune.net.ph/2026/12/05/eight-laguna-msmes-to-join-world-bazaar-festival-2026",
+   "region": "Pasay City",
+   "when": [
+    {
+     "date": "2026-12-11",
+     "end": "2026-12-20",
+     "what": "World Bazaar Festival 2026 sa World Trade Center, Pasay",
+     "type": "Event"
+    }
+   ],
+   "slug": "world-bazaar-festival-sa-wtc-pasay-dec-1120-may-s079",
+   "added": "2026-12-06T07:59:03+08:00"
+  },
+  {
+   "id": "s080",
+   "date": "2026-12-06",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Philippine Star",
+   "title": "LTFRB: 313 dagdag na bus units para sa holiday biyahe, Dec. 18–Jan. 8",
+   "summary": "Inaprubahan ng LTFRB ang 95 special permits para sa 313 bus units na tutulong sa dagsa ng pasahero ngayong Pasko, at may 196 pang applications na pinoproseso.",
+   "url": "https://www.philstar.com/nation/2026/12/06/2574892/95-bus-permits-granted-holiday-commute",
+   "when": [
+    {
+     "date": "2026-12-18",
+     "end": "2027-01-08",
+     "what": "Dagdag na bus units (special permits ng LTFRB) para sa holiday biyahe",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "ltfrb-313-dagdag-na-bus-units-para-sa-holiday-s080",
+   "added": "2026-12-06T07:59:03+08:00"
+  },
+  {
+   "id": "s081",
+   "date": "2026-12-04",
+   "category": "Education",
+   "sourceType": "gov",
+   "source": "Philippine News Agency",
+   "title": "Bagong rules sa class suspension: automatic na kapag may official warning",
+   "summary": "Sa bagong joint circular ng DepEd, CHED, TESDA at iba pang ahensya, automatic nang suspendido ang klase sa public at private schools kapag may PAGASA, PHIVOLCS o DENR warning, kahit wala pang anunsyo ang LGU.",
+   "url": "https://www.pna.gov.ph/article/deped-govt-agencies-release-unified-class-suspension-resumption-rules",
+   "slug": "bagong-rules-sa-class-suspension-automatic-na-kapag-may-s081",
+   "added": "2026-12-06T07:59:03+08:00"
+  },
+  {
+   "id": "s082",
+   "date": "2026-12-04",
+   "category": "Benefits",
+   "sourceType": "gov",
+   "source": "Philippine News Agency",
+   "title": "22 pamilya sa Sablayan, Occidental Mindoro, may land titles na",
+   "summary": "Nakatanggap ng land titles mula sa SHFC ang 22 pamilya sa Brgy. Poblacion, Sablayan sa ilalim ng Community Mortgage Program; mahigit 5,800 CMP titles na ang naipamigay sa buong bansa ngayong taon.",
+   "url": "https://www.pna.gov.ph/article/22-families-in-occidental-mindoro-receive-land-titles",
+   "region": "Occidental Mindoro",
+   "slug": "22-pamilya-sa-sablayan-occidental-mindoro-may-land-titles-s082",
+   "added": "2026-12-06T07:59:03+08:00"
+  },
+  {
+   "id": "s083",
+   "date": "2026-12-04",
+   "category": "Arts",
+   "sourceType": "news",
+   "source": "Philippine Star",
+   "title": "Mon Confiado at PH version ng It's Okay Not to Be Okay, wagi sa Asia",
+   "summary": "Nanalo si Mon Confiado ng Best Supporting Actor para sa Salvageland, at Best Adaptation naman ang Philippine version ng It's Okay Not to Be Okay sa Asian Academy Creative Awards 2026 sa Singapore.",
+   "url": "https://www.philstar.com/entertainment/2026/12/04/2574581/mon-confiado-wins-1st-intl-acting-award-anne-curtis-accepts-its-okay-ph-adaptation",
+   "slug": "mon-confiado-at-ph-version-ng-it-s-okay-s083",
+   "added": "2026-12-06T07:59:03+08:00"
+  },
+  {
+   "id": "s084",
+   "date": "2026-12-06",
+   "category": "Achievers",
+   "sourceType": "news",
+   "source": "The Freeman",
+   "title": "CIT-U sa Cebu, may 798 board exam topnotchers na",
+   "summary": "Pinarangalan ng Cebu Institute of Technology-University ang 798 nitong licensure exam topnotchers sa Topnotchers' Night, bahagi ng ika-80 Founder's Day nito.",
+   "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/06/2574959/almost-800-cit-u-board-topnotchers-honored",
+   "region": "Cebu City",
+   "slug": "cit-u-sa-cebu-may-798-board-exam-topnotchers-s084",
+   "added": "2026-12-06T07:59:03+08:00"
+  },
+  {
+   "id": "s085",
+   "date": "2026-12-06",
+   "category": "Inspiring",
+   "sourceType": "news",
+   "source": "Inquirer",
+   "title": "Negrense sculptor, pinarangalan ang bayanihan sa terracotta",
+   "summary": "Gumawa si Susanito Sarnate ng La Carlota City ng \"Diri sa Amon,\" 17 terracotta sculptures na nagpupugay sa kabutihan ng volunteers na nagpatayo ng bahay para sa typhoon survivors sa Negros.",
+   "url": "https://newsinfo.inquirer.net/2352687/negrense-sculptor-turns-typhoon-survivors-pain-into-a-story-of-hope",
+   "region": "La Carlota City",
+   "slug": "negrense-sculptor-ginawang-17-terracotta-ang-bayanihan-matapos-ang-s085",
+   "added": "2026-12-06T07:59:03+08:00"
+  },
   {
    "id": "s069",
    "date": "2026-12-04",
