@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:40:00+08:00",
+ "updated": "2026-12-06T13:20:00+08:00",
  "weekly": {
   "label": "Nov 30–Dec 6, 2026",
   "top": [
@@ -16,6 +16,38 @@
   ]
  },
  "stories": [
+  {
+   "id": "s086",
+   "date": "2026-12-06",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Pang-Masa (Philstar)",
+   "title": "MMDA: Walang number coding sa Martes, Dec. 8, holiday",
+   "summary": "Suspendido ang Expanded Number Coding Scheme sa Metro Manila sa Martes, Dec. 8, dahil special non-working day ito para sa Feast of the Immaculate Conception, kaya puwedeng bumiyahe anuman ang dulo ng plaka.",
+   "url": "https://www.philstar.com/pang-masa/police-metro/2026/12/06/2574889/number-coding-suspendido-sa-dis-8-mmda",
+   "region": "Metro Manila",
+   "when": [
+    {
+     "date": "2026-12-08",
+     "what": "Walang number coding sa Metro Manila (special non-working day)",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "mmda-walang-number-coding-sa-martes-dec-8-holiday-s086",
+   "added": "2026-12-06T12:56:31+08:00"
+  },
+  {
+   "id": "s087",
+   "date": "2026-12-06",
+   "category": "Achievers",
+   "sourceType": "news",
+   "source": "Philstar.com",
+   "title": "Apriel Smith, unang Miss Charm International ng Pilipinas",
+   "summary": "Tinalo ni Apriel Smith ang 44 na delegates sa 4th Miss Charm International sa Ho Chi Minh City, Vietnam, at siya ang unang Pinay na nakasungkit ng korona; nanalo rin siya ng Best Smile.",
+   "url": "https://www.philstar.com/lifestyle/fashion-and-beauty/2026/12/06/2574973/apriel-smith-wins-philippines-1st-miss-charm-crown",
+   "slug": "apriel-smith-unang-miss-charm-international-ng-pilipinas-s087",
+   "added": "2026-12-06T12:56:31+08:00"
+  },
   {
    "id": "s075",
    "date": "2026-12-05",
