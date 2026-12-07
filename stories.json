@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:58:32+08:00",
+ "updated": "2026-12-07T13:20:00+08:00",
  "weekly": {
   "label": "Dec 7–13, 2026",
   "top": [
@@ -16,6 +16,46 @@
   ]
  },
  "stories": [
+  {
+   "id": "s094",
+   "date": "2026-12-07",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Pilipino Star Ngayon",
+   "title": "Caloocan: Bote, karton at lata, puwedeng ipalit sa grocery items",
+   "summary": "May Mobile Material Recovery Facility truck na ang Caloocan na umiikot sa iba't ibang lugar ng lungsod, kung saan puwedeng ipalit ng residents ang recyclables gaya ng plastic at glass bottles, lata, karton at papel sa grocery items.",
+   "url": "https://www.philstar.com/pilipino-star-ngayon/metro/2026/12/07/2575035/bote-karton-palit-grocery-sa-caloocan",
+   "region": "Caloocan City",
+   "howto": {
+    "steps": [
+     "Para sa residents ng Caloocan: ipunin ang malinis na plastic bottles, glass bottles, lata, karton at papel.",
+     "Abangan ang Mobile Material Recovery Facility (MMRF) truck na umiikot sa iba't ibang bahagi ng lungsod, at doon ipalit ang recyclables sa grocery items.",
+     "Maglalaan din ang Caloocan City Environmental Management Department (CEMD) ng permanenteng lugar kung saan puwedeng dalhin ang recyclables."
+    ],
+    "note": "Walang nakasaad sa report na schedule, eksaktong lugar o palitan kada kilo; kumpirmahin muna sa CEMD o sa official pages ng Caloocan City government.",
+    "links": [
+     {
+      "label": "Pilipino Star Ngayon report",
+      "url": "https://www.philstar.com/pilipino-star-ngayon/metro/2026/12/07/2575035/bote-karton-palit-grocery-sa-caloocan"
+     }
+    ]
+   },
+   "slug": "caloocan-bote-karton-at-lata-puwedeng-ipalit-sa-grocery-s094",
+   "added": "2026-12-07T12:55:50+08:00"
+  },
+  {
+   "id": "s095",
+   "date": "2026-12-07",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "The Philippine Star",
+   "title": "Cebu airport, may direct flights na sa Nagoya at Shanghai",
+   "summary": "Nagsimula na ang bagong Cebu Pacific flights mula Mactan-Cebu International Airport papuntang Nagoya (4x kada linggo) at Shanghai (3x kada linggo), kaya mas mabilis na makarating sa Japan at China ang taga-Visayas at Mindanao nang hindi dumadaan sa Manila.",
+   "url": "https://www.philstar.com/business/2026/12/07/2575004/cebu-airport-widens-reach-east-asia",
+   "region": "Cebu",
+   "slug": "cebu-airport-may-direct-flights-na-sa-nagoya-at-s095",
+   "added": "2026-12-07T12:55:50+08:00"
+  },
   {
    "id": "s088",
    "date": "2026-12-06",
