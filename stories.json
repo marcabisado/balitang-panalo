@@ -1,21 +1,135 @@
 {
- "updated": "2026-12-06T13:20:00+08:00",
+ "updated": "2026-12-07T07:58:32+08:00",
  "weekly": {
-  "label": "Nov 30–Dec 6, 2026",
+  "label": "Dec 7–13, 2026",
   "top": [
+   "s089",
+   "s090",
+   "s091",
+   "s092",
    "s035",
    "s068",
    "s060",
    "s076",
    "s061",
-   "s067",
-   "s075",
-   "s049",
-   "s042",
-   "s069"
+   "s067"
   ]
  },
  "stories": [
+  {
+   "id": "s088",
+   "date": "2026-12-06",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "₱35K na interest-free loan at libreng binhi para sa General Nakar farmers",
+   "summary": "Nasa 300 rice farmers sa Brgy. Umiray, General Nakar, Quezon ang nakatanggap ng libreng palay seeds, at 120 RSBSA-registered farmers ang nabigyan ng ₱35,000 na loan na walang interes at walang collateral.",
+   "url": "https://tribune.net.ph/2026/12/06/da-brings-farm-assistance-interest-free-loans-to-quezon-farmers",
+   "region": "General Nakar, Quezon",
+   "howto": {
+    "steps": [
+     "Para ito sa RSBSA-registered farmers; sa General Nakar, ang nabigyan ng loan ay may sakahang dalawang ektarya pababa.",
+     "Ang ₱35,000 loan ay mula sa Agri-RECOVER Program ng ACPC, walang interes at walang collateral para sa qualified RSBSA farmers.",
+     "Ang conduit bank sa probinsya ay ang Cooperative Bank of Quezon Province; magtanong din sa Office of the Municipal Agriculturist."
+    ],
+    "note": "Walang nakasaad na application steps o deadline sa report; kumpirmahin muna sa Municipal Agriculturist o sa DA Regional Field Office 4-A bago mag-apply.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/06/da-brings-farm-assistance-interest-free-loans-to-quezon-farmers"
+     }
+    ]
+   },
+   "slug": "35k-na-interest-free-loan-at-libreng-binhi-para-s088",
+   "added": "2026-12-07T07:58:36+08:00"
+  },
+  {
+   "id": "s089",
+   "date": "2026-12-07",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "The Freeman (Philstar)",
+   "title": "Cebu City, tumatanggap ng nominasyon para sa 90th Charter Day awards",
+   "summary": "Bukas na ang nominasyon para sa Outstanding Individual at Outstanding Institution awards na igagawad sa ika-90 Charter Day ng Cebu City sa February 2027.",
+   "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/07/2575141/city-opens-nominations-charter-day-awards",
+   "region": "Cebu City",
+   "howto": {
+    "steps": [
+     "Outstanding Individual: taga-Cebu City o nakatira sa lungsod nang hindi bababa sa tatlong taon, na may natatanging kabutihan, kabayanihan o integridad.",
+     "Outstanding Institution: government agencies, private companies, foundations, NGOs at iba pang grupong may naiambag sa lungsod.",
+     "Isumite ang nominasyon kasama ang supporting documents ng achievements; susuriin ito ng Cultural and Historical Affairs Commission at aaprubahan ng City Council."
+    ],
+    "note": "Walang nakasaad na deadline, address o form sa report; kumpirmahin sa Cebu City Public Information Office o sa Cultural and Historical Affairs Office (CHAO).",
+    "links": [
+     {
+      "label": "The Freeman report",
+      "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/07/2575141/city-opens-nominations-charter-day-awards"
+     }
+    ]
+   },
+   "slug": "cebu-city-tumatanggap-ng-nominasyon-para-sa-90th-charter-s089",
+   "added": "2026-12-07T07:58:36+08:00"
+  },
+  {
+   "id": "s090",
+   "date": "2026-12-07",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "Panay News",
+   "title": "Batang Pinoy 2026 sa Bacolod, Dec. 12–18: halos 36,000 delegates",
+   "summary": "Handa na ang Bacolod City sa Batang Pinoy National Championships sa Dec. 12 hanggang 18, na may inaasahang 35,894 delegates mula sa 207 LGUs, 44 billeting schools at 31 sports venues.",
+   "url": "https://www.panaynews.net/bacolod-steps-up-batang-pinoy-preps-samal-delegates-first-to-arrive/",
+   "region": "Bacolod City",
+   "when": [
+    {
+     "date": "2026-12-12",
+     "end": "2026-12-18",
+     "what": "Batang Pinoy 2026 National Championships sa Bacolod City",
+     "type": "Event"
+    }
+   ],
+   "slug": "batang-pinoy-2026-sa-bacolod-dec-1218-halos-36-s090",
+   "added": "2026-12-07T07:58:36+08:00"
+  },
+  {
+   "id": "s091",
+   "date": "2026-12-07",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "The Philippine Star",
+   "title": "Samsung supplier, maglalagak ng ₱100-B+ para palakihin ang Clark plant",
+   "summary": "Mahigit ₱100 billion ang ilalagak ng SFA Semicon Philippines para dagdagan ng mga limang ektarya ang 14-hectare na planta nito sa Clark, na target matapos sa loob ng dalawang taon.",
+   "url": "https://www.philstar.com/business/2026/12/07/2575001/sfa-semicon-invests-over-p100-billion-expand-clark-site",
+   "region": "Pampanga",
+   "slug": "samsung-supplier-maglalagak-ng-100-b-para-palakihin-ang-s091",
+   "added": "2026-12-07T07:58:36+08:00"
+  },
+  {
+   "id": "s092",
+   "date": "2026-12-07",
+   "category": "Education",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "392 bagong automotive technicians, nagtapos sa Toyota Tech sa Laguna",
+   "summary": "Nagtapos ang 392 students ng Toyota Motor Philippines School of Technology sa Santa Rosa, Laguna; 224 Filipino technicians na ang naipadala nito sa Toyota at Hino dealerships sa Japan mula 2022.",
+   "url": "https://tribune.net.ph/2026/12/06/toyota-tech-produces-392-new-graduates",
+   "region": "Santa Rosa, Laguna",
+   "slug": "392-bagong-automotive-technicians-nagtapos-sa-toyota-tech-sa-s092",
+   "added": "2026-12-07T07:58:36+08:00"
+  },
+  {
+   "id": "s093",
+   "date": "2026-12-07",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "The Philippine Star",
+   "title": "Ateneo Class of 1986, nag-donate ng ₱14M para sa scholarship at iba pa",
+   "summary": "Nagbigay ang Ateneo College Class of 1986 ng ₱14 million sa kanilang 40th anniversary, kasama ang pondo para sa graduate scholarship endowment at food subsidy; ito ang pinakamalaki mula sa isang jubilarian batch.",
+   "url": "https://www.philstar.com/headlines/2026/12/07/2575096/ateneo-class-1986-marks-40th-anniversary-p14-million-donation",
+   "region": "Quezon City",
+   "slug": "ateneo-class-of-1986-nag-donate-ng-14m-para-s093",
+   "added": "2026-12-07T07:58:36+08:00"
+  },
   {
    "id": "s086",
    "date": "2026-12-06",
