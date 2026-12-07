@@ -53,9 +53,14 @@ pre{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:14px;margi
 .donebox input{width:22px;height:22px}
 .sect{display:flex;align-items:center;gap:8px;padding:10px 16px;font-weight:800;font-size:14px;border-top:1px solid var(--line)}
 .sect small{margin-left:auto;font-weight:600;color:var(--muted)}
-.sect.mid{background:#fff4d6;color:#8a5a00;border-top:3px solid var(--gold)}
-.sect.rest{background:#eef2f8;color:#13294b}
-.midwrap .post{background:#fffcf2}
+.sect{flex-wrap:wrap;border-top:3px solid var(--line)}
+.sect.s-morn{background:#eef2f8;color:#13294b;border-top-color:#13294b}
+.sect.s-top{background:#e8f4ee;color:#1f5e3d;border-top-color:var(--green)}
+.sect.s-mid{background:#fff4d6;color:#8a5a00;border-top-color:var(--gold)}
+.sect.s-other{background:#f3eefc;color:#5b2a9e;border-top-color:#7c3aed}
+.s-mid-wrap .post{background:#fffcf2}
+.s-other-wrap .post{background:#faf7ff}
+.newest{background:#13294b;color:#fff;font-size:11px;padding:2px 8px;border-radius:99px}
 .empty{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:24px;text-align:center;color:var(--muted)}
 footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
 </style>
@@ -69,7 +74,7 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
   <div class="how">
     <b>Paano gamitin:</b>
     <ol>
-      <li>Buksan ang araw ngayon. Bawat card ay isang post, naka-ayos ayon sa oras. Ang pinakamahalagang balita ang nauuna (#1, #2…).</li>
+      <li>Buksan ang araw ngayon. Naka-grupo ang posts ayon sa scan na nagdagdag nito (Morning scan, Top 10 reminder, Midday scan, iba pang dagdag). Ang pinakabagong scan ang nasa itaas, kaya doon makikita ang mga bagong dagdag. Sa loob ng bawat grupo, naka-ayos ang posts ayon sa oras.</li>
       <li>I-tap ang <b>Download</b> para sa reel o image.</li>
       <li id="how-fbig">Sa bawat channel, i-tap ang <b>Copy</b> at i-paste sa app. Facebook + Instagram: isang post lang sa Meta Business Suite, naka-tick ang dalawa.</li>
       <li>Reels: may background music na ang file ("Pass the Kindness"), kaya huwag nang magdagdag ng ibang music sa app.</li>
@@ -100,6 +105,14 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
     var w=words(p.title)||path.split('/').pop().replace(/\.[^.]+$/,'');
     return p.date+'-'+w+'-'+kind+'.'+ext;
   }
+  // Which run added a post (kit.json "slot"). Listed newest run first.
+  var SCANS={
+    other:{label:'➕ Iba pang dagdag · idinagdag pagkatapos ng mga regular na scan',cls:'s-other'},
+    midday:{label:'☀️ Midday scan · mga 1 PM',cls:'s-mid'},
+    top10:{label:'🔟 Top 10 reminder · mga 9:17 AM',cls:'s-top'},
+    morning:{label:'🌅 Morning scan · mga 8 AM',cls:'s-morn'}
+  };
+  var SCAN_ORDER=['other','midday','top10','morning'];
   var texts=[],AUTO={enabled:false,fb:true,ig:true},ALOG={};
   function autoLine(p){
     if(!AUTO.enabled||p.date<AUTO.start)return '';
@@ -187,15 +200,17 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
     order.forEach(function(d){
       var past=d<today,isToday=d===today;
       out+='<details class="day"'+(past?'':' open')+'><summary>'+fmtDay(d)+(isToday?' <span class="today-tag">Ngayon</span>':'')+'<span class="count">'+by[d].length+' post'+(by[d].length>1?'s':'')+'</span></summary>';
-      var mid=by[d].filter(function(p){return p.slot==='midday';});
-      var rest=by[d].filter(function(p){return p.slot!=='midday';});
-      if(mid.length){
-        out+='<div class="sect mid">☀️ Midday scan · bagong balita mula sa tanghaling update<small>'+mid.length+' post'+(mid.length>1?'s':'')+'</small></div><div class="midwrap">';
-        mid.forEach(function(p){out+=card(p,i++);});
+      // One section per scan/run, newest run first, so later additions never mix with posts already downloaded.
+      var groups={};
+      by[d].forEach(function(p){var g=(SCANS[p.slot]&&p.slot!=='extra')?p.slot:'other';(groups[g]=groups[g]||[]).push(p);});
+      var shown=SCAN_ORDER.filter(function(g){return groups[g];});
+      shown.forEach(function(g,n){
+        var s=SCANS[g],list=groups[g];
+        out+='<div class="sect '+s.cls+'">'+s.label+(n===0&&shown.length>1&&!past?' <span class="newest">Pinakabago</span>':'')+'<small>'+list.length+' post'+(list.length>1?'s':'')+'</small></div>';
+        out+='<div class="grp '+s.cls+'-wrap">';
+        list.forEach(function(p){out+=card(p,i++);});
         out+='</div>';
-        if(rest.length)out+='<div class="sect rest">🌅 Morning update, Top 10 at iba pang posts<small>'+rest.length+' post'+(rest.length>1?'s':'')+'</small></div>';
-      }
-      rest.forEach(function(p){out+=card(p,i++);});
+      });
       out+='</details>';
     });
     document.getElementById('days').innerHTML=out;
