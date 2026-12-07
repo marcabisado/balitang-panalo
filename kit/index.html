@@ -17,7 +17,7 @@ header p{margin:4px 0 0;font-size:14px;opacity:.85}
 main{max-width:720px;margin:0 auto;padding:12px 12px 60px}
 .how{background:#fff8e1;border:1px solid #f4dd94;border-radius:12px;padding:10px 14px;font-size:14px;margin:6px 0 14px}
 .how ol{margin:6px 0 0 18px;padding:0}
-details.day{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:12px 0;overflow:hidden}
+details.day{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:12px 0;overflow:clip}
 details.day>summary{list-style:none;cursor:pointer;padding:14px 16px;font-weight:800;font-size:18px;display:flex;align-items:center;gap:8px}
 details.day>summary::-webkit-details-marker{display:none}
 details.day>summary .count{margin-left:auto;font-size:13px;font-weight:600;color:var(--muted)}
@@ -51,16 +51,23 @@ pre{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:14px;margi
 .auto.ok{background:#e7f6ee;color:var(--green)}.auto.wait{background:#eef4ff;color:#1d4ed8}.auto.bad{background:#fdecea;color:#b42318}
 .donebox{display:flex;align-items:center;gap:8px;margin-top:10px;font-weight:700;font-size:15px}
 .donebox input{width:22px;height:22px}
-.sect{display:flex;align-items:center;gap:8px;padding:10px 16px;font-weight:800;font-size:14px;border-top:1px solid var(--line)}
-.sect small{margin-left:auto;font-weight:600;color:var(--muted)}
-.sect{flex-wrap:wrap;border-top:3px solid var(--line)}
-.sect.s-morn{background:#eef2f8;color:#13294b;border-top-color:#13294b}
-.sect.s-top{background:#e8f4ee;color:#1f5e3d;border-top-color:var(--green)}
-.sect.s-mid{background:#fff4d6;color:#8a5a00;border-top-color:var(--gold)}
-.sect.s-other{background:#f3eefc;color:#5b2a9e;border-top-color:#7c3aed}
-.s-mid-wrap .post{background:#fffcf2}
-.s-other-wrap .post{background:#faf7ff}
-.newest{background:#13294b;color:#fff;font-size:11px;padding:2px 8px;border-radius:99px}
+.sect{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;padding:14px 16px;color:#fff;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.sect .ico{font-size:28px;line-height:1}
+.sect .stxt{flex:1;min-width:0}
+.sect .sname{display:block;font-size:19px;font-weight:800;letter-spacing:.02em;text-transform:uppercase}
+.sect .ssub{display:block;font-size:13px;font-weight:600;opacity:.92}
+.sect .scount{background:rgba(255,255,255,.22);border-radius:99px;padding:4px 10px;font-size:13px;font-weight:800;white-space:nowrap}
+.newest{display:inline-block;background:#fff;color:#b42318;font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px;margin-left:6px;vertical-align:middle;letter-spacing:0;text-transform:none}
+.sect.s-morn{background:#13294b}.sect.s-top{background:var(--green)}.sect.s-mid{background:#c77700}.sect.s-other{background:#6d28d9}
+.grp{border-left:8px solid;margin-bottom:6px}
+.s-morn-wrap{border-color:#13294b}.s-top-wrap{border-color:var(--green)}.s-mid-wrap{border-color:#c77700;background:#fffaf0}.s-other-wrap{border-color:#6d28d9;background:#faf7ff}
+.send{font-size:12px;font-weight:700;text-align:center;padding:6px;color:var(--muted);border-top:1px dashed var(--line)}
+.stag{font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px;color:#fff;text-transform:uppercase;letter-spacing:.03em}
+.stag.s-morn{background:#13294b}.stag.s-top{background:var(--green)}.stag.s-mid{background:#c77700}.stag.s-other{background:#6d28d9}
+.jump{display:flex;flex-wrap:wrap;gap:6px;padding:10px 16px;border-top:1px solid var(--line);background:#fafafa}
+.jump a{display:inline-flex;align-items:center;gap:4px;text-decoration:none;color:#fff;font-size:13px;font-weight:800;padding:6px 10px;border-radius:99px}
+.jump a.s-morn{background:#13294b}.jump a.s-top{background:var(--green)}.jump a.s-mid{background:#c77700}.jump a.s-other{background:#6d28d9}
+.jump b{font-size:12px;opacity:.85}
 .empty{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:24px;text-align:center;color:var(--muted)}
 footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
 </style>
@@ -107,10 +114,10 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
   }
   // Which run added a post (kit.json "slot"). Listed newest run first.
   var SCANS={
-    other:{label:'➕ Iba pang dagdag · idinagdag pagkatapos ng mga regular na scan',cls:'s-other'},
-    midday:{label:'☀️ Midday scan · mga 1 PM',cls:'s-mid'},
-    top10:{label:'🔟 Top 10 reminder · mga 9:17 AM',cls:'s-top'},
-    morning:{label:'🌅 Morning scan · mga 8 AM',cls:'s-morn'}
+    other:{ico:'➕',name:'Iba pang dagdag',sub:'Idinagdag pagkatapos ng mga regular na scan',cls:'s-other'},
+    midday:{ico:'☀️',name:'Midday scan',sub:'Idinagdag bandang 1 PM',cls:'s-mid'},
+    top10:{ico:'🔟',name:'Top 10 reminder',sub:'Idinagdag bandang 9:17 AM',cls:'s-top'},
+    morning:{ico:'🌅',name:'Morning scan',sub:'Idinagdag bandang 8 AM',cls:'s-morn'}
   };
   var SCAN_ORDER=['other','midday','top10','morning'];
   var texts=[],AUTO={enabled:false,fb:true,ig:true},ALOG={};
@@ -138,7 +145,7 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
     var done=store(key)==='1';
     var fname=p.file?dlName(p,p.file,reel?'reel':'image'):'';
     var h='<div class="post'+(done?' done':'')+'">';
-    h+='<div class="post-head"><span class="time">'+esc(p.time||'')+'</span><span class="kind'+(reel?' reel':'')+'">'+esc(p.kind||(reel?'Reel':'Graphic'))+'</span>';
+    h+='<div class="post-head">'+(p._g?'<span class="stag '+SCANS[p._g].cls+'">'+esc(SCANS[p._g].name)+'</span>':'')+'<span class="time">'+esc(p.time||'')+'</span><span class="kind'+(reel?' reel':'')+'">'+esc(p.kind||(reel?'Reel':'Graphic'))+'</span>';
     if(p.title)h+='<p class="ptitle">'+esc(p.title)+'</p>';
     h+='</div>';
     if(p.file){
@@ -204,12 +211,17 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
       var groups={};
       by[d].forEach(function(p){var g=(SCANS[p.slot]&&p.slot!=='extra')?p.slot:'other';(groups[g]=groups[g]||[]).push(p);});
       var shown=SCAN_ORDER.filter(function(g){return groups[g];});
-      shown.forEach(function(g,n){
-        var s=SCANS[g],list=groups[g];
-        out+='<div class="sect '+s.cls+'">'+s.label+(n===0&&shown.length>1&&!past?' <span class="newest">Pinakabago</span>':'')+'<small>'+list.length+' post'+(list.length>1?'s':'')+'</small></div>';
-        out+='<div class="grp '+s.cls+'-wrap">';
-        list.forEach(function(p){out+=card(p,i++);});
+      if(shown.length>1){
+        out+='<div class="jump">';
+        shown.forEach(function(g){var s=SCANS[g];out+='<a class="'+s.cls+'" href="#'+d+'-'+g+'">'+s.ico+' '+esc(s.name)+' <b>'+groups[g].length+'</b></a>';});
         out+='</div>';
+      }
+      shown.forEach(function(g,n){
+        var s=SCANS[g],list=groups[g],cnt=list.length+' post'+(list.length>1?'s':'');
+        out+='<div class="sect '+s.cls+'" id="'+d+'-'+g+'"><span class="ico">'+s.ico+'</span><span class="stxt"><span class="sname">'+esc(s.name)+(n===0&&shown.length>1&&!past?'<span class="newest">PINAKABAGO</span>':'')+'</span><span class="ssub">'+esc(s.sub)+'</span></span><span class="scount">'+cnt+'</span></div>';
+        out+='<div class="grp '+s.cls+'-wrap">';
+        list.forEach(function(p){p._g=g;out+=card(p,i++);});
+        out+='<div class="send">Katapusan ng '+esc(s.name)+'</div></div>';
       });
       out+='</details>';
     });
