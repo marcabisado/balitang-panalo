@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:00:00+08:00",
+ "updated": "2026-12-08T12:55:53+08:00",
  "weekly": {
   "label": "Dec 7–13, 2026",
   "top": [
@@ -16,6 +16,33 @@
   ]
  },
  "stories": [
+  {
+   "id": "s104",
+   "date": "2026-12-08",
+   "category": "Infrastructure",
+   "sourceType": "news",
+   "source": "GMA News",
+   "title": "EDSA rehab works, tigil muna mula Dec. 8 hanggang 24",
+   "summary": "Ipinahinto ng DPWH ang lahat ng EDSA rehabilitation works, araw man o gabi, mula Dec. 8 hanggang Dec. 24 para lumuwag ang holiday traffic. Babalik ang trabaho sa umaga ng Dec. 25 at tuloy-tuloy nang 24 oras hanggang Jan. 2.",
+   "url": "https://www.gmanetwork.com/news/topstories/metro/1011977/dpwh-edsa-rehab-works-suspended-from-dec-8-to-24-2026-to-ease-holiday-traffic/story/",
+   "region": "Metro Manila",
+   "when": [
+    {
+     "date": "2026-12-08",
+     "end": "2026-12-24",
+     "what": "Walang EDSA rehab works, araw at gabi",
+     "type": "Paalala"
+    },
+    {
+     "date": "2026-12-25",
+     "end": "2027-01-02",
+     "what": "EDSA rehab works, balik nang 24 oras",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "edsa-rehab-works-tigil-muna-mula-dec-8-hanggang-s104",
+   "added": "2026-12-08T12:55:18+08:00"
+  },
   {
    "id": "s096",
    "date": "2026-12-07",
