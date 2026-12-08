@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:32:00+08:00",
+ "updated": "2026-12-08T15:40:56+08:00",
  "posts": {
   "2026-12-04|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Fri, Dec 4",
@@ -648,8 +648,8 @@
    "date": "2026-12-08",
    "time": "3:30 PM",
    "fb": {
-    "error": "HTTP 400 on 1806093277114795: GraphMethodException 100: Unsupported get request. Object with ID '1806093277114795' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
-    "tries": 1
+    "id": "1907198253770863",
+    "at": "2026-12-08T15:40:56+08:00"
    },
    "ig": {
     "id": "18117769865213127",
