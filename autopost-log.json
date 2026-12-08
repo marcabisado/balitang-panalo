@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:01:38+08:00",
+ "updated": "2026-12-08T15:32:00+08:00",
  "posts": {
   "2026-12-04|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Fri, Dec 4",
@@ -641,6 +641,19 @@
    "ig": {
     "id": "18123157351971341",
     "at": "2026-12-08T14:01:38+08:00"
+   }
+  },
+  "2026-12-08|3:30 PM|reels/story-s098.mp4": {
+   "title": "DOLE: ₱5.43M livelihood aid sa Tangub City",
+   "date": "2026-12-08",
+   "time": "3:30 PM",
+   "fb": {
+    "error": "HTTP 400 on 1806093277114795: GraphMethodException 100: Unsupported get request. Object with ID '1806093277114795' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "tries": 1
+   },
+   "ig": {
+    "id": "18117769865213127",
+    "at": "2026-12-08T15:32:00+08:00"
    }
   }
  }
