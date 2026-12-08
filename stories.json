@@ -1,21 +1,183 @@
 {
- "updated": "2026-12-07T13:20:00+08:00",
+ "updated": "2026-12-08T08:00:00+08:00",
  "weekly": {
   "label": "Dec 7–13, 2026",
   "top": [
+   "s096",
    "s089",
    "s090",
+   "s097",
+   "s094",
+   "s098",
+   "s099",
    "s091",
-   "s092",
-   "s035",
-   "s068",
-   "s060",
-   "s076",
-   "s061",
-   "s067"
+   "s101",
+   "s100"
   ]
  },
  "stories": [
+  {
+   "id": "s096",
+   "date": "2026-12-07",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Top Gear Philippines",
+   "title": "Libreng sakay sa MRT-3 at LRT-2 sa Dec. 10",
+   "summary": "Walang bayad ang sakay sa MRT-3 at LRT-2 sa Huwebes, Dec. 10, mula 7–9 AM at 5–7 PM, bilang pagdiriwang ng International Human Rights Day. Puwede ito sa lahat ng commuters.",
+   "url": "https://www.topgear.com.ph/news/motoring-news/mrt3-lrt2-dec-10-libreng-sakay-a6888-20261207",
+   "region": "Metro Manila",
+   "howto": {
+    "steps": [
+     "Bukas ang libreng sakay sa lahat ng commuters ng MRT-3 at LRT-2 sa Dec. 10, 2026.",
+     "Sumakay sa loob ng libreng oras: 7:00–9:00 AM at 5:00–7:00 PM.",
+     "Sa MRT-3, walang kailangang ipakitang ID para makasakay nang libre."
+    ],
+    "note": "Hindi pa kumpirmado kung kasama ang LRT-1. Ang LRT-2 Bus Augmentation buses ay may sariling bayad (₱80, may discount ang seniors, PWDs at students); bantayan ang official pages ng MRT-3 at LRT-2 para sa updates.",
+    "links": [
+     {
+      "label": "Top Gear Philippines report",
+      "url": "https://www.topgear.com.ph/news/motoring-news/mrt3-lrt2-dec-10-libreng-sakay-a6888-20261207"
+     },
+     {
+      "label": "GMA News (MRT-3 free rides)",
+      "url": "https://www.gmanetwork.com/lifestyle/news/141765/mrt-3-announces-free-rides-on-december-10/story"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-10",
+     "what": "Libreng sakay sa MRT-3 at LRT-2 (7–9 AM at 5–7 PM)",
+     "type": "Event"
+    }
+   ],
+   "slug": "libreng-sakay-sa-mrt-3-at-lrt-2-sa-s096",
+   "added": "2026-12-08T07:58:14+08:00"
+  },
+  {
+   "id": "s097",
+   "date": "2026-12-08",
+   "category": "Education",
+   "sourceType": "news",
+   "source": "GMA News",
+   "title": "356 pumasa sa occupational therapists board exam",
+   "summary": "Ayon sa PRC, 356 sa 473 examinees ang pumasa sa occupational therapists licensure exam. Topnotcher ang UST graduate na may 88.50%, at 100% passing ang UST, Velez College at UP Manila.",
+   "url": "https://gmanetwork.com/news/topstories/nation/1011960/ust-grad-takes-top-spot-in-occupational-therapists-licensure-exam/story/",
+   "howto": {
+    "steps": [
+     "Hanapin ang pangalan sa complete list of passers na naka-link sa GMA News report (alphabetical, nasa dulo ang Ñ pagkatapos ng Z).",
+     "Ang exam ay ibinigay sa Metro Manila, Baguio, Cebu, Davao at Pampanga ng Board of Occupational Therapy ng PRC."
+    ],
+    "note": "Walang detalye sa report tungkol sa oath-taking at registration; abangan ang official announcement ng PRC para rito.",
+    "links": [
+     {
+      "label": "GMA News report",
+      "url": "https://gmanetwork.com/news/topstories/nation/1011960/ust-grad-takes-top-spot-in-occupational-therapists-licensure-exam/story/"
+     }
+    ]
+   },
+   "slug": "356-bagong-occupational-therapists-pumasa-sa-december-2026-board-s097",
+   "added": "2026-12-08T07:58:14+08:00"
+  },
+  {
+   "id": "s098",
+   "date": "2026-12-07",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "DOLE: ₱5.43M livelihood aid sa Tangub City",
+   "summary": "Nakatanggap ang 132 disadvantaged workers sa Tangub City, Misamis Occidental ng ₱5.43 million na tulong mula sa DOLE Integrated Livelihood (Kabuhayan) Program: 72 starter kits at 4 na group livelihood projects. May dagdag na ₱1.85 million pa sa unang quarter ng 2027.",
+   "url": "https://tribune.net.ph/2026/12/07/dole-distributes-p543m-in-livelihood-aid-to-132-misamis-occidental-beneficiaries",
+   "region": "Tangub City",
+   "howto": {
+    "steps": [
+     "Para ito sa disadvantaged at informal sector workers sa ilalim ng DOLE Integrated Livelihood o Kabuhayan Program.",
+     "Sa Tangub City, ang PESO at ang LGU ang tumukoy sa mga susunod na beneficiaries ng dagdag na ₱1.85 million.",
+     "Target ng DOLE na ilabas ang susunod na tulong sa first quarter ng 2027."
+    ],
+    "note": "Walang nakasaad na application steps o requirements sa report; magtanong muna sa PESO ng inyong lungsod o sa DOLE field office.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/07/dole-distributes-p543m-in-livelihood-aid-to-132-misamis-occidental-beneficiaries"
+     }
+    ]
+   },
+   "slug": "dole-5-43m-livelihood-aid-para-sa-132-workers-s098",
+   "added": "2026-12-08T07:58:14+08:00"
+  },
+  {
+   "id": "s099",
+   "date": "2026-12-08",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "₱18.4M para sa 3,600 SPES students sa Laguna",
+   "summary": "Ibinigay ng DOLE CALABARZON sa Laguna provincial government ang ₱18.4 million na counterpart para sa sahod ng 3,600 SPES students na nagtrabaho ngayong taon. Sa Trabaho Agad Job Fair sa Calamba noong Dec. 7, 49 applicants ang hired on the spot.",
+   "url": "https://tribune.net.ph/2026/12/07/dole-reportys-49-job-fair-hires-turns-over-p18m-for-laguna-students",
+   "region": "Laguna",
+   "slug": "dole-18-4m-para-sa-3-600-spes-students-s099",
+   "added": "2026-12-08T07:58:14+08:00"
+  },
+  {
+   "id": "s100",
+   "date": "2026-12-08",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "Hataw Pilipinas, panalo 11-4 vs Indonesia",
+   "summary": "Bumawi mula 2-4 ang Philippine men's baseball team at tinalo ang Indonesia, 11-4, sa pagbubukas ng title defense nila sa 15th East Asia Cup sa Rizal Memorial Baseball Stadium. Susunod nilang kalaban ang Singapore sa Dec. 8, 7 PM.",
+   "url": "https://tribune.net.ph/2026/12/07/hataw-pilipinas-opens-east-asia-cup-title-defense-with-win-over-indonesia",
+   "region": "Manila",
+   "when": [
+    {
+     "date": "2026-12-08",
+     "what": "Hataw Pilipinas vs Singapore, 7 PM sa Rizal Memorial",
+     "type": "Event"
+    }
+   ],
+   "slug": "hataw-pilipinas-panalo-11-4-vs-indonesia-sa-east-s100",
+   "added": "2026-12-08T07:58:14+08:00"
+  },
+  {
+   "id": "s101",
+   "date": "2026-12-06",
+   "category": "Education",
+   "sourceType": "news",
+   "source": "Mindanao Times",
+   "title": "Davao City: School kitchens at bagong classrooms",
+   "summary": "Pumirma ang Davao City at DepEd-Davao City Division ng agreements para sa Project ALAGA, na magtatayo ng school kitchens para sa feeding, isang 3-storey na 9-classroom building sa Paquibato, at tulong sa lupa para sa siksikang F. Bangoy National High School.",
+   "url": "https://www.mindanaotimes.com.ph/davao-city-deped-davao-seal-agreements-for-school-feeding-classrooms-site-expansion/",
+   "region": "Davao City",
+   "slug": "davao-city-school-kitchens-para-sa-feeding-at-bagong-s101",
+   "added": "2026-12-08T07:58:14+08:00"
+  },
+  {
+   "id": "s102",
+   "date": "2026-12-08",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "The Philippine Star",
+   "title": "VinFast EV hub sa New Clark City, groundbreaking sa unang quarter ng 2027",
+   "summary": "Target ng Vietnamese EV maker na VinFast na simulan sa first quarter ng 2027 ang 500-hectare EV manufacturing facility at supplier park sa New Clark City. Tutulong ang DTI sa permits at incentives para makabuo ng EV ecosystem sa bansa.",
+   "url": "https://www.philstar.com/business/2026/12/08/2575264/vinfast-soon-break-ground-ev-hub-clark",
+   "region": "Tarlac",
+   "slug": "vinfast-ev-hub-sa-new-clark-city-groundbreaking-sa-s102",
+   "added": "2026-12-08T07:58:14+08:00"
+  },
+  {
+   "id": "s103",
+   "date": "2026-12-08",
+   "category": "Nature",
+   "sourceType": "news",
+   "source": "Pilipino Star Ngayon",
+   "title": "MMDA riding academy sa Pasig, magiging solar-powered",
+   "summary": "Pumirma ang MMDA, DOE at Meralco (One Meralco Foundation) ng kasunduan para lagyan ng 37.61-kWp rooftop solar ang MMDA Motorcycle Riding Academy sa Pasig. Magbibigay din ito ng kuryente sa libreng MMDA Love Bus na bumibiyahe mula Robinsons Galleria hanggang Eastwood.",
+   "url": "https://www.philstar.com/pilipino-star-ngayon/metro/2026/12/08/2575355/mmda-doe-meralco-nagsanib-puwersa-sa-solar-powered-riding-academy",
+   "region": "Pasig City",
+   "slug": "mmda-riding-academy-sa-pasig-magiging-solar-powered-s103",
+   "added": "2026-12-08T07:58:14+08:00"
+  },
   {
    "id": "s094",
    "date": "2026-12-07",
