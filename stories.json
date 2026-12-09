@@ -1,21 +1,180 @@
 {
- "updated": "2026-12-08T12:55:53+08:00",
+ "updated": "2026-12-09T07:58:41+08:00",
  "weekly": {
   "label": "Dec 7–13, 2026",
   "top": [
    "s096",
+   "s105",
    "s089",
-   "s090",
    "s097",
+   "s090",
    "s094",
    "s098",
    "s099",
-   "s091",
-   "s101",
-   "s100"
+   "s107",
+   "s110"
   ]
  },
  "stories": [
+  {
+   "id": "s105",
+   "date": "2026-12-08",
+   "category": "Infrastructure",
+   "sourceType": "gov",
+   "source": "Philippine News Agency",
+   "title": "NAIA e-gates, bukas na sa mas maraming Pinoy travelers, hindi lang OFWs",
+   "summary": "Hindi na lang para sa OFWs ang immigration e-gates sa NAIA; puwede na rin ang ibang eligible na Filipino passengers. May 78 e-gates na ngayon (18 sa Terminal 1, 60 sa Terminal 3) at puwedeng matapos ang processing sa loob ng mga 20 segundo.",
+   "url": "https://pna.gov.ph/article/marcos-expands-e-gate-access-to-more-filipino-travelers-hails-naia-upgrades",
+   "region": "Pasay City",
+   "howto": {
+    "steps": [
+     "Paalis ng bansa: kailangang may Philippine passport, 18 years old pataas, updated ang eTravel registration, at may dati nang international travel.",
+     "Pagdating sa bansa: puwede ang adults; ang minors na 17 pababa ay puwede kung 1.2 meters pataas ang tangkad.",
+     "Pumila sa e-gate lanes sa NAIA Terminal 1 o Terminal 3 at sundin ang instructions sa gate."
+    ],
+    "note": "Hindi puwede sa e-gates ang may derogatory record. Kung hindi ka pumasa sa e-gate, dumiretso sa regular immigration counter; sundan ang Bureau of Immigration para sa updates.",
+    "links": [
+     {
+      "label": "PNA report",
+      "url": "https://pna.gov.ph/article/marcos-expands-e-gate-access-to-more-filipino-travelers-hails-naia-upgrades"
+     }
+    ]
+   },
+   "slug": "naia-e-gates-bukas-na-sa-mas-maraming-pinoy-s105",
+   "added": "2026-12-09T07:58:52+08:00"
+  },
+  {
+   "id": "s106",
+   "date": "2026-12-08",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "DOLE job fairs: 82,524 hired on the spot ngayong 2026",
+   "summary": "Umabot sa 82,524 jobseekers ang na-hire on the spot sa 2,089 DOLE job fairs ngayong taon. Hanggang Dec. 9 pa ang 28 anniversary job fairs sa 17 regions, na may 57,606 bakanteng trabaho mula sa 600 employers.",
+   "url": "https://tribune.net.ph/2026/12/08/over-82000-filipinos-hired-on-the-spot-at-dole-job-fairs",
+   "howto": {
+    "steps": [
+     "May 28 DOLE job fairs sa 17 regions mula Dec. 1 hanggang Dec. 9, 2026, na may 57,606 vacancies (local at overseas).",
+     "Alamin sa DOLE regional office o PESO sa inyong lugar kung saan at kailan ang pinakamalapit na job fair."
+    ],
+    "note": "Walang listahan ng venues at requirements sa report; kumpirmahin muna sa DOLE regional office o PESO bago pumunta.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/08/over-82000-filipinos-hired-on-the-spot-at-dole-job-fairs"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-09",
+     "what": "Huling araw ng DOLE anniversary job fairs (57,606 trabaho)",
+     "type": "Trabaho"
+    }
+   ],
+   "slug": "dole-job-fairs-82-524-hired-on-the-spot-s106",
+   "added": "2026-12-09T07:58:52+08:00"
+  },
+  {
+   "id": "s107",
+   "date": "2026-12-09",
+   "category": "Infrastructure",
+   "sourceType": "news",
+   "source": "The Philippine Star",
+   "title": "Bagong Northwin Boulevard sa Marilao, 10 minuto na lang mula NLEX",
+   "summary": "Bukas na ang six-lane Northwin Boulevard na nagdudugtong sa NLEX Marilao exit at MacArthur Highway. Mula 3.3 km, mga 2 km na lang ang biyahe, at mula 30 minuto ay mga 10 minuto na lang.",
+   "url": "https://www.philstar.com/nation/2026/12/09/2575570/new-marilao-boulevard-opened-motorists",
+   "region": "Marilao, Bulacan",
+   "slug": "bagong-northwin-boulevard-sa-marilao-10-minuto-na-lang-s107",
+   "added": "2026-12-09T07:58:52+08:00"
+  },
+  {
+   "id": "s108",
+   "date": "2026-12-08",
+   "category": "Infrastructure",
+   "sourceType": "news",
+   "source": "GMA News",
+   "title": "DOE: 43 dagdag na EV charging stations sa Luzon at Visayas",
+   "summary": "Pinondohan ng DOE ang 43 bagong EV charging stations malapit sa major roads, sa government properties sa Cebu, Iloilo, Albay, Pangasinan, Metro Manila at iba pa. May 479 accredited charging stations na sa bansa na may 1,980 charging points.",
+   "url": "https://www.gmanetwork.com/news/money/motoring/1011937/doe-funds-43-more-ev-charging-stations-in-luzon-visayas/story/",
+   "slug": "doe-43-dagdag-na-ev-charging-stations-sa-luzon-s108",
+   "added": "2026-12-09T07:58:52+08:00"
+  },
+  {
+   "id": "s109",
+   "date": "2026-12-09",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "The Freeman (Philstar)",
+   "title": "Cebu Capitol: 737 health workers, permanent na sa trabaho",
+   "summary": "Nabigyan ng permanent appointment ang 737 health workers ng Cebu provincial government ngayong 2026, kasama ang 341 nanumpa ngayong Disyembre sa CPH-Carcar at CPH-Danao. May ilang dating job order at outsourced workers na naging permanent din.",
+   "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/09/2575643/over-700-capitol-health-workers-now-permanent",
+   "region": "Cebu",
+   "slug": "cebu-capitol-737-health-workers-permanent-na-sa-trabaho-s109",
+   "added": "2026-12-09T07:58:52+08:00"
+  },
+  {
+   "id": "s110",
+   "date": "2026-12-09",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "Rose Jean Ramos, 3 gold sa IWF weightlifting qualifier sa Doha",
+   "summary": "Sinungkit ng 21-anyos na Pinay weightlifter na si Rose Jean Ramos ang tatlong gold sa women's 49 kg ng IWF Qualifier 1 sa Doha, na may 187 kg total. Unang qualifier ito para sa 2028 Los Angeles Olympics.",
+   "url": "https://tribune.net.ph/2026/12/08/ramos-dominates-with-3-golds",
+   "slug": "rose-jean-ramos-3-gold-sa-iwf-weightlifting-qualifier-s110",
+   "added": "2026-12-09T07:58:52+08:00"
+  },
+  {
+   "id": "s111",
+   "date": "2026-12-09",
+   "category": "Achievers",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "Potato Corner, Outstanding Global Filipino Brand of the Year",
+   "summary": "Kinilala ang Potato Corner bilang Outstanding Global Filipino Brand of the Year sa 45th Agora Awards ng Philippine Marketing Association. Mula sa isang stall noong 1992, may mahigit 2,100 stores na ito sa bansa at halos 500 outlets sa 17 countries.",
+   "url": "https://tribune.net.ph/2026/12/08/potato-corner-wins-global-filipino-brand-award",
+   "slug": "potato-corner-outstanding-global-filipino-brand-of-the-year-s111",
+   "added": "2026-12-09T07:58:52+08:00"
+  },
+  {
+   "id": "s112",
+   "date": "2026-12-09",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "The Philippine Star",
+   "title": "BOI investment approvals, lampas ₱1 trillion na ngayong 2026",
+   "summary": "Umabot sa ₱1.003 trillion ang investments na inaprubahan ng Board of Investments hanggang Nov. 24, lampas sa target ngayong taon. 90.6% nito ay mula sa local firms, at nangunguna ang power sector, kasunod ang transport at real estate.",
+   "url": "https://www.philstar.com/business/2026/12/09/2575483/boi-investment-approvals-hit-p1-trillion-end-november",
+   "slug": "boi-investment-approvals-lampas-1-trillion-na-ngayong-2026-s112",
+   "added": "2026-12-09T07:58:52+08:00"
+  },
+  {
+   "id": "s113",
+   "date": "2026-12-07",
+   "category": "Education",
+   "sourceType": "news",
+   "source": "Philstar.com",
+   "title": "Pahamuddin, dating conflict area, may bagong school at government center",
+   "summary": "Binuksan noong Dec. 6 ang bagong two-storey, four-classroom school building at government center sa Barangay Datu Binasing, Pahamuddin, sa Bangsamoro Special Geographic Area. Namigay rin ng school bags, learning kits at supplies sa students.",
+   "url": "https://www.philstar.com/nation/2026/12/07/2575366/once-conflict-hit-moro-town-gets-new-school-government-center",
+   "region": "Pahamuddin, BARMM",
+   "slug": "pahamuddin-dating-conflict-area-may-bagong-school-at-government-s113",
+   "added": "2026-12-09T07:58:52+08:00"
+  },
+  {
+   "id": "s114",
+   "date": "2026-12-08",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "SunStar Davao",
+   "title": "829 Davao City athletes at coaches, sasabak sa Batang Pinoy 2026",
+   "summary": "Nag-send-off na ang Davao City sa 829-member delegation nito, kabilang ang 679 student-athletes, para sa Batang Pinoy National Championships sa Bacolod City sa Dec. 12–18. Third overall ang Davao noong nakaraang taon.",
+   "url": "https://www.sunstar.com.ph/davao/sports/829-member-city-delegation-sent-off-for-batang-pinoy-2026",
+   "region": "Davao City",
+   "slug": "829-davao-city-athletes-at-coaches-sasabak-sa-batang-s114",
+   "added": "2026-12-09T07:58:52+08:00"
+  },
   {
    "id": "s104",
    "date": "2026-12-08",

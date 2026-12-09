@@ -1573,7 +1573,14 @@
    "Smart"
   ]
  },
- "learned": [],
+ "learned": [
+  {
+   "term": "e-gate",
+   "category": "Infrastructure",
+   "added": "2026-12-09",
+   "example": "https://pna.gov.ph/article/marcos-expands-e-gate-access-to-more-filipino-travelers-hails-naia-upgrades"
+  }
+ ],
  "lguTerms": [
   "ayuda",
   "job fair",
