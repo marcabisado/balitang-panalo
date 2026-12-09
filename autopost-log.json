@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:32:29+08:00",
+ "updated": "2026-12-09T22:31:42+08:00",
  "posts": {
   "2026-12-04|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Fri, Dec 4",
@@ -876,6 +876,19 @@
    "ig": {
     "id": "18136510660684356",
     "at": "2026-12-09T21:32:29+08:00"
+   }
+  },
+  "2026-12-09|10:30 PM|reels/story-s116.mp4": {
+   "title": "Cebu City senior aid na ₱12,000, puwede na sa voters hanggang 2014",
+   "date": "2026-12-09",
+   "time": "10:30 PM",
+   "fb": {
+    "error": "HTTP 400 on 1465696481801920: GraphMethodException 100: Unsupported get request. Object with ID '1465696481801920' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "tries": 1
+   },
+   "ig": {
+    "id": "18100370750259753",
+    "at": "2026-12-09T22:31:42+08:00"
    }
   }
  }
