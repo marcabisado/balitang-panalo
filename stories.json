@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:58:41+08:00",
+ "updated": "2026-12-09T13:20:00+08:00",
  "weekly": {
   "label": "Dec 7–13, 2026",
   "top": [
@@ -16,6 +16,72 @@
   ]
  },
  "stories": [
+  {
+   "id": "s115",
+   "date": "2026-12-08",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "SunStar Davao",
+   "title": "13th month pay: dapat matanggap on or before Dec. 24, paalala ng DOLE",
+   "summary": "Pinaalalahanan ng DOLE ang private employers na ibigay ang 13th month pay ng kanilang rank-and-file workers hanggang Dec. 24, 2026. Kasama rito ang regular, probationary, project-based, seasonal at temporary workers na nakapagtrabaho ng kahit isang buwan, anuman ang laki ng negosyo.",
+   "url": "https://www.sunstar.com.ph/davao/dec-24-deadline-for-13th-month-pay",
+   "howto": {
+    "steps": [
+     "Qualified: private-sector rank-and-file employees na nakapagtrabaho ng at least isang buwan ngayong taon (regular, probationary, project-based, seasonal o temporary).",
+     "Compute: kabuuang basic salary mo ngayong taon na hinati sa 12. Halimbawa, ₱20,000 kada buwan na walang absent = ₱20,000 na 13th month pay.",
+     "Hintayin ito mula sa employer on or before Dec. 24, 2026; tax-exempt ito kung hindi lalampas sa ₱90,000 kasama ang ibang benefits."
+    ],
+    "note": "Hindi sakop ang managerial employees, purely commission-based workers at government employees. Kung hindi mo natanggap, lumapit sa DOLE field office na may sakop sa inyong workplace.",
+    "links": [
+     {
+      "label": "SunStar Davao report",
+      "url": "https://www.sunstar.com.ph/davao/dec-24-deadline-for-13th-month-pay"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-24",
+     "what": "Deadline ng pagbibigay ng 13th month pay sa private workers",
+     "type": "Deadline"
+    },
+    {
+     "date": "2027-01-15",
+     "what": "Deadline ng employers sa pag-report ng 13th month pay sa DOLE",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "13th-month-pay-dapat-matanggap-on-or-before-dec-s115",
+   "added": "2026-12-09T12:57:05+08:00"
+  },
+  {
+   "id": "s116",
+   "date": "2026-12-09",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Cebu Daily News",
+   "title": "Cebu City senior aid na ₱12,000, puwede na sa voters hanggang 2014",
+   "summary": "Inaprubahan ng Cebu City Council ang ordinance na ginawang 2014 (mula 2013) ang voter-registration cutoff para sa ₱12,000 na taunang financial assistance ng seniors. Mas maraming lolo at lola ang posibleng maging qualified, pero dadaan pa rin sa verification ng city.",
+   "url": "https://cebudailynews.inquirer.net/792405/cebu-city-senior-aid-now-includes-voters-registered-by-2014",
+   "region": "Cebu City",
+   "howto": {
+    "steps": [
+     "Para sa seniors na may Cebu City-issued senior citizen ID at rehistradong Cebu City voter hanggang 2014.",
+     "Ihanda ang accomplished application form, photocopy ng Cebu City senior citizen ID at Comelec voter's certification.",
+     "Ang bedridden seniors na nakatira sa Cebu City pero hindi rehistradong voter: kailangan ng medical certificate mula sa medical officer ng barangay health center.",
+     "I-verify ng DSWS ang application; ang payout ay inaayos ng OSCA, DSWS at City Treasurer's Office."
+    ],
+    "note": "Magiging epektibo ang bagong ordinance 15 araw matapos ma-publish o mai-post sa City Hall; wala pang petsa kung kailan magsisimulang tumanggap ng bagong applicants, kaya kumpirmahin muna sa OSCA o DSWS.",
+    "links": [
+     {
+      "label": "Cebu Daily News report",
+      "url": "https://cebudailynews.inquirer.net/792405/cebu-city-senior-aid-now-includes-voters-registered-by-2014"
+     }
+    ]
+   },
+   "slug": "cebu-city-senior-aid-na-12-000-puwede-na-s116",
+   "added": "2026-12-09T12:57:05+08:00"
+  },
   {
    "id": "s105",
    "date": "2026-12-08",
