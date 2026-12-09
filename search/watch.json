@@ -1,4 +1,12 @@
 {
  "about": "Release announcements found by the daily PRC announcements scan. Each entry turns on the hourly board exam results watch for that exam between 'from' and 'to' (YYYY-MM-DD, Manila). 'slug' must match an exam in exams.json. Add an entry only when PRC, the Supreme Court or a major news outlet announces a specific release date or says results come out within days; always include the source URL. Old entries may be deleted after their 'to' date.",
- "entries": []
+ "entries": [
+  {
+   "slug": "bar",
+   "from": "2027-01-07",
+   "to": "2027-01-10",
+   "why": "Inanunsyo ng SC (Dec 9, 2026): lalabas ang resulta ng 2026 Bar exams sa Jan 8, 2027.",
+   "source": "https://www.gmanetwork.com/news/topstories/nation/1012146/2026-bar-exam-results-to-be-released-on-january-8-2027-sc/story/"
+  }
+ ]
 }
