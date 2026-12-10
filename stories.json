@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:45:00+08:00",
+ "updated": "2026-12-10T13:00:00+08:00",
  "weekly": {
   "label": "Dec 7–13, 2026",
   "top": [
@@ -16,6 +16,87 @@
   ]
  },
  "stories": [
+  {
+   "id": "s128",
+   "date": "2026-12-10",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Cebu Daily News",
+   "title": "₱20 rice sa DA-7 Cebu City: hanggang 30 kilos, tuwing Lunes at Miyerkules",
+   "summary": "Puwede nang bumili ng hanggang 30 kilos ng ₱20 kada kilong bigas sa DA-7 compound sa Guadalupe, Cebu City, sa ilalim ng Kadiwa ng Pangulo. Para ito sa seniors, PWDs, solo parents, 4Ps members at registered farmers at fishers.",
+   "url": "https://cebudailynews.inquirer.net/792712/cebu-city-p20-rice-now-available-buyers-can-get-up-to-30-kilos",
+   "region": "Cebu City",
+   "howto": {
+    "steps": [
+     "Qualified: senior citizens, PWDs, solo parents, 4Ps members, RSBSA-registered farmers at BFAR-registered fishers.",
+     "Pumunta sa DA-7 compound, M. Velez St., Brgy. Guadalupe, Cebu City, 9 a.m. hanggang 3 p.m. tuwing Lunes at Miyerkules.",
+     "Magdala ng ID na nagpapakitang kabilang ka sa sector, at sariling sako o eco-bag.",
+     "Hanggang 30 kilos kada tao; isang beses lang makakabili ang bawat beneficiary (one person, one ID)."
+    ],
+    "note": "Hindi nakasaad sa report kung anong eksaktong ID ang tinatanggap; kumpirmahin sa DA-7 bago pumunta.",
+    "links": [
+     {
+      "label": "Cebu Daily News report",
+      "url": "https://cebudailynews.inquirer.net/792712/cebu-city-p20-rice-now-available-buyers-can-get-up-to-30-kilos"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-14",
+     "what": "₱20 rice sa DA-7 compound, Cebu City (9 a.m.–3 p.m.)",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-16",
+     "what": "₱20 rice sa DA-7 compound, Cebu City (9 a.m.–3 p.m.)",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-21",
+     "what": "₱20 rice sa DA-7 compound, Cebu City (9 a.m.–3 p.m.)",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-23",
+     "what": "₱20 rice sa DA-7 compound, Cebu City (9 a.m.–3 p.m.)",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-28",
+     "what": "₱20 rice sa DA-7 compound, Cebu City (9 a.m.–3 p.m.)",
+     "type": "Benefits"
+    }
+   ],
+   "slug": "20-rice-sa-da-7-cebu-city-hanggang-30-s128",
+   "added": "2026-12-10T12:55:46+08:00"
+  },
+  {
+   "id": "s129",
+   "date": "2026-12-10",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "SunStar Cebu",
+   "title": "Himsug Sugbo: isang healthcare system na para sa buong Cebu province",
+   "summary": "Pumirma ang Cebu Provincial Government at mga LGU ng kasunduan para pag-isahin ang health services ng probinsya sa ilalim ng \"Himsug Sugbo,\" katuwang ang DOH at PhilHealth. Susunod na target ang Special Health Fund at mas maraming residente na ma-register sa PhilHealth YAKAP, lalo na sa malalayong barangay.",
+   "url": "https://www.sunstar.com.ph/cebu/cebu-launches-province-wide-integrated-healthcare-system-under-himsug-sugbo",
+   "region": "Cebu",
+   "slug": "himsug-sugbo-isang-healthcare-system-na-para-sa-buong-s129",
+   "added": "2026-12-10T12:55:46+08:00"
+  },
+  {
+   "id": "s130",
+   "date": "2026-12-10",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "title": "Marikina, may bagong ambulance at fire truck mula sa sister city sa Japan",
+   "summary": "Nag-donate ang Sakai Town sa Ibaraki, Japan ng isang ambulance at isang fire truck sa Marikina City para palakasin ang emergency response at rescue. Magkapatid na lungsod ang dalawa mula pa noong 2017.",
+   "url": "https://mb.com.ph/2026/12/10/marikina-receives-emergency-vehicles-from-japanese-sister-city",
+   "region": "Marikina",
+   "slug": "marikina-may-bagong-ambulance-at-fire-truck-mula-sa-s130",
+   "added": "2026-12-10T12:55:46+08:00"
+  },
   {
    "id": "s117",
    "date": "2026-12-08",
@@ -2371,44 +2452,6 @@
    "url": "https://mb.com.ph/2026/08/06/ph-bets-strike-gold-bronze-in-10th-aero-gymnastics-asian-meet",
    "region": "Cavite",
    "slug": "batang-pinoy-duo-gold-sa-aerobic-gymnastics-asian-meet-s008",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s009",
-   "date": "2026-07-24",
-   "category": "Health",
-   "sourceType": "gov",
-   "source": "PTV News",
-   "title": "Bagong children's hospital, bukas na sa Clark",
-   "summary": "Magbibigay ng specialized care ang DOH-Jose B. Lingad Children's Medical Center sa mga bata mula Ilocos, Cagayan Valley at Central Luzon, kasama ang AI-enabled X-ray at 128-slice CT scanner.",
-   "url": "https://ptvnews.ph/?p=251130",
-   "region": "Pampanga",
-   "slug": "bagong-children-s-hospital-bukas-na-sa-clark-s009",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s010",
-   "date": "2026-07-19",
-   "category": "Nature",
-   "sourceType": "news",
-   "source": "The Freeman / Philstar",
-   "title": "162 green sea turtle hatchlings, nakarating sa dagat ng Panglao",
-   "summary": "Unti-unting pinakawalan ang mga hatchling mula sa protected nest sa Alona Beach, Bohol. Pinadilim ng responders ang paligid at inilayo ang tao para ligtas silang makarating sa dagat.",
-   "url": "https://www.philstar.com/the-freeman/cebu-news/2026/07/19/2543174/162-sea-turtle-hatchlings-released/amp/",
-   "region": "Bohol",
-   "slug": "162-green-sea-turtle-hatchlings-nakarating-sa-dagat-ng-s010",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s011",
-   "date": "2026-07-17",
-   "category": "Community",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "Buhay ang bayanihan: daan-daang volunteers sa Brigada Eskwela",
-   "summary": "Mahigit 600 employee volunteers ang tumulong sa parents at teachers sa buong bansa para linisin at ayusin ang public schools bago magbukas ang klase.",
-   "url": "https://tribune.net.ph/2026/07/17/bdo-mobilizes-630-volunteers-for-brigada-eskwela-2026-nationwide-2",
-   "slug": "buhay-ang-bayanihan-daan-daang-volunteers-sa-brigada-eskwela-s011",
    "added": "2026-12-01T00:57:27+08:00"
   }
  ]
