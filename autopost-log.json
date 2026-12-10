@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:11:03+08:00",
+ "updated": "2026-12-10T19:30:51+08:00",
  "posts": {
   "2026-12-04|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Fri, Dec 4",
@@ -1046,6 +1046,19 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-10|7:30 PM|reels/story-s124.mp4": {
+   "title": "South Korea, visa-free na sa Pinoy group tourists simula Sept. 2027",
+   "date": "2026-12-10",
+   "time": "7:30 PM",
+   "fb": {
+    "id": "2393076394858178",
+    "at": "2026-12-10T19:30:51+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
