@@ -1,21 +1,240 @@
 {
- "updated": "2026-12-09T13:20:00+08:00",
+ "updated": "2026-12-10T08:45:00+08:00",
  "weekly": {
   "label": "Dec 7–13, 2026",
   "top": [
    "s096",
+   "s117",
    "s105",
+   "s115",
    "s089",
    "s097",
+   "s118",
    "s090",
    "s094",
-   "s098",
-   "s099",
-   "s107",
-   "s110"
+   "s119"
   ]
  },
  "stories": [
+  {
+   "id": "s117",
+   "date": "2026-12-08",
+   "category": "Infrastructure",
+   "sourceType": "gov",
+   "source": "Philippine Information Agency",
+   "title": "Barrier-less RFID lanes sa NLEX, Skyway, CAVITEX at TPLEX simula Dec. 11",
+   "summary": "Simula Dec. 11, nakataas na ang barrier sa kalahati ng RFID lanes sa piling toll plazas para mas mabilis ang biyahe ngayong holidays. Anim na buwan ang pilot, hanggang June 2027, at bukas pa rin ang cash lanes.",
+   "url": "https://pia.gov.ph/news/dotr-launches-barrier-less-tollway-pilot-on-dec-11-to-speed-up-holiday-travel/",
+   "region": "Metro Manila",
+   "howto": {
+    "steps": [
+     "Saan: Balintawak at Bocaue (NLEX), Parañaque (CAVITEX), Nichols at C5 (Skyway), at Tarlac (TPLEX).",
+     "Kailangan: valid na RFID sticker at sapat na load sa account bago dumaan sa barrier-less lane.",
+     "Walang RFID? Bukas pa rin ang cash lanes habang may pilot."
+    ],
+    "note": "Ayon sa DOTr, puwedeng mapatawan ng penalty at ma-flag ang sasakyan kapag kulang ang load. I-check muna ang RFID balance bago bumiyahe.",
+    "links": [
+     {
+      "label": "PIA report",
+      "url": "https://pia.gov.ph/news/dotr-launches-barrier-less-tollway-pilot-on-dec-11-to-speed-up-holiday-travel/"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-11",
+     "what": "Simula ng barrier-less RFID lanes pilot sa NLEX, Skyway, CAVITEX at TPLEX",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "barrier-less-rfid-lanes-sa-nlex-skyway-cavitex-at-s117",
+   "added": "2026-12-10T07:57:34+08:00"
+  },
+  {
+   "id": "s118",
+   "date": "2026-12-09",
+   "category": "Education",
+   "sourceType": "news",
+   "source": "GMA News",
+   "title": "1,292 pumasa sa physical therapists board exam, 4 ang nag-top",
+   "summary": "Pumasa ang 1,292 sa 1,392 na kumuha ng December 2026 Physical Therapists Licensure Exam. Apat ang nag-tie sa top spot na may 94.70%, at Silliman University ang top school na may 98.80% passing rate.",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1012147/4-tie-for-top-spot-in-december-2026-physical-therapists-licensure-exam/story/",
+   "slug": "1-292-pumasa-sa-physical-therapists-board-exam-4-s118",
+   "added": "2026-12-10T07:57:34+08:00"
+  },
+  {
+   "id": "s119",
+   "date": "2026-12-10",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "title": "GSIS pensioners: APIR sa GSIS Touch app, 2 beses kada taon simula 2027",
+   "summary": "Simula January 2027, dalawang beses kada taon na ang revalidation o APIR ng GSIS old-age at survivorship pensioners: sa birth month at anim na buwan pagkatapos. Puwede itong gawin sa GSIS Touch app gamit ang selfie, at may reminders sa app, email at SMS.",
+   "url": "https://mb.com.ph/2026/12/10/gsis-pensioners-will-do-proof-of-life-twice-a-year-starting-in-2027",
+   "howto": {
+    "steps": [
+     "Para sa GSIS old-age at survivorship pensioners, simula January 2027.",
+     "Gawin ang APIR sa birth month mo at muli pagkalipas ng anim na buwan.",
+     "Sa GSIS Touch app: ilagay ang Business Partner Number at birth date, mag-selfie para sa facial authentication, at i-review ang data privacy terms.",
+     "Pumalya ang verification? Puwedeng mag-book ng online appointment; may ibang paraan din para sa hindi makagamit ng app."
+    ],
+    "note": "Ilalabas pa ng GSIS ang detalyadong schedule at proseso bago mag-January 2027. Abangan ang reminders sa GSIS Touch, email at SMS.",
+    "links": [
+     {
+      "label": "Manila Bulletin report",
+      "url": "https://mb.com.ph/2026/12/10/gsis-pensioners-will-do-proof-of-life-twice-a-year-starting-in-2027"
+     }
+    ]
+   },
+   "guide": "sss-gsis-pension",
+   "slug": "gsis-pensioners-apir-sa-gsis-touch-app-2-beses-s119",
+   "added": "2026-12-10T07:57:34+08:00"
+  },
+  {
+   "id": "s120",
+   "date": "2026-12-08",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "Alagang Marikina app: city services, bayad at health consult sa phone",
+   "summary": "Inilunsad ng Marikina City ang Alagang Marikina app kasabay ng ika-30 cityhood anniversary nito. Dito na puwedeng magpa-schedule ng health consultation, mag-reserve ng venue, magbayad ng traffic fines at buwis, at mag-report ng emergency sa 161 hotline.",
+   "url": "https://tribune.net.ph/2026/12/08/alagang-marikina-app-streamlining-city-services-launched",
+   "region": "Marikina City",
+   "howto": {
+    "steps": [
+     "I-download ang Alagang Marikina app sa Apple App Store o Google Play Store.",
+     "Gamitin ito para sa health consultation schedule, venue reservation, traffic fines, buwis, business permit at e-Concern reports.",
+     "May directory rin ng job vacancies, schools, food spots at city events."
+    ],
+    "note": "Darating pa lang ang online application para sa building at locational permits. Walang binanggit na bayad o requirements ang report; kumpirmahin sa Marikina City Hall kung may tanong.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/08/alagang-marikina-app-streamlining-city-services-launched"
+     }
+    ]
+   },
+   "slug": "alagang-marikina-app-city-services-bayad-at-health-consult-s120",
+   "added": "2026-12-10T07:57:34+08:00"
+  },
+  {
+   "id": "s121",
+   "date": "2026-12-09",
+   "category": "Infrastructure",
+   "sourceType": "news",
+   "source": "GMA News",
+   "title": "EDSA Busway, 450 bus na ngayong Pasko; dagdag na PUVs at TNVS",
+   "summary": "Dinagdagan ng DOTr ng 50 pang bus ang EDSA Busway ngayong December, kaya 450 na ang bus sa ruta. Inutusan din ang LTFRB na dagdagan ang PUVs, TNVS at motorcycle taxis, at may dagdag na TNVS sa NAIA para sa holiday rush.",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1012069/dotr-adds-public-transport-services-for-istmas-2026-rush/story/",
+   "region": "Metro Manila",
+   "slug": "edsa-busway-450-bus-na-ngayong-pasko-dagdag-na-s121",
+   "added": "2026-12-10T07:57:34+08:00"
+  },
+  {
+   "id": "s122",
+   "date": "2026-12-09",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Panay News",
+   "title": "Iloilo: ₱5,000 incentive ng 9,407 BHWs at volunteers, diretso sa LandBank",
+   "summary": "Hindi na pipila ang barangay health workers, nutrition scholars, child development workers at service point officers ng Iloilo Province: diretso na sa LandBank account nila ang taunang ₱5,000 incentive. Nagsimula ito noong Dec. 7.",
+   "url": "https://www.panaynews.net/iloilo-automates-p5000-incentives-for-9407-volunteers/",
+   "region": "Iloilo",
+   "howto": {
+    "steps": [
+     "Para sa BHWs, BNSs, CDWs at BSPOs na kasama sa listahan ng Iloilo Provincial Government.",
+     "Ike-credit ang ₱5,000 sa LandBank account na binuksan sa orientation ng Provincial Treasurer's Office.",
+     "I-withdraw gamit ang LandBank ATM card."
+    ],
+    "note": "Kung wala pa ang incentive o wala ka pang LandBank account, lumapit sa Provincial Treasurer's Office ng Iloilo.",
+    "links": [
+     {
+      "label": "Panay News report",
+      "url": "https://www.panaynews.net/iloilo-automates-p5000-incentives-for-9407-volunteers/"
+     }
+    ]
+   },
+   "slug": "iloilo-5-000-incentive-ng-9-407-bhws-at-s122",
+   "added": "2026-12-10T07:57:34+08:00"
+  },
+  {
+   "id": "s123",
+   "date": "2026-12-09",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Panay News",
+   "title": "Libreng legal advice sa CHR-6, kahit hindi human rights case",
+   "summary": "Puwedeng humingi ng libreng legal advice, counseling at tulong sa dokumento sa CHR Region 6 ang taga-Western Visayas, kahit para sa away sa lupa, burial rights, SSS o GSIS claims at pag-correct ng civil registry. May referral din sa PAO at ibang ahensya.",
+   "url": "https://www.panaynews.net/chr-6-offers-free-legal-aid-beyond-rights-cases/",
+   "region": "Iloilo City",
+   "howto": {
+    "steps": [
+     "Para sa taga-Aklan, Antique, Capiz, Guimaras, Iloilo at Iloilo City; puwede ring magtanong ang nasa ibang lugar o abroad para sa concerns sa rehiyon.",
+     "Pumunta sa CHR-6 office sa loob ng Iloilo Sports Complex, Magsaysay Village, La Paz, Iloilo City.",
+     "O tumawag sa (033) 329-2282 o (033) 502-0037, o mag-email sa regof6@chr.gov.ph."
+    ],
+    "note": "Libre ang serbisyo, pero hindi kasama ang court representation at criminal defense. Ang Negros Occidental ay sakop na ng CHR Negros Island Region.",
+    "links": [
+     {
+      "label": "Panay News report",
+      "url": "https://www.panaynews.net/chr-6-offers-free-legal-aid-beyond-rights-cases/"
+     }
+    ]
+   },
+   "slug": "libreng-legal-advice-sa-chr-6-kahit-hindi-human-s123",
+   "added": "2026-12-10T07:57:34+08:00"
+  },
+  {
+   "id": "s124",
+   "date": "2026-12-09",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Philstar",
+   "title": "South Korea, visa-free na sa Pinoy group tourists simula Sept. 2027",
+   "summary": "Papayagan ng South Korea ang visa-free entry ng Filipino tourists na bumibiyahe nang grupo simula September next year. Hindi pa inaanunsyo ang minimum na laki ng grupo at kung ilang araw puwedeng manatili.",
+   "url": "https://www.philstar.com/headlines/2026/12/09/2575633/philippines-group-tourists-get-visa-free-entry-south-korea",
+   "slug": "south-korea-visa-free-na-sa-pinoy-group-tourists-s124",
+   "added": "2026-12-10T07:57:34+08:00"
+  },
+  {
+   "id": "s125",
+   "date": "2026-12-09",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "Ospital Ning Capas, may bagong ER, ward at X-ray sa ₱70M expansion",
+   "summary": "Binuksan ang ₱70-million expansion ng Ospital Ning Capas sa Tarlac, na may bagong emergency room, ward, dagdag na laboratory at X-ray unit. Bahagi ng pondo ay galing sa Korean humanitarian group na Good People International.",
+   "url": "https://tribune.net.ph/2026/12/09/capas-inaugurates-p70-m-hospital-expansion",
+   "region": "Capas, Tarlac",
+   "slug": "ospital-ning-capas-may-bagong-er-ward-at-x-s125",
+   "added": "2026-12-10T07:57:34+08:00"
+  },
+  {
+   "id": "s126",
+   "date": "2026-12-09",
+   "category": "Education",
+   "sourceType": "news",
+   "source": "GMA News",
+   "title": "10 classrooms sa Baganga, Davao Oriental, inayos matapos ang lindol",
+   "summary": "Inayos ng GMA Kapuso Foundation ang 10 classrooms sa Kinablangan at Sauquigue Elementary Schools sa Baganga, Davao Oriental, matapos ang mga lindol. May smart TVs, lababo at regalo pa para sa mga estudyante.",
+   "url": "https://www.gmanetwork.com/news/topstories/regions/1012153/gma-kapuso-foundation-rehabilitates-10-classrooms-in-davao-oriental-after-earthquakes/story/",
+   "region": "Baganga, Davao Oriental",
+   "slug": "10-classrooms-sa-baganga-davao-oriental-inayos-matapos-ang-s126",
+   "added": "2026-12-10T07:57:34+08:00"
+  },
+  {
+   "id": "s127",
+   "date": "2026-12-09",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "Philstar",
+   "title": "Padilla at Sarines, unang Pinoy na pasok sa US Junior PGA",
+   "summary": "Nanalo sina Tristan Padilla at Lisa Sarines sa Junior PGA qualifier sa New Clark City, Tarlac, kaya sila ang unang Filipino qualifiers ng US Junior PGA Championships sa Ohio sa July 27–30, 2027.",
+   "url": "https://www.philstar.com/sports/2026/12/09/2575693/padilla-sarines-make-history-punch-first-philippine-tickets-us-junior-pga",
+   "region": "New Clark City, Tarlac",
+   "slug": "padilla-at-sarines-unang-pinoy-na-pasok-sa-us-s127",
+   "added": "2026-12-10T07:57:34+08:00"
+  },
   {
    "id": "s115",
    "date": "2026-12-08",
@@ -2190,94 +2409,6 @@
    "summary": "Mahigit 600 employee volunteers ang tumulong sa parents at teachers sa buong bansa para linisin at ayusin ang public schools bago magbukas ang klase.",
    "url": "https://tribune.net.ph/2026/07/17/bdo-mobilizes-630-volunteers-for-brigada-eskwela-2026-nationwide-2",
    "slug": "buhay-ang-bayanihan-daan-daang-volunteers-sa-brigada-eskwela-s011",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s012",
-   "date": "2026-06-20",
-   "category": "Arts",
-   "sourceType": "news",
-   "source": "Manila Bulletin",
-   "title": "Pinoy drama, Best Asian Content sa Korea",
-   "summary": "Tinalo ng \"The Silent Noise\" ng ABS-CBN ang entries mula sa buong Asia sa 2026 Global OTT Awards sa Busan.",
-   "url": "https://mb.com.ph/2026/06/20/angelica-panganiban-starrer-the-silent-noise-triumphs-in-korea-wins-top-asian-content-award",
-   "slug": "pinoy-drama-best-asian-content-sa-korea-s012",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s013",
-   "date": "2026-06-08",
-   "category": "Arts",
-   "sourceType": "news",
-   "source": "Philstar",
-   "title": "Dalawang Pinoy photojournalists, kinilala ng World Press Photo",
-   "summary": "Tinanggap nila ang awards sa isang seremonya sa Amsterdam, patunay na kabilang ang kanilang trabaho sa pinakamagagaling na news photography ng taon.",
-   "url": "https://www.philstar.com/headlines/2026/06/08/2533584/filipino-photojournalists-among-worlds-best",
-   "slug": "dalawang-pinoy-photojournalists-kinilala-ng-world-press-photo-s013",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s014",
-   "date": "2026-05-15",
-   "category": "Health",
-   "sourceType": "gov",
-   "source": "PTV News",
-   "title": "Brain and Spine Center, bukas na sa Tuguegarao",
-   "summary": "Mas malapit na ang specialized care para sa mga pasyente ng Region 2 at Northern Luzon dahil sa bagong center sa Cagayan Valley Medical Center.",
-   "url": "https://ptvnews.ph/?p=249538",
-   "region": "Cagayan",
-   "slug": "brain-and-spine-center-bukas-na-sa-tuguegarao-s014",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s015",
-   "date": "2026-05-04",
-   "category": "Infrastructure",
-   "sourceType": "news",
-   "source": "Gulf News (PNA photo)",
-   "title": "Bagong parallel bridges, nagdudugtong sa Mindanao regions",
-   "summary": "Mas mabilis na ang biyahe sa pagitan ng Regions 10, 11, 12 at kalapit na Bangsamoro areas dahil sa Carmen at Lumayong bridges sa Kabacan, North Cotabato.",
-   "url": "https://gulfnews.com/world/asia/philippines/look-500-million-parallel-bridges-to-boost-connectivity-in-mindanao-1.500530136",
-   "region": "Cotabato",
-   "slug": "bagong-parallel-bridges-nagdudugtong-sa-mindanao-regions-s015",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s016",
-   "date": "2026-04-15",
-   "category": "Arts",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "Filipino-Singaporean filmmaker, wagi sa Sundance",
-   "summary": "Nakuha ng \"Filipiñana\" ni Rafael Manuel ang Special Jury Award for Creative Vision sa World Cinema Dramatic section.",
-   "url": "https://tribune.net.ph/2026/04/15/filipino-singaporean-filmmaker-rafael-manuel-wins-big-at-sundance",
-   "slug": "filipino-singaporean-filmmaker-wagi-sa-sundance-s016",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s017",
-   "date": "2026-02-23",
-   "category": "Nature",
-   "sourceType": "gov",
-   "source": "Province of Bataan",
-   "title": "336 Olive Ridley hatchlings, pinakawalan sa Morong",
-   "summary": "Nagsagawa ng ceremonial release ang provincial environment office at partners sa Sagip Pawikan hatchery, isa sa pinakamahalagang nesting sites sa Bataan.",
-   "url": "https://bataan.gov.ph/ceremonial-releasing-of-pawikan-hatchlings/",
-   "region": "Bataan",
-   "slug": "336-olive-ridley-hatchlings-pinakawalan-sa-morong-s017",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s018",
-   "date": "2026-01-08",
-   "category": "Infrastructure",
-   "sourceType": "news",
-   "source": "Gulf News (PCO)",
-   "title": "Pinakamahabang cable-stayed bridge sa Norte, bukas na",
-   "summary": "Inaasahang paiikliin ng 1.4-km Camalaniugan Bridge sa ibabaw ng Cagayan River ang biyahe at palalakasin ang kalakalan sa northern provinces.",
-   "url": "https://gulfnews.com/world/asia/philippines/philippines-longest-cable-stayed-bridge-in-the-north-opens-1.500402783",
-   "region": "Cagayan",
-   "slug": "pinakamahabang-cable-stayed-bridge-sa-norte-bukas-na-s018",
    "added": "2026-12-01T00:57:27+08:00"
   }
  ]
