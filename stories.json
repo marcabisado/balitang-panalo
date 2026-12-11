@@ -1,21 +1,148 @@
 {
- "updated": "2026-12-10T13:00:00+08:00",
+ "updated": "2026-12-11T08:25:00+08:00",
  "weekly": {
   "label": "Dec 7–13, 2026",
   "top": [
-   "s096",
    "s117",
    "s105",
    "s115",
+   "s132",
+   "s133",
    "s089",
    "s097",
    "s118",
-   "s090",
    "s094",
    "s119"
   ]
  },
  "stories": [
+  {
+   "id": "s131",
+   "date": "2026-12-10",
+   "category": "Education",
+   "sourceType": "news",
+   "source": "GMA News / The Philippine Star (PRC)",
+   "title": "8,390 bagong agriculturists, pumasa sa December 2026 board exam",
+   "summary": "Pumasa ang 8,390 sa 11,574 na kumuha ng Agriculturists Licensure Exam na ginanap mula Dec. 1 sa 19 testing centers. Tatlong UP Los Baños graduates ang nanguna, at 92.84 ang pinakamataas na rating.",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1012278/three-up-los-ba-os-grads-excel-in-december-2026-agriculturists-licensure-exam/story/",
+   "slug": "8-390-bagong-agriculturists-pumasa-sa-december-2026-board-s131",
+   "added": "2026-12-11T07:58:28+08:00"
+  },
+  {
+   "id": "s132",
+   "date": "2026-12-10",
+   "category": "Infrastructure",
+   "sourceType": "news",
+   "source": "GMA News",
+   "region": "Metro Manila",
+   "title": "MRT-3: maagang last trip sa Dec. 24 at Dec. 31",
+   "summary": "May adjusted at mas maikling biyahe ang MRT-3 ngayong Pasko at Bagong Taon. Sa Dec. 24, 7:45 PM ang last train sa North Avenue; sa Dec. 31, 8:23 PM ang last train sa Taft Avenue; at sa Jan. 1, 6:30 AM ang first train sa Taft.",
+   "url": "https://www.gmanetwork.com/news/serbisyopubliko/transportation/1012242/mrt-3-announces-holiday-schedule-for-istmas-new-year/story/",
+   "when": [
+    {
+     "date": "2026-12-24",
+     "what": "MRT-3: last train 7:45 PM sa North Avenue (Christmas Eve)",
+     "type": "Paalala"
+    },
+    {
+     "date": "2026-12-25",
+     "what": "MRT-3: adjusted at bawas na biyahe sa Pasko",
+     "type": "Paalala"
+    },
+    {
+     "date": "2026-12-31",
+     "what": "MRT-3: last train 8:23 PM sa Taft Avenue (New Year's Eve)",
+     "type": "Paalala"
+    },
+    {
+     "date": "2027-01-01",
+     "what": "MRT-3: first train 6:30 AM, last train 11:09 PM sa Taft Avenue",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "mrt-3-holiday-schedule-maagang-last-trip-sa-dec-s132",
+   "added": "2026-12-11T07:58:28+08:00"
+  },
+  {
+   "id": "s133",
+   "date": "2026-12-10",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "GMA News",
+   "region": "Lucena City, Quezon",
+   "title": "4Ps Tuloy Aral ₱5,000, padala na sa e-wallet",
+   "summary": "Sinimulan na ang digital na pagpapadala ng ₱5,000 Tuloy Aral sa 4Ps students na nasa college o TVET; unang nakatanggap sa e-wallet ang 740 students sa Quezon. Kasama ito sa Tuloy ang Pag-asa sa 4Ps, may ₱10,000 din para sa freshmen at bagong graduates.",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1012226/740-student-beneficiaries-to-get-p5k-aid-via-digital-disbursement/story/",
+   "howto": {
+    "steps": [
+     "Para ito sa 4Ps student-beneficiaries na nasa college, diploma course o TVET training.",
+     "Tuloy Aral: ₱5,000 kada semester o training period, para sa pag-aaral, pamasahe, pagkain at iba pang pangangailangan.",
+     "Tuloy Kolehiyo: ₱10,000 para sa qualified na first-year college students. Tuloy Trabaho: one-time ₱10,000 para sa graduates na naghahanap ng trabaho o magnenegosyo.",
+     "Sa Quezon, ipinadala ang ₱5,000 sa e-wallet ng 740 students; abangan ang abiso ng DSWD kung kailan sa inyong lugar."
+    ],
+    "note": "Walang nakasaad na application steps o payout schedule sa ulat; magtanong sa inyong 4Ps City/Municipal Link o DSWD office, at huwag magbigay ng detalye sa hindi opisyal na page.",
+    "links": [
+     {
+      "label": "GMA News report",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012226/740-student-beneficiaries-to-get-p5k-aid-via-digital-disbursement/story/"
+     }
+    ]
+   },
+   "slug": "4ps-tuloy-aral-5-000-kada-semester-ipinapadala-na-s133",
+   "added": "2026-12-11T07:58:28+08:00"
+  },
+  {
+   "id": "s134",
+   "date": "2026-12-10",
+   "category": "Infrastructure",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "region": "San Juan City",
+   "title": "San Juan, may ₱94.6M linear park na sumasalo ng baha sa Batis",
+   "summary": "Binuksan ang San Juan Linear Park sa tabi ng San Juan River sa Barangay Batis, malapit sa F. Manalo St. na madalas bahain. May tatlong cisterns ito na kayang mag-ipon ng 500,000 litro ng tubig-ulan, rain garden, viewing decks, greenhouse at public toilets.",
+   "url": "https://mb.com.ph/2026/12/10/san-juan-unveils-94-m-anti-flood-linear-park",
+   "slug": "san-juan-may-94-6m-linear-park-na-sumasalo-s134",
+   "added": "2026-12-11T07:58:28+08:00"
+  },
+  {
+   "id": "s135",
+   "date": "2026-12-10",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "region": "Quezon",
+   "title": "Landing craft para sa pasyente sa isla ng Quezon at Batangas",
+   "summary": "Dalawang landing craft vessels ang ibinigay ng PCSO sa Quezon at Batangas para direktang madala ang pasyente mula sa isla papunta sa ospital sa mainland, kasama ang ambulansya. Nakatanggap din ang Quezon ng dalawang portable X-ray machines na de-baterya.",
+   "url": "https://mb.com.ph/2026/12/10/pbbm-leads-turnover-of-landing-craft-vessels-for-island-patient-transport",
+   "slug": "landing-craft-para-sa-pasyente-sa-isla-ng-quezon-s135",
+   "added": "2026-12-11T07:58:28+08:00"
+  },
+  {
+   "id": "s136",
+   "date": "2026-12-10",
+   "category": "Arts",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "region": "Las Piñas City",
+   "title": "Las Piñas Elementary School Central, champion sa Parol Festival dance",
+   "summary": "Nanalo ng ₱50,000 at best costume award ang Las Piñas Elementary School Central sa street dance ng Parol Festival, laban sa 15 public elementary schools. Panalo rin ng ₱50,000 ang higanteng parol na gawa sa butil, shells at native fans.",
+   "url": "https://tribune.net.ph/2026/12/10/las-pi%C3%B1as-elementary-school-central-wins-21st-parol-festival-street-dance-crown",
+   "slug": "las-pinas-elementary-school-central-champion-sa-parol-festival-s136",
+   "added": "2026-12-11T07:58:28+08:00"
+  },
+  {
+   "id": "s137",
+   "date": "2026-12-10",
+   "category": "Education",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "region": "Occidental Mindoro",
+   "title": "70 laptops para sa digital skills training sa Occidental Mindoro",
+   "summary": "Nag-donate ang Go Digital Philippines ng 70 laptops sa DICT para sa digital literacy at skills training sa apat na barangay sa Santa Cruz, Sablayan, Calintaan at Magsaysay. Kasama sa makikinabang ang mga nagbabagong-buhay na gustong magsimula ng bagong kabuhayan.",
+   "url": "https://tribune.net.ph/2026/12/10/dict-receives-70-laptops-for-underserved-mindoro-communities",
+   "slug": "70-laptops-para-sa-digital-skills-training-sa-occidental-s137",
+   "added": "2026-12-11T07:58:28+08:00"
+  },
   {
    "id": "s128",
    "date": "2026-12-10",
@@ -2365,93 +2492,6 @@
    "summary": "Malakas ang simula ng huling quarter ng 2026 para sa ating mga atleta, sunod-sunod ang panalo at feel-good stories, sa pangunguna ng para swimmers.",
    "url": "https://tribune.net.ph/2026/11/13/october-to-remember-for-para-swimmers-boxer",
    "slug": "october-to-remember-para-sa-filipino-para-swimmers-at-s001",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s002",
-   "date": "2026-10-11",
-   "category": "Nature",
-   "sourceType": "gov",
-   "source": "DENR via Daily Tribune",
-   "title": "170 green sea turtle hatchlings, pinakawalan sa Aurora",
-   "summary": "Ibinalik ng DENR at partners sa dagat ang mga hatchling sa Barangay Zabali, Baler. Lahat sila ay galing sa nests sa loob ng Aurora Watershed Forest Reserve.",
-   "url": "https://tribune.net.ph/2026/10/11/170-green-sea-turtle-hatchlings-released-in-aurora",
-   "region": "Aurora",
-   "slug": "170-green-sea-turtle-hatchlings-pinakawalan-sa-aurora-s002",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s003",
-   "date": "2026-10-09",
-   "category": "Achievers",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "Pinoy inventor, nag-gold sa Silicon Valley invention festival",
-   "summary": "Gold ang nakuha ni Alejandro V. de Leon para sa interlocking concrete block system na nagpapabilis at nagpapatibay ng construction. Tinalo niya ang entries mula sa mahigit 40 bansa.",
-   "url": "https://tribune.net.ph/2026/10/09/filipino-inventor-wins-gold-at-silicon-valley-invention-festival",
-   "slug": "pinoy-inventor-nag-gold-sa-silicon-valley-invention-festival-s003",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s004",
-   "date": "2026-10-02",
-   "category": "Sports",
-   "sourceType": "news",
-   "source": "SunStar",
-   "title": "Team PH, nalampasan ang Hangzhou haul sa ika-apat na Asian Games gold",
-   "summary": "Nanalo si Jesus Gabriel Derick Yape sa virtual taekwondo final sa Aichi-Nagoya, kaya pang-apat na gold na ng bansa at mas maganda pa sa nakaraang Asian Games.",
-   "url": "https://www.sunstar.com.ph/cebu/yape-gives-ph-gold-no-4",
-   "slug": "team-ph-nalampasan-ang-hangzhou-haul-sa-ika-apat-s004",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s005",
-   "date": "2026-09-25",
-   "category": "Sports",
-   "sourceType": "news",
-   "source": "Interaksyon / Philstar",
-   "title": "Carlos Yulo, pangalawang Asian Games gold; kumpleto na ang titles",
-   "summary": "Pagkatapos ng floor exercise, panalo rin si Yulo sa vault. Siya at si Hidilyn Diaz pa lang ang Pilipinong nakakuha ng lahat ng major titles sa kanilang sport.",
-   "url": "https://interaksyon.philstar.com/?p=319722",
-   "slug": "carlos-yulo-pangalawang-asian-games-gold-kumpleto-na-ang-s005",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s006",
-   "date": "2026-09-13",
-   "category": "Nature",
-   "sourceType": "gov",
-   "source": "DENR Central Luzon (Facebook) via Daily Tribune",
-   "title": "127 green sea turtle hatchlings, nakabalik sa Baler Bay",
-   "summary": "Pinakawalan ng DENR at ng LGU ng Baler ang mga hatchling malapit sa protected forest reserve matapos bantayan ang nest. Unang ibinalita ito sa Facebook page ng DENR Central Luzon.",
-   "url": "https://tribune.net.ph/2026/09/13/127-green-sea-turtle-hatchlings-released-in-baler",
-   "region": "Aurora",
-   "slug": "127-green-sea-turtle-hatchlings-nakabalik-sa-baler-bay-s006",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s007",
-   "date": "2026-08-29",
-   "category": "Community",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "\"Happiest Pinoy\" advocacy, nanalo ng Stevie Award",
-   "summary": "Nakakuha ng Bronze Stevie para sa corporate social responsibility ang community program ng Cebuana Lhuillier sa International Business Awards.",
-   "url": "https://tribune.net.ph/2026/08/29/happiest-pinoy-advocacy-earns-global-recognition",
-   "slug": "happiest-pinoy-advocacy-nanalo-ng-stevie-award-s007",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s008",
-   "date": "2026-08-06",
-   "category": "Sports",
-   "sourceType": "news",
-   "source": "Manila Bulletin",
-   "title": "Batang Pinoy duo, gold sa aerobic gymnastics Asian meet",
-   "summary": "Gold sa youth mixed pairs sina Rhimel Daniel Cabides at Antonette Amante dito mismo sa Tagaytay, at bronze naman ang isa pang Filipino pair.",
-   "url": "https://mb.com.ph/2026/08/06/ph-bets-strike-gold-bronze-in-10th-aero-gymnastics-asian-meet",
-   "region": "Cavite",
-   "slug": "batang-pinoy-duo-gold-sa-aerobic-gymnastics-asian-meet-s008",
    "added": "2026-12-01T00:57:27+08:00"
   }
  ]
