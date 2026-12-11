@@ -35,7 +35,7 @@ def page(path, title, desc, body, css, up="../", ld=None):
     url = f"{SITE}/{path}"
     ldj = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")}</script>' if ld else ""
     return f"""<!DOCTYPE html>
-<html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="max-image-preview:large">
+<html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/assets/icon-192.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="robots" content="max-image-preview:large">
 <title>{e(title)} | Balitang Panalo</title>
 <meta name="description" content="{e(desc)}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Balitang Panalo"><meta property="og:title" content="{e(title)}">

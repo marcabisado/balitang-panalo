@@ -134,7 +134,7 @@ def page(events, lws, today):
 [hidden]{display:none!important}
 .lw{margin:0;padding-left:20px}.sub{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}"""
     return f"""<!DOCTYPE html>
-<html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/assets/icon-192.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <title>Kalendaryo: holidays, long weekends, payouts at events | Balitang Panalo</title>
 <meta name="description" content="{e(intro)}"><link rel="canonical" href="{SITE}/kalendaryo/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Balitang Panalo"><meta property="og:title" content="Kalendaryo ng Balitang Panalo">

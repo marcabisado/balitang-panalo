@@ -1,4 +1,4 @@
-"""The "Bahagi ng Dunong" strip shared by balita, basa, agapay and laro.dunong.org.
+"""The "Bahagi ng Dunong" strip shared by balita, basa, agapay, laro and bantay.dunong.org.
 
 One self-contained block (its own scoped CSS, no fonts or scripts), placed just before </body>.
 Marked with <!-- dunong-family --> comments so it can be replaced on every build without duplicates.
@@ -14,6 +14,8 @@ SITES = [
      "Libreng tools para sa church, school at iba pang organization", "#e3c786"),
     ("laro", "https://laro.dunong.org/", "🎮", "Dunong Laro",
      "Libreng Bible games para sa mga bata at kabataan", "#8fcf6a"),
+    ("bantay", "https://bantay.dunong.org/", "🛡️", "Dunong Bantay",
+     "Libreng gabay laban sa scam para sa bawat Pilipino", "#d9684f"),
 ]
 
 CSS = (".dfam{border-top:1px solid rgba(127,140,150,.28);padding:22px max(5vw,16px) 26px;font:14px/1.45 system-ui,sans-serif;color:inherit}"
@@ -35,7 +37,8 @@ def block(current):
     for key, url, icon, name, line, color in SITES:
         inner = f'<b>{icon} {name}</b><span>{line}</span>'
         if key == current:
-            items.append(f'<li style="--dfc:{color}"><div aria-current="page">{inner}<em>Nandito ka</em></div></li>')
+            # the current site's card links back to its own home page
+            items.append(f'<li style="--dfc:{color}"><a class="dfam-c" href="{url}">{inner}<em>Nandito ka · Home ›</em></a></li>')
         else:
             items.append(f'<li style="--dfc:{color}"><a class="dfam-c" href="{url}">{inner}</a></li>')
     return (f'{START}<nav class="dfam" aria-label="Dunong sites"><style>{CSS}</style><div class="dfam-in">'

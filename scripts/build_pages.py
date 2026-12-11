@@ -102,7 +102,7 @@ def story_page(s, related, guide=None):
             + '</ul><p class="note"><a href="../kalendaryo/">Tingnan ang buong kalendaryo: holidays, long weekends, payouts at events →</a></p></section>')
     rel = "".join(f'<li><a href="{e(r["slug"])}.html">{e(r["title"])}</a></li>' for r in related)
     return f"""<!DOCTYPE html>
-<html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="max-image-preview:large">
+<html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/assets/icon-192.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="robots" content="max-image-preview:large">
 <title>{e(s['title'])} | Balitang Panalo</title>
 <meta name="description" content="{e(desc)}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="article"><meta property="og:site_name" content="Balitang Panalo">
@@ -136,7 +136,7 @@ def list_page(path, title, h1, intro, items, up="../", index=True, extra=""):
         for x in items)
     body = f'<ul class="list">{lis}</ul>' if items else '<p>Wala pang kuwento rito.</p>'
     return f"""<!DOCTYPE html>
-<html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{"" if index else '<meta name="robots" content="noindex,follow">'}
+<html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/assets/icon-192.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">{"" if index else '<meta name="robots" content="noindex,follow">'}
 <title>{e(title)} | Balitang Panalo</title>
 <meta name="description" content="{e(intro)}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Balitang Panalo"><meta property="og:title" content="{e(title)}">
