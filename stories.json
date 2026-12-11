@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:25:00+08:00",
+ "updated": "2026-12-11T13:02:58+08:00",
  "weekly": {
   "label": "Dec 7–13, 2026",
   "top": [
@@ -16,6 +16,38 @@
   ]
  },
  "stories": [
+  {
+   "id": "s138",
+   "date": "2026-12-11",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "title": "Diesel, posibleng bumaba ng ₱3.30–₱3.50 kada litro sa Dec. 15",
+   "summary": "Malaking rollback sa diesel ang inaasahan sa susunod na linggo, ₱3.30 hanggang ₱3.50 kada litro ayon sa industry estimate, habang posibleng tumaas nang ₱0.20 hanggang ₱0.40 ang gasolina. Iaanunsyo ang opisyal na adjustment sa Dec. 14 at karaniwang ipinapatupad tuwing Martes.",
+   "url": "https://mb.com.ph/2026/12/11/diesel-faces-steep-rollback-next-week-but-holiday-demand-lifts-gasoline",
+   "when": [
+    {
+     "date": "2026-12-15",
+     "what": "Inaasahang diesel rollback na ₱3.30–₱3.50 kada litro",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "diesel-posibleng-bumaba-ng-3-303-50-kada-litro-s138",
+   "added": "2026-12-11T13:03:01+08:00"
+  },
+  {
+   "id": "s139",
+   "date": "2026-12-11",
+   "category": "Infrastructure",
+   "sourceType": "news",
+   "source": "GMA News",
+   "region": "Makati City",
+   "title": "EDSA sidewalks sa Makati, mas malapad na at puwede na sa siklista",
+   "summary": "Mahigit tatlong beses nang mas malapad ang sidewalks ng EDSA mula Magallanes Interchange hanggang Ayala, at puwede nang dumaan dito ang cyclists kasabay ng pedestrians. Bawal ang vendors sa sidewalk para manatiling maluwag ang daanan.",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1012304/edsa-sidewalks-in-makati-now-wider-open-to-cyclists/story/",
+   "slug": "edsa-sidewalks-sa-makati-mas-malapad-na-at-puwede-s139",
+   "added": "2026-12-11T13:03:01+08:00"
+  },
   {
    "id": "s131",
    "date": "2026-12-10",
@@ -2467,31 +2499,6 @@
    "url": "https://www.pna.gov.ph/article/benguet-mt-province-ip-groups-get-p4276-m-aboitiz-royalties",
    "region": "Benguet",
    "slug": "ip-groups-sa-benguet-at-mt-province-may-42-s027",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s028",
-   "date": "2026-11-29",
-   "category": "Sports",
-   "sourceType": "gov",
-   "source": "PNA via Bernama",
-   "title": "Pangalawang bronze ng Pilipinas sa Asian U19 Sepaktakraw",
-   "summary": "Nag-uwi ulit ng bronze ang Pilipinas, ngayon sa boys' regu event ng 1st ASTAF U19 Asian Sepaktakraw Championships sa Rizal Memorial Coliseum.",
-   "url": "https://www.bernama.com/en/world/news.php?id=2641377",
-   "region": "Manila",
-   "slug": "pangalawang-bronze-ng-pilipinas-sa-asian-u19-sepaktakraw-s028",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s001",
-   "date": "2026-11-13",
-   "category": "Sports",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "October to remember para sa Filipino para swimmers at boxer",
-   "summary": "Malakas ang simula ng huling quarter ng 2026 para sa ating mga atleta, sunod-sunod ang panalo at feel-good stories, sa pangunguna ng para swimmers.",
-   "url": "https://tribune.net.ph/2026/11/13/october-to-remember-for-para-swimmers-boxer",
-   "slug": "october-to-remember-para-sa-filipino-para-swimmers-at-s001",
    "added": "2026-12-01T00:57:27+08:00"
   }
  ]
