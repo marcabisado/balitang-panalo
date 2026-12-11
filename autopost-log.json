@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:20:21+08:00",
+ "updated": "2026-12-11T21:01:06+08:00",
  "posts": {
   "2026-12-04|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Fri, Dec 4",
@@ -1216,6 +1216,19 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-11|9 PM|reels/story-s137.mp4": {
+   "title": "70 laptops para sa digital skills training sa Occidental Mindoro",
+   "date": "2026-12-11",
+   "time": "9 PM",
+   "fb": {
+    "id": "1025483763330129",
+    "at": "2026-12-11T21:01:06+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
