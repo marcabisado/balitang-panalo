@@ -1,21 +1,209 @@
 {
- "updated": "2026-12-11T13:02:58+08:00",
+ "updated": "2026-12-12T08:45:00+08:00",
  "weekly": {
   "label": "Dec 7–13, 2026",
   "top": [
+   "s138",
    "s117",
-   "s105",
    "s115",
+   "s140",
+   "s105",
    "s132",
    "s133",
-   "s089",
-   "s097",
+   "s128",
    "s118",
-   "s094",
    "s119"
   ]
  },
  "stories": [
+  {
+   "id": "s140",
+   "date": "2026-12-12",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "The Philippine Star",
+   "title": "Pag-IBIG MPL, may raffle hanggang ₱50,000; draw sa Dec. 14",
+   "summary": "Mahigit 3 million members ang nakakuha ng Pag-IBIG Multi-Purpose Loan mula Enero hanggang Nobyembre 2026, ₱89.68 billion ang kabuuang na-release. May 'Loan to Win!' raffle din para sa qualified MPL borrowers, may cash prizes hanggang ₱50,000.",
+   "url": "https://philstar.com/headlines/2026/12/12/2576256/pag-ibig-multi-purpose-loan-benefits-over-3-million-members",
+   "howto": {
+    "steps": [
+     "Puwedeng mag-apply ng Multi-Purpose Loan online sa Virtual Pag-IBIG o sa kahit anong Pag-IBIG Fund branch.",
+     "Ang unang raffle draw sa Dec. 14 ay para sa MPL loans na na-approve noong Nobyembre.",
+     "Ang ikalawang draw sa Feb. 14, 2027 ay para sa MPL applications na ma-approve mula Dec. 1, 2026 hanggang Jan. 31, 2027."
+    ],
+    "note": "Walang nakasaad sa report na eligibility rules o interest rate ng MPL; i-check ito sa Pag-IBIG Fund bago mag-apply.",
+    "links": [
+     {
+      "label": "Philstar report",
+      "url": "https://philstar.com/headlines/2026/12/12/2576256/pag-ibig-multi-purpose-loan-benefits-over-3-million-members"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-14",
+     "what": "Pag-IBIG 'Loan to Win!' raffle draw (MPL loans approved noong Nobyembre)",
+     "type": "Event"
+    },
+    {
+     "date": "2027-01-31",
+     "what": "Huling araw ng approval para sa ikalawang Pag-IBIG MPL raffle",
+     "type": "Deadline"
+    },
+    {
+     "date": "2027-02-14",
+     "what": "Ikalawang Pag-IBIG MPL raffle draw",
+     "type": "Event"
+    }
+   ],
+   "slug": "pag-ibig-mpl-may-raffle-hanggang-50-000-draw-s140",
+   "added": "2026-12-12T07:57:48+08:00"
+  },
+  {
+   "id": "s141",
+   "date": "2026-12-11",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "SunStar Iloilo",
+   "title": "₱10,325 cash aid ng DSWD para sa 686 farmers sa 2 bayan ng Iloilo",
+   "summary": "Tumanggap ng tig-₱10,325 Emergency Cash Transfer ang 686 farmers, landowners at agricultural workers sa San Dionisio at Barotac Viejo na tinamaan ng red-striped soft scale insect. May special payouts pa para sa natitirang 640 beneficiaries sa Iloilo.",
+   "url": "https://www.sunstar.com.ph/iloilo/dswd-targets-686-iloilo-farmers-workers-for-cash-aid",
+   "region": "Iloilo",
+   "howto": {
+    "steps": [
+     "Para ito sa farmers, landowners at agricultural workers sa Iloilo na naapektuhan ng red-striped soft scale insect (RSSI) infestation at nasa listahan ng DSWD.",
+     "Ang mga hindi pa nakakatanggap sa ikatlong batch ng Emergency Cash Transfer ay isasama sa special payouts na plano ng DSWD Field Office 6."
+    ],
+    "note": "Walang nakasaad na petsa o lugar ng special payouts; makipag-ugnayan sa inyong municipal social welfare office o DSWD Field Office 6 para makasigurado.",
+    "links": [
+     {
+      "label": "SunStar Iloilo report",
+      "url": "https://www.sunstar.com.ph/iloilo/dswd-targets-686-iloilo-farmers-workers-for-cash-aid"
+     }
+    ]
+   },
+   "slug": "10-325-cash-aid-ng-dswd-para-sa-686-s141",
+   "added": "2026-12-12T07:57:48+08:00"
+  },
+  {
+   "id": "s142",
+   "date": "2026-12-11",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "SunStar Davao",
+   "title": "Davao City PESO: dagdag trabaho para sa seniors, job fairs sa 2027",
+   "summary": "Nagdadagdag ang Davao City PESO ng mga kompanyang tatanggap ng senior citizens (4 na oras kada araw) at deaf workers. May job fairs sa Calinan Gym (Jan. 29) at Mintal Gym (Feb. 5), at mahigit 1,000 vacancies kada buwan sa Facebook page na 'Peso-Trabaho Dabawenyo'.",
+   "url": "https://www.sunstar.com.ph/davao/local-news/davao-city-peso-targets-more-firms-to-hire-senior-citizens-next-year",
+   "region": "Davao City",
+   "howto": {
+    "steps": [
+     "Seniors: sa ngayon, company-owned Jollibee stores at McDonald's sa Davao City ang kasali; tinatanggap ang seniors na malapit nakatira sa participating store, half-day (4 na oras) ang trabaho.",
+     "Abangan ang job fairs sa Calinan Gym (Jan. 29, 2027) at Mintal Gym (Feb. 5, 2027).",
+     "Tingnan ang job postings sa Facebook page na 'Peso-Trabaho Dabawenyo'; puwede ring mag-apply online kahit taga-labas ng Davao City."
+    ],
+    "note": "Huwag magbayad ng placement fee sa GCash at i-check sa DMW website kung lisensyado ang recruitment agency, paalala ng PESO.",
+    "links": [
+     {
+      "label": "SunStar Davao report",
+      "url": "https://www.sunstar.com.ph/davao/local-news/davao-city-peso-targets-more-firms-to-hire-senior-citizens-next-year"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2027-01-29",
+     "what": "Job fair sa Calinan Gym, Davao City",
+     "type": "Trabaho"
+    },
+    {
+     "date": "2027-02-05",
+     "what": "Job fair sa Mintal Gym, Davao City",
+     "type": "Trabaho"
+    }
+   ],
+   "slug": "davao-city-peso-dagdag-trabaho-para-sa-seniors-job-s142",
+   "added": "2026-12-12T07:57:48+08:00"
+  },
+  {
+   "id": "s143",
+   "date": "2026-12-11",
+   "category": "Sale at Promo",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "title": "12.12 sale: Xiaomi, Anker, Infinix at iba pa sa Shopee, Lazada, TikTok",
+   "summary": "May 12.12 deals ang tech brands tulad ng Xiaomi (hanggang 65% off, hanggang Dec. 14), Anker (hanggang 30% off), Infinix (hanggang 40% off), HONOR at nubia sa Shopee, Lazada at TikTok Shop. May 0% installment din hanggang 6 na buwan sa ilang payment options.",
+   "url": "https://mb.com.ph/2026/12/11/strap-in-shoppers-1212-is-here",
+   "when": [
+    {
+     "date": "2026-12-11",
+     "end": "2026-12-14",
+     "what": "Xiaomi 12.12 Christmas Sale sa Shopee at Lazada (hanggang 65% off)",
+     "type": "Sale"
+    }
+   ],
+   "slug": "12-12-sale-xiaomi-anker-infinix-at-iba-pa-s143",
+   "added": "2026-12-12T07:57:48+08:00"
+  },
+  {
+   "id": "s144",
+   "date": "2026-12-11",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "title": "Christmas Toys and Collectibles Fair sa SM Megamall, hanggang Dec. 13",
+   "summary": "Bukas ang 19th Christmas Toys and Collectibles Fair sa Megatrade Halls ng SM Megamall hanggang Dec. 13, 10 a.m. hanggang 9 p.m. May 400+ booths, 60+ local toy designers, cosplay at charity auctions; ₱200 ang adults, ₱100 ang kids 3–12, libre ang toddlers.",
+   "url": "https://mb.com.ph/2026/12/11/unwrapping-joy-the-19th-christmas-toys-and-collectibles-fair-2026-returns-to-spread-holiday-magic",
+   "region": "Mandaluyong City",
+   "when": [
+    {
+     "date": "2026-12-11",
+     "end": "2026-12-13",
+     "what": "19th Christmas Toys and Collectibles Fair, SM Megamall Megatrade Halls",
+     "type": "Event"
+    }
+   ],
+   "slug": "christmas-toys-and-collectibles-fair-sa-sm-megamall-hanggang-s144",
+   "added": "2026-12-12T07:57:48+08:00"
+  },
+  {
+   "id": "s145",
+   "date": "2026-12-11",
+   "category": "Infrastructure",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "title": "Dagdag na Mabuhay Lanes sa Metro Manila, aprubado ng MMDA at LGUs",
+   "summary": "Inaprubahan ng Metro Manila Council ang dagdag na Mabuhay Lanes para lumuwag ang C-5 at EDSA, kasama ang mga kalsadang nagkokonekta sa Quezon City at San Juan, Zabarte Road at Quirino Avenue. Inaprubahan din ang bagong unified solid waste rules para sa Metro Manila.",
+   "url": "https://mb.com.ph/2026/12/11/new-mabuhay-lanes-tougher-waste-rules-approved-in-metro-manila",
+   "region": "Metro Manila",
+   "slug": "dagdag-na-mabuhay-lanes-sa-metro-manila-aprubado-ng-s145",
+   "added": "2026-12-12T07:57:48+08:00"
+  },
+  {
+   "id": "s146",
+   "date": "2026-12-12",
+   "category": "Education",
+   "sourceType": "news",
+   "source": "The Freeman (Philstar)",
+   "title": "Cebu SHS students, sinasanay sa data analytics at AI para sa IT-BPM",
+   "summary": "Kasama ang tatlong public senior high schools sa Cebu City sa Career Connect ng JPMorganChase at JA Philippines, na nagsasanay sa 120 Grade 11 students sa Excel data analytics, data visualization at AI. Noong unang taon, Sudlon Integrated School ang nag-champion sa hydroponics project.",
+   "url": "https://www.philstar.com/the-freeman/cebu-business/2026/12/12/2576351/green-jobs-digital-careers-cebu-students-train-future-it-bpm",
+   "region": "Cebu City",
+   "slug": "cebu-shs-students-sinasanay-sa-data-analytics-at-ai-s146",
+   "added": "2026-12-12T07:57:48+08:00"
+  },
+  {
+   "id": "s147",
+   "date": "2026-12-11",
+   "category": "Education",
+   "sourceType": "news",
+   "source": "Panay News",
+   "title": "Iloilo: college students, magtuturo sa bata sa Tara, Basa! sa 2027",
+   "summary": "Sa Badiangan at Mina, Iloilo, ilulunsad sa 2027 ang Tara, Basa! tutoring ng DSWD: indigent students ng WVSU-Janiuay ang magtuturo sa elementary learners at may cash-for-work sila. Kasama rin ang Tara, Usap! para sa mental health support at sessions para sa mga magulang.",
+   "url": "https://www.panaynews.net/iloilo-province-taps-college-students-to-bridge-literacy-gaps-badiangan-mina-to-roll-out-dswd-tutoring-program-in-2027/",
+   "region": "Iloilo",
+   "slug": "iloilo-college-students-magtuturo-sa-bata-sa-tara-basa-s147",
+   "added": "2026-12-12T07:57:48+08:00"
+  },
   {
    "id": "s138",
    "date": "2026-12-11",
@@ -2322,184 +2510,6 @@
      "what": "SSS 13th-month at December pension: pangalawang batch"
     }
    ]
-  },
-  {
-   "id": "s020",
-   "date": "2026-11-27",
-   "category": "Benefits",
-   "sourceType": "gov",
-   "source": "Philippine News Agency",
-   "title": "GSIS Christmas cash gift, itinaas hanggang ₱15,000",
-   "summary": "Mula ₱10,000, hanggang ₱15,000 na ang Christmas cash gift ng qualified GSIS pensioners at papasok ito sa Dec. 1. Mas maaga rin ang December pension: Dec. 4 imbes na Dec. 8.",
-   "url": "https://www.pna.gov.ph/article/gsis-raises-pensioners-christmas-cash-gift-to-up-to-15k",
-   "howto": {
-    "steps": [
-     "Automatic itong ini-credit sa GSIS ATM account (eCard) ng qualified pensioners. Walang kailangang i-file.",
-     "Siguraduhing tapos ang iyong Annual Pensioners' Information Revalidation (APIR). Kung na-suspend ang pension dahil hindi nakapag-APIR, makukuha pa rin ang cash gift kapag na-reactivate.",
-     "Qualified ang old-age, retirement at disability pensioners na active at tumatanggap ng regular o pro-rata pension. Hindi kasama ang survivorship at dependent pensioners."
-    ],
-    "note": "Batay ang steps na ito sa patakaran ng GSIS noong 2025. Wala pang detalye ang 2026 announcement kung magkano ang matatanggap ng bawat isa (hanggang ₱15,000), kaya kumpirmahin sa GSIS Facebook page o branch.",
-    "links": [
-     {
-      "label": "PNA report (2026)",
-      "url": "https://www.pna.gov.ph/article/gsis-raises-pensioners-christmas-cash-gift-to-up-to-15k"
-     },
-     {
-      "label": "PTV report (2025 rules)",
-      "url": "https://ptvnews.ph/pro-rata-portability-law-pensioners-now-included-in-gsis-christmas-cash-gifts/"
-     }
-    ]
-   },
-   "slug": "gsis-christmas-cash-gift-itinaas-hanggang-15-000-s020",
-   "added": "2026-12-01T00:57:27+08:00",
-   "when": [
-    {
-     "date": "2026-12-01",
-     "what": "GSIS Christmas cash gift (hanggang ₱15,000)"
-    },
-    {
-     "date": "2026-12-04",
-     "what": "GSIS December pension (mas maaga ngayong taon)"
-    }
-   ]
-  },
-  {
-   "id": "s021",
-   "date": "2026-11-24",
-   "category": "Health",
-   "sourceType": "gov",
-   "source": "Philippine News Agency",
-   "title": "PhilHealth, may dagdag na 20% benefit top-up simula Jan. 1",
-   "summary": "Sa ilalim ng TAPAT, may 20% top-up sa first case rate para sa inpatient cases sa accredited hospitals, kaya mas kaunti ang babayaran ng qualified direct contributors at kanilang dependents. Isang taon muna ito habang nire-review ang policy.",
-   "url": "https://www.pna.gov.ph/article/philhealth-to-roll-out-20-tapat-benefit-top-up-on-jan-1",
-   "howto": {
-    "steps": [
-     "Simula Jan. 1, 2027, para sa standard inpatient cases sa lahat ng accredited hospitals, ward man o hindi.",
-     "Kailangan ng hindi bababa sa 15 monthly contributions sa loob ng 18 buwan bago ma-admit. Bilang lang ang late payments kung nabayaran 3 buwan bago ang admission.",
-     "I-check ang eligibility sa PhilHealth Member Portal, sa eGov app, o sa PhilHealth branch. Kung employed ka, tingnan ang payslip o kausapin ang employer.",
-     "Sa ospital, ang PhilHealth Benefit Eligibility Form (PBEF) ang magko-confirm kung covered ka."
-    ],
-    "note": "Sa ngayon, hindi pa kasama ang senior citizens, PWDs at lifetime members (nire-review pa ito ng PhilHealth). Hindi rin kasama ang Z Benefits at ang outpatient at primary care benefits tulad ng YAKAP at GAMOT.",
-    "links": [
-     {
-      "label": "PNA report",
-      "url": "https://www.pna.gov.ph/article/philhealth-to-roll-out-20-tapat-benefit-top-up-on-jan-1"
-     }
-    ]
-   },
-   "slug": "philhealth-may-dagdag-na-20-benefit-top-up-simula-s021",
-   "added": "2026-12-01T00:57:27+08:00",
-   "when": [
-    {
-     "date": "2027-01-01",
-     "what": "Simula ng 20% PhilHealth benefit top-up (TAPAT)"
-    }
-   ]
-  },
-  {
-   "id": "s022",
-   "date": "2026-11-27",
-   "category": "Benefits",
-   "sourceType": "gov",
-   "source": "Philippine News Agency",
-   "title": "OWWA, nagbukas ng welfare at seafarers centers sa Iloilo",
-   "summary": "Hindi na kailangang lumuwas pa-Maynila ng OFWs at seafarers sa Western Visayas para humingi ng tulong. Binuksan sa Iloilo City ang Alagang OWWA center at ang ikatlong Seafarers Welfare Center, na may gym at iba pang pahingahan.",
-   "url": "https://www.pna.gov.ph/article/owwa-opens-welfare-seafarers-centers-in-iloilo",
-   "region": "Iloilo",
-   "howto": {
-    "steps": [
-     "Alagang OWWA center: para sa bago at pauwing OFWs at kanilang pamilya. May medical, legal, welfare at livelihood services.",
-     "Seafarers Welfare Center: one-stop services para sa seafarers sa Visayas, may gym at pahingahan.",
-     "Parehong nasa Iloilo City."
-    ],
-    "note": "Walang address, oras o requirements sa report. Tumawag o mag-message muna sa OWWA bago pumunta.",
-    "links": [
-     {
-      "label": "PNA report",
-      "url": "https://www.pna.gov.ph/article/owwa-opens-welfare-seafarers-centers-in-iloilo"
-     }
-    ]
-   },
-   "slug": "owwa-nagbukas-ng-welfare-at-seafarers-centers-sa-iloilo-s022",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s023",
-   "date": "2026-11-27",
-   "category": "Jobs & Economy",
-   "sourceType": "gov",
-   "source": "Philippine News Agency",
-   "title": "Bagong port sa Camarines Norte, magiging offshore wind hub ng bansa",
-   "summary": "Nag-groundbreaking ang Philippine Ports Authority para sa Pambuhan Offshore Wind Port sa Mercedes. Dito ihahanda ang malalaking turbine parts bago dalhin sa offshore wind sites, at inaasahang magbubukas ito ng trabaho sa Bicol.",
-   "url": "https://www.pna.gov.ph/article/new-camarines-norte-port-to-serve-as-ph-offshore-wind-hub",
-   "region": "Camarines Norte",
-   "slug": "bagong-port-sa-camarines-norte-magiging-offshore-wind-hub-s023",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s024",
-   "date": "2026-11-27",
-   "category": "Jobs & Economy",
-   "sourceType": "gov",
-   "source": "Philippine News Agency",
-   "title": "93 maliliit na negosyo sa Canlaon, tinulungang makabangon ng DTI",
-   "summary": "Tig-₱15,000 na vouchers ang ibinigay ng DTI sa 93 micro-enterprises sa Canlaon City na nasira ng Super Typhoon Tino at ng lindol, para makapagsimula silang muli.",
-   "url": "https://www.pna.gov.ph/article/dti-aids-93-disaster-hit-canlaon-businesses-with-p14m",
-   "region": "Negros Oriental",
-   "slug": "93-maliliit-na-negosyo-sa-canlaon-tinulungang-makabangon-ng-s024",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s025",
-   "date": "2026-11-27",
-   "category": "Sports",
-   "sourceType": "gov",
-   "source": "Philippine News Agency",
-   "title": "Farm Fresh, pasok sa kauna-unahang PVL Finals",
-   "summary": "Tinalo ng Farm Fresh ang Nxled, 3-2, para sa unang Finals appearance ng Foxies, isang team na sumali lang sa liga noong 2023. Kalaban nila ngayon ang Creamline.",
-   "url": "https://www.pna.gov.ph/article/farm-fresh-secures-historic-pvl-finals-berth",
-   "slug": "farm-fresh-pasok-sa-kauna-unahang-pvl-finals-s025",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s026",
-   "date": "2026-11-27",
-   "category": "Benefits",
-   "sourceType": "gov",
-   "source": "Philippine News Agency",
-   "title": "232 tobacco farmers sa Currimao, nakatanggap ng ₱4.9-M na tulong",
-   "summary": "Nagbigay ang LGU ng Currimao, Ilocos Norte ng cash incentive sa 232 tobacco farmers para makaagapay sa tumataas na farm costs at sa tagtuyot.",
-   "url": "https://www.pna.gov.ph/article/232-tobacco-farmers-in-ilocos-norte-town-gets-p49-m-cash-incentive",
-   "region": "Ilocos Norte",
-   "howto": {
-    "steps": [
-     "Para sa registered tobacco growers ng Currimao, Ilocos Norte.",
-     "Mag-submit ng purchase invoice voucher. Dito nakadepende ang halaga, mga ₱35,000 kada ektarya.",
-     "Ang registration ay ginawa sa LGU ng Currimao noong Nov. 24."
-    ],
-    "note": "Para sa eksaktong proseso, lumapit sa Currimao LGU o sa Municipal Agriculture Office.",
-    "links": [
-     {
-      "label": "PNA report",
-      "url": "https://www.pna.gov.ph/article/232-tobacco-farmers-in-ilocos-norte-town-gets-p49-m-cash-incentive"
-     }
-    ]
-   },
-   "slug": "232-tobacco-farmers-sa-currimao-nakatanggap-ng-4-9-s026",
-   "added": "2026-12-01T00:57:27+08:00"
-  },
-  {
-   "id": "s027",
-   "date": "2026-11-27",
-   "category": "Community",
-   "sourceType": "gov",
-   "source": "Philippine News Agency",
-   "title": "IP groups sa Benguet at Mt. Province, may ₱42.76-M royalties",
-   "summary": "Tumanggap ang Indigenous Peoples organizations na katabi ng hydro plants ng Aboitiz ng royalties at development support. Karamihan nito ay mapupunta sa scholarships at sa mga proyektong sila mismo ang pumili.",
-   "url": "https://www.pna.gov.ph/article/benguet-mt-province-ip-groups-get-p4276-m-aboitiz-royalties",
-   "region": "Benguet",
-   "slug": "ip-groups-sa-benguet-at-mt-province-may-42-s027",
-   "added": "2026-12-01T00:57:27+08:00"
   }
  ]
 }
