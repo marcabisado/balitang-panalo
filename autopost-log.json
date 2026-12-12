@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:50:26+08:00",
+ "updated": "2026-12-12T14:01:08+08:00",
  "posts": {
   "2026-12-04|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Fri, Dec 4",
@@ -1308,6 +1308,19 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-12|2 PM|reels/story-s141.mp4": {
+   "title": "₱10,325 cash aid ng DSWD para sa 686 farmers sa 2 bayan ng Iloilo",
+   "date": "2026-12-12",
+   "time": "2 PM",
+   "fb": {
+    "id": "1194623342907772",
+    "at": "2026-12-12T14:01:08+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
