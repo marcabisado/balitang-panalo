@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:50:23+08:00",
+ "updated": "2026-12-12T12:01:01+08:00",
  "posts": {
   "2026-12-04|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Fri, Dec 4",
@@ -1282,6 +1282,19 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-12|12 nn|reels/story-s144.mp4": {
+   "title": "Christmas Toys and Collectibles Fair sa SM Megamall, hanggang Dec. 13",
+   "date": "2026-12-12",
+   "time": "12 nn",
+   "fb": {
+    "id": "1477899927741558",
+    "at": "2026-12-12T12:01:01+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
