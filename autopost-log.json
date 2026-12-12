@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:20:24+08:00",
+ "updated": "2026-12-12T13:31:11+08:00",
  "posts": {
   "2026-12-04|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Fri, Dec 4",
@@ -1295,6 +1295,19 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-12|1:30 PM|reels/story-s148.mp4": {
+   "title": "12 araw ng libreng sakay sa MRT-3, LRT-1 at LRT-2, Dec. 14–25",
+   "date": "2026-12-12",
+   "time": "1:30 PM",
+   "fb": {
+    "id": "2474630426609462",
+    "at": "2026-12-12T13:31:11+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
