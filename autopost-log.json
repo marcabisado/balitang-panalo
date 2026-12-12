@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:19:13+08:00",
+ "updated": "2026-12-12T10:00:38+08:00",
  "posts": {
   "2026-12-04|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Fri, Dec 4",
@@ -1255,6 +1255,20 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-12|10 AM|assets/top10-latest.png": {
+   "title": "Ano'ng bago sa Top 10 (Dec 7–13, 2026) · updated Sat, Dec 12",
+   "date": "2026-12-12",
+   "time": "10 AM",
+   "fb_photo": "122114444673556504",
+   "fb": {
+    "id": "1529742570216001_122114444697556504",
+    "at": "2026-12-12T10:00:38+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
