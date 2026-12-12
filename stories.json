@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:45:00+08:00",
+ "updated": "2026-12-12T12:57:32+08:00",
  "weekly": {
   "label": "Dec 7–13, 2026",
   "top": [
@@ -16,6 +16,169 @@
   ]
  },
  "stories": [
+  {
+   "id": "s148",
+   "date": "2026-12-12",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "GMA News",
+   "title": "12 araw ng libreng sakay sa MRT-3, LRT-1 at LRT-2, Dec. 14–25",
+   "summary": "May '12 Days of Christmas' free rides ang DOTr sa MRT-3, LRT-1 at LRT-2 mula Dec. 14 hanggang Dec. 25, 2026. Iba-ibang sector ang libre kada araw, mula seniors sa Dec. 14 hanggang lahat ng commuters sa Pasko.",
+   "url": "https://www.gmanetwork.com/news/topstories/metro/1012400/dotr-offers-12-days-of-free-train-rides-in-time-for-holidays/story/",
+   "region": "Metro Manila",
+   "howto": {
+    "steps": [
+     "Alamin kung anong araw ang para sa sector ninyo: Dec. 14 seniors, Dec. 15 students, Dec. 16 teachers at health workers, Dec. 17 PWDs at lalaking pasahero, Dec. 18 government employees.",
+     "Dec. 19 OFWs at pamilya nila, Dec. 20 pamilya, Dec. 21 babaeng pasahero, Dec. 22 solo parents at LGBTQIA+, Dec. 23 private sector employees at kasambahay.",
+     "Dec. 24 uniformed personnel, veterans at pamilya nila; Dec. 25 libre ang lahat ng commuters.",
+     "Sumakay sa MRT-3, LRT-1 o LRT-2 sa araw ng sector ninyo."
+    ],
+    "note": "Walang nakasaad sa report na oras o ID na kailangan; abangan ang advisory ng DOTr at ng bawat rail line bago sumakay.",
+    "links": [
+     {
+      "label": "GMA News report",
+      "url": "https://www.gmanetwork.com/news/topstories/metro/1012400/dotr-offers-12-days-of-free-train-rides-in-time-for-holidays/story/"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-14",
+     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: seniors",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-15",
+     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: students",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-16",
+     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: teachers at health workers",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-17",
+     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: PWDs at lalaking pasahero",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-18",
+     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: government employees",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-19",
+     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: OFWs at pamilya nila",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-20",
+     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: pamilya",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-21",
+     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: babaeng pasahero",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-22",
+     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: solo parents at LGBTQIA+",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-23",
+     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: private sector employees at kasambahay",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-24",
+     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: uniformed personnel, veterans at pamilya",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-25",
+     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: lahat ng commuters",
+     "type": "Benefits"
+    }
+   ],
+   "slug": "12-araw-ng-libreng-sakay-sa-mrt-3-lrt-s148",
+   "added": "2026-12-12T12:55:58+08:00"
+  },
+  {
+   "id": "s149",
+   "date": "2026-12-12",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "PhilHealth YAKAP: puwede nang lumipat ng clinic; anti-TB drugs, dagdag",
+   "summary": "Puwede nang lumipat agad sa gustong YAKAP clinic ang members na wala pang First Patient Encounter; ang meron na, puwedeng mag-request ngayong Oktubre–Disyembre at epektibo sa Jan. 1. May dagdag na first-line anti-TB drugs sa GAMOT na hindi kasama sa ₱20,000 limit kada taon.",
+   "url": "https://tribune.net.ph/2026/12/12/doh-philhealth-expand-primary-care-medicine-and-zero-billing-coverage",
+   "howto": {
+    "steps": [
+     "Mag-register sa accredited YAKAP clinic gamit ang PhilHealth Identification Number (PIN); puwede ang registered Filipinos, qualified foreign nationals at dependents.",
+     "Wala pang First Patient Encounter? Puwede kayong lumipat sa gustong YAKAP clinic anytime, epektibo agad.",
+     "May First Patient Encounter na? Mag-request ng transfer ngayong Oktubre hanggang Disyembre; epektibo ito sa Jan. 1.",
+     "Para sa libreng gamot (hanggang ₱20,000 kada taon), kailangan ng reseta ng YAKAP doctor sa GAMOT App at kunin sa accredited GAMOT pharmacy."
+    ],
+    "note": "Walang nakasaad sa report na hotline o paraan ng pag-request ng transfer; i-confirm sa YAKAP clinic o PhilHealth office.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/12/doh-philhealth-expand-primary-care-medicine-and-zero-billing-coverage"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-31",
+     "what": "Huling araw ng request ng YAKAP clinic transfer (epektibo Jan. 1)",
+     "type": "Deadline"
+    },
+    {
+     "date": "2027-01-01",
+     "what": "Epektibo na ang YAKAP clinic transfers na na-request ngayong Q4",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "philhealth-yakap-puwede-nang-lumipat-ng-clinic-anti-tb-s149",
+   "added": "2026-12-12T12:55:58+08:00"
+  },
+  {
+   "id": "s150",
+   "date": "2026-12-12",
+   "category": "Infrastructure",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "Bagong bus terminal papuntang Cavite sa Ayala Malls Manila Bay, bukas na",
+   "summary": "Bukas na simula Dec. 12 ang transport terminal sa Ayala Malls Manila Bay sa Parañaque para sa buses papuntang Dasmariñas, Lancaster, Silang, GMA, Mendez at Indang. Kaya nito ang hanggang 30,000 pasahero kada araw, 4 AM hanggang 10 PM, para mabawasan ang siksikan sa PITX.",
+   "url": "https://tribune.net.ph/2026/12/12/cavite-bound-bus-terminal-opens-at-ayala-malls-manila-bay",
+   "region": "Parañaque",
+   "howto": {
+    "steps": [
+     "Pumunta sa Ayala Malls Manila Bay Transport Terminal sa Parañaque City.",
+     "May biyahe papuntang Dasmariñas, Lancaster, Silang, General Mariano Alvarez, Mendez at Indang sa Cavite.",
+     "Bukas ang terminal mula 4 AM hanggang 10 PM."
+    ],
+    "note": "Walang nakasaad sa report na pamasahe o bus operators; i-check sa terminal bago bumiyahe.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/12/cavite-bound-bus-terminal-opens-at-ayala-malls-manila-bay"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-12",
+     "what": "Bukas na ang Cavite-bound bus terminal sa Ayala Malls Manila Bay",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "bagong-bus-terminal-papuntang-cavite-sa-ayala-malls-manila-s150",
+   "added": "2026-12-12T12:55:58+08:00"
+  },
   {
    "id": "s140",
    "date": "2026-12-12",
@@ -2450,66 +2613,6 @@
    "region": "Nueva Ecija",
    "slug": "cuyapo-nueva-ecija-2nd-place-sa-national-best-cest-s032",
    "added": "2026-12-01T09:42:59+08:00"
-  },
-  {
-   "id": "s033",
-   "date": "2026-11-29",
-   "category": "Achievers",
-   "sourceType": "news",
-   "source": "SunStar Cebu",
-   "title": "Pinoy engineer, wagi sa James Dyson global sustainability award",
-   "summary": "Nanalo si Aldrei Ong, DLSU graduate, ng 2026 James Dyson Award Global Sustainability Award para sa 'Sentinel,' isang concrete sensor na nakaka-detect ng cracks sa loob ng buildings. May ₱2.39 million siyang pondo para i-develop pa ito.",
-   "url": "https://www.sunstar.com.ph/cebu/filipino-engineer-wins-global-sustainability-award-for-earthquake-sensor",
-   "slug": "pinoy-engineer-wagi-sa-james-dyson-global-sustainability-award-s033",
-   "added": "2026-12-01T09:42:59+08:00"
-  },
-  {
-   "id": "s034",
-   "date": "2026-11-29",
-   "category": "Arts",
-   "sourceType": "news",
-   "source": "SunStar Cebu",
-   "title": "BINI at BGYO, humakot ng awards sa BreakTudo Awards sa Brazil",
-   "summary": "Panalo ang BINI bilang International Female Group sa 2026 BreakTudo Awards sa Brazil, habang Asian Artist at International Anthem of the Year naman ang BGYO para sa 'Forever Tonight.'",
-   "url": "https://www.sunstar.com.ph/cebu/bini-bgyo-win-big-at-breaktudo-awards-in-brazil",
-   "slug": "bini-at-bgyo-humakot-ng-awards-sa-breaktudo-awards-s034",
-   "added": "2026-12-01T09:42:59+08:00"
-  },
-  {
-   "id": "s019",
-   "date": "2026-11-27",
-   "category": "Benefits",
-   "sourceType": "gov",
-   "source": "Philippine News Agency",
-   "title": "4.1M SSS pensioners, may ₱45.26-B holiday payout simula Dec. 1",
-   "summary": "Mahigit 4.1 million SSS pensioners ang makakatanggap ng kanilang 13th-month at December pension, na umaabot sa ₱45.26 billion. Unang batch sa Dec. 1, at ang natitira sa Dec. 4.",
-   "url": "https://www.pna.gov.ph/article/41m-sss-pensioners-to-get-p4526-b-holiday-payout-dec-1",
-   "howto": {
-    "steps": [
-     "Walang kailangang i-apply: automatic itong papasok sa bank account ng pensioner.",
-     "Dec. 1 ang unang batch (mga 2.39 million pensioners). Dec. 4 ang pangalawang batch, kasama ang pensioners na gumagamit ng non-PESONet banks at ang advance 18-month pension recipients.",
-     "Kung tseke ang natatanggap mo, darating ito sa koreo. Pinapabilis na ng PhilPost ang delivery."
-    ],
-    "note": "Kung wala pa rin pagkatapos ng Dec. 4, mag-check muna sa bangko mo, saka lumapit sa SSS branch.",
-    "links": [
-     {
-      "label": "PNA report",
-      "url": "https://www.pna.gov.ph/article/41m-sss-pensioners-to-get-p4526-b-holiday-payout-dec-1"
-     }
-    ]
-   },
-   "slug": "4-1m-sss-pensioners-may-45-26-b-holiday-s019",
-   "added": "2026-12-01T00:57:27+08:00",
-   "when": [
-    {
-     "date": "2026-12-01",
-     "what": "SSS 13th-month at December pension: unang batch"
-    },
-    {
-     "date": "2026-12-04",
-     "what": "SSS 13th-month at December pension: pangalawang batch"
-    }
-   ]
   }
  ]
 }

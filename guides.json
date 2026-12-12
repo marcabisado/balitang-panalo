@@ -791,6 +791,7 @@
       "13 lab tests, gaya ng CBC, fasting blood sugar, lipid profile, creatinine, urinalysis, chest X-ray, ECG at Pap smear.",
       "Cancer screening tests para sa breast, liver, lung at colorectal cancer, gaya ng mammography, ultrasound, colonoscopy at low-dose chest CT.",
       "Libreng gamot (75 na gamot) sa ilalim ng GAMOT package, hanggang ₱20,000 kada tao kada taon, sa accredited GAMOT pharmacies.",
+      "Dagdag sa GAMOT list ang ilang first-line anti-TB drugs (DS-TB), at hindi ito binabawas sa ₱20,000 na taunang limit (PhilHealth Circular 2026-0018).",
       "Kailangan ng rekomendasyon o reseta ng YAKAP doctor bago ang lab tests at gamot."
      ],
      "sources": [
@@ -805,6 +806,10 @@
       {
        "label": "PhilSTAR Life: paano gamitin ang YAKAP (May 2026)",
        "url": "https://philstarlife.com/news-and-views/260922-get-p20000-worth-meds-free-consults-lab-tests-philhealth-yakap"
+      },
+      {
+       "label": "Daily Tribune: YAKAP transfers, GAMOT at No Balance Billing (Dec 2026)",
+       "url": "https://tribune.net.ph/2026/12/12/doh-philhealth-expand-primary-care-medicine-and-zero-billing-coverage"
       }
      ]
     },
@@ -835,7 +840,8 @@
       "Siguraduhing may PhilHealth Identification Number (PIN). Makukuha ito sa Member Portal o sa PhilHealth office (LHIO).",
       "Pumili at mag-register sa YAKAP clinic gamit ang eGovPH app, ang PhilHealth Member Portal, kahit anong PhilHealth office, o diretso sa YAKAP clinic.",
       "Pumunta sa clinic para sa First Patient Encounter: health assessment na magsasabi kung anong lab tests, screening o gamot ang kailangan ninyo.",
-      "Kunin ang reseta at i-claim ang gamot sa accredited GAMOT pharmacy."
+      "Kunin ang reseta at i-claim ang gamot sa accredited GAMOT pharmacy.",
+      "Gusto ninyong lumipat ng YAKAP clinic? Kung wala pang First Patient Encounter, puwede anytime at epektibo agad. Kung meron na, mag-request ng transfer sa Oktubre hanggang Disyembre; epektibo ito sa Jan. 1 (PhilHealth Circular 2026-0025)."
      ],
      "sources": [
       {
@@ -849,6 +855,10 @@
       {
        "label": "PhilHealth Online Services",
        "url": "https://www.philhealth.gov.ph/services"
+      },
+      {
+       "label": "Daily Tribune: YAKAP transfers, GAMOT at No Balance Billing (Dec 2026)",
+       "url": "https://tribune.net.ph/2026/12/12/doh-philhealth-expand-primary-care-medicine-and-zero-billing-coverage"
       }
      ]
     },
