@@ -1,21 +1,167 @@
 {
- "updated": "2026-12-12T12:57:32+08:00",
+ "updated": "2026-12-13T08:40:00+08:00",
  "weekly": {
   "label": "Dec 7–13, 2026",
   "top": [
+   "s148",
    "s138",
-   "s117",
    "s115",
+   "s151",
+   "s152",
    "s140",
-   "s105",
-   "s132",
-   "s133",
    "s128",
-   "s118",
-   "s119"
+   "s117",
+   "s133",
+   "s154"
   ]
  },
  "stories": [
+  {
+   "id": "s151",
+   "date": "2026-12-12",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "GMA News",
+   "title": "PhilHealth: mas malaking coverage sa heart attack, hanggang ₱523,853",
+   "summary": "Pinalawak ng PhilHealth ang benefits para sa heart attack, mula emergency transport hanggang cardiac rehab. Hanggang ₱523,853 ang package para sa angioplasty (PCI), at sakop ang lahat ng Pilipino sa ilalim ng Universal Health Care.",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1012450/philhealth-expands-benefits-for-heart-attack-care/story/",
+   "howto": {
+    "steps": [
+     "Sakop ang lahat ng Pilipino ayon sa PhilHealth, kahit hindi updated ang contributions; seniors at may missed premiums, puwede pa rin.",
+     "Kailangan ng PhilHealth Identification Number (PIN). Mag-register sa local PhilHealth office o sa eGovPH app kung wala pa.",
+     "Packages: emergency transport hanggang ₱21,900; fibrinolysis hanggang ₱133,500; angioplasty (PCI) ₱523,853; cardiac rehab hanggang ₱66,140."
+    ],
+    "note": "Walang nakasaad na petsa kung kailan epektibo ang bagong packages; itanong sa PhilHealth desk ng ospital o sa hotline (02) 866-225-88.",
+    "links": [
+     {
+      "label": "GMA News report",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012450/philhealth-expands-benefits-for-heart-attack-care/story/"
+     }
+    ]
+   },
+   "slug": "philhealth-mas-malaking-coverage-sa-heart-attack-hanggang-523-s151",
+   "added": "2026-12-13T07:58:25+08:00"
+  },
+  {
+   "id": "s152",
+   "date": "2026-12-12",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "Bombo Radyo Dagupan",
+   "title": "Dagdag-sahod sa Ilocos Region: ₱545 na ang minimum simula Dec. 14",
+   "summary": "Epektibo sa Dec. 14 ang bagong wage order sa Ilocos Region: ₱40 na dagdag para sa malalaking establishments (₱505 to ₱545 kada araw) at ₱35 para sa micro at small enterprises, hatiin sa dalawang bigay.",
+   "url": "https://dagupan.bomboradyo.com/umento-sa-sahod-sa-ilocos-region-na-ipapatupad-sa-december-14-sinuportahan-ng-mga-negosyante/",
+   "region": "Ilocos Region",
+   "howto": {
+    "steps": [
+     "Malalaking establishments sa Ilocos Region: mula ₱505, ₱545 na ang minimum daily wage simula Dec. 14.",
+     "Micro at small enterprises (wala pang 10 empleyado): mula ₱480, ₱515 na; ₱25 sa unang bigay at ₱10 sa May 20.",
+     "Kasambahay sa Region 1: mula ₱6,700, ₱7,150 na kada buwan, ayon sa DOLE noong Nov. 26.",
+     "Cagayan Valley: ₱30 hanggang ₱40 ang dagdag kada araw (dalawang bigay) at ₱7,000 na ang kasambahay, epektibo sa Dec. 16 ayon sa DOLE."
+    ],
+    "note": "Kung hindi pa naibibigay ng employer ang dagdag-sahod, magtanong sa DOLE regional office o sa Regional Wage Board (RTWPB).",
+    "links": [
+     {
+      "label": "Bombo Radyo Dagupan report",
+      "url": "https://dagupan.bomboradyo.com/umento-sa-sahod-sa-ilocos-region-na-ipapatupad-sa-december-14-sinuportahan-ng-mga-negosyante/"
+     },
+     {
+      "label": "Bombo Radyo Tuguegarao: Region 1 at 2",
+      "url": "https://tuguegarao.bomboradyo.com/dagdag-sahod-sa-mga-manggagawa-sa-region-1-at-2-inanunsyo-ng-dole/"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-14",
+     "what": "Dagdag-sahod sa Ilocos Region, epektibo na (₱545 minimum)",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-16",
+     "what": "Dagdag-sahod sa Cagayan Valley, epektibo na",
+     "type": "Benefits"
+    },
+    {
+     "date": "2027-05-20",
+     "what": "₱10 na 2nd tranche para sa micro at small enterprises sa Ilocos",
+     "type": "Benefits"
+    }
+   ],
+   "slug": "dagdag-sahod-sa-ilocos-region-545-na-ang-minimum-s152",
+   "added": "2026-12-13T07:58:25+08:00"
+  },
+  {
+   "id": "s153",
+   "date": "2026-12-11",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "title": "Walang Gutom Kitchen ng DSWD, bukas buong Disyembre",
+   "summary": "Tuloy ang libreng pagkain sa Walang Gutom Kitchen ng DSWD buong Disyembre. Inaanyayahan ang restaurants na i-donate ang ligtas at hindi nagalaw na surplus food, at puwedeng mag-volunteer ang kahit sino.",
+   "url": "https://mb.com.ph/2026/12/11/dswd-seeks-food-donors-volunteers-to-help-feed-hungry-filipinos-this-christmas",
+   "howto": {
+    "steps": [
+     "Bukas buong Disyembre ang Walang Gutom Kitchen ng DSWD para sa libreng pagkain.",
+     "Restaurants at food establishments: puwedeng mag-donate ng ligtas at hindi nagalaw na surplus food; tumawag sa 09472646975.",
+     "Gustong tumulong? Mag-register bilang volunteer sa online form ng DSWD."
+    ],
+    "note": "Hindi nakalista sa report ang mga lokasyon at oras ng kitchen; i-check ang official pages ng DSWD.",
+    "links": [
+     {
+      "label": "Manila Bulletin report",
+      "url": "https://mb.com.ph/2026/12/11/dswd-seeks-food-donors-volunteers-to-help-feed-hungry-filipinos-this-christmas"
+     }
+    ]
+   },
+   "slug": "walang-gutom-kitchen-bukas-buong-disyembre-dswd-naghahanap-ng-s153",
+   "added": "2026-12-13T07:58:25+08:00"
+  },
+  {
+   "id": "s154",
+   "date": "2026-12-12",
+   "category": "Sports",
+   "sourceType": "gov",
+   "source": "Philippine News Agency",
+   "title": "NLEX, pasok sa unang PBA Finals vs TNT",
+   "summary": "Unang beses na papasok sa PBA Finals ang NLEX matapos talunin ang Converge, 108-107, sa Governors' Cup semis. Haharapin nila ang defending champion TNT simula Dec. 16 sa PhilSports Arena.",
+   "url": "https://www.pna.gov.ph/article/nlex-slips-past-converge-gains-first-ever-pba-finals-stint",
+   "when": [
+    {
+     "date": "2026-12-16",
+     "what": "PBA Governors' Cup Finals Game 1: NLEX vs TNT, PhilSports Arena",
+     "type": "Event"
+    }
+   ],
+   "slug": "nlex-pasok-sa-unang-pba-finals-game-1-vs-s154",
+   "added": "2026-12-13T07:58:25+08:00"
+  },
+  {
+   "id": "s155",
+   "date": "2026-12-12",
+   "category": "Education",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "title": "Bagong classroom sa Albay para sa 100+ estudyante",
+   "summary": "May bagong fully furnished na classroom ang Inang Maharang Elementary School sa Albay, kasama ang laptops at school supplies. Mahigit 100 estudyante ang nagkaklase sa pansamantalang puwesto mula nang tumama ang Bagyong Uwan.",
+   "url": "https://mb.com.ph/2026/12/12/grab-hope-inaugurate-a-new-classroom-in-albay",
+   "region": "Albay",
+   "slug": "bagong-classroom-sa-albay-para-sa-100-estudyanteng-nasalanta-s155",
+   "added": "2026-12-13T07:58:25+08:00"
+  },
+  {
+   "id": "s156",
+   "date": "2026-12-13",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "The Freeman",
+   "title": "LTO-7, naghatid ng libreng driving course sa Camotes, Cebu",
+   "summary": "Halos 200 aspiring drivers sa Camotes Island ang nakakuha ng libreng Theoretical Driving Course sa caravan ng LTO-7 sa Poro, kasama ang tulong sa student permit at mobile emission testing. Mas maraming malalayong lugar pa ang susunod, ayon sa LTO-7.",
+   "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/13/2576554/lto-7-brings-free-services-camotes",
+   "region": "Camotes, Cebu",
+   "slug": "lto-7-naghatid-ng-libreng-driving-course-sa-camotes-s156",
+   "added": "2026-12-13T07:58:25+08:00"
+  },
   {
    "id": "s148",
    "date": "2026-12-12",
@@ -2489,130 +2635,6 @@
    "region": "Davao City",
    "slug": "davao-city-nhs-students-wagi-ng-2-national-documentary-s040",
    "added": "2026-12-02T05:54:48+08:00"
-  },
-  {
-   "id": "s041",
-   "date": "2026-11-30",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "SunStar Davao",
-   "title": "P99.3-M coffee processing project para sa Calinan coop sa Davao City",
-   "summary": "Inaprubahan ng Davao City Council ang kasunduan sa DA-PRDP para sa P99.3-million coffee consolidation at processing enterprise ng isang cooperative sa Calinan. Bibili ito ng beans mula sa coffee farmers ng Paquibato, Baguio district at iba pang lugar, uunahin ang Davao City farmers.",
-   "url": "https://www.sunstar.com.ph/davao/davao-city-council-backs-calinan-coop",
-   "region": "Davao City",
-   "slug": "p99-3-m-coffee-processing-project-para-sa-calinan-s041",
-   "added": "2026-12-02T05:54:48+08:00"
-  },
-  {
-   "id": "s035",
-   "date": "2026-12-01",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "DOLE job fairs sa 30 lugar sa bansa, Dec. 1 hanggang 15",
-   "summary": "Simula ngayong araw hanggang Dec. 15, may job fairs ang DOLE sa 30 lugar sa buong bansa, kasama ang Quezon City, Ilocos Norte, Tacloban City at Cagayan de Oro. Magandang pagkakataon ito para sa job seekers bago mag-Pasko.",
-   "url": "https://tribune.net.ph/2026/12/01/marcos-announces-nationwide-job-fairs-holiday-assistance-measures",
-   "howto": {
-    "steps": [
-     "Bukas ang job fairs mula Dec. 1 hanggang Dec. 15, 2026, sa 30 lugar sa bansa.",
-     "Kabilang sa mga lugar ang Quezon City, Ilocos Norte, Tacloban City at Cagayan de Oro; hindi pa nakalista sa report ang buong 30 venues.",
-     "Alamin sa pinakamalapit na DOLE regional o field office kung kailan at saan ang job fair sa inyong lugar."
-    ],
-    "note": "Walang sinabing exact venues, oras o requirements sa report, kaya mag-confirm muna sa DOLE o sa PESO ng inyong LGU bago pumunta.",
-    "links": [
-     {
-      "label": "Daily Tribune report",
-      "url": "https://tribune.net.ph/2026/12/01/marcos-announces-nationwide-job-fairs-holiday-assistance-measures"
-     }
-    ]
-   },
-   "slug": "dole-job-fairs-sa-30-lugar-sa-bansa-dec-s035",
-   "added": "2026-12-01T13:56:14+08:00",
-   "when": [
-    {
-     "date": "2026-12-01",
-     "end": "2026-12-15",
-     "what": "DOLE job fairs sa 30 lugar sa bansa"
-    }
-   ]
-  },
-  {
-   "id": "s029",
-   "date": "2026-12-01",
-   "category": "Sports",
-   "sourceType": "news",
-   "source": "The Freeman (Philstar)",
-   "title": "Libreng sports training sa 13 sports, para sa Mandaue kids",
-   "summary": "Pormal nang inilunsad ng Mandaue City ang centralized grassroots sports program nito: libreng training sa 13 sports, mula basketball at football hanggang jiu-jitsu at weightlifting, para sa mga batang 15 pababa, kasama ang out-of-school youth.",
-   "url": "https://www.philstar.com/cebu-sports/2026/12/01/2573801/mandaue-launches-centralized-grassroots-sports-program",
-   "region": "Mandaue City",
-   "howto": {
-    "steps": [
-     "Para sa mga batang lalaki at babae sa Mandaue na edad 15 pababa, kasama ang out-of-school youth.",
-     "13 ang sports: basketball, volleyball, football/futsal, sepak takraw, badminton, pickleball, lawn tennis, table tennis, boxing, jiu-jitsu, karate, running at weightlifting.",
-     "Ang Mandaue City Sports Office ang nagpapatakbo nito; ang launch ay ginawa sa Mandaue City Sports Complex."
-    ],
-    "note": "Walang sinabing proseso ng sign-up, requirements o schedule sa report, kaya mag-confirm muna sa Mandaue City Sports Office bago pumunta.",
-    "links": [
-     {
-      "label": "The Freeman report",
-      "url": "https://www.philstar.com/cebu-sports/2026/12/01/2573801/mandaue-launches-centralized-grassroots-sports-program"
-     }
-    ]
-   },
-   "slug": "libreng-sports-training-sa-13-sports-para-sa-mandaue-s029",
-   "added": "2026-12-01T09:42:59+08:00"
-  },
-  {
-   "id": "s030",
-   "date": "2026-11-30",
-   "category": "Community",
-   "sourceType": "news",
-   "source": "SunStar Cebu",
-   "title": "Lapu-Lapu City, tutuparin ang Christmas wishes ng residents",
-   "summary": "Naglunsad ang Lapu-Lapu City ng Christmas wish program na nagbibigay ng social at health assistance sa residents ngayong Pasko, gaya ng pamasahe para sa isang dialysis patient na bibisita sa pamilya at dentures. May gift packs at groceries din.",
-   "url": "https://www.sunstar.com.ph/cebu/lapu-lapu-city-to-grant-residents-wishes",
-   "region": "Lapu-Lapu City",
-   "howto": {
-    "steps": [
-     "Para sa residents ng Lapu-Lapu City na may kailangang social o health assistance ngayong Christmas season.",
-     "Magpadala ng sulat o message sa Office of the Mayor; tinitipon din ang wishes mula sa private messages at social media pages ng mayor."
-    ],
-    "note": "Sinabi ng city na tutuparin ang pinakamaraming wishes hangga't kaya, pero walang nakasaad na qualifications o deadline. Mag-confirm sa Lapu-Lapu City Hall.",
-    "links": [
-     {
-      "label": "SunStar Cebu report",
-      "url": "https://www.sunstar.com.ph/cebu/lapu-lapu-city-to-grant-residents-wishes"
-     }
-    ]
-   },
-   "slug": "lapu-lapu-city-tutuparin-ang-christmas-wishes-ng-residents-s030",
-   "added": "2026-12-01T09:42:59+08:00"
-  },
-  {
-   "id": "s031",
-   "date": "2026-11-30",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "PNA via SunStar Cebu",
-   "title": "PH exports, record na $10.57 billion noong October",
-   "summary": "Umabot sa $10.57 billion ang exports ng Pilipinas noong October, tumaas nang 41.8% at pinakamataas ayon sa PSA. Electronics ang nanguna, at lagpas na sa buong 2025 ang exports mula January hanggang October.",
-   "url": "https://www.sunstar.com.ph/cebu/ph-exports-surpass-10b-mark-in-october",
-   "slug": "ph-exports-record-na-10-57-billion-noong-october-s031",
-   "added": "2026-12-01T09:42:59+08:00"
-  },
-  {
-   "id": "s032",
-   "date": "2026-11-30",
-   "category": "Achievers",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "Cuyapo, Nueva Ecija, 2nd place sa National Best CEST Award ng DOST",
-   "summary": "Pumangalawa ang Cuyapo sa 2026 National Best CEST Award ng DOST para sa science-based na programa nito sa climate-smart farming, renewable energy, food security at livelihood. Nakuha rin nito ang special award para sa livelihood.",
-   "url": "https://tribune.net.ph/2026/11/30/cuyapo-wins-second-place-at-the-2026-national-best-cest-award",
-   "region": "Nueva Ecija",
-   "slug": "cuyapo-nueva-ecija-2nd-place-sa-national-best-cest-s032",
-   "added": "2026-12-01T09:42:59+08:00"
   }
  ]
 }
