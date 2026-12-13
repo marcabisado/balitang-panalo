@@ -276,6 +276,12 @@ def main():
     urls.append(f"<url><loc>{SITE}/privacy.html</loc><lastmod>{today}</lastmod></url>")
     for p in lists:
         urls.append(f"<url><loc>{SITE}/{p}</loc><lastmod>{today}</lastmod></url>")
+    # older topic and place pages stay online (story pages link to them), so they stay in the sitemap too
+    for kind in ("kategorya", "lugar"):
+        for f in sorted(glob.glob(os.path.join(ROOT, kind, "*.html"))):
+            rel = f"{kind}/{os.path.basename(f)}"
+            if rel not in lists and not rel.endswith("/index.html"):
+                urls.append(f"<url><loc>{SITE}/{rel}</loc></url>")
     for f in sorted(glob.glob(os.path.join(ROOT, "kuwento", "*.html"))):
         sl = os.path.basename(f)[:-5]
         urls.append(f"<url><loc>{SITE}/kuwento/{sl}.html</loc>" + (f"<lastmod>{dates[sl]}</lastmod>" if sl in dates else "") + "</url>")
