@@ -108,7 +108,7 @@ def story_page(s, related, guide=None):
 <meta property="og:type" content="article"><meta property="og:site_name" content="Balitang Panalo">
 <meta property="og:title" content="{e(s['title'])}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{img}"><meta name="twitter:card" content="summary_large_image">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet"><style>h1,h2,h3{font-family:Outfit,Archivo,system-ui,sans-serif}</style>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")}</script>
 <style>{CSS}</style><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "1e44b1f675a64f3a876abb4aa68a72d7"}}'></script><!-- End Cloudflare Web Analytics --></head><body>
 <header><a href="../">☀ Balitang Panalo</a><span class="soc"><a class="fb" href="{FB}" rel="noopener">Facebook</a> <a class="fb" href="{TT}" rel="noopener">TikTok</a> <a class="fb" href="{YT}" rel="noopener">YouTube</a> <a class="fb" href="{IG}" rel="noopener">Instagram</a></span></header>
@@ -141,7 +141,7 @@ def list_page(path, title, h1, intro, items, up="../", index=True, extra=""):
 <meta name="description" content="{e(intro)}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Balitang Panalo"><meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(intro)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/assets/top10-latest.png">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet"><style>h1,h2,h3{font-family:Outfit,Archivo,system-ui,sans-serif}</style>
 <style>{CSS}</style><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "1e44b1f675a64f3a876abb4aa68a72d7"}}'></script><!-- End Cloudflare Web Analytics --></head><body>
 <header><a href="{up}">☀ Balitang Panalo</a><span class="soc"><a class="fb" href="{FB}" rel="noopener">Facebook</a> <a class="fb" href="{TT}" rel="noopener">TikTok</a> <a class="fb" href="{YT}" rel="noopener">YouTube</a> <a class="fb" href="{IG}" rel="noopener">Instagram</a></span></header>
 <main><h1>{e(h1)}</h1><p class="sum">{e(intro)}</p>{extra}

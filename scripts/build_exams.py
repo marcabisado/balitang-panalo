@@ -40,7 +40,7 @@ def page(path, title, desc, body, css, up="../", ld=None):
 <meta name="description" content="{e(desc)}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Balitang Panalo"><meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/assets/top10-latest.png">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">{ldj}
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet"><style>h1,h2,h3{font-family:Outfit,Archivo,system-ui,sans-serif}</style>{ldj}
 <style>{css}
 {EXTRA_CSS}</style><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "1e44b1f675a64f3a876abb4aa68a72d7"}}'></script><!-- End Cloudflare Web Analytics --></head><body>
 <header><a href="{up}">☀ Balitang Panalo</a><span class="soc"><a class="fb" href="https://www.facebook.com/profile.php?id=61596695147756" rel="noopener">Facebook</a> <a class="fb" href="https://www.tiktok.com/@balitang.panalo" rel="noopener">TikTok</a> <a class="fb" href="https://www.youtube.com/@BalitangPanalo" rel="noopener">YouTube</a> <a class="fb" href="https://www.instagram.com/balitangpanalo/" rel="noopener">Instagram</a></span></header>

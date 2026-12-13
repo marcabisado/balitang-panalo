@@ -51,7 +51,10 @@ def apply(html, current):
     if "</body>" not in html or 'http-equiv="refresh"' in html:
         return html
     i = html.rfind("</body>")
-    return html[:i] + block(current) + "\n" + html[i:]
+    html = html[:i] + block(current) + "\n" + html[i:]
+    # the Dunong bar (lamp + strand name) at the top of every page that has the strip
+    import dunong_bar
+    return dunong_bar.apply(html, current)
 
 
 def apply_all(root, current, skip=()):
