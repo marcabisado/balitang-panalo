@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:40:28+08:00",
+ "updated": "2026-12-14T12:52:32+08:00",
  "posts": {
   "2026-12-04|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Fri, Dec 4",
@@ -1590,12 +1590,12 @@
    "date": "2026-12-14",
    "time": "12:30 PM",
    "fb": {
-    "error": "Reel upload failed: HTTP 422 {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 403 Restricted by robots.txt\"}}",
-    "tries": 2
+    "error": "Reel upload failed: HTTP 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "tries": 3
    },
    "ig": {
     "error": "No Instagram account linked to the Page.",
-    "tries": 2
+    "tries": 3
    }
   }
  }
