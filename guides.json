@@ -907,12 +907,18 @@
      "list": [
       "Walang copayment at walang balance billing kung naka-admit sa basic o ward accommodation sa accredited na public o private hospital, basta sakop ng PhilHealth ang serbisyo.",
       "Kasama na sa PhilHealth packages ang professional fees; bawal singilin nang hiwalay ang covered services sa ward.",
+      "117 private hospitals na ang pumayag sa No Balance Billing, na may mga 900 NBB beds sa buong bansa (Dec 2026); target ng PhilHealth ang 2,400 beds sa private hospitals bago matapos ang 2027.",
+      "Sa Metro Manila, dapat maglaan ang kasaling private hospitals ng kahit 10% ng ward capacity para sa PhilHealth members. Halimbawa: 59 beds sa Chinese General Hospital. Sa basic ward muna; kapag puno, puwedeng ilipat sa susunod na ward category.",
       "Magtanong muna sa PhilHealth desk ng ospital kung may available na ward bed."
      ],
      "sources": [
       {
        "label": "PhilHealth Tamang Sagot, Circular 2026-0005: No Balance Billing",
        "url": "https://www.philhealth.gov.ph/circulars/2026/TS-PC-2026-0005-English.pdf"
+      },
+      {
+       "label": "GMA News: 59 NBB beds sa Chinese General Hospital (Dec 14, 2026)",
+       "url": "https://www.gmanetwork.com/news/topstories/metro/1012551/chinese-general-hospital-allots-59-beds-for-philhealth-s-no-balance-billing-program/story/"
       }
      ]
     },
