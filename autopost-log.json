@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:50:25+08:00",
+ "updated": "2026-12-14T18:31:02+08:00",
  "posts": {
   "2026-12-04|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Fri, Dec 4",
@@ -1648,6 +1648,19 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-14|6:30 PM|reels/story-s164.mp4": {
+   "title": "Hataw Pilipinas, pasok sa Asian Baseball Championship",
+   "date": "2026-12-14",
+   "time": "6:30 PM",
+   "fb": {
+    "id": "2025397418437696",
+    "at": "2026-12-14T18:31:02+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
