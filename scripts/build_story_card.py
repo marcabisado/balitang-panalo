@@ -4,43 +4,40 @@
 Usage (from the repo root):
   python3 scripts/build_story_card.py s019 [s020 ...]
 Writes assets/story-<id>.png for each story id in stories.json.
+Look: the story's themed photo background (scripts/style.py photo_bg / bg_key), gold wordmark,
+category tag, white headline, a bar in the category color, summary, source, and a gold footer line.
 """
 import json, os, sys
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_weekly import font, wrap, ROOT, W, H, SUN, SEA, WHITE, CORAL
 
-CAT = {"Benefits":"#e0752d","Jobs & Economy":"#1f8a8a","Sports":"#e8553d","Nature":"#2e9e6b","Health":"#2a7bd6",
-       "Achievers":"#d29a00","Community":"#c2477e","Arts":"#7a5cc4","Infrastructure":"#5b6b80","Education":"#1b9aaa","Faith":"#8a6d3b","Inspiring":"#4b56c4","Sale at Promo":"#a61e4d"}
-
 def card(s, out):
-    from style import navy_bg, sun_bg, soft_sun, band
-    img = navy_bg(W, H, (W - 60, 330))
-    head = sun_bg(W, 210); soft_sun(head, 930, 210, 118)
-    img.paste(head, (0, 0)); d = ImageDraw.Draw(img)
-    d.text((64, 60), "BALITANG PANALO", font=font(30, 800), fill=SEA)
-    d.text((64, 104), "Good news naman para good mood", font=font(36, 600), fill=SEA)
-    c = s.get("category", ""); cf = font(28, 700); cw = d.textlength(c, font=cf)
-    d.rounded_rectangle([64, 270, 64 + cw + 40, 322], radius=12, fill=CAT.get(c, "#5b6b80"))
-    d.text((84, 280), c, font=cf, fill=WHITE)
+    from style import photo_bg, bg_key, shade, wordmark, tag, cat_colors, serif, GOLD
+    img = photo_bg(W, H, bg_key(s), dim=0.38)
+    shade(img, H - 260, H, 0.0, 0.55)                       # calmer bottom for the source and footer
+    d = ImageDraw.Draw(img)
+    X = 64; TW = W - 2 * X - 40
+    wordmark(d, X, 60, 46)
+    d.text((X, 118), "Good news naman para good mood", font=serif(34), fill="#E6EBF5")
+    c = s.get("category", "")
+    x = tag(d, X, 200, c, c, size=28)
     if (s.get("howto") or {}).get("steps"):   # tells readers there is a how-to on the story page
-        msg = "Alamin kung paano i-claim"; x0 = 64 + cw + 56; mw = d.textlength(msg, font=cf)
-        d.rounded_rectangle([x0, 270, x0 + mw + 40, 322], radius=12, fill=SUN)
-        d.text((x0 + 20, 280), msg, font=cf, fill=SEA)
-    y = 360; tf = font(64, 800)
-    for ln in wrap(d, s["title"], tf, W - 128, 5):
-        d.text((64, y), ln, font=tf, fill=WHITE); y += 76
-    y += 30; d.line([64, y, 220, y], fill=SUN, width=6); y += 40
+        tag(d, x + 16, 200, "Alamin kung paano i-claim", colors=(GOLD, "#111111"), size=28)
+    y = 300; tf = font(64, 800)
+    for ln in wrap(d, s["title"], tf, TW, 5):
+        d.text((X, y), ln, font=tf, fill=WHITE); y += 76
+    y += 26; d.rectangle([X, y, X + 140, y + 8], fill=cat_colors(c)[0]); y += 42
     sf = font(36, 500)
-    for ln in wrap(d, s["summary"], sf, W - 128, 7):
-        d.text((64, y), ln, font=sf, fill="#c9d6e6"); y += 50
+    for ln in wrap(d, s["summary"], sf, TW, 7):
+        d.text((X, y), ln, font=sf, fill="#E6EBF5"); y += 50
     src = "Source: " + s.get("source", "")
-    d.text((64, H - 170), wrap(d, src, font(26, 500), W - 128, 1)[0], font=font(26, 500), fill="#9fb3c9")
-    band(img, (0, H - 96, W, H), "coral"); d = ImageDraw.Draw(img)
+    d.text((X, H - 172), wrap(d, src, font(26, 500), W - 2 * X, 1)[0], font=font(26, 500), fill="#B8C4D8")
+    d.rectangle([X, H - 112, W - X, H - 109], fill=GOLD)
     msg = "Paano i-claim? Basahin sa" if s.get("howto") else "Basahin ang buong kuwento sa"
-    d.text((64, H - 72), msg, font=font(27, 500), fill=WHITE)
+    d.text((X, H - 82), msg, font=font(28, 500), fill=WHITE)
     tl = d.textlength("balita.dunong.org", font=font(34, 800))
-    d.text((W - 64 - tl, H - 75), "balita.dunong.org", font=font(34, 800), fill=WHITE)
+    d.text((W - X - tl, H - 86), "balita.dunong.org", font=font(34, 800), fill=WHITE)
     img.save(out, optimize=True)
 
 if __name__ == "__main__":

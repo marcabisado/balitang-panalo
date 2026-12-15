@@ -97,39 +97,42 @@ def wrap_first(draw, text, f, w_first, w_rest, max_lines):
     return lines
 
 def render(items, label, out, now=None, new_ids=frozenset()):
-    from style import navy_bg, sun_bg, soft_sun, band
-    img = navy_bg(W, H, (W - 80, 420))
-    head = sun_bg(W, 300); soft_sun(head, 900, 300, 118)   # header band with a rising sun
-    img.paste(head, (0, 0))
+    """The Top 10 graphic: city-sunrise background (assets/bg/top10-s.jpg), gold Bebas Neue heading,
+    gold rank numbers, a bar in each story's category color, white headlines, gold footer line."""
+    from style import photo_bg, shade, wordmark, bebas, serif, cat_colors, GOLD
+    img = photo_bg(W, H, "top10", dim=0.28, ax=0.5, ay=0.0)
+    shade(img, 0, 330, 0.55, 0.35); shade(img, 330, H, 0.35, 0.45)
     d = ImageDraw.Draw(img)
     now = now or datetime.now(MNL)
     kind, title, sub = phase(now)
-    d.text((64, 52), "BALITANG PANALO", font=font(30, 800), fill=INK)
-    d.text((64, 96), title, font=font(72 if kind == "update" else 76, 800), fill=INK)
-    d.text((64, 182), sub, font=font(50, 600), fill=INK)
+    wordmark(d, 64, 44, 42)
+    tf = bebas(112 if kind != "update" else 96)
+    d.text((64, 96), title.upper(), font=tf, fill=GOLD)
+    d.text((64, 206), sub, font=serif(46), fill=WHITE)
     info = f"{day_line(now)} · {label}"
     if kind == "update":
         info += f" · {len(new_ids)} bagong pasok" if new_ids else " · walang bagong pasok"
-    d.text((64, 252), info, font=font(28, 600), fill=INK)
+    d.text((64, 268), info, font=font(28, 600), fill="#C9D3E6")
     # list
-    y, num_f, t_f, tag_f = 340, font(46, 800), font(31, 600), font(20, 800)
+    y, num_f, t_f, tag_f = 340, bebas(60), font(31, 600), font(20, 800)
     for i, s in enumerate(items[:10], 1):
-        d.text((64, y - 4), str(i), font=num_f, fill=SUN)
+        d.text((64, y - 8), f"{i:02d}", font=num_f, fill=GOLD)
+        d.rectangle([134, y + 2, 139, y + 34], fill=cat_colors(s.get("category"))[0])
         tw = d.textlength("BAGO", font=tag_f) + 20 if s["id"] in new_ids else 0
-        lines = wrap_first(d, s["title"], t_f, W - 64 - 150 - (tw + 12 if tw else 0), W - 64 - 150, 2)
+        lines = wrap_first(d, s["title"], t_f, W - 64 - 156 - (tw + 12 if tw else 0), W - 64 - 156, 2)
         if tw:
-            d.rounded_rectangle([150, y + 4, 150 + tw, y + 34], radius=7, fill=CORAL)
-            d.text((160, y + 8), "BAGO", font=tag_f, fill=WHITE)
+            d.rounded_rectangle([156, y + 4, 156 + tw, y + 34], radius=5, fill=CORAL)
+            d.text((166, y + 8), "BAGO", font=tag_f, fill=WHITE)
         for j, ln in enumerate(lines):
-            d.text((150 + (tw + 12 if tw and j == 0 else 0), y + j * 38), ln, font=t_f, fill=WHITE)
+            d.text((156 + (tw + 12 if tw and j == 0 else 0), y + j * 38), ln, font=t_f, fill=WHITE)
         y += max(1, len(lines)) * 38 + 24
         if i < 10:
-            d.line([150, y - 13, W - 64, y - 13], fill="#2b4b72", width=1)
+            d.line([156, y - 13, W - 64, y - 13], fill="#33405a", width=1)
     # footer
-    band(img, (0, H - 96, W, H), "coral"); d = ImageDraw.Draw(img)
-    d.text((64, H - 72), "Basahin lahat at alamin kung paano i-claim", font=font(27, 500), fill=WHITE)
+    d.rectangle([64, H - 92, W - 64, H - 89], fill=GOLD)
+    d.text((64, H - 66), "Basahin lahat at alamin kung paano i-claim", font=font(27, 500), fill=WHITE)
     tl = d.textlength("balita.dunong.org", font=font(34, 800))
-    d.text((W - 64 - tl, H - 75), "balita.dunong.org", font=font(34, 800), fill=WHITE)
+    d.text((W - 64 - tl, H - 70), "balita.dunong.org", font=font(34, 800), fill=WHITE)
     img.save(out, optimize=True)
 
 def caption(items, label):

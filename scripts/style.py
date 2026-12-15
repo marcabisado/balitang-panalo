@@ -57,3 +57,110 @@ def band(img, box, kind):
     x0, y0, x1, y1 = box
     c = SUN_G if kind == "sun" else CORAL_G
     img.paste(gradient(x1 - x0, y1 - y0, c[0], c[1], "h"), (x0, y0))
+
+# ---------------------------------------------------------------------------------------------
+# Photo backgrounds (Dec 2026): every graphic and reel now sits on a themed, editorial background
+# per category, from assets/bg/<key>-v.jpg (9:16, reels) and <key>-s.jpg (square, graphics).
+# The pictures keep their detail on the right edge and are dark on the left, where the text goes;
+# photo_bg() darkens them a little more (dim) so white text always reads. To change a category's
+# look, replace its two files (same names). Fonts: Archivo for headlines and text (it has the ₱ sign),
+# Bebas Neue for the wordmark, numbers and "TOP 10", DM Serif Display for the tagline.
+# ---------------------------------------------------------------------------------------------
+import os, re
+_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BG_DIR = os.path.join(_ROOT, "assets", "bg")
+GOLD = "#F2B705"
+
+# category -> background key (assets/bg/<key>-v.jpg / -s.jpg)
+BG_FOR_CAT = {"Benefits": "benefits", "Jobs & Economy": "jobs", "Sports": "sports", "Nature": "nature",
+              "Health": "health", "Achievers": "inspiring", "Community": "festival", "Arts": "festival",
+              "Infrastructure": "infrastructure", "Education": "education", "Faith": "faith",
+              "Inspiring": "inspiring", "Sale at Promo": "sale", "Holiday": "holiday",
+              "Technology": "technology", "OFW": "ofw"}
+# a story's title can pick a better-fitting background than its category (not for sales/promos)
+BG_KEYWORDS = [
+    ("ofw", r"\b(OFWs?|overseas Filipinos?|balikbayan|DMW|OWWA|migrant workers?)\b"),
+    ("holiday", r"\b(long weekend|holidays?|walang pasok|non-working day)\b"),
+    ("festival", r"\b(festival|fiesta|Panagbenga|Sinulog|Kadayawan|Ati-Atihan|MassKara|Dinagyang)\b"),
+    ("technology", r"\b(DICT|free Wi-?Fi|5G|eGov(PH)?|internet|satellite|cybersecurity)\b"),
+]
+# category chip colors (background, text): the same accent colors the backgrounds were made with
+CAT_COLORS = {"Benefits": ("#F2B705", "#111111"), "Jobs & Economy": ("#F26B1D", "#111111"),
+              "Sports": ("#D7263D", "#FFFFFF"), "Nature": ("#7CC242", "#111111"),
+              "Health": ("#12A150", "#0B1220"), "Achievers": ("#FFB347", "#111111"),
+              "Community": ("#E0368C", "#FFFFFF"), "Arts": ("#E0368C", "#FFFFFF"),
+              "Infrastructure": ("#8FA3BF", "#111111"), "Education": ("#2F6FE4", "#FFFFFF"),
+              "Faith": ("#F5F0E6", "#111111"), "Inspiring": ("#FFB347", "#111111"),
+              "Sale at Promo": ("#FF4F6D", "#111111"), "Holiday": ("#1FB5D6", "#111111"),
+              "Technology": ("#7B61FF", "#FFFFFF"), "OFW": ("#5AA9FF", "#111111")}
+
+def cat_colors(category):
+    return CAT_COLORS.get(category or "", ("#8FA3BF", "#111111"))
+
+def bg_key(story):
+    """Background key for a story: a keyword in its title first (OFW, holiday, festival, tech), else its category."""
+    cat = (story or {}).get("category", "")
+    if cat != "Sale at Promo":
+        t = (story or {}).get("title", "")
+        for key, rx in BG_KEYWORDS:
+            if re.search(rx, t, re.I):
+                return key
+    return BG_FOR_CAT.get(cat, "inspiring")
+
+def _cover(img, w, h, ax=0.5, ay=0.5):
+    s = max(w / img.width, h / img.height)
+    img = img.resize((max(w, round(img.width * s)), max(h, round(img.height * s))), Image.LANCZOS)
+    x, y = round((img.width - w) * ax), round((img.height - h) * ay)
+    return img.crop((x, y, x + w, y + h))
+
+def shade(img, y0, y1, a0, a1):
+    """Darken img between rows y0 and y1, from alpha a0 (0-1) at y0 to a1 at y1, in place."""
+    import numpy as np
+    arr = np.asarray(img.convert("RGB")).astype("float32")
+    y0, y1 = max(0, y0), min(img.height, y1)
+    if y1 <= y0: return img
+    t = np.linspace(a0, a1, y1 - y0, dtype="float32")[:, None, None]
+    arr[y0:y1] *= (1 - t)
+    img.paste(Image.fromarray(arr.clip(0, 255).astype("uint8"), "RGB"))
+    return img
+
+def photo_bg(w, h, key, dim=0.35, ax=None, ay=None):
+    """The themed background for key, cropped to w x h and darkened by dim (0-1).
+    Tall sizes use the 9:16 file, others the square one; falls back to the other file, then to navy."""
+    tall = h / w > 1.4
+    names = [f"{key}-{'v' if tall else 's'}.jpg", f"{key}-{'s' if tall else 'v'}.jpg"]
+    for n in names:
+        p = os.path.join(BG_DIR, n)
+        if os.path.exists(p):
+            src = Image.open(p).convert("RGB")
+            # keep the right side (where the scene is) when cutting width; keep the upper part when cutting height
+            img = _cover(src, w, h, 1.0 if ax is None else ax, 0.3 if ay is None else ay)
+            if dim:
+                img = Image.blend(img, Image.new("RGB", img.size, (7, 12, 26)), dim)
+            return img
+    return navy_bg(w, h)
+
+def bebas(size):
+    from PIL import ImageFont
+    return ImageFont.truetype(os.path.join(_ROOT, "assets", "fonts", "BebasNeue-Regular.ttf"), size)
+
+def serif(size):
+    from PIL import ImageFont
+    return ImageFont.truetype(os.path.join(_ROOT, "assets", "fonts", "DMSerifDisplay-Regular.ttf"), size)
+
+def wordmark(d, x, y, size, color=GOLD):
+    """Gold diamond + BALITANG PANALO in Bebas Neue. Returns the right edge."""
+    f = bebas(size); r = size * 0.2; cy = y + size * 0.42
+    d.polygon([(x + r, cy - r), (x + 2 * r, cy), (x + r, cy + r), (x, cy)], fill=color)
+    x2 = x + 2 * r + size * 0.3
+    d.text((x2, y), "BALITANG PANALO", font=f, fill=color)
+    return x2 + d.textlength("BALITANG PANALO", font=f)
+
+def tag(d, x, y, text, category=None, colors=None, size=30, pad=(16, 8)):
+    """A square-cornered category tag; colors = (background, text). Returns its right edge."""
+    from build_weekly import font
+    bgc, fg = colors or cat_colors(category)
+    f = font(size, 800); w = d.textlength(text.upper(), font=f)
+    d.rounded_rectangle([x, y, x + w + 2 * pad[0], y + size + 2 * pad[1] + 4], radius=4, fill=bgc)
+    d.text((x + pad[0], y + pad[1]), text.upper(), font=f, fill=fg)
+    return x + w + 2 * pad[0]
