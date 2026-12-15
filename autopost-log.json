@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:50:22+08:00",
+ "updated": "2026-12-15T14:01:02+08:00",
  "posts": {
   "2026-12-04|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Fri, Dec 4",
@@ -1779,6 +1779,19 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-15|2 PM|reels/story-s172.mp4": {
+   "title": "Pag-IBIG 4PH sa Dasmariñas: 7,140 units; 4.5% loan kung mag-apply bago Dec. 31",
+   "date": "2026-12-15",
+   "time": "2 PM",
+   "fb": {
+    "id": "1706883874435850",
+    "at": "2026-12-15T14:01:02+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
