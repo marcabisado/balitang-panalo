@@ -1,4 +1,4 @@
-"""The "Bahagi ng Dunong" strip shared by balita, basa, agapay, laro and bantay.dunong.org.
+"""The "Bahagi ng Dunong" strip shared by balita, basa, agapay, laro, bantay and asenso.dunong.org.
 
 One self-contained block (its own scoped CSS, no fonts or scripts), placed just before </body>.
 Marked with <!-- dunong-family --> comments so it can be replaced on every build without duplicates.
@@ -16,6 +16,8 @@ SITES = [
      "Libreng Bible games para sa mga bata at kabataan", "#8fcf6a"),
     ("bantay", "https://bantay.dunong.org/", "🛡️", "Dunong Bantay",
      "Libreng gabay laban sa scam para sa bawat Pilipino", "#d9684f"),
+    ("asenso", "https://asenso.dunong.org/", "🌱", "Dunong Asenso",
+     "Libreng tools para sa negosyo, ipon at pera", "#1b6b3a"),
 ]
 
 CSS = (".dfam{border-top:1px solid rgba(127,140,150,.28);padding:22px max(5vw,16px) 26px;font:14px/1.45 system-ui,sans-serif;color:inherit}"
