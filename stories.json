@@ -1,21 +1,207 @@
 {
- "updated": "2026-12-14T12:56:00+08:00",
+ "updated": "2026-12-15T08:40:00+08:00",
  "weekly": {
   "label": "Dec 14–20, 2026",
   "top": [
    "s159",
+   "s171",
+   "s170",
+   "s166",
+   "s172",
+   "s167",
    "s164",
-   "s148",
-   "s138",
-   "s115",
-   "s151",
-   "s152",
-   "s140",
-   "s128",
-   "s117"
+   "s173",
+   "s174",
+   "s169"
   ]
  },
  "stories": [
+  {
+   "id": "s170",
+   "date": "2026-12-14",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Philippine News Agency",
+   "title": "SSS: 15 branches, bukas na tuwing Sabado; NCR branches hanggang 6 PM",
+   "summary": "Simula Dec. 14, bukas na tuwing Sabado ang 15 SSS branches sa Metro Manila, Luzon, Cebu at Mindanao para sa holiday rush. Hanggang 6 PM na rin ang lahat ng SSS branches sa NCR tuwing weekdays.",
+   "url": "https://www.pna.gov.ph/article/sss-opens-select-branches-on-saturdays-extends-operating-hours-in-ncr",
+   "when": [
+    {
+     "date": "2026-12-19",
+     "what": "Bukas ang 15 SSS branches ngayong Sabado (8 AM–5 PM sa NCR)",
+     "type": "Paalala"
+    },
+    {
+     "date": "2026-12-26",
+     "what": "Walang Saturday service ang SSS branches ngayong Dec. 26",
+     "type": "Paalala"
+    }
+   ],
+   "howto": {
+    "steps": [
+     "Sa Metro Manila, bukas tuwing Sabado, 8 AM–5 PM: SSS Binondo, Diliman, Manila, SM Grand Central (Caloocan), SM Southmall (Las Piñas), SM Aura (Taguig) at Robinsons Galleria Ortigas.",
+     "Sa labas ng NCR: Bacoor (Main Square Mall) at Urdaneta (CB Mall), 8 AM–5 PM; SM Cebu Service Office, 9 AM–6 PM; Zamboanga, 8 AM–5 PM; Robinsons Butuan, Robinsons Tagum, NCCC Buhangin (Davao) at Robinsons General Santos, 9 AM–6 PM.",
+     "Tuwing weekdays, bukas hanggang 6 PM ang lahat ng SSS branches sa NCR.",
+     "Walang Saturday service sa Dec. 26; tingnan ang buong schedule sa official Facebook page ng SSS bago pumunta."
+    ],
+    "note": "Hindi sinabi sa report kung hanggang kailan ang Saturday schedule; kumpirmahin sa SSS Facebook page o sa branch mismo.",
+    "links": [
+     {
+      "label": "PNA report",
+      "url": "https://www.pna.gov.ph/article/sss-opens-select-branches-on-saturdays-extends-operating-hours-in-ncr"
+     }
+    ]
+   },
+   "slug": "sss-15-branches-bukas-na-tuwing-sabado-ncr-branches-s170",
+   "added": "2026-12-15T07:58:43+08:00"
+  },
+  {
+   "id": "s171",
+   "date": "2026-12-14",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "GMA News",
+   "title": "Big-time rollback ngayong Dec. 15: diesel, bawas ₱4 kada litro",
+   "summary": "Simula 6 AM ngayong Martes, Dec. 15, bawas ₱4 kada litro ang diesel, ₱4.30 ang kerosene at ₱0.40 ang gasolina sa Seaoil. Inaasahang susunod din ang ibang oil companies sa kani-kanilang anunsyo.",
+   "url": "https://www.gmanetwork.com/news/money/companies/1012554/pump-price-rollback-set-tuesday-dec-15-2026-diesel-kerosene-down-by-p4-liter/story/",
+   "when": [
+    {
+     "date": "2026-12-15",
+     "what": "Rollback: diesel −₱4, kerosene −₱4.30, gasolina −₱0.40 kada litro",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "big-time-rollback-ngayong-dec-15-diesel-bawas-4-s171",
+   "added": "2026-12-15T07:58:43+08:00"
+  },
+  {
+   "id": "s172",
+   "date": "2026-12-14",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "region": "Dasmariñas, Cavite",
+   "title": "Pag-IBIG 4PH sa Dasmariñas: 7,140 units; 4.5% loan kung mag-apply bago Dec. 31",
+   "summary": "Topped off na ang apat na tower ng Jab Residences sa Paliparan III, Dasmariñas, Cavite, isang Expanded 4PH project na may 7,140 units at target matapos sa mid-2027. Puwedeng makakuha ng 4.5% interest ang Pag-IBIG housing loan na ma-apply hanggang Dec. 31, na may hulog na mula ₱7,600 kada buwan.",
+   "url": "https://tribune.net.ph/2026/12/14/pag-ibig-megawide-advance-7140-unit-cavite-housing-project",
+   "when": [
+    {
+     "date": "2026-12-31",
+     "what": "Huling araw: Pag-IBIG housing loan sa 4.5% promo rate (Jab Residences)",
+     "type": "Deadline"
+    }
+   ],
+   "howto": {
+    "steps": [
+     "Para sa Pag-IBIG members na gustong magkaroon ng condo unit sa Jab Residences, Barangay Paliparan III, Dasmariñas, Cavite; nasa ₱2.5 million ang bawat unit.",
+     "Tingnan ang units at simulan ang pre-qualification sa website ng Pag-IBIG Fund.",
+     "Kung hindi pa member, mag-register sa Virtual Pag-IBIG; kailangang pasok sa required na contributions bago makapag-loan.",
+     "Mag-apply ng housing loan hanggang Dec. 31 para sa 4.5% interest; may monthly amortization na mula ₱7,600."
+    ],
+    "note": "Target matapos ang units sa mid-2027. Kumpirmahin sa Pag-IBIG Fund ang eksaktong requirements at kung qualified ka sa 4.5% rate.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/14/pag-ibig-megawide-advance-7140-unit-cavite-housing-project"
+     }
+    ]
+   },
+   "slug": "pag-ibig-4ph-sa-dasmarinas-7-140-units-4-s172",
+   "added": "2026-12-15T07:58:43+08:00"
+  },
+  {
+   "id": "s173",
+   "date": "2026-12-15",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "The Freeman (Philstar)",
+   "region": "Cebu",
+   "title": "Libreng Sakay sa Baboy: Cebu Capitol, libre ang hatid ng hogs sa slaughterhouse",
+   "summary": "Sagot na ng Cebu Provincial Government ang pagdala ng pinagsama-samang hog orders ng backyard raisers papunta sa slaughterhouse. Nauna nang nakinabang ang hog raisers sa Ginatilan at Barili, at 250 baboy na ang susunod na delivery.",
+   "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/15/2576952/capitol-covers-local-hog-transpo-free",
+   "howto": {
+    "steps": [
+     "Para sa backyard hog raisers sa Cebu province, lalo na ang may mga 32 hanggang 50 baboy.",
+     "Kailangang pagsama-samahin ang orders: minimum na 50 consolidated hog orders bawat delivery.",
+     "Ang Capitol ang sasagot sa transport ng hogs papunta sa slaughterhouse."
+    ],
+    "note": "Hindi sinabi sa report kung saan o paano mag-a-apply; magtanong sa inyong munisipyo o sa Cebu Provincial Government.",
+    "links": [
+     {
+      "label": "The Freeman report",
+      "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/15/2576952/capitol-covers-local-hog-transpo-free"
+     }
+    ]
+   },
+   "slug": "libreng-sakay-sa-baboy-cebu-capitol-libre-ang-hatid-s173",
+   "added": "2026-12-15T07:58:43+08:00"
+  },
+  {
+   "id": "s174",
+   "date": "2026-12-14",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "region": "Antique",
+   "title": "Libreng cleft lip at palate surgery sa Antique, 47 na ang naoperahan",
+   "summary": "Hindi bababa sa 47 bata at iba pang pasyente ang nabigyan ng libreng cleft lip at palate surgery sa Angel Salazar Memorial General Hospital sa Antique. Sagot ng mission ang operasyon, gamot, lab tests, pagkain at pamasahe, at target nitong makatulong sa 8,000 pasyente sa Antique at Iloilo.",
+   "url": "https://tribune.net.ph/2026/12/13/free-cleft-surgery-mission-gives-kids-a-fresh-start",
+   "howto": {
+    "steps": [
+     "Para sa mga may cleft lip o cleft palate sa Antique at Iloilo, bata man o matanda.",
+     "Ginagawa ang operasyon sa Angel Salazar Memorial General Hospital sa Antique, sa pangunguna ng Sulu Garden Foundation kasama ang Medical Mission Matters Philippines at Rotary Club of Iloilo South.",
+     "Libre ang surgery, gamot, lab tests, pagkain at transportasyon ng pasyente."
+    ],
+    "note": "Walang detalye sa report kung paano magpa-register o hanggang kailan ang mission; magtanong muna sa Angel Salazar Memorial General Hospital.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/13/free-cleft-surgery-mission-gives-kids-a-fresh-start"
+     }
+    ]
+   },
+   "slug": "libreng-cleft-lip-at-palate-surgery-sa-antique-47-s174",
+   "added": "2026-12-15T07:58:43+08:00"
+  },
+  {
+   "id": "s175",
+   "date": "2026-12-14",
+   "category": "Achievers",
+   "sourceType": "news",
+   "source": "SunStar Davao",
+   "region": "Davao City",
+   "title": "18 Dabawenyo, topnotchers sa Customs Brokers exam; No. 1 taga-Davao",
+   "summary": "Pinarangalan ng Davao City Council ang 18 Dabawenyo na nag-top sa November 2026 Customs Brokers Licensure Exam, kasama ang nag-first place sa buong bansa mula sa DMMA College of Southern Philippines. May 90% passing rate ang DMMA, 72 sa 80 examinees.",
+   "url": "https://www.sunstar.com.ph/davao/sp-honors-18-dabawenyo-customs-brokers-exam-toppers",
+   "slug": "18-dabawenyo-topnotchers-sa-customs-brokers-exam-no-1-s175",
+   "added": "2026-12-15T07:58:43+08:00"
+  },
+  {
+   "id": "s176",
+   "date": "2026-12-15",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "Panay News",
+   "region": "Iloilo",
+   "title": "Iloilo athletes, may 5 gold sa Batang Pinoy; 9-anyos, champ sa blitz chess",
+   "summary": "Limang gold medal ang nakuha ng Iloilo athletes sa 2026 Batang Pinoy National Championships sa Bacolod City, kasama ang 9-anyos na taga-Estancia na nanalo sa blitz chess. May gold din sila sa 400m, arnis at swimming.",
+   "url": "https://www.panaynews.net/iloilo-athletes-strike-gold-in-batang-pinoy/",
+   "slug": "iloilo-athletes-may-5-gold-sa-batang-pinoy-9-s176",
+   "added": "2026-12-15T07:58:43+08:00"
+  },
+  {
+   "id": "s177",
+   "date": "2026-12-13",
+   "category": "Inspiring",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "region": "Tuguegarao City",
+   "title": "Dating 'average' student, No. 1 sa Agricultural Engineers board exam",
+   "summary": "Ang 21-anyos na DOST scholar mula Tuguegarao City at graduate ng Cagayan State University-Carig ang nag-top sa November 2026 Agricultural and Biosystems Engineers board exam, sa rating na 94.36%. Pang-third din ang isa pang CSU-Carig graduate.",
+   "url": "https://mb.com.ph/2026/12/13/from-average-student-to-no-1-tuguegarao-lass-tops-agriculture-biosystems-licensure-exam-with-9436-rating",
+   "slug": "dating-average-student-no-1-sa-agricultural-engineers-board-s177",
+   "added": "2026-12-15T07:58:43+08:00"
+  },
   {
    "id": "s166",
    "date": "2026-12-14",
@@ -2456,179 +2642,6 @@
    "region": "Rizal",
    "slug": "bagong-5-44-b-water-plant-sa-antipolo-para-s057",
    "added": "2026-12-03T12:56:46+08:00"
-  },
-  {
-   "id": "s058",
-   "date": "2026-12-03",
-   "category": "Arts",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "Repertory Philippines, 60 taon na: Amadeus at Tinkerbell sa 2027",
-   "summary": "Ipinagdiriwang ng Repertory Philippines ang ika-60 anibersaryo sa season na \"Our Diamond Journey\": ang Amadeus sa REP Eastwood Theater, isang one-day musical revue, at ang bagong original musical na Tinkerbell para sa young audiences.",
-   "url": "https://tribune.net.ph/2026/12/03/rep-turns-60-with-amadeus-broadway-hits-and-tinkerbell",
-   "region": "Quezon City",
-   "when": [
-    {
-     "date": "2027-02-19",
-     "end": "2027-03-07",
-     "what": "Amadeus ng Repertory Philippines sa REP Eastwood Theater",
-     "type": "Event"
-    },
-    {
-     "date": "2027-07-06",
-     "what": "REP@60: A Diamond Celebration, one-day musical revue",
-     "type": "Event"
-    }
-   ],
-   "slug": "repertory-philippines-60-taon-na-amadeus-at-tinkerbell-sa-s058",
-   "added": "2026-12-03T12:56:46+08:00"
-  },
-  {
-   "id": "s049",
-   "date": "2026-12-03",
-   "category": "Health",
-   "sourceType": "news",
-   "source": "The Freeman (Philstar)",
-   "title": "PhilHealth YAKAP sa Cebu: libreng konsulta, lab at gamot",
-   "summary": "Hinihikayat ng PhilHealth-7 ang lahat ng members na magpa-register sa YAKAP para sa libreng konsulta, 13 lab tests at gamot hanggang ₱20,000 kada taon. Accredited YAKAP providers na ang lahat ng rural health units sa Cebu province.",
-   "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/03/2574299/philhealth-members-urged-register-under-yakap",
-   "region": "Cebu",
-   "howto": {
-    "steps": [
-     "Para sa lahat ng PhilHealth members, may existing condition man o wala.",
-     "Mag-register sa isang accredited YAKAP provider; accredited na ang lahat ng rural health units sa Cebu province.",
-     "Sa napiling facility, libre ang konsulta (walang limit sa visits) at 13 laboratory procedures.",
-     "Ang resetang gamot, kasama ang maintenance, ay libre hanggang ₱20,000 kada taon sa accredited YAKAP drugstores at GAMOT pharmacies."
-    ],
-    "note": "Walang nakasaad na deadline o hotline sa report; 21 klase ng gamot pa lang ang available ngayon sa YAKAP clinics. Alamin ang detalye sa inyong RHU o sa PhilHealth office.",
-    "links": [
-     {
-      "label": "The Freeman report",
-      "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/03/2574299/philhealth-members-urged-register-under-yakap"
-     }
-    ]
-   },
-   "slug": "philhealth-yakap-sa-cebu-libreng-konsulta-lab-at-gamot-s049",
-   "added": "2026-12-03T08:01:55+08:00"
-  },
-  {
-   "id": "s050",
-   "date": "2026-12-02",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "Bombo Radyo Tuguegarao",
-   "title": "3,000+ trabaho sa DOLE job fair sa Tuguegarao, Dec. 5",
-   "summary": "Mahigit 3,000 bakanteng trabaho mula sa 45 local employers at 5 overseas recruitment agencies ang alok sa job fair ng DOLE Region 2 sa SM City Tuguegarao sa Dec. 5. Kabilang sa may pinakamaraming slots ang casino dealers, nurses, rig operators at service crew.",
-   "url": "https://tuguegarao.bomboradyo.com/dole-region-2-maglulunsad-ng-job-fair-na-may-mahigit-3000-bakanteng-trabaho-sa-pagdiriwang-ng-ika-93-anibersaryo/",
-   "region": "Tuguegarao City",
-   "howto": {
-    "steps": [
-     "Bukas para sa fresh graduates, walang trabaho at gustong magpalit ng career.",
-     "Mag-register online sa jobfair.dolero2.com, kung saan makikita rin ang mga bakanteng posisyon.",
-     "Pumunta sa SM City Tuguegarao sa Dec. 5, 2026; may chance ma-hire on the spot."
-    ],
-    "note": "Hindi nakalista sa report ang oras at kumpletong requirements; magdala ng sapat na kopya ng resume at kumpirmahin sa DOLE Region 2 o Tuguegarao City PESO.",
-    "links": [
-     {
-      "label": "Bombo Radyo Tuguegarao report",
-      "url": "https://tuguegarao.bomboradyo.com/dole-region-2-maglulunsad-ng-job-fair-na-may-mahigit-3000-bakanteng-trabaho-sa-pagdiriwang-ng-ika-93-anibersaryo/"
-     }
-    ]
-   },
-   "slug": "3-000-trabaho-sa-dole-job-fair-sa-tuguegarao-s050",
-   "added": "2026-12-03T08:01:55+08:00",
-   "when": [
-    {
-     "date": "2026-12-05",
-     "what": "DOLE job fair sa SM City Tuguegarao (3,000+ trabaho)"
-    }
-   ]
-  },
-  {
-   "id": "s051",
-   "date": "2026-12-02",
-   "category": "Community",
-   "sourceType": "news",
-   "source": "SunStar Davao",
-   "title": "Davao Pasko Fiesta: Parada sa Pasko at 50 banda sa Dec. 6",
-   "summary": "Tampok sa Pasko Fiesta ng Davao City ang Banda Dasig na may 50 contingents at ang Parada sa Pasko sa downtown sa Linggo, Dec. 6. May Koro finals sa Dec. 13, Pasko Fiesta Run sa Dec. 20 at libreng perya sa Rizal Park hanggang Dec. 25.",
-   "url": "https://www.sunstar.com.ph/davao/davao-city-announces-road-closures-for-pasko-fiesta-parade",
-   "region": "Davao City",
-   "slug": "davao-pasko-fiesta-parada-sa-pasko-at-50-banda-s051",
-   "added": "2026-12-03T08:01:55+08:00",
-   "when": [
-    {
-     "date": "2026-12-06",
-     "what": "Parada sa Pasko at Banda Dasig, Davao Pasko Fiesta"
-    },
-    {
-     "date": "2026-12-13",
-     "what": "Davao Pasko Fiesta: Koro finals"
-    },
-    {
-     "date": "2026-12-20",
-     "what": "Davao Pasko Fiesta Run"
-    }
-   ]
-  },
-  {
-   "id": "s052",
-   "date": "2026-12-02",
-   "category": "Community",
-   "sourceType": "news",
-   "source": "SunStar Davao",
-   "title": "Pamaskong Handog para sa Davao kids, ika-10 taon na",
-   "summary": "Sinimulan ng Davao City Police Office ang ika-10 taon ng Pamaskong Handog: Alay sa Kabataan, kung saan mamimigay ng regalo at food boxes ang 20 police stations sa mga batang nasa liblib na komunidad. Magtatapos ito sa Dec. 18 sa upland communities ng Paquibato District.",
-   "url": "https://www.sunstar.com.ph/davao/dcpo-launches-10th-christmas-gift-giving-for-kids",
-   "region": "Davao City",
-   "slug": "pamaskong-handog-para-sa-davao-kids-ika-10-taon-s052",
-   "added": "2026-12-03T08:01:55+08:00",
-   "when": [
-    {
-     "date": "2026-12-18",
-     "what": "Huling Pamaskong Handog ng DCPO sa Paquibato District",
-     "type": "Event"
-    }
-   ]
-  },
-  {
-   "id": "s053",
-   "date": "2026-12-02",
-   "category": "Jobs & Economy",
-   "sourceType": "gov",
-   "source": "Philippine News Agency",
-   "title": "₱4.1-M farm at fishing inputs para sa Negros Occidental farmers",
-   "summary": "Namahagi ang Negros Occidental provincial government ng ₱4.1 million na farm tools, binhi, fertilizer, feeds at fishing inputs sa halos 1,800 members ng farmer at fisherfolk associations. Tulong ito para makabangon sila mula sa mga kalamidad at El Niño.",
-   "url": "https://www.pna.gov.ph/article/negocc-farmers-get-p4-m-agro-fishery-inputs",
-   "region": "Negros Occidental",
-   "slug": "4-1-m-farm-at-fishing-inputs-para-sa-s053",
-   "added": "2026-12-03T08:01:55+08:00"
-  },
-  {
-   "id": "s054",
-   "date": "2026-12-02",
-   "category": "Education",
-   "sourceType": "gov",
-   "source": "Philippine News Agency",
-   "title": "Bagong TVET training center sa APECO, Casiguran, Aurora",
-   "summary": "Binuksan ang AuHarvest Training and Assessment Center, ang unang locator sa APECO sa Casiguran, Aurora. Target nitong magsimula ngayong Disyembre ang klase sa electronics at computer servicing para sa unang 50 TVET students, para hindi na kailangang lumuwas ng Maynila ang mga taga-roon.",
-   "url": "https://www.pna.gov.ph/article/apeco-based-tvet-provider-eyes-initial-50-studes-this-month",
-   "region": "Aurora",
-   "slug": "bagong-tvet-training-center-sa-apeco-casiguran-aurora-s054",
-   "added": "2026-12-03T08:01:55+08:00"
-  },
-  {
-   "id": "s055",
-   "date": "2026-12-02",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "SM Nuvali, bukas na: pinakamalaking mall sa Laguna",
-   "summary": "Binuksan ng SM Prime ang SM Nuvali sa Santa Rosa, Laguna, ang ika-91 mall nito sa bansa at pinakamalaki sa probinsya. May one-hectare indoor garden, IMAX cinema, library na may 10,000+ books, at solar panels at EV charging.",
-   "url": "https://tribune.net.ph/2026/12/02/sm-prime-bets-on-south-luzon-with-opening-of-largest-laguna-mall",
-   "region": "Santa Rosa, Laguna",
-   "slug": "sm-nuvali-bukas-na-pinakamalaking-mall-sa-laguna-s055",
-   "added": "2026-12-03T08:01:55+08:00"
   }
  ]
 }
