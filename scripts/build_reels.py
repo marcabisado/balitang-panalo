@@ -102,7 +102,7 @@ def slide_outro(line1="I-follow ang Balitang Panalo", line2="para sa araw-araw n
     # on the sunrise end-screen background (assets/bg/end-v.jpg).
     from style import shade, serif, wordmark, bebas, GOLD
     img, d = base(key="end", dim=0.25)
-    shade(img, 0, 300, 0.5, 0.0); shade(img, 470, H, 0.25, 0.6); d = ImageDraw.Draw(img)
+    shade(img, 0, 300, 0.5, 0.0); shade(img, 360, H, 0.0, 0.6); d = ImageDraw.Draw(img)
     def center(text, f, y, fill):
         d.text(((W - d.textlength(text, font=f)) / 2, y), text, font=f, fill=fill)
     bw = d.textlength("BALITANG PANALO", font=bebas(48)) + 48 * 0.7
