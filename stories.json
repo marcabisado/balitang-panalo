@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:40:00+08:00",
+ "updated": "2026-12-15T13:20:00+08:00",
  "weekly": {
   "label": "Dec 14–20, 2026",
   "top": [
@@ -16,6 +16,61 @@
   ]
  },
  "stories": [
+  {
+   "id": "s178",
+   "date": "2026-12-15",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "PhilHealth YAKAP: 135 na libreng gamot simula Jan. 1, 2027",
+   "summary": "Lalaki pa ang listahan ng libreng gamot sa YAKAP ng PhilHealth: 135 na simula Jan. 1, 2027, kasama ang gamot sa hypertension at puso, diabetes at iba pang metabolic conditions, family planning at TB. Makukuha ito sa accredited YAKAP clinics, at hanggang ₱20,000 kada taon ang sagot ng GAMOT program.",
+   "url": "https://tribune.net.ph/2026/12/15/philhealth-expands-free-medicine-coverage-to-135-drugs-in-2027",
+   "when": [
+    {
+     "date": "2027-01-01",
+     "what": "135 na ang libreng gamot sa PhilHealth YAKAP/GAMOT",
+     "type": "Benefits"
+    }
+   ],
+   "howto": {
+    "steps": [
+     "Para sa PhilHealth members at dependents nila, lalo na ang may chronic illness gaya ng hypertension, diabetes, asthma at sakit sa puso.",
+     "Magpa-check-up sa accredited YAKAP clinic; doon dumadaan ang libreng konsulta, lab tests, cancer screening at gamot.",
+     "Hanggang ₱20,000 kada taon ang sagot ng GAMOT program sa gamot, kaya wala na kayong babayaran hanggang sa limit na iyon.",
+     "Simula Jan. 1, 2027, puwede nang i-claim ang mga bagong dagdag na gamot sa 135-drug list."
+    ],
+    "note": "Hindi sinabi sa mga report ang registration steps; tingnan ang PhilHealth Gabay ng Balitang Panalo o tumawag sa PhilHealth hotline (02) 866-225-88 para makasiguro.",
+    "links": [
+     {
+      "label": "Daily Tribune: 135 libreng gamot sa YAKAP",
+      "url": "https://tribune.net.ph/2026/12/15/philhealth-expands-free-medicine-coverage-to-135-drugs-in-2027"
+     },
+     {
+      "label": "Pilipino Star Ngayon: GAMOT, hanggang ₱20,000",
+      "url": "https://www.philstar.com/pilipino-star-ngayon/bansa/2026/12/15/2576892/philhealth-benefits-samantalahin-pangulong-marcos"
+     },
+     {
+      "label": "Gabay: PhilHealth YAKAP",
+      "url": "https://balita.dunong.org/gabay/philhealth.html"
+     }
+    ]
+   },
+   "slug": "philhealth-yakap-135-na-libreng-gamot-simula-jan-1-s178",
+   "added": "2026-12-15T12:59:14+08:00"
+  },
+  {
+   "id": "s179",
+   "date": "2026-12-15",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "title": "Maynila: 1,000 residente, tig-₱5,000 na puhunan para sa negosyo",
+   "summary": "Tig-₱5,000 na dagdag-puhunan ang natanggap ng 1,000 residente ng Maynila para makapagsimula ng negosyo o makabili ng gamit sa kabuhayan nila. Sila ang ikatlong batch ng Kaagapay sa Kabuhayan, sa ilalim ng Capital Assistance Program ng Manila Department of Social Welfare.",
+   "url": "https://mb.com.ph/2026/12/15/1000-manilenos-get-p5000-each-to-start-expand-small-businesses",
+   "region": "Manila",
+   "slug": "maynila-1-000-residente-tig-5-000-na-puhunan-s179",
+   "added": "2026-12-15T12:59:14+08:00"
+  },
   {
    "id": "s170",
    "date": "2026-12-14",
@@ -2617,31 +2672,6 @@
    "region": "Iloilo",
    "slug": "iloilo-youth-mental-health-program-prime-time-dinala-sa-s066",
    "added": "2026-12-04T07:58:21+08:00"
-  },
-  {
-   "id": "s059",
-   "date": "2026-12-03",
-   "category": "Benefits",
-   "sourceType": "news",
-   "source": "Infinite Radio Calbayog",
-   "title": "DSWD: ₱10K Tuloy Kolehiyo at Tuloy Trabaho para sa 4Ps students",
-   "summary": "Pinalawig ng DSWD ang tulong sa qualified 4Ps students pagkatapos ng senior high: ₱10,000 Tuloy Kolehiyo para sa papasok sa college, ₱5,000 Tuloy Aral para sa undergraduate, diploma at TVET students, at ₱10,000 Tuloy Trabaho para sa graduates na maghahanap ng trabaho o magnenegosyo.",
-   "url": "https://ircalbayog.com/tulong-sa-4ps-students-pinalawig-ng-dswd/",
-   "slug": "dswd-10k-tuloy-kolehiyo-at-tuloy-trabaho-para-sa-s059",
-   "added": "2026-12-03T14:08:04+08:00"
-  },
-  {
-   "id": "s057",
-   "date": "2026-12-03",
-   "category": "Infrastructure",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "Bagong ₱5.44-B water plant sa Antipolo, para sa 1M+ residents",
-   "summary": "Pinasinayaan ang Kaysakat Water Treatment Plant sa San Jose, Antipolo City, na kumukuha ng tubig sa Wawa Dam. Kapag full capacity na, dagdag na 220 million liters kada araw ito sa East Zone at aabot sa mahigit isang milyong residents ng Antipolo at karatig-bayan sa Rizal.",
-   "url": "https://tribune.net.ph/2026/12/03/marcos-inaugurates-544b-antipolo-water-treatment-plant-ahead-el-ni%C3%B1o",
-   "region": "Rizal",
-   "slug": "bagong-5-44-b-water-plant-sa-antipolo-para-s057",
-   "added": "2026-12-03T12:56:46+08:00"
   }
  ]
 }

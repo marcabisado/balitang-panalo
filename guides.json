@@ -792,6 +792,7 @@
       "Cancer screening tests para sa breast, liver, lung at colorectal cancer, gaya ng mammography, ultrasound, colonoscopy at low-dose chest CT.",
       "Libreng gamot (75 na gamot) sa ilalim ng GAMOT package, hanggang ₱20,000 kada tao kada taon, sa accredited GAMOT pharmacies.",
       "Dagdag sa GAMOT list ang ilang first-line anti-TB drugs (DS-TB), at hindi ito binabawas sa ₱20,000 na taunang limit (PhilHealth Circular 2026-0018).",
+      "Simula Jan. 1, 2027, magiging 135 na ang libreng gamot sa YAKAP/GAMOT list, kasama ang anti-infectives, antithrombotics, gamot sa hypertension at puso, endocrine at metabolic drugs, family planning medicines at first-line anti-TB drugs (PhilHealth Circular 2026-0025).",
       "Kailangan ng rekomendasyon o reseta ng YAKAP doctor bago ang lab tests at gamot."
      ],
      "sources": [
@@ -810,6 +811,10 @@
       {
        "label": "Daily Tribune: YAKAP transfers, GAMOT at No Balance Billing (Dec 2026)",
        "url": "https://tribune.net.ph/2026/12/12/doh-philhealth-expand-primary-care-medicine-and-zero-billing-coverage"
+      },
+      {
+       "label": "Daily Tribune: 135 libreng gamot simula Jan. 1, 2027 (Dec 15, 2026)",
+       "url": "https://tribune.net.ph/2026/12/15/philhealth-expands-free-medicine-coverage-to-135-drugs-in-2027"
       }
      ]
     },
