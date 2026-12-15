@@ -38,6 +38,7 @@ import json, os, html, sys
 from datetime import date, datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from site_chrome import head as site_head, header as site_header, footer as site_footer
 from share import JS as SHARE_JS, bar as share_bar
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://balita.dunong.org"
@@ -222,15 +223,15 @@ def page(path, title, desc, body, css, up="../", ld=None):
 <meta name="description" content="{e(desc)}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Balitang Panalo"><meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/assets/top10-latest.png">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet"><style>h1,h2,h3{font-family:Outfit,Archivo,system-ui,sans-serif}</style>{ldj}
+{site_head()}{ldj}
 <style>{css}
 {EXTRA_CSS}</style><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "1e44b1f675a64f3a876abb4aa68a72d7"}}'></script><!-- End Cloudflare Web Analytics --></head><body>
-<header><a href="{up}">☀ Balitang Panalo</a><span class="soc"><a class="fb" href="https://www.facebook.com/profile.php?id=61596695147756" rel="noopener">Facebook</a> <a class="fb" href="https://www.tiktok.com/@balitang.panalo" rel="noopener">TikTok</a> <a class="fb" href="https://www.youtube.com/@BalitangPanalo" rel="noopener">YouTube</a> <a class="fb" href="https://www.instagram.com/balitangpanalo/" rel="noopener">Instagram</a></span></header>
+{site_header()}
 <main>{body}
 {share_bar(url, title)}
 <section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script></section>
 <p><a href="{up}{DIR}/">Lahat ng gabay</a> · <a href="{up}kalendaryo/">Kalendaryo</a> · <a href="{up}">← Lahat ng good news</a></p></main>
-{SHARE_JS}<footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · <a href="{up}tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="{up}tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a> · <a href="{up}privacy.html">Privacy policy</a></footer>
+{SHARE_JS}{site_footer()}
 </body></html>
 """
 
@@ -313,3 +314,4 @@ if __name__ == "__main__":
     from build_pages import CSS
     st = json.load(open(os.path.join(ROOT, "stories.json"), encoding="utf-8"))["stories"]
     build(st, CSS)
+    from site_chrome import chrome_all; chrome_all()

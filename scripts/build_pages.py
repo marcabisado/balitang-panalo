@@ -17,6 +17,7 @@
 import json, os, re, sys, unicodedata, html, glob
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from share import CSS as SHARE_CSS, JS as SHARE_JS, bar as share_bar
+from site_chrome import head as site_head, header as site_header, footer as site_footer, chrome_all
 from datetime import datetime, timezone, timedelta
 from email.utils import format_datetime
 from xml.sax.saxutils import escape as xesc
@@ -62,26 +63,20 @@ def meta_links(s, up):
     reg = f'<a href="{up}lugar/{tslug(s["region"])}.html">{e(s["region"])}</a>' if s.get("region") else ""
     return cat, date, reg
 
-CSS = """.nlbox{margin:28px 0}:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a2c);--ink:light-dark(#0f2a4a,#eef3f9);--soft:light-dark(#4a5d75,#a9b8cb);--sun:#ffc93c;--line:light-dark(#e3e8ef,#22364f);--chip:light-dark(#f2f5f9,#1a2e47);--coral:#e8553d}
-*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif}
-a{color:inherit}header{background:var(--sun);color:#0f2a4a;padding:18px max(5vw,16px)}header{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}header a{font-weight:800;text-decoration:none;font-size:20px}header a.fb{font-size:15px;background:#0f2a4a;color:#fff;border-radius:10px;padding:10px 14px}
-main{max-width:760px;margin:0 auto;padding:32px max(5vw,16px) 48px}.meta{font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:6px 14px}
-.cat{font-weight:700;color:var(--ink)}.new{background:var(--coral);color:#fff;border-radius:6px;padding:1px 7px;font-weight:700;font-size:12px;letter-spacing:.04em;align-self:center}.new[hidden]{display:none}.meta a{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}.meta a:hover{text-decoration-color:currentColor}
-.list{list-style:none;padding:0;margin:0}.list li{padding:16px 0;border-bottom:1px solid var(--line)}.list h2{font-size:21px;line-height:1.25;margin:6px 0}.list p{margin:0}.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}.tags a{display:inline-block;padding:8px 14px;border-radius:999px;background:var(--chip);border:1px solid var(--line);text-decoration:none;font-weight:600}h1{font-size:clamp(30px,5vw,42px);line-height:1.1;margin:10px 0 16px;text-wrap:balance}
-.sum{font-size:19px}.box{border:1px solid var(--line);background:var(--chip);border-radius:14px;padding:18px 20px;margin:28px 0}
-.box h2{margin:0 0 10px;font-size:22px}.box ol{margin:0;padding-left:22px}.box li{margin-bottom:8px}.note{color:var(--soft);font-size:15px}
-.follow{display:flex;flex-wrap:wrap;gap:8px}.soc{display:flex;flex-wrap:wrap;gap:6px}.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--coral);color:#fff;font-weight:700;text-decoration:none}
-.rel{border-top:3px solid var(--ink);margin-top:36px;padding-top:12px}.rel h2{font-size:20px;margin:0 0 8px}.rel ul{list-style:none;padding:0;margin:0}
-.rel li{padding:10px 0;border-bottom:1px solid var(--line)}""" + SHARE_CSS + """footer{border-top:1px solid var(--line);padding:20px max(5vw,16px);font-size:14px;color:var(--soft);text-align:center}"""
+# The look of every page lives in assets/site.css, written by scripts/site.py. CSS stays here (empty)
+# because build_guides, build_exams and build_calendar add their own page rules after it.
+CSS = ""
+from style import BG_FOR_CAT
+from site_chrome import card as site_card, thumb as site_thumb, bg_key, cat_colors
 
-def story_page(s, related, guide=None):
+def story_page(s, related, guide=None, newer=None, older=None):
     url = f"{SITE}/kuwento/{s['slug']}.html"
     img = f"{SITE}/assets/story-{s['id']}.png"
     desc = s["summary"][:300]
     h = s.get("howto") or {}
     howto = ""
     if h.get("steps"):
-        howto = ('<section class="box"><h2>Paano i-claim</h2><ol>' + "".join(f"<li>{e(x)}</li>" for x in h["steps"]) + "</ol>"
+        howto = ('<section class="box how" id="paano"><h2>Paano i-claim</h2><ol>' + "".join(f"<li>{e(x)}</li>" for x in h["steps"]) + "</ol>"
                  + (f'<p class="note">{e(h["note"])}</p>' if h.get("note") else "")
                  + ("<p class=\"note\">Sources: " + " · ".join(f'<a href="{e(safe(l.get("url")))}" rel="noopener">{e(l.get("label"))}</a>' for l in h.get("links", [])) + "</p>" if h.get("links") else "")
                  + "</section>")
@@ -90,6 +85,10 @@ def story_page(s, related, guide=None):
           "author": {"@type": "Organization", "name": "Balitang Panalo", "url": SITE + "/tungkol.html"},
           "publisher": {"@type": "Organization", "name": "Balitang Panalo", "url": SITE + "/", "sameAs": [FB, TT, YT, IG]},
           "isBasedOn": safe(s.get("url"))}
+    bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Balitang Panalo", "item": SITE + "/"},
+          {"@type": "ListItem", "position": 2, "name": s.get("category") or "Balita", "item": f"{SITE}/kategorya/{tslug(s.get('category'))}.html"},
+          {"@type": "ListItem", "position": 3, "name": s["title"]}]}
     cat, date, reg = meta_links(s, "../")
     whens = [w for w in (s.get("when") or []) if w.get("date")]
     dates = ""
@@ -100,7 +99,22 @@ def story_page(s, related, guide=None):
         dates = ('<section class="box"><h2>📅 Mga petsang dapat tandaan</h2><ul>' + "".join(
             f"<li><b>{e(wd(w))}</b>: {e(w.get('what') or s['title'])}</li>" for w in whens)
             + '</ul><p class="note"><a href="../kalendaryo/">Tingnan ang buong kalendaryo: holidays, long weekends, payouts at events →</a></p></section>')
-    rel = "".join(f'<li><a href="{e(r["slug"])}.html">{e(r["title"])}</a></li>' for r in related)
+    rel = "".join(site_card(r, list_meta(r), summary=False, img=False) for r in related)
+    key = bg_key(s); bgc, fg = cat_colors(s.get("category"))
+    ban = (f'<div class="sban"><img src="/assets/bg/web/{key}.jpg" alt="" width="800" height="450">'
+           f'<span class="sc-cat" style="--cc:{bgc};--cf:{fg}">{e(s.get("category"))}</span>'
+           + ('<a class="sban-how" href="#paano">May Paano i-claim ↓</a>' if h.get("steps") else "") + '</div>')
+    pn = ""
+    if newer or older:
+        pn = ('<nav class="pn" aria-label="Iba pang kuwento">'
+              + (f'<a class="pv" href="{e(newer["slug"])}.html"><small>← Mas bagong kuwento</small><b>{e(newer["title"])}</b></a>' if newer else "")
+              + (f'<a class="nx" href="{e(older["slug"])}.html"><small>Susunod na kuwento →</small><b>{e(older["title"])}</b></a>' if older else "")
+              + '</nav>')
+    save_js = ("<script>(function(){var b=document.querySelector('[data-save]');if(!b)return;var k='mb-saved',id=b.dataset.save;"
+               "function get(){try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(e){return[]}}"
+               "function paint(){var on=get().indexOf(id)>=0;b.setAttribute('aria-pressed',on);b.lastChild.textContent=on?' Saved':' I-save'}"
+               "b.onclick=function(){var a=get(),i=a.indexOf(id);i>=0?a.splice(i,1):a.push(id);try{localStorage.setItem(k,JSON.stringify(a))}catch(e){}paint();"
+               "var n=document.querySelector('.bp-n');if(n){n.textContent=a.length;n.hidden=!a.length}};paint()})()</script>")
     return f"""<!DOCTYPE html>
 <html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/assets/icon-192.png?v=dl"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=dl"><meta name="robots" content="max-image-preview:large">
 <title>{e(s['title'])} | Balitang Panalo</title>
@@ -108,47 +122,54 @@ def story_page(s, related, guide=None):
 <meta property="og:type" content="article"><meta property="og:site_name" content="Balitang Panalo">
 <meta property="og:title" content="{e(s['title'])}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{img}"><meta name="twitter:card" content="summary_large_image">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet"><style>h1,h2,h3{font-family:Outfit,Archivo,system-ui,sans-serif}</style>
+{site_head()}
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")}</script>
-<style>{CSS}</style><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "1e44b1f675a64f3a876abb4aa68a72d7"}}'></script><!-- End Cloudflare Web Analytics --></head><body>
-<header><a href="../">☀ Balitang Panalo</a><span class="soc"><a class="fb" href="{FB}" rel="noopener">Facebook</a> <a class="fb" href="{TT}" rel="noopener">TikTok</a> <a class="fb" href="{YT}" rel="noopener">YouTube</a> <a class="fb" href="{IG}" rel="noopener">Instagram</a></span></header>
+<script type="application/ld+json">{json.dumps(bc, ensure_ascii=False).replace("<", "\\u003c")}</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "1e44b1f675a64f3a876abb4aa68a72d7"}}'></script><!-- End Cloudflare Web Analytics --></head><body>
+{site_header()}
 <main><article>
+<nav class="bc" aria-label="Breadcrumb"><a href="../">Balita</a><span aria-hidden="true">›</span><a href="../kategorya/{tslug(s.get("category"))}.html">{e(s.get("category"))}</a></nav>
+{ban}
 <div class="meta">{new_tag(s)}{cat}<span>Ni <a href="../tungkol.html">Balitang Panalo</a></span><span>{date}</span>{f"<span>{reg}</span>" if reg else ""}<span>Source: {e(s.get('source'))}</span></div>
 <h1>{e(s['title'])}</h1>
-<p class="sum">{e(s['summary'])}</p>
+<p class="lede">{e(s['summary'])}</p>
+<div class="acts"><a class="btn navy" href="{e(safe(s.get('url')))}" rel="noopener">Basahin ang buong report sa {e(s.get('source'))} ↗</a><button type="button" class="btn line savebtn" data-save="{e(s['id'])}" aria-pressed="false"><span aria-hidden="true">♥</span> I-save</button></div>
 {howto}{dates}{f'<section class="box"><h2>📘 Buong gabay</h2><p>Kailan, sino ang qualified at paano: <a href="../gabay/{e(guide[0])}.html"><b>{e(guide[1])}</b> →</a></p></section>' if guide else ""}
-<p><a class="btn" href="{e(safe(s.get('url')))}" rel="noopener">Basahin ang buong report sa {e(s.get('source'))}</a></p>
 {share_bar(url, s['title'])}
+{pn}
 </article>
-{f'<section class="rel"><h2>Iba pang {e(s.get("category"))} na balita</h2><ul>{rel}</ul><p><a href="../kategorya/{tslug(s.get("category"))}.html">Tingnan lahat ng {e(s.get("category"))} na balita →</a></p></section>' if rel else ""}
+{f'<section class="rel"><h2>Iba pang {e(s.get("category"))} na balita</h2><div class="cards two">{rel}</div><p><a href="../kategorya/{tslug(s.get("category"))}.html"><b>Tingnan lahat ng {e(s.get("category"))} na balita →</b></a></p></section>' if rel else ""}
 <section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script><script>(function(s){{function c(){{s.style.display='';var v=[].some.call(s.children,function(n){{return n.tagName!=='SCRIPT'&&n.offsetHeight>0}});s.style.display=v?'':'none'}}setTimeout(c,4000);new MutationObserver(function(){{setTimeout(c,300)}}).observe(s,{{childList:true,subtree:true}})}})(document.currentScript.closest('section')||document.currentScript.parentNode)</script></section>
-<section class="box"><h2>Gusto mo pa ng good news?</h2><p>I-follow ang Balitang Panalo sa Facebook, TikTok, YouTube o Instagram para sa Top 10 tuwing Lunes at mga bagong &quot;Paano i-claim&quot; guide.</p><p class="follow"><a class="btn" href="{FB}" rel="noopener">Facebook</a> <a class="btn" href="{TT}" rel="noopener">TikTok</a> <a class="btn" href="{YT}" rel="noopener">YouTube</a> <a class="btn" href="{IG}" rel="noopener">Instagram</a></p></section>
-<p><a href="../">← Lahat ng good news</a></p></main>{NEW_JS}{SHARE_JS}
-<footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · Bagong sulat ang summary; ang buong kuwento ay nasa source. · <a href="../tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="../tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a> · <a href="../privacy.html">Privacy policy</a></footer>
+<section class="box follow-box"><h2>Gusto mo pa ng good news?</h2><p>I-follow ang Balitang Panalo para sa araw-araw na Top 10 at mga bagong &quot;Paano i-claim&quot; guide.</p><p class="follow"><a class="btn" href="{FB}" rel="noopener">Facebook</a> <a class="btn" href="{TT}" rel="noopener">TikTok</a> <a class="btn" href="{YT}" rel="noopener">YouTube</a> <a class="btn" href="{IG}" rel="noopener">Instagram</a></p></section>
+</main>{NEW_JS}{SHARE_JS}{save_js}
+{site_footer()}
 </body></html>
 """
 
-def list_page(path, title, h1, intro, items, up="../", index=True, extra=""):
+def list_meta(x, up="../"):
+    c, d, r = meta_links(x, up)
+    return f'{new_tag(x)}{c}<span>{e(x.get("source"))}</span><span>{d}</span>' + (f"<span>{r}</span>" if r else "")
+
+def list_page(path, title, h1, intro, items, up="../", index=True, extra="", crumb=None, photo=None):
+    """photo: a background key (one topic's page): the photo goes in the page header, the cards go without photos."""
     url = f"{SITE}/{path}"
-    lis = "".join(
-        (lambda c, d, r: f'<li><div class="meta">{new_tag(x)}{c}<span>{d}</span>{f"<span>{r}</span>" if r else ""}<span>{e(x.get("source"))}</span></div>'
-         f'<h2><a href="{up}kuwento/{e(x["slug"])}.html">{e(x["title"])}</a></h2><p>{e(x["summary"])}</p></li>')(*meta_links(x, up))
-        for x in items)
-    body = f'<ul class="list">{lis}</ul>' if items else '<p>Wala pang kuwento rito.</p>'
+    body = (f'<p class="count">{len(items)} na kuwento, pinakabago muna</p><div class="cards">' + "".join(site_card(x, list_meta(x, up), img=not photo) for x in items) + "</div>") if items else ""
+    cr = crumb or '<a href="/">Balitang Panalo</a> › <a href="/kategorya/">Topics</a>'
     return f"""<!DOCTYPE html>
 <html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/assets/icon-192.png?v=dl"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=dl">{"" if index else '<meta name="robots" content="noindex,follow">'}
 <title>{e(title)} | Balitang Panalo</title>
 <meta name="description" content="{e(intro)}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Balitang Panalo"><meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(intro)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/assets/top10-latest.png">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet"><style>h1,h2,h3{font-family:Outfit,Archivo,system-ui,sans-serif}</style>
-<style>{CSS}</style><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "1e44b1f675a64f3a876abb4aa68a72d7"}}'></script><!-- End Cloudflare Web Analytics --></head><body>
-<header><a href="{up}">☀ Balitang Panalo</a><span class="soc"><a class="fb" href="{FB}" rel="noopener">Facebook</a> <a class="fb" href="{TT}" rel="noopener">TikTok</a> <a class="fb" href="{YT}" rel="noopener">YouTube</a> <a class="fb" href="{IG}" rel="noopener">Instagram</a></span></header>
-<main><h1>{e(h1)}</h1><p class="sum">{e(intro)}</p>{extra}
+{site_head()}
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "1e44b1f675a64f3a876abb4aa68a72d7"}}'></script><!-- End Cloudflare Web Analytics --></head><body>
+{site_header("topics")}
+<div class="phero{' photo' if photo else ''}"{f' style="--ph:url(/assets/bg/web/{photo}.jpg)"' if photo else ''}><div class="in"><p class="crumb">{cr}</p><h1>{e(h1)}</h1><p>{e(intro)}</p></div></div>
+<main class="wide">{extra}
 {body}
 <section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script><script>(function(s){{function c(){{s.style.display='';var v=[].some.call(s.children,function(n){{return n.tagName!=='SCRIPT'&&n.offsetHeight>0}});s.style.display=v?'':'none'}}setTimeout(c,4000);new MutationObserver(function(){{setTimeout(c,300)}}).observe(s,{{childList:true,subtree:true}})}})(document.currentScript.closest('section')||document.currentScript.parentNode)</script></section>
-<p><a href="{up}kategorya/">Lahat ng topics</a> · <a href="{up}lugar/">Lahat ng lugar</a> · <a href="{up}">← Lahat ng good news</a></p></main>{NEW_JS}
-<footer>Balitang Panalo · Araw-araw na good news para sa bawat Pilipino · <a href="{up}tungkol.html">Tungkol sa amin at pamantayan</a> · <a href="{up}privacy.html">Privacy policy</a></footer>
+<p class="acts"><a class="btn line sm" href="{up}kategorya/">Lahat ng topics</a><a class="btn line sm" href="{up}lugar/">Lahat ng lugar</a><a class="btn navy sm" href="{up}">← Lahat ng good news</a></p></main>{NEW_JS}
+{site_footer()}
 </body></html>
 """
 
@@ -186,25 +207,28 @@ def build_lists(srt):
         n = names["kategorya"][k]
         open(os.path.join(ROOT, "kategorya", f"{k}.html"), "w", encoding="utf-8").write(list_page(
             f"kategorya/{k}.html", f"{n} na good news", n,
-            f"Lahat ng {n} na good news para sa bawat Pilipino, pinakabago muna ({len(items)} na kuwento).", items))
+            f"Lahat ng {n} na good news para sa bawat Pilipino, pinakabago muna ({len(items)} na kuwento).", items,
+            photo=BG_FOR_CAT.get(n, "inspiring")))
         out.append(f"kategorya/{k}.html")
     for k, items in groups["lugar"].items():
         n = names["lugar"][k]
         open(os.path.join(ROOT, "lugar", f"{k}.html"), "w", encoding="utf-8").write(list_page(
             f"lugar/{k}.html", f"Good news mula sa {n}", f"Good news mula sa {n}",
-            f"Lahat ng good news mula sa {n}, pinakabago muna ({len(items)} na kuwento).", items))
+            f"Lahat ng good news mula sa {n}, pinakabago muna ({len(items)} na kuwento).", items,
+            crumb='<a href="/">Balitang Panalo</a> › <a href="/lugar/">Lugar</a>'))
         out.append(f"lugar/{k}.html")
     for k, items in groups["petsa"].items():
         open(os.path.join(ROOT, "petsa", f"{k}.html"), "w", encoding="utf-8").write(list_page(
             f"petsa/{k}.html", f"Good news noong {fmt_date(k)}", f"Good news noong {fmt_date(k)}",
-            f"Lahat ng good news na lumabas noong {fmt_date(k)} ({len(items)} na kuwento).", items, index=False))
+            f"Lahat ng good news na lumabas noong {fmt_date(k)} ({len(items)} na kuwento).", items, index=False,
+            crumb='<a href="/">Balitang Panalo</a> › Petsa'))
     # hub pages
     for kind, label, intro in (("kategorya", "Lahat ng topics", "Pumili ng topic para makita ang lahat ng good news dito."),
                                ("lugar", "Lahat ng lugar", "Pumili ng lungsod o probinsya para makita ang good news mula roon.")):
         keys = sorted(groups[kind], key=lambda k: names[kind][k].lower())
         tags = '<ul class="tags">' + "".join(f'<li><a href="{k}.html">{e(names[kind][k])} ({len(groups[kind][k])})</a></li>' for k in keys) + "</ul>"
         open(os.path.join(ROOT, kind, "index.html"), "w", encoding="utf-8").write(
-            list_page(f"{kind}/", f"{label} — Balitang Panalo", label, intro, [], extra=tags).replace("<p>Wala pang kuwento rito.</p>", ""))
+            list_page(f"{kind}/", label, label, intro, [], extra=tags, crumb='<a href="/">Balitang Panalo</a>'))
         out.append(f"{kind}/")
     return out
 
@@ -217,6 +241,7 @@ def main():
             s["slug"] = slugify(s["title"], s["id"])
         if not s.get("added"):
             s["added"] = datetime.now(MNL).replace(microsecond=0).isoformat()
+        s["bg"] = bg_key(s)   # which themed photo the website shows for this story (assets/bg/web/<bg>.jpg)
     json.dump(data, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     os.makedirs(os.path.join(ROOT, "kuwento"), exist_ok=True)
     srt = sorted(stories, key=lambda s: s["date"], reverse=True)
@@ -231,14 +256,15 @@ def main():
     import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from build_guides import guide_of
     gmap = guide_of(stories)
-    for s in stories:
+    for i, s in enumerate(srt):
         related = [r for r in srt if r["id"] != s["id"] and r.get("category") == s.get("category")][:4]
-        open(os.path.join(ROOT, "kuwento", f"{s['slug']}.html"), "w", encoding="utf-8").write(story_page(s, related, gmap.get(s["id"])))
+        newer = srt[i - 1] if i > 0 else None
+        older = srt[i + 1] if i + 1 < len(srt) else None
+        open(os.path.join(ROOT, "kuwento", f"{s['slug']}.html"), "w", encoding="utf-8").write(story_page(s, related, gmap.get(s["id"]), newer, older))
     # pre-rendered list in index.html (replaced by the live list when JavaScript runs)
     ip = os.path.join(ROOT, "index.html"); ih = open(ip, encoding="utf-8").read()
     SHOW = 30   # newest 30 as cards; the rest go under "Iba pang balita" (same as the live list)
-    items = "".join((lambda c, d, r: f'<article class="card"><div class="row">{new_tag(s)}{c}<span>{e(s.get("source"))}</span><span>{d}</span>{f"<span>{r}</span>" if r else ""}</div>')(*meta_links(s, "")) +
-                    f'<h3><a href="kuwento/{e(s["slug"])}.html">{e(s["title"])}</a></h3><p class="sum">{e(s["summary"])}</p></article>' for s in srt[:SHOW])
+    items = "".join(site_card(s, list_meta(s, "")) for s in srt[:SHOW])
     rest = srt[SHOW:]
     older = ("" if not rest else f'<details class="older"><summary>Iba pang balita ({len(rest)})</summary><ul>' + "".join(
         (lambda c, d, r: f'<li><div class="row">{new_tag(s)}{c}<span>{e(s.get("source"))}</span><span>{d}</span>{f"<span>{r}</span>" if r else ""}</div>'
@@ -254,6 +280,10 @@ def main():
     ih = re.sub(r"<!--STATIC-->.*?<!--/STATIC-->", lambda m: "<!--STATIC-->" + items + "<!--/STATIC-->", ih, flags=re.S)
     ih = re.sub(r"<!--OLDER-->.*?<!--/OLDER-->", lambda m: "<!--OLDER-->" + older + "<!--/OLDER-->", ih, flags=re.S)
     open(ip, "w", encoding="utf-8").write(ih)
+    from home import build_home
+    build_home(ih_path=ip, stories=stories, srt=srt)
+    # the site header, footer and stylesheet on every page (scripts/site_chrome.py)
+    chrome_all(ROOT)
     # "Bahagi ng Dunong" strip linking balita, basa and agapay.dunong.org, on every page (scripts/dunong_family.py)
     from dunong_family import apply_all
     apply_all(ROOT, "balita", skip=("kit/", "google"))

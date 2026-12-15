@@ -56,7 +56,8 @@
     ]
    },
    "slug": "philhealth-yakap-135-na-libreng-gamot-simula-jan-1-s178",
-   "added": "2026-12-15T12:59:14+08:00"
+   "added": "2026-12-15T12:59:14+08:00",
+   "bg": "health"
   },
   {
    "id": "s179",
@@ -69,7 +70,8 @@
    "url": "https://mb.com.ph/2026/12/15/1000-manilenos-get-p5000-each-to-start-expand-small-businesses",
    "region": "Manila",
    "slug": "maynila-1-000-residente-tig-5-000-na-puhunan-s179",
-   "added": "2026-12-15T12:59:14+08:00"
+   "added": "2026-12-15T12:59:14+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s170",
@@ -108,7 +110,8 @@
     ]
    },
    "slug": "sss-15-branches-bukas-na-tuwing-sabado-ncr-branches-s170",
-   "added": "2026-12-15T07:58:43+08:00"
+   "added": "2026-12-15T07:58:43+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s171",
@@ -127,7 +130,8 @@
     }
    ],
    "slug": "big-time-rollback-ngayong-dec-15-diesel-bawas-4-s171",
-   "added": "2026-12-15T07:58:43+08:00"
+   "added": "2026-12-15T07:58:43+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s172",
@@ -162,7 +166,8 @@
     ]
    },
    "slug": "pag-ibig-4ph-sa-dasmarinas-7-140-units-4-s172",
-   "added": "2026-12-15T07:58:43+08:00"
+   "added": "2026-12-15T07:58:43+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s173",
@@ -189,7 +194,8 @@
     ]
    },
    "slug": "libreng-sakay-sa-baboy-cebu-capitol-libre-ang-hatid-s173",
-   "added": "2026-12-15T07:58:43+08:00"
+   "added": "2026-12-15T07:58:43+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s174",
@@ -216,7 +222,8 @@
     ]
    },
    "slug": "libreng-cleft-lip-at-palate-surgery-sa-antique-47-s174",
-   "added": "2026-12-15T07:58:43+08:00"
+   "added": "2026-12-15T07:58:43+08:00",
+   "bg": "health"
   },
   {
    "id": "s175",
@@ -229,7 +236,8 @@
    "summary": "Pinarangalan ng Davao City Council ang 18 Dabawenyo na nag-top sa November 2026 Customs Brokers Licensure Exam, kasama ang nag-first place sa buong bansa mula sa DMMA College of Southern Philippines. May 90% passing rate ang DMMA, 72 sa 80 examinees.",
    "url": "https://www.sunstar.com.ph/davao/sp-honors-18-dabawenyo-customs-brokers-exam-toppers",
    "slug": "18-dabawenyo-topnotchers-sa-customs-brokers-exam-no-1-s175",
-   "added": "2026-12-15T07:58:43+08:00"
+   "added": "2026-12-15T07:58:43+08:00",
+   "bg": "inspiring"
   },
   {
    "id": "s176",
@@ -242,7 +250,8 @@
    "summary": "Limang gold medal ang nakuha ng Iloilo athletes sa 2026 Batang Pinoy National Championships sa Bacolod City, kasama ang 9-anyos na taga-Estancia na nanalo sa blitz chess. May gold din sila sa 400m, arnis at swimming.",
    "url": "https://www.panaynews.net/iloilo-athletes-strike-gold-in-batang-pinoy/",
    "slug": "iloilo-athletes-may-5-gold-sa-batang-pinoy-9-s176",
-   "added": "2026-12-15T07:58:43+08:00"
+   "added": "2026-12-15T07:58:43+08:00",
+   "bg": "sports"
   },
   {
    "id": "s177",
@@ -255,7 +264,8 @@
    "summary": "Ang 21-anyos na DOST scholar mula Tuguegarao City at graduate ng Cagayan State University-Carig ang nag-top sa November 2026 Agricultural and Biosystems Engineers board exam, sa rating na 94.36%. Pang-third din ang isa pang CSU-Carig graduate.",
    "url": "https://mb.com.ph/2026/12/13/from-average-student-to-no-1-tuguegarao-lass-tops-agriculture-biosystems-licensure-exam-with-9436-rating",
    "slug": "dating-average-student-no-1-sa-agricultural-engineers-board-s177",
-   "added": "2026-12-15T07:58:43+08:00"
+   "added": "2026-12-15T07:58:43+08:00",
+   "bg": "inspiring"
   },
   {
    "id": "s166",
@@ -289,7 +299,8 @@
     ]
    },
    "slug": "nag-resign-o-natanggal-may-13th-month-pay-pa-s166",
-   "added": "2026-12-14T12:56:01+08:00"
+   "added": "2026-12-14T12:56:01+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s167",
@@ -317,7 +328,8 @@
     ]
    },
    "slug": "philhealth-no-balance-billing-59-beds-sa-chinese-general-s167",
-   "added": "2026-12-14T12:56:01+08:00"
+   "added": "2026-12-14T12:56:01+08:00",
+   "bg": "health"
   },
   {
    "id": "s168",
@@ -337,7 +349,8 @@
     }
    ],
    "slug": "quezon-medical-center-bagong-dialysis-oncology-at-human-milk-s168",
-   "added": "2026-12-14T12:56:01+08:00"
+   "added": "2026-12-14T12:56:01+08:00",
+   "bg": "health"
   },
   {
    "id": "s169",
@@ -349,7 +362,8 @@
    "summary": "Panalo ang apat na Pinoy chefs sa season 2 ng Netflix na \"Iron Chef Thailand vs. Asia,\" gamit ang bagong bersyon ng champorado, kinilaw, sinigang at kare-kare. Napapanood na sa Netflix ang lahat ng 10 episodes.",
    "url": "https://www.philstar.com/entertainment/2026/12/14/2576792/filipino-chefs-win-2nd-season-iron-chef-thailand-vs-asia",
    "slug": "team-philippines-kampeon-sa-iron-chef-thailand-vs-asia-s169",
-   "added": "2026-12-14T12:56:01+08:00"
+   "added": "2026-12-14T12:56:01+08:00",
+   "bg": "inspiring"
   },
   {
    "id": "s159",
@@ -362,7 +376,8 @@
    "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/14/2576776/5000-households-get-10-kilos-rice-each",
    "region": "Cebu City",
    "slug": "bigay-bigas-sa-cebu-city-tig-10-kilos-para-s159",
-   "added": "2026-12-14T08:03:33+08:00"
+   "added": "2026-12-14T08:03:33+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s160",
@@ -375,7 +390,8 @@
    "url": "https://tribune.net.ph/2026/12/13/iloilo-city-to-distribute-60000-christmas-aid-packages",
    "region": "Iloilo City",
    "slug": "iloilo-city-60-000-christmas-aid-packages-para-sa-s160",
-   "added": "2026-12-14T08:03:33+08:00"
+   "added": "2026-12-14T08:03:33+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s161",
@@ -410,7 +426,8 @@
     }
    ],
    "slug": "libre-na-ang-caroling-permit-sa-cebu-city-caroling-s161",
-   "added": "2026-12-14T08:03:33+08:00"
+   "added": "2026-12-14T08:03:33+08:00",
+   "bg": "festival"
   },
   {
    "id": "s162",
@@ -423,7 +440,8 @@
    "url": "https://www.philstar.com/nation/2026/12/13/2576617/quezon-fisherfolk-receive-p36-million-worth-fisheries-assistance",
    "region": "Quezon",
    "slug": "36-m-na-fishing-boats-at-gamit-para-sa-s162",
-   "added": "2026-12-14T08:03:33+08:00"
+   "added": "2026-12-14T08:03:33+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s163",
@@ -436,7 +454,8 @@
    "url": "https://www.mindanaotimes.com.ph/davao-city-and-samal-island-cooperatives-get-p4-m-in-livelihood-aid/",
    "region": "Davao City",
    "slug": "dole-xi-4-m-livelihood-aid-para-sa-davao-s163",
-   "added": "2026-12-14T08:03:33+08:00"
+   "added": "2026-12-14T08:03:33+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s164",
@@ -448,7 +467,8 @@
    "summary": "Umabot sa finals ng 15th East Asia Cup ang Philippine men's baseball team matapos walisin ang limang preliminary games, kaya pasok na sila sa 2027 Asian Baseball Championship. Qualifier ito papunta sa 2028 Los Angeles Olympics, kung saan babalik ang baseball.",
    "url": "https://tribune.net.ph/2026/12/13/hataw-pilipinas-gets-shot-at-olympic-berth",
    "slug": "hataw-pilipinas-pasok-sa-2027-asian-baseball-championship-s164",
-   "added": "2026-12-14T08:03:33+08:00"
+   "added": "2026-12-14T08:03:33+08:00",
+   "bg": "sports"
   },
   {
    "id": "s165",
@@ -461,7 +481,8 @@
    "url": "https://mb.com.ph/2026/12/13/laguna-trackster-overcomes-stomach-ache-to-bag-first-batang-pinoy-gold-gensan-pasig-bets-rule-cycling",
    "region": "Bacolod City",
    "slug": "11-anyos-na-taga-laguna-unang-gold-ng-batang-s165",
-   "added": "2026-12-14T08:03:33+08:00"
+   "added": "2026-12-14T08:03:33+08:00",
+   "bg": "sports"
   },
   {
    "id": "s157",
@@ -474,7 +495,8 @@
    "url": "https://mb.com.ph/2026/12/13/thousands-of-manila-families-receive-christmas-food-boxes-in-tondo",
    "region": "Manila",
    "slug": "christmas-food-boxes-ng-maynila-para-sa-750-000-s157",
-   "added": "2026-12-13T12:55:50+08:00"
+   "added": "2026-12-13T12:55:50+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s158",
@@ -487,7 +509,8 @@
    "url": "https://www.gmanetwork.com/news/topstories/metro/1012469/emergency-equipment-deployed-in-15-edsa-busway-stations/story/",
    "region": "Metro Manila",
    "slug": "emergency-cabinets-na-sa-15-edsa-busway-stations-s158",
-   "added": "2026-12-13T12:55:50+08:00"
+   "added": "2026-12-13T12:55:50+08:00",
+   "bg": "infrastructure"
   },
   {
    "id": "s151",
@@ -513,7 +536,8 @@
     ]
    },
    "slug": "philhealth-mas-malaking-coverage-sa-heart-attack-hanggang-523-s151",
-   "added": "2026-12-13T07:58:25+08:00"
+   "added": "2026-12-13T07:58:25+08:00",
+   "bg": "health"
   },
   {
    "id": "s152",
@@ -562,7 +586,8 @@
     }
    ],
    "slug": "dagdag-sahod-sa-ilocos-region-545-na-ang-minimum-s152",
-   "added": "2026-12-13T07:58:25+08:00"
+   "added": "2026-12-13T07:58:25+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s153",
@@ -588,7 +613,8 @@
     ]
    },
    "slug": "walang-gutom-kitchen-bukas-buong-disyembre-dswd-naghahanap-ng-s153",
-   "added": "2026-12-13T07:58:25+08:00"
+   "added": "2026-12-13T07:58:25+08:00",
+   "bg": "festival"
   },
   {
    "id": "s154",
@@ -607,7 +633,8 @@
     }
    ],
    "slug": "nlex-pasok-sa-unang-pba-finals-game-1-vs-s154",
-   "added": "2026-12-13T07:58:25+08:00"
+   "added": "2026-12-13T07:58:25+08:00",
+   "bg": "sports"
   },
   {
    "id": "s155",
@@ -620,7 +647,8 @@
    "url": "https://mb.com.ph/2026/12/12/grab-hope-inaugurate-a-new-classroom-in-albay",
    "region": "Albay",
    "slug": "bagong-classroom-sa-albay-para-sa-100-estudyanteng-nasalanta-s155",
-   "added": "2026-12-13T07:58:25+08:00"
+   "added": "2026-12-13T07:58:25+08:00",
+   "bg": "education"
   },
   {
    "id": "s156",
@@ -633,7 +661,8 @@
    "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/13/2576554/lto-7-brings-free-services-camotes",
    "region": "Camotes, Cebu",
    "slug": "lto-7-naghatid-ng-libreng-driving-course-sa-camotes-s156",
-   "added": "2026-12-13T07:58:25+08:00"
+   "added": "2026-12-13T07:58:25+08:00",
+   "bg": "festival"
   },
   {
    "id": "s148",
@@ -723,7 +752,8 @@
     }
    ],
    "slug": "12-araw-ng-libreng-sakay-sa-mrt-3-lrt-s148",
-   "added": "2026-12-12T12:55:58+08:00"
+   "added": "2026-12-12T12:55:58+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s149",
@@ -762,7 +792,8 @@
     }
    ],
    "slug": "philhealth-yakap-puwede-nang-lumipat-ng-clinic-anti-tb-s149",
-   "added": "2026-12-12T12:55:58+08:00"
+   "added": "2026-12-12T12:55:58+08:00",
+   "bg": "health"
   },
   {
    "id": "s150",
@@ -796,7 +827,8 @@
     }
    ],
    "slug": "bagong-bus-terminal-papuntang-cavite-sa-ayala-malls-manila-s150",
-   "added": "2026-12-12T12:55:58+08:00"
+   "added": "2026-12-12T12:55:58+08:00",
+   "bg": "infrastructure"
   },
   {
    "id": "s140",
@@ -839,7 +871,8 @@
     }
    ],
    "slug": "pag-ibig-mpl-may-raffle-hanggang-50-000-draw-s140",
-   "added": "2026-12-12T07:57:48+08:00"
+   "added": "2026-12-12T07:57:48+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s141",
@@ -865,7 +898,8 @@
     ]
    },
    "slug": "10-325-cash-aid-ng-dswd-para-sa-686-s141",
-   "added": "2026-12-12T07:57:48+08:00"
+   "added": "2026-12-12T07:57:48+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s142",
@@ -904,7 +938,8 @@
     }
    ],
    "slug": "davao-city-peso-dagdag-trabaho-para-sa-seniors-job-s142",
-   "added": "2026-12-12T07:57:48+08:00"
+   "added": "2026-12-12T07:57:48+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s143",
@@ -924,7 +959,8 @@
     }
    ],
    "slug": "12-12-sale-xiaomi-anker-infinix-at-iba-pa-s143",
-   "added": "2026-12-12T07:57:48+08:00"
+   "added": "2026-12-12T07:57:48+08:00",
+   "bg": "sale"
   },
   {
    "id": "s144",
@@ -945,7 +981,8 @@
     }
    ],
    "slug": "christmas-toys-and-collectibles-fair-sa-sm-megamall-hanggang-s144",
-   "added": "2026-12-12T07:57:48+08:00"
+   "added": "2026-12-12T07:57:48+08:00",
+   "bg": "festival"
   },
   {
    "id": "s145",
@@ -958,7 +995,8 @@
    "url": "https://mb.com.ph/2026/12/11/new-mabuhay-lanes-tougher-waste-rules-approved-in-metro-manila",
    "region": "Metro Manila",
    "slug": "dagdag-na-mabuhay-lanes-sa-metro-manila-aprubado-ng-s145",
-   "added": "2026-12-12T07:57:48+08:00"
+   "added": "2026-12-12T07:57:48+08:00",
+   "bg": "infrastructure"
   },
   {
    "id": "s146",
@@ -971,7 +1009,8 @@
    "url": "https://www.philstar.com/the-freeman/cebu-business/2026/12/12/2576351/green-jobs-digital-careers-cebu-students-train-future-it-bpm",
    "region": "Cebu City",
    "slug": "cebu-shs-students-sinasanay-sa-data-analytics-at-ai-s146",
-   "added": "2026-12-12T07:57:48+08:00"
+   "added": "2026-12-12T07:57:48+08:00",
+   "bg": "education"
   },
   {
    "id": "s147",
@@ -984,7 +1023,8 @@
    "url": "https://www.panaynews.net/iloilo-province-taps-college-students-to-bridge-literacy-gaps-badiangan-mina-to-roll-out-dswd-tutoring-program-in-2027/",
    "region": "Iloilo",
    "slug": "iloilo-college-students-magtuturo-sa-bata-sa-tara-basa-s147",
-   "added": "2026-12-12T07:57:48+08:00"
+   "added": "2026-12-12T07:57:48+08:00",
+   "bg": "education"
   },
   {
    "id": "s138",
@@ -1003,7 +1043,8 @@
     }
    ],
    "slug": "diesel-posibleng-bumaba-ng-3-303-50-kada-litro-s138",
-   "added": "2026-12-11T13:03:01+08:00"
+   "added": "2026-12-11T13:03:01+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s139",
@@ -1016,7 +1057,8 @@
    "summary": "Mahigit tatlong beses nang mas malapad ang sidewalks ng EDSA mula Magallanes Interchange hanggang Ayala, at puwede nang dumaan dito ang cyclists kasabay ng pedestrians. Bawal ang vendors sa sidewalk para manatiling maluwag ang daanan.",
    "url": "https://www.gmanetwork.com/news/topstories/nation/1012304/edsa-sidewalks-in-makati-now-wider-open-to-cyclists/story/",
    "slug": "edsa-sidewalks-sa-makati-mas-malapad-na-at-puwede-s139",
-   "added": "2026-12-11T13:03:01+08:00"
+   "added": "2026-12-11T13:03:01+08:00",
+   "bg": "infrastructure"
   },
   {
    "id": "s131",
@@ -1028,7 +1070,8 @@
    "summary": "Pumasa ang 8,390 sa 11,574 na kumuha ng Agriculturists Licensure Exam na ginanap mula Dec. 1 sa 19 testing centers. Tatlong UP Los Baños graduates ang nanguna, at 92.84 ang pinakamataas na rating.",
    "url": "https://www.gmanetwork.com/news/topstories/nation/1012278/three-up-los-ba-os-grads-excel-in-december-2026-agriculturists-licensure-exam/story/",
    "slug": "8-390-bagong-agriculturists-pumasa-sa-december-2026-board-s131",
-   "added": "2026-12-11T07:58:28+08:00"
+   "added": "2026-12-11T07:58:28+08:00",
+   "bg": "education"
   },
   {
    "id": "s132",
@@ -1063,7 +1106,8 @@
     }
    ],
    "slug": "mrt-3-holiday-schedule-maagang-last-trip-sa-dec-s132",
-   "added": "2026-12-11T07:58:28+08:00"
+   "added": "2026-12-11T07:58:28+08:00",
+   "bg": "infrastructure"
   },
   {
    "id": "s133",
@@ -1091,7 +1135,8 @@
     ]
    },
    "slug": "4ps-tuloy-aral-5-000-kada-semester-ipinapadala-na-s133",
-   "added": "2026-12-11T07:58:28+08:00"
+   "added": "2026-12-11T07:58:28+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s134",
@@ -1104,7 +1149,8 @@
    "summary": "Binuksan ang San Juan Linear Park sa tabi ng San Juan River sa Barangay Batis, malapit sa F. Manalo St. na madalas bahain. May tatlong cisterns ito na kayang mag-ipon ng 500,000 litro ng tubig-ulan, rain garden, viewing decks, greenhouse at public toilets.",
    "url": "https://mb.com.ph/2026/12/10/san-juan-unveils-94-m-anti-flood-linear-park",
    "slug": "san-juan-may-94-6m-linear-park-na-sumasalo-s134",
-   "added": "2026-12-11T07:58:28+08:00"
+   "added": "2026-12-11T07:58:28+08:00",
+   "bg": "infrastructure"
   },
   {
    "id": "s135",
@@ -1117,7 +1163,8 @@
    "summary": "Dalawang landing craft vessels ang ibinigay ng PCSO sa Quezon at Batangas para direktang madala ang pasyente mula sa isla papunta sa ospital sa mainland, kasama ang ambulansya. Nakatanggap din ang Quezon ng dalawang portable X-ray machines na de-baterya.",
    "url": "https://mb.com.ph/2026/12/10/pbbm-leads-turnover-of-landing-craft-vessels-for-island-patient-transport",
    "slug": "landing-craft-para-sa-pasyente-sa-isla-ng-quezon-s135",
-   "added": "2026-12-11T07:58:28+08:00"
+   "added": "2026-12-11T07:58:28+08:00",
+   "bg": "health"
   },
   {
    "id": "s136",
@@ -1130,7 +1177,8 @@
    "summary": "Nanalo ng ₱50,000 at best costume award ang Las Piñas Elementary School Central sa street dance ng Parol Festival, laban sa 15 public elementary schools. Panalo rin ng ₱50,000 ang higanteng parol na gawa sa butil, shells at native fans.",
    "url": "https://tribune.net.ph/2026/12/10/las-pi%C3%B1as-elementary-school-central-wins-21st-parol-festival-street-dance-crown",
    "slug": "las-pinas-elementary-school-central-champion-sa-parol-festival-s136",
-   "added": "2026-12-11T07:58:28+08:00"
+   "added": "2026-12-11T07:58:28+08:00",
+   "bg": "festival"
   },
   {
    "id": "s137",
@@ -1143,7 +1191,8 @@
    "summary": "Nag-donate ang Go Digital Philippines ng 70 laptops sa DICT para sa digital literacy at skills training sa apat na barangay sa Santa Cruz, Sablayan, Calintaan at Magsaysay. Kasama sa makikinabang ang mga nagbabagong-buhay na gustong magsimula ng bagong kabuhayan.",
    "url": "https://tribune.net.ph/2026/12/10/dict-receives-70-laptops-for-underserved-mindoro-communities",
    "slug": "70-laptops-para-sa-digital-skills-training-sa-occidental-s137",
-   "added": "2026-12-11T07:58:28+08:00"
+   "added": "2026-12-11T07:58:28+08:00",
+   "bg": "education"
   },
   {
    "id": "s128",
@@ -1198,7 +1247,8 @@
     }
    ],
    "slug": "20-rice-sa-da-7-cebu-city-hanggang-30-s128",
-   "added": "2026-12-10T12:55:46+08:00"
+   "added": "2026-12-10T12:55:46+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s129",
@@ -1211,7 +1261,8 @@
    "url": "https://www.sunstar.com.ph/cebu/cebu-launches-province-wide-integrated-healthcare-system-under-himsug-sugbo",
    "region": "Cebu",
    "slug": "himsug-sugbo-isang-healthcare-system-na-para-sa-buong-s129",
-   "added": "2026-12-10T12:55:46+08:00"
+   "added": "2026-12-10T12:55:46+08:00",
+   "bg": "health"
   },
   {
    "id": "s130",
@@ -1224,7 +1275,8 @@
    "url": "https://mb.com.ph/2026/12/10/marikina-receives-emergency-vehicles-from-japanese-sister-city",
    "region": "Marikina",
    "slug": "marikina-may-bagong-ambulance-at-fire-truck-mula-sa-s130",
-   "added": "2026-12-10T12:55:46+08:00"
+   "added": "2026-12-10T12:55:46+08:00",
+   "bg": "festival"
   },
   {
    "id": "s117",
@@ -1258,7 +1310,8 @@
     }
    ],
    "slug": "barrier-less-rfid-lanes-sa-nlex-skyway-cavitex-at-s117",
-   "added": "2026-12-10T07:57:34+08:00"
+   "added": "2026-12-10T07:57:34+08:00",
+   "bg": "infrastructure"
   },
   {
    "id": "s118",
@@ -1270,7 +1323,8 @@
    "summary": "Pumasa ang 1,292 sa 1,392 na kumuha ng December 2026 Physical Therapists Licensure Exam. Apat ang nag-tie sa top spot na may 94.70%, at Silliman University ang top school na may 98.80% passing rate.",
    "url": "https://www.gmanetwork.com/news/topstories/nation/1012147/4-tie-for-top-spot-in-december-2026-physical-therapists-licensure-exam/story/",
    "slug": "1-292-pumasa-sa-physical-therapists-board-exam-4-s118",
-   "added": "2026-12-10T07:57:34+08:00"
+   "added": "2026-12-10T07:57:34+08:00",
+   "bg": "education"
   },
   {
    "id": "s119",
@@ -1298,7 +1352,8 @@
    },
    "guide": "sss-gsis-pension",
    "slug": "gsis-pensioners-apir-sa-gsis-touch-app-2-beses-s119",
-   "added": "2026-12-10T07:57:34+08:00"
+   "added": "2026-12-10T07:57:34+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s120",
@@ -1325,7 +1380,8 @@
     ]
    },
    "slug": "alagang-marikina-app-city-services-bayad-at-health-consult-s120",
-   "added": "2026-12-10T07:57:34+08:00"
+   "added": "2026-12-10T07:57:34+08:00",
+   "bg": "festival"
   },
   {
    "id": "s121",
@@ -1338,7 +1394,8 @@
    "url": "https://www.gmanetwork.com/news/topstories/nation/1012069/dotr-adds-public-transport-services-for-istmas-2026-rush/story/",
    "region": "Metro Manila",
    "slug": "edsa-busway-450-bus-na-ngayong-pasko-dagdag-na-s121",
-   "added": "2026-12-10T07:57:34+08:00"
+   "added": "2026-12-10T07:57:34+08:00",
+   "bg": "infrastructure"
   },
   {
    "id": "s122",
@@ -1365,7 +1422,8 @@
     ]
    },
    "slug": "iloilo-5-000-incentive-ng-9-407-bhws-at-s122",
-   "added": "2026-12-10T07:57:34+08:00"
+   "added": "2026-12-10T07:57:34+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s123",
@@ -1392,7 +1450,8 @@
     ]
    },
    "slug": "libreng-legal-advice-sa-chr-6-kahit-hindi-human-s123",
-   "added": "2026-12-10T07:57:34+08:00"
+   "added": "2026-12-10T07:57:34+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s124",
@@ -1404,7 +1463,8 @@
    "summary": "Papayagan ng South Korea ang visa-free entry ng Filipino tourists na bumibiyahe nang grupo simula September next year. Hindi pa inaanunsyo ang minimum na laki ng grupo at kung ilang araw puwedeng manatili.",
    "url": "https://www.philstar.com/headlines/2026/12/09/2575633/philippines-group-tourists-get-visa-free-entry-south-korea",
    "slug": "south-korea-visa-free-na-sa-pinoy-group-tourists-s124",
-   "added": "2026-12-10T07:57:34+08:00"
+   "added": "2026-12-10T07:57:34+08:00",
+   "bg": "festival"
   },
   {
    "id": "s125",
@@ -1417,7 +1477,8 @@
    "url": "https://tribune.net.ph/2026/12/09/capas-inaugurates-p70-m-hospital-expansion",
    "region": "Capas, Tarlac",
    "slug": "ospital-ning-capas-may-bagong-er-ward-at-x-s125",
-   "added": "2026-12-10T07:57:34+08:00"
+   "added": "2026-12-10T07:57:34+08:00",
+   "bg": "health"
   },
   {
    "id": "s126",
@@ -1430,7 +1491,8 @@
    "url": "https://www.gmanetwork.com/news/topstories/regions/1012153/gma-kapuso-foundation-rehabilitates-10-classrooms-in-davao-oriental-after-earthquakes/story/",
    "region": "Baganga, Davao Oriental",
    "slug": "10-classrooms-sa-baganga-davao-oriental-inayos-matapos-ang-s126",
-   "added": "2026-12-10T07:57:34+08:00"
+   "added": "2026-12-10T07:57:34+08:00",
+   "bg": "education"
   },
   {
    "id": "s127",
@@ -1443,7 +1505,8 @@
    "url": "https://www.philstar.com/sports/2026/12/09/2575693/padilla-sarines-make-history-punch-first-philippine-tickets-us-junior-pga",
    "region": "New Clark City, Tarlac",
    "slug": "padilla-at-sarines-unang-pinoy-na-pasok-sa-us-s127",
-   "added": "2026-12-10T07:57:34+08:00"
+   "added": "2026-12-10T07:57:34+08:00",
+   "bg": "sports"
   },
   {
    "id": "s115",
@@ -1481,7 +1544,8 @@
     }
    ],
    "slug": "13th-month-pay-dapat-matanggap-on-or-before-dec-s115",
-   "added": "2026-12-09T12:57:05+08:00"
+   "added": "2026-12-09T12:57:05+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s116",
@@ -1509,7 +1573,8 @@
     ]
    },
    "slug": "cebu-city-senior-aid-na-12-000-puwede-na-s116",
-   "added": "2026-12-09T12:57:05+08:00"
+   "added": "2026-12-09T12:57:05+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s105",
@@ -1536,7 +1601,8 @@
     ]
    },
    "slug": "naia-e-gates-bukas-na-sa-mas-maraming-pinoy-s105",
-   "added": "2026-12-09T07:58:52+08:00"
+   "added": "2026-12-09T07:58:52+08:00",
+   "bg": "ofw"
   },
   {
    "id": "s106",
@@ -1568,7 +1634,8 @@
     }
    ],
    "slug": "dole-job-fairs-82-524-hired-on-the-spot-s106",
-   "added": "2026-12-09T07:58:52+08:00"
+   "added": "2026-12-09T07:58:52+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s107",
@@ -1581,7 +1648,8 @@
    "url": "https://www.philstar.com/nation/2026/12/09/2575570/new-marilao-boulevard-opened-motorists",
    "region": "Marilao, Bulacan",
    "slug": "bagong-northwin-boulevard-sa-marilao-10-minuto-na-lang-s107",
-   "added": "2026-12-09T07:58:52+08:00"
+   "added": "2026-12-09T07:58:52+08:00",
+   "bg": "infrastructure"
   },
   {
    "id": "s108",
@@ -1593,7 +1661,8 @@
    "summary": "Pinondohan ng DOE ang 43 bagong EV charging stations malapit sa major roads, sa government properties sa Cebu, Iloilo, Albay, Pangasinan, Metro Manila at iba pa. May 479 accredited charging stations na sa bansa na may 1,980 charging points.",
    "url": "https://www.gmanetwork.com/news/money/motoring/1011937/doe-funds-43-more-ev-charging-stations-in-luzon-visayas/story/",
    "slug": "doe-43-dagdag-na-ev-charging-stations-sa-luzon-s108",
-   "added": "2026-12-09T07:58:52+08:00"
+   "added": "2026-12-09T07:58:52+08:00",
+   "bg": "infrastructure"
   },
   {
    "id": "s109",
@@ -1606,7 +1675,8 @@
    "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/09/2575643/over-700-capitol-health-workers-now-permanent",
    "region": "Cebu",
    "slug": "cebu-capitol-737-health-workers-permanent-na-sa-trabaho-s109",
-   "added": "2026-12-09T07:58:52+08:00"
+   "added": "2026-12-09T07:58:52+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s110",
@@ -1618,7 +1688,8 @@
    "summary": "Sinungkit ng 21-anyos na Pinay weightlifter na si Rose Jean Ramos ang tatlong gold sa women's 49 kg ng IWF Qualifier 1 sa Doha, na may 187 kg total. Unang qualifier ito para sa 2028 Los Angeles Olympics.",
    "url": "https://tribune.net.ph/2026/12/08/ramos-dominates-with-3-golds",
    "slug": "rose-jean-ramos-3-gold-sa-iwf-weightlifting-qualifier-s110",
-   "added": "2026-12-09T07:58:52+08:00"
+   "added": "2026-12-09T07:58:52+08:00",
+   "bg": "sports"
   },
   {
    "id": "s111",
@@ -1630,7 +1701,8 @@
    "summary": "Kinilala ang Potato Corner bilang Outstanding Global Filipino Brand of the Year sa 45th Agora Awards ng Philippine Marketing Association. Mula sa isang stall noong 1992, may mahigit 2,100 stores na ito sa bansa at halos 500 outlets sa 17 countries.",
    "url": "https://tribune.net.ph/2026/12/08/potato-corner-wins-global-filipino-brand-award",
    "slug": "potato-corner-outstanding-global-filipino-brand-of-the-year-s111",
-   "added": "2026-12-09T07:58:52+08:00"
+   "added": "2026-12-09T07:58:52+08:00",
+   "bg": "inspiring"
   },
   {
    "id": "s112",
@@ -1642,7 +1714,8 @@
    "summary": "Umabot sa ₱1.003 trillion ang investments na inaprubahan ng Board of Investments hanggang Nov. 24, lampas sa target ngayong taon. 90.6% nito ay mula sa local firms, at nangunguna ang power sector, kasunod ang transport at real estate.",
    "url": "https://www.philstar.com/business/2026/12/09/2575483/boi-investment-approvals-hit-p1-trillion-end-november",
    "slug": "boi-investment-approvals-lampas-1-trillion-na-ngayong-2026-s112",
-   "added": "2026-12-09T07:58:52+08:00"
+   "added": "2026-12-09T07:58:52+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s113",
@@ -1655,7 +1728,8 @@
    "url": "https://www.philstar.com/nation/2026/12/07/2575366/once-conflict-hit-moro-town-gets-new-school-government-center",
    "region": "Pahamuddin, BARMM",
    "slug": "pahamuddin-dating-conflict-area-may-bagong-school-at-government-s113",
-   "added": "2026-12-09T07:58:52+08:00"
+   "added": "2026-12-09T07:58:52+08:00",
+   "bg": "education"
   },
   {
    "id": "s114",
@@ -1668,7 +1742,8 @@
    "url": "https://www.sunstar.com.ph/davao/sports/829-member-city-delegation-sent-off-for-batang-pinoy-2026",
    "region": "Davao City",
    "slug": "829-davao-city-athletes-at-coaches-sasabak-sa-batang-s114",
-   "added": "2026-12-09T07:58:52+08:00"
+   "added": "2026-12-09T07:58:52+08:00",
+   "bg": "sports"
   },
   {
    "id": "s104",
@@ -1695,7 +1770,8 @@
     }
    ],
    "slug": "edsa-rehab-works-tigil-muna-mula-dec-8-hanggang-s104",
-   "added": "2026-12-08T12:55:18+08:00"
+   "added": "2026-12-08T12:55:18+08:00",
+   "bg": "infrastructure"
   },
   {
    "id": "s096",
@@ -1733,7 +1809,8 @@
     }
    ],
    "slug": "libreng-sakay-sa-mrt-3-at-lrt-2-sa-s096",
-   "added": "2026-12-08T07:58:14+08:00"
+   "added": "2026-12-08T07:58:14+08:00",
+   "bg": "festival"
   },
   {
    "id": "s097",
@@ -1758,7 +1835,8 @@
     ]
    },
    "slug": "356-bagong-occupational-therapists-pumasa-sa-december-2026-board-s097",
-   "added": "2026-12-08T07:58:14+08:00"
+   "added": "2026-12-08T07:58:14+08:00",
+   "bg": "education"
   },
   {
    "id": "s098",
@@ -1785,7 +1863,8 @@
     ]
    },
    "slug": "dole-5-43m-livelihood-aid-para-sa-132-workers-s098",
-   "added": "2026-12-08T07:58:14+08:00"
+   "added": "2026-12-08T07:58:14+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s099",
@@ -1798,7 +1877,8 @@
    "url": "https://tribune.net.ph/2026/12/07/dole-reportys-49-job-fair-hires-turns-over-p18m-for-laguna-students",
    "region": "Laguna",
    "slug": "dole-18-4m-para-sa-3-600-spes-students-s099",
-   "added": "2026-12-08T07:58:14+08:00"
+   "added": "2026-12-08T07:58:14+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s100",
@@ -1818,7 +1898,8 @@
     }
    ],
    "slug": "hataw-pilipinas-panalo-11-4-vs-indonesia-sa-east-s100",
-   "added": "2026-12-08T07:58:14+08:00"
+   "added": "2026-12-08T07:58:14+08:00",
+   "bg": "sports"
   },
   {
    "id": "s101",
@@ -1831,7 +1912,8 @@
    "url": "https://www.mindanaotimes.com.ph/davao-city-deped-davao-seal-agreements-for-school-feeding-classrooms-site-expansion/",
    "region": "Davao City",
    "slug": "davao-city-school-kitchens-para-sa-feeding-at-bagong-s101",
-   "added": "2026-12-08T07:58:14+08:00"
+   "added": "2026-12-08T07:58:14+08:00",
+   "bg": "education"
   },
   {
    "id": "s102",
@@ -1844,7 +1926,8 @@
    "url": "https://www.philstar.com/business/2026/12/08/2575264/vinfast-soon-break-ground-ev-hub-clark",
    "region": "Tarlac",
    "slug": "vinfast-ev-hub-sa-new-clark-city-groundbreaking-sa-s102",
-   "added": "2026-12-08T07:58:14+08:00"
+   "added": "2026-12-08T07:58:14+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s103",
@@ -1857,7 +1940,8 @@
    "url": "https://www.philstar.com/pilipino-star-ngayon/metro/2026/12/08/2575355/mmda-doe-meralco-nagsanib-puwersa-sa-solar-powered-riding-academy",
    "region": "Pasig City",
    "slug": "mmda-riding-academy-sa-pasig-magiging-solar-powered-s103",
-   "added": "2026-12-08T07:58:14+08:00"
+   "added": "2026-12-08T07:58:14+08:00",
+   "bg": "nature"
   },
   {
    "id": "s094",
@@ -1884,7 +1968,8 @@
     ]
    },
    "slug": "caloocan-bote-karton-at-lata-puwedeng-ipalit-sa-grocery-s094",
-   "added": "2026-12-07T12:55:50+08:00"
+   "added": "2026-12-07T12:55:50+08:00",
+   "bg": "festival"
   },
   {
    "id": "s095",
@@ -1897,7 +1982,8 @@
    "url": "https://www.philstar.com/business/2026/12/07/2575004/cebu-airport-widens-reach-east-asia",
    "region": "Cebu",
    "slug": "cebu-airport-may-direct-flights-na-sa-nagoya-at-s095",
-   "added": "2026-12-07T12:55:50+08:00"
+   "added": "2026-12-07T12:55:50+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s088",
@@ -1924,7 +2010,8 @@
     ]
    },
    "slug": "35k-na-interest-free-loan-at-libreng-binhi-para-s088",
-   "added": "2026-12-07T07:58:36+08:00"
+   "added": "2026-12-07T07:58:36+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s089",
@@ -1951,7 +2038,8 @@
     ]
    },
    "slug": "cebu-city-tumatanggap-ng-nominasyon-para-sa-90th-charter-s089",
-   "added": "2026-12-07T07:58:36+08:00"
+   "added": "2026-12-07T07:58:36+08:00",
+   "bg": "festival"
   },
   {
    "id": "s090",
@@ -1972,7 +2060,8 @@
     }
    ],
    "slug": "batang-pinoy-2026-sa-bacolod-dec-1218-halos-36-s090",
-   "added": "2026-12-07T07:58:36+08:00"
+   "added": "2026-12-07T07:58:36+08:00",
+   "bg": "sports"
   },
   {
    "id": "s091",
@@ -1985,7 +2074,8 @@
    "url": "https://www.philstar.com/business/2026/12/07/2575001/sfa-semicon-invests-over-p100-billion-expand-clark-site",
    "region": "Pampanga",
    "slug": "samsung-supplier-maglalagak-ng-100-b-para-palakihin-ang-s091",
-   "added": "2026-12-07T07:58:36+08:00"
+   "added": "2026-12-07T07:58:36+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s092",
@@ -1998,7 +2088,8 @@
    "url": "https://tribune.net.ph/2026/12/06/toyota-tech-produces-392-new-graduates",
    "region": "Santa Rosa, Laguna",
    "slug": "392-bagong-automotive-technicians-nagtapos-sa-toyota-tech-sa-s092",
-   "added": "2026-12-07T07:58:36+08:00"
+   "added": "2026-12-07T07:58:36+08:00",
+   "bg": "education"
   },
   {
    "id": "s093",
@@ -2011,7 +2102,8 @@
    "url": "https://www.philstar.com/headlines/2026/12/07/2575096/ateneo-class-1986-marks-40th-anniversary-p14-million-donation",
    "region": "Quezon City",
    "slug": "ateneo-class-of-1986-nag-donate-ng-14m-para-s093",
-   "added": "2026-12-07T07:58:36+08:00"
+   "added": "2026-12-07T07:58:36+08:00",
+   "bg": "festival"
   },
   {
    "id": "s086",
@@ -2031,7 +2123,8 @@
     }
    ],
    "slug": "mmda-walang-number-coding-sa-martes-dec-8-holiday-s086",
-   "added": "2026-12-06T12:56:31+08:00"
+   "added": "2026-12-06T12:56:31+08:00",
+   "bg": "holiday"
   },
   {
    "id": "s087",
@@ -2043,7 +2136,8 @@
    "summary": "Tinalo ni Apriel Smith ang 44 na delegates sa 4th Miss Charm International sa Ho Chi Minh City, Vietnam, at siya ang unang Pinay na nakasungkit ng korona; nanalo rin siya ng Best Smile.",
    "url": "https://www.philstar.com/lifestyle/fashion-and-beauty/2026/12/06/2574973/apriel-smith-wins-philippines-1st-miss-charm-crown",
    "slug": "apriel-smith-unang-miss-charm-international-ng-pilipinas-s087",
-   "added": "2026-12-06T12:56:31+08:00"
+   "added": "2026-12-06T12:56:31+08:00",
+   "bg": "inspiring"
   },
   {
    "id": "s075",
@@ -2076,7 +2170,8 @@
     }
    ],
    "slug": "5-177-trabaho-sa-dole-6-job-fair-sa-s075",
-   "added": "2026-12-06T07:59:03+08:00"
+   "added": "2026-12-06T07:59:03+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s076",
@@ -2111,7 +2206,8 @@
     }
    ],
    "slug": "gov-t-workers-cna-incentive-na-hanggang-30k-puwede-s076",
-   "added": "2026-12-06T07:59:03+08:00"
+   "added": "2026-12-06T07:59:03+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s077",
@@ -2137,7 +2233,8 @@
     ]
    },
    "slug": "bsp-sapat-ang-pera-ngayong-pasko-libreng-palit-ng-s077",
-   "added": "2026-12-06T07:59:03+08:00"
+   "added": "2026-12-06T07:59:03+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s078",
@@ -2157,7 +2254,8 @@
     }
    ],
    "slug": "lazada-12-12-all-out-pasko-sale-hanggang-90-s078",
-   "added": "2026-12-06T07:59:03+08:00"
+   "added": "2026-12-06T07:59:03+08:00",
+   "bg": "sale"
   },
   {
    "id": "s079",
@@ -2178,7 +2276,8 @@
     }
    ],
    "slug": "world-bazaar-festival-sa-wtc-pasay-dec-1120-may-s079",
-   "added": "2026-12-06T07:59:03+08:00"
+   "added": "2026-12-06T07:59:03+08:00",
+   "bg": "festival"
   },
   {
    "id": "s080",
@@ -2198,7 +2297,8 @@
     }
    ],
    "slug": "ltfrb-313-dagdag-na-bus-units-para-sa-holiday-s080",
-   "added": "2026-12-06T07:59:03+08:00"
+   "added": "2026-12-06T07:59:03+08:00",
+   "bg": "holiday"
   },
   {
    "id": "s081",
@@ -2210,7 +2310,8 @@
    "summary": "Sa bagong joint circular ng DepEd, CHED, TESDA at iba pang ahensya, automatic nang suspendido ang klase sa public at private schools kapag may PAGASA, PHIVOLCS o DENR warning, kahit wala pang anunsyo ang LGU.",
    "url": "https://www.pna.gov.ph/article/deped-govt-agencies-release-unified-class-suspension-resumption-rules",
    "slug": "bagong-rules-sa-class-suspension-automatic-na-kapag-may-s081",
-   "added": "2026-12-06T07:59:03+08:00"
+   "added": "2026-12-06T07:59:03+08:00",
+   "bg": "education"
   },
   {
    "id": "s082",
@@ -2223,7 +2324,8 @@
    "url": "https://www.pna.gov.ph/article/22-families-in-occidental-mindoro-receive-land-titles",
    "region": "Occidental Mindoro",
    "slug": "22-pamilya-sa-sablayan-occidental-mindoro-may-land-titles-s082",
-   "added": "2026-12-06T07:59:03+08:00"
+   "added": "2026-12-06T07:59:03+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s083",
@@ -2235,7 +2337,8 @@
    "summary": "Nanalo si Mon Confiado ng Best Supporting Actor para sa Salvageland, at Best Adaptation naman ang Philippine version ng It's Okay Not to Be Okay sa Asian Academy Creative Awards 2026 sa Singapore.",
    "url": "https://www.philstar.com/entertainment/2026/12/04/2574581/mon-confiado-wins-1st-intl-acting-award-anne-curtis-accepts-its-okay-ph-adaptation",
    "slug": "mon-confiado-at-ph-version-ng-it-s-okay-s083",
-   "added": "2026-12-06T07:59:03+08:00"
+   "added": "2026-12-06T07:59:03+08:00",
+   "bg": "festival"
   },
   {
    "id": "s084",
@@ -2248,7 +2351,8 @@
    "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/06/2574959/almost-800-cit-u-board-topnotchers-honored",
    "region": "Cebu City",
    "slug": "cit-u-sa-cebu-may-798-board-exam-topnotchers-s084",
-   "added": "2026-12-06T07:59:03+08:00"
+   "added": "2026-12-06T07:59:03+08:00",
+   "bg": "inspiring"
   },
   {
    "id": "s085",
@@ -2261,7 +2365,8 @@
    "url": "https://newsinfo.inquirer.net/2352687/negrense-sculptor-turns-typhoon-survivors-pain-into-a-story-of-hope",
    "region": "La Carlota City",
    "slug": "negrense-sculptor-ginawang-17-terracotta-ang-bayanihan-matapos-ang-s085",
-   "added": "2026-12-06T07:59:03+08:00"
+   "added": "2026-12-06T07:59:03+08:00",
+   "bg": "inspiring"
   },
   {
    "id": "s069",
@@ -2315,7 +2420,8 @@
     }
    ],
    "slug": "libreng-anti-rabies-vaccine-at-livestock-care-sa-davao-s069",
-   "added": "2026-12-05T07:59:28+08:00"
+   "added": "2026-12-05T07:59:28+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s070",
@@ -2336,7 +2442,8 @@
     }
    ],
    "slug": "holiday-bazaar-sa-magsaysay-park-davao-city-bukas-hanggang-s070",
-   "added": "2026-12-05T07:59:28+08:00"
+   "added": "2026-12-05T07:59:28+08:00",
+   "bg": "holiday"
   },
   {
    "id": "s071",
@@ -2357,7 +2464,8 @@
     }
    ],
    "slug": "g-merkado-night-market-sa-downtown-bacolod-bukas-hanggang-s071",
-   "added": "2026-12-05T07:59:28+08:00"
+   "added": "2026-12-05T07:59:28+08:00",
+   "bg": "festival"
   },
   {
    "id": "s072",
@@ -2370,7 +2478,8 @@
    "url": "https://www.sunstar.com.ph/superbalita-cebu/2857-ka-aplikante-sa-lapu-peso-ang-hired-on-the-spot-sa-2026",
    "region": "Lapu-Lapu City",
    "slug": "lapu-lapu-peso-2-857-jobseekers-hired-on-the-s072",
-   "added": "2026-12-05T07:59:28+08:00"
+   "added": "2026-12-05T07:59:28+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s073",
@@ -2382,7 +2491,8 @@
    "summary": "Pumirma ang Pilipinas at US ng limang taong economic cooperation agreement na may mahigit $126 million na initial funding para sa infrastructure, kasama ang Luzon Economic Corridor, pati trade, energy, transport at workforce development.",
    "url": "https://www.pna.gov.ph/article/us-commits-126-m-inks-5-year-economic-cooperation-deal-with-ph",
    "slug": "us-naglaan-ng-126m-para-sa-ph-infrastructure-at-s073",
-   "added": "2026-12-05T07:59:28+08:00"
+   "added": "2026-12-05T07:59:28+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s074",
@@ -2416,7 +2526,8 @@
     }
    ],
    "slug": "libreng-panood-sa-east-asia-baseball-cup-sa-rizal-s074",
-   "added": "2026-12-05T07:59:28+08:00"
+   "added": "2026-12-05T07:59:28+08:00",
+   "bg": "sports"
   },
   {
    "id": "s068",
@@ -2448,7 +2559,8 @@
     }
    ],
    "slug": "manila-pamaskong-food-box-para-sa-750-000-pamilya-s068",
-   "added": "2026-12-04T13:01:07+08:00"
+   "added": "2026-12-04T13:01:07+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s067",
@@ -2502,7 +2614,8 @@
     }
    ],
    "slug": "dole-holiday-pay-sa-disyembre-200-kapag-pumasok-sa-s067",
-   "added": "2026-12-04T12:56:28+08:00"
+   "added": "2026-12-04T12:56:28+08:00",
+   "bg": "holiday"
   },
   {
    "id": "s060",
@@ -2528,7 +2641,8 @@
     ]
    },
    "slug": "20-rice-hanggang-30-kilos-na-kada-bili-simula-s060",
-   "added": "2026-12-04T07:58:21+08:00"
+   "added": "2026-12-04T07:58:21+08:00",
+   "bg": "benefits"
   },
   {
    "id": "s061",
@@ -2555,7 +2669,8 @@
     ]
    },
    "slug": "philhealth-no-balance-billing-kasama-na-ang-11-private-s061",
-   "added": "2026-12-04T07:58:21+08:00"
+   "added": "2026-12-04T07:58:21+08:00",
+   "bg": "health"
   },
   {
    "id": "s062",
@@ -2581,7 +2696,8 @@
     ]
    },
    "slug": "philhealth-hope-package-hiv-treatment-benefit-58k-na-kada-s062",
-   "added": "2026-12-04T07:58:21+08:00"
+   "added": "2026-12-04T07:58:21+08:00",
+   "bg": "health"
   },
   {
    "id": "s063",
@@ -2608,7 +2724,8 @@
     ]
    },
    "slug": "libreng-cleft-lip-at-palate-surgery-sa-davao-city-s063",
-   "added": "2026-12-04T07:58:21+08:00"
+   "added": "2026-12-04T07:58:21+08:00",
+   "bg": "health"
   },
   {
    "id": "s064",
@@ -2645,7 +2762,8 @@
     }
    ],
    "slug": "pal-palkada-seat-sale-hanggang-55-off-para-sa-s064",
-   "added": "2026-12-04T07:58:21+08:00"
+   "added": "2026-12-04T07:58:21+08:00",
+   "bg": "sale"
   },
   {
    "id": "s065",
@@ -2658,7 +2776,8 @@
    "url": "https://tribune.net.ph/2026/12/03/tanika-to-build-p447b-toy-factory-in-clark",
    "region": "Pampanga",
    "slug": "4-47-b-toy-factory-sa-clark-inaasahang-lilikha-s065",
-   "added": "2026-12-04T07:58:21+08:00"
+   "added": "2026-12-04T07:58:21+08:00",
+   "bg": "jobs"
   },
   {
    "id": "s066",
@@ -2671,7 +2790,8 @@
    "url": "https://www.dailyguardian.com.ph/blog/iloilo-expands-youth-mental-health-program-to-ajuy",
    "region": "Iloilo",
    "slug": "iloilo-youth-mental-health-program-prime-time-dinala-sa-s066",
-   "added": "2026-12-04T07:58:21+08:00"
+   "added": "2026-12-04T07:58:21+08:00",
+   "bg": "health"
   }
  ]
 }
