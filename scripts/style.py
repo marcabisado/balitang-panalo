@@ -63,8 +63,8 @@ def band(img, box, kind):
 # per category, from assets/bg/<key>-v.jpg (9:16, reels) and <key>-s.jpg (square, graphics).
 # The pictures keep their detail on the right edge and are dark on the left, where the text goes;
 # photo_bg() darkens them a little more (dim) so white text always reads. To change a category's
-# look, replace its two files (same names). Fonts: Archivo for headlines and text (it has the ₱ sign),
-# Bebas Neue for the wordmark, numbers and "TOP 10", DM Serif Display for the tagline.
+# look, replace its two files (same names). Fonts: Plus Jakarta Sans for headlines and text (it has the ₱ sign),
+# Bebas Neue for the wordmark, numbers and "TOP 10".
 # ---------------------------------------------------------------------------------------------
 import os, re
 _ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

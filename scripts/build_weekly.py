@@ -18,7 +18,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://balita.dunong.org"
 MNL = timezone(timedelta(hours=8))
-FONT = os.path.join(ROOT, "assets", "fonts", "Archivo.ttf")
+FONT = os.path.join(ROOT, "assets", "fonts", "PlusJakartaSans.ttf")   # headlines and text (has ₱); weights 200-800
 SUN, SEA, INK, WHITE, SOFT, CORAL = "#ffc93c", "#0f2a4a", "#0f2a4a", "#ffffff", "#c9d6e6", "#e8553d"
 W, H = 1080, 1350
 
@@ -108,26 +108,33 @@ def render(items, label, out, now=None, new_ids=frozenset()):
     wordmark(d, 64, 44, 42)
     tf = bebas(112 if kind != "update" else 96)
     d.text((64, 96), title.upper(), font=tf, fill=GOLD)
-    d.text((64, 206), sub, font=serif(46), fill=WHITE)
+    d.text((64, 206), sub, font=font(40, 700), fill=WHITE)
     info = f"{day_line(now)} · {label}"
     if kind == "update":
         info += f" · {len(new_ids)} bagong pasok" if new_ids else " · walang bagong pasok"
     d.text((64, 268), info, font=font(28, 600), fill="#C9D3E6")
-    # list
-    y, num_f, t_f, tag_f = 340, bebas(60), font(31, 600), font(20, 800)
-    for i, s in enumerate(items[:10], 1):
+    # list: pick the largest headline size whose 10 rows fit above the footer
+    num_f, tag_f = bebas(60), font(20, 800)
+    for size in (31, 30, 29, 28, 27, 26, 25):
+        t_f, step, gap = font(size, 600), round(size * 1.22), round(size * 0.72)
+        rows = []
+        for s in items[:10]:
+            tw = d.textlength("BAGO", font=tag_f) + 20 if s["id"] in new_ids else 0
+            rows.append((s, tw, wrap_first(d, s["title"], t_f, W - 64 - 156 - (tw + 12 if tw else 0), W - 64 - 156, 2)))
+        if 340 + sum(max(1, len(r[2])) * step + gap for r in rows) <= H - 104:
+            break
+    y = 340
+    for i, (s, tw, lines) in enumerate(rows, 1):
         d.text((64, y - 8), f"{i:02d}", font=num_f, fill=GOLD)
-        d.rectangle([134, y + 2, 139, y + 34], fill=cat_colors(s.get("category"))[0])
-        tw = d.textlength("BAGO", font=tag_f) + 20 if s["id"] in new_ids else 0
-        lines = wrap_first(d, s["title"], t_f, W - 64 - 156 - (tw + 12 if tw else 0), W - 64 - 156, 2)
+        d.rectangle([134, y + 2, 139, y + step - 4], fill=cat_colors(s.get("category"))[0])
         if tw:
-            d.rounded_rectangle([156, y + 4, 156 + tw, y + 34], radius=5, fill=CORAL)
-            d.text((166, y + 8), "BAGO", font=tag_f, fill=WHITE)
+            d.rounded_rectangle([156, y + 3, 156 + tw, y + 3 + step - 6], radius=5, fill=CORAL)
+            d.text((166, y + 6), "BAGO", font=tag_f, fill=WHITE)
         for j, ln in enumerate(lines):
-            d.text((156 + (tw + 12 if tw and j == 0 else 0), y + j * 38), ln, font=t_f, fill=WHITE)
-        y += max(1, len(lines)) * 38 + 24
+            d.text((156 + (tw + 12 if tw and j == 0 else 0), y + j * step), ln, font=t_f, fill=WHITE)
+        y += max(1, len(lines)) * step + gap
         if i < 10:
-            d.line([156, y - 13, W - 64, y - 13], fill="#33405a", width=1)
+            d.line([156, y - gap // 2 - 1, W - 64, y - gap // 2 - 1], fill="#33405a", width=1)
     # footer
     d.rectangle([64, H - 92, W - 64, H - 89], fill=GOLD)
     d.text((64, H - 66), "Basahin lahat at alamin kung paano i-claim", font=font(27, 500), fill=WHITE)

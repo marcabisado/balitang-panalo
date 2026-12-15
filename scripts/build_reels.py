@@ -69,7 +69,7 @@ def slide_intro(label, now=None, n_new=0):
     y = 380
     for ln in wrap(d, title.upper(), bebas(150), TW + 60, 3):
         d.text((X, y), ln, font=bebas(150), fill=GOLD); y += 140
-    y = lines(d, sub, serif(56), y + 10, 64, 2, WHITE)
+    y = lines(d, sub, font(46, 700), y + 14, 56, 2, WHITE)
     y += 34
     d.text((X, y), day_line(now), font=font(34, 800), fill=WHITE)
     d.text((X, y + 48), "Linggo ng " + label, font=font(30, 600), fill="#C9D3E6")
@@ -107,7 +107,7 @@ def slide_outro(line1="I-follow ang Balitang Panalo", line2="para sa araw-araw n
         d.text(((W - d.textlength(text, font=f)) / 2, y), text, font=f, fill=fill)
     bw = d.textlength("BALITANG PANALO", font=bebas(48)) + 48 * 0.7
     wordmark(d, (W - bw) / 2, 90, 48)
-    y = 520; f = serif(62)
+    y = 520; f = font(54, 800)
     center("Good news naman", f, y, WHITE)
     gw = d.textlength("para ", font=f) + d.textlength("good mood", font=f); x0 = (W - gw) / 2
     d.text((x0, y + 74), "para ", font=f, fill=WHITE)
@@ -166,7 +166,7 @@ def slide_fulllist(label):
     y = 380
     for ln in wrap(d, "TINGNAN ANG BUONG TOP 10", bebas(120), TW + 60, 3):
         d.text((X, y), ln, font=bebas(120), fill=GOLD); y += 112
-    y = lines(d, "good news ngayong linggo", serif(50), y + 10, 58, 2, WHITE)
+    y = lines(d, "good news ngayong linggo", font(42, 700), y + 14, 52, 2, WHITE)
     d.text((X, y + 20), "Linggo ng " + label, font=font(30, 600), fill="#C9D3E6")
     y += 100
     d.text((X, y), "Buong listahan:", font=font(30, 600), fill=WHITE)
