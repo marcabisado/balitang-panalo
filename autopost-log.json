@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:20:21+08:00",
+ "updated": "2026-12-15T10:30:55+08:00",
  "posts": {
   "2026-12-04|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Fri, Dec 4",
@@ -1740,6 +1740,19 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-15|10:30 AM|reels/story-s171.mp4": {
+   "title": "Big-time rollback ngayong Dec. 15: diesel, bawas ₱4 kada litro",
+   "date": "2026-12-15",
+   "time": "10:30 AM",
+   "fb": {
+    "id": "1473995307590751",
+    "at": "2026-12-15T10:30:55+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
