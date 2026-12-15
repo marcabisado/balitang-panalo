@@ -33,23 +33,23 @@ DATA = [
 
 
 def slide_title():
-    img, d = base(SUN); d = sun_on(img, W - 60, 1000, 190)
-    d = navy_floor(img, 1000)
-    d.text((X, 70), "BALITANG PANALO", font=font(26, 800), fill=SEA)
-    y = lines(d, TITLE, font(76, 800), 250, 86, 4, SEA)
-    lines(d, SUB, font(40, 700), y + 20, 50, 2, SEA)
+    img, d = base(key="benefits", dim=0.4); brand(d)
+    chip(d, "Pension dates", 200, category="Benefits")
+    y = lines(d, TITLE, font(72, 800), 280, 82, 4, WHITE)
+    d.rectangle([X, y + 22, X + 140, y + 29], fill=SUN)
+    lines(d, SUB, font(40, 700), y + 60, 50, 2, SUN)
     return img
 
 
 def slide_dates(agency, heading, rows, note):
-    img, d = base(); brand(d)
+    img, d = base(key="benefits", dim=0.6); brand(d)
     chip(d, agency, 170, CORAL if agency == "SSS" else "#1f8a8a")
     d.text((X, 236), heading, font=font(54, 800), fill=WHITE)
     y = 340
     for date, day, what in rows:
         d.text((X, y), date, font=font(86, 800), fill=SUN)
         dx = X + d.textlength(date, font=font(86, 800)) + 22
-        d.text((dx, y + 40), day, font=font(34, 700), fill="#9fb3c9")
+        d.text((dx, y + 40), day, font=font(34, 700), fill="#C9D3E6")
         y = lines(d, what, font(38, 700), y + 102, 46, 2, WHITE) + 34
     if note:
         lines(d, note, font(27, 500), max(y, 800), 36, 3, "#c9d6e4")
@@ -57,7 +57,7 @@ def slide_dates(agency, heading, rows, note):
 
 
 def slide_more():
-    img, d = base(); brand(d)
+    img, d = base(key="benefits", dim=0.55); brand(d)
     y = lines(d, "Buong 2027 schedule, at paano hindi ma-suspend ang pension (ACOP at APIR):", font(46, 800), 300, 58, 5, WHITE)
     d.text((X, y + 40), "balita.dunong.org/gabay", font=font(44, 800), fill=SUN)
     lines(d, "I-share sa pamilyang may pensioner", font(32, 600), y + 120, 42, 2, "#c9d6e4")
