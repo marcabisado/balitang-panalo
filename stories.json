@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:40:00+08:00",
+ "updated": "2026-12-16T13:25:00+08:00",
  "weekly": {
   "label": "Dec 14–20, 2026",
   "top": [
@@ -16,6 +16,74 @@
   ]
  },
  "stories": [
+  {
+   "id": "s186",
+   "date": "2026-12-16",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Inquirer.net",
+   "title": "DBM: ₱5,000 PEI para sa gov't workers, release hanggang Dec. 31",
+   "summary": "Isa pang December bonus: may ₱5,000 na Productivity Enhancement Incentive (PEI) ang qualified na government employees, ayon sa bagong Budget Circular No. 2026-2 ng DBM. Ire-release ito mula Dec. 15 hanggang Dec. 31; prorated naman para sa may wala pang anim na buwan ng serbisyo.",
+   "url": "https://newsinfo.inquirer.net/2358392/another-december-bonus-qualified-govt-workers-to-get-p5000-pei",
+   "howto": {
+    "steps": [
+     "Qualified: civilian personnel (regular, casual o contractual; appointive o elective; full-time o part-time) sa national agencies, SUCs at covered GOCCs, pati military at uniformed personnel ayon sa eligibility rules.",
+     "Buong ₱5,000 kung nasa serbisyo pa as of Nov. 30 at may at least 6 na buwan ng satisfactory service; kung kulang, prorated mula ₱1,000 hanggang ₱3,500.",
+     "Ang ahensya ang magre-release, hindi mas maaga sa Dec. 15 at hindi lalampas ng Dec. 31.",
+     "Sa LGUs, water districts at ilang GOCCs: hanggang ₱5,000, depende sa available na pondo."
+    ],
+    "note": "Hindi kasama ang COS at JO workers, consultants, student-workers at apprentices. Kung wala pa pagdating ng Dec. 31, itanong sa HR o accounting office ng inyong ahensya.",
+    "links": [
+     {
+      "label": "Inquirer: ₱5,000 PEI para sa gov't workers",
+      "url": "https://newsinfo.inquirer.net/2358392/another-december-bonus-qualified-govt-workers-to-get-p5000-pei"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-15",
+     "end": "2026-12-31",
+     "what": "Release ng ₱5,000 PEI ng government workers",
+     "type": "Payout"
+    }
+   ],
+   "slug": "dbm-5-000-pei-para-sa-gov-t-workers-s186",
+   "added": "2026-12-16T12:56:08+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s187",
+   "date": "2026-12-16",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "GMA News",
+   "title": "Bagong Walang Gutom Kitchen ng DSWD sa Caloocan: 300 libreng meals kada araw",
+   "summary": "Bukas na ang ika-6 na Walang Gutom Kitchen ng DSWD sa Morning Breeze Subdivision, Caloocan City: libreng almusal at tanghalian para sa mga nagugutom dahil kulang ang pera o pagkain. Target nito ang 300 meals kada araw.",
+   "url": "https://www.gmanetwork.com/news/topstories/metro/1012787/6th-walang-gutom-kitchen-to-serve-300-meals-daily-in-caloocan/story/",
+   "region": "Caloocan City",
+   "howto": {
+    "steps": [
+     "Para sa mga nakakaranas ng involuntary hunger: walang sapat na pera, supply o access sa pagkain.",
+     "Pumunta sa Walang Gutom Kitchen sa Morning Breeze Subdivision, Caloocan City; may breakfast at lunch service, mga 150 meals bawat isa.",
+     "May iba pang Walang Gutom Kitchen sa Pasay City, Mandaue City, Zamboanga City, Catbalogan City at Butuan City."
+    ],
+    "note": "Walang eksaktong address, oras o requirements sa report. Kumpirmahin muna sa DSWD o sa barangay bago pumunta.",
+    "links": [
+     {
+      "label": "GMA News: 6th Walang Gutom Kitchen sa Caloocan",
+      "url": "https://www.gmanetwork.com/news/topstories/metro/1012787/6th-walang-gutom-kitchen-to-serve-300-meals-daily-in-caloocan/story/"
+     },
+     {
+      "label": "Inquirer: 6 na ang Walang Gutom Kitchens",
+      "url": "https://newsinfo.inquirer.net/2358493/marcos-govt-halfway-toward-target-of-12-walang-gutom-kitchens-nationwide"
+     }
+    ]
+   },
+   "slug": "bagong-walang-gutom-kitchen-ng-dswd-sa-caloocan-300-s187",
+   "added": "2026-12-16T12:56:08+08:00",
+   "bg": "benefits"
+  },
   {
    "id": "s180",
    "date": "2026-12-16",
@@ -2697,88 +2765,6 @@
    ],
    "slug": "manila-pamaskong-food-box-para-sa-750-000-pamilya-s068",
    "added": "2026-12-04T13:01:07+08:00",
-   "bg": "benefits"
-  },
-  {
-   "id": "s067",
-   "date": "2026-12-04",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "Daily Tribune (DOLE)",
-   "title": "DOLE holiday pay sa Disyembre: 200% kapag pumasok sa Pasko",
-   "summary": "Inilabas ng DOLE ang Labor Advisory No. 25 para sa holiday pay ngayong Disyembre. Kapag pumasok sa regular holiday (Dec. 25 at 30), 200% ng daily wage; sa special non-working days (Dec. 8, 24 at 31), 130% sa unang 8 oras.",
-   "url": "https://tribune.net.ph/2026/12/04/dole-reminds-employers-to-comply-with-december-holiday-pay-rules",
-   "howto": {
-    "steps": [
-     "Para sa empleyadong papasok sa special non-working days (Dec. 8, 24 at 31) at regular holidays (Dec. 25 at 30), ayon sa Labor Advisory No. 25, series of 2026 ng DOLE.",
-     "Special non-working day: 130% ng basic daily wage sa unang 8 oras; 150% kung rest day mo rin; dagdag na 30% ng hourly rate sa overtime.",
-     "Regular holiday: 200% ng basic daily wage sa unang 8 oras; dagdag na 30% kung rest day mo rin; dagdag na 30% ng hourly rate sa overtime.",
-     "I-check ang payslip pagkatapos ng holidays kung tama ang kuwenta."
-    ],
-    "note": "Hindi nakasaad sa report kung saan magre-report kapag kulang ang bayad; kumpirmahin sa pinakamalapit na DOLE office.",
-    "links": [
-     {
-      "label": "Daily Tribune report",
-      "url": "https://tribune.net.ph/2026/12/04/dole-reminds-employers-to-comply-with-december-holiday-pay-rules"
-     }
-    ]
-   },
-   "when": [
-    {
-     "date": "2026-12-08",
-     "what": "Special non-working day: 130% ang sahod kung papasok",
-     "type": "Paalala"
-    },
-    {
-     "date": "2026-12-24",
-     "what": "Christmas Eve: 130% ang sahod kung papasok",
-     "type": "Paalala"
-    },
-    {
-     "date": "2026-12-25",
-     "what": "Pasko (regular holiday): 200% ang sahod kung papasok",
-     "type": "Paalala"
-    },
-    {
-     "date": "2026-12-30",
-     "what": "Rizal Day (regular holiday): 200% ang sahod kung papasok",
-     "type": "Paalala"
-    },
-    {
-     "date": "2026-12-31",
-     "what": "Dec. 31 special non-working day: 130% kung papasok",
-     "type": "Paalala"
-    }
-   ],
-   "slug": "dole-holiday-pay-sa-disyembre-200-kapag-pumasok-sa-s067",
-   "added": "2026-12-04T12:56:28+08:00",
-   "bg": "holiday"
-  },
-  {
-   "id": "s060",
-   "date": "2026-12-02",
-   "category": "Benefits",
-   "sourceType": "news",
-   "source": "Daily Tribune (NFA)",
-   "title": "₱20 rice: hanggang 30 kilos na kada bili simula Disyembre",
-   "summary": "Itinaas ng NFA ang limit sa pagbili ng ₱20 kada kilong bigas mula 10 kilos hanggang 30 kilos kada transaction, o ₱600 para sa buwanang allocation. Para ito mabawasan ang paulit-ulit na pila at makatipid ang pamilya ngayong Pasko.",
-   "url": "https://tribune.net.ph/2026/12/01/limit-sa-pagbili-ng-p20-rice-itinaas",
-   "howto": {
-    "steps": [
-     "Para sa qualified beneficiaries: senior citizens, PWDs, solo parents, minimum wage earners, public transport workers, mahihirap na pamilya, at registered farmers at fishers.",
-     "Simula ngayong Disyembre, puwede nang bumili ng hanggang 30 kilos (₱600) sa isang transaction bilang buwanang allocation.",
-     "Bumili sa outlets na nagbebenta ng ₱20 rice sa inyong lugar."
-    ],
-    "note": "Hindi nakasaad sa report ang listahan ng outlets at ang requirements sa pagbili; kumpirmahin sa pinakamalapit na outlet, sa NFA o sa inyong LGU.",
-    "links": [
-     {
-      "label": "Daily Tribune report",
-      "url": "https://tribune.net.ph/2026/12/01/limit-sa-pagbili-ng-p20-rice-itinaas"
-     }
-    ]
-   },
-   "slug": "20-rice-hanggang-30-kilos-na-kada-bili-simula-s060",
-   "added": "2026-12-04T07:58:21+08:00",
    "bg": "benefits"
   }
  ]
