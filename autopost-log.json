@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:20:21+08:00",
+ "updated": "2026-12-16T10:30:59+08:00",
  "posts": {
   "2026-12-04|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Fri, Dec 4",
@@ -1897,6 +1897,19 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-16|10:30 AM|reels/story-s180.mp4": {
+   "title": "Gov't workers: SRI hanggang ₱20K; COS at JO, gratuity hanggang ₱10K",
+   "date": "2026-12-16",
+   "time": "10:30 AM",
+   "fb": {
+    "id": "3791817607639243",
+    "at": "2026-12-16T10:30:59+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
