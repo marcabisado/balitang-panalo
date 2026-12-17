@@ -191,7 +191,11 @@ def fil_date(iso):
 def abbr(x):
     import re
     m = re.search(r"\(([^)]+)\)", x.get("name", ""))
-    return m.group(1).split("/")[-1].strip() if m else ""
+    if not m:
+        return ""
+    a = m.group(1).split("/")[-1].strip()
+    # Only a real abbreviation like NLE or CPALE; "(oral)" in a name is a note, not an abbreviation.
+    return a if re.fullmatch(r"[A-Z][A-Z0-9-]{1,9}", a) else ""
 
 
 def find_name_box(x, lt):
