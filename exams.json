@@ -425,7 +425,24 @@
      "places": "NCR",
      "part": "Dental Technologists — Practical"
     }
-   ]
+   ],
+   "latest": {
+    "label": "Nobyembre–Disyembre 2026",
+    "facts": [
+     {
+      "text": "Dentists (Nobyembre 2026): 1,465 ang pumasa mula sa 1,567 na kumuha; ginanap sa NCR, Baguio, Cebu at Davao.",
+      "url": "https://www.prc.gov.ph/article/november-2026-dentists-licensure-examination-results-released-five-5-working-days"
+     },
+     {
+      "text": "Dental Technologists (Disyembre 2026, computer-based): 134 ang pumasa mula sa 135 na kumuha.",
+      "url": "https://www.prc.gov.ph/article/december-2026-dental-technologists-computer-based-licensure-examination-results-released"
+     },
+     {
+      "text": "Online registration para sa PRC ID at Certificate of Registration: simula Feb. 15, 2027; iaanunsyo pa ang oath-taking.",
+      "url": "https://www.prc.gov.ph/article/november-2026-dentists-licensure-examination-results-released-five-5-working-days"
+     }
+    ]
+   }
   },
   {
    "slug": "physical-therapy",
@@ -450,7 +467,20 @@
      "results": "Dec 9, 2027",
      "places": "NCR, Baguio, Cebu, Davao, Iloilo, Legazpi, Pangasinan, and Tuguegarao"
     }
-   ]
+   ],
+   "latest": {
+    "label": "Disyembre 2026",
+    "facts": [
+     {
+      "text": "1,292 ang pumasa mula sa 1,392 na kumuha.",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012147/4-tie-for-top-spot-in-december-2026-physical-therapists-licensure-exam/story/"
+     },
+     {
+      "text": "Apat ang nag-tie sa No. 1 (94.70%); Silliman University ang top school (98.80% passing rate).",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012147/4-tie-for-top-spot-in-december-2026-physical-therapists-licensure-exam/story/"
+     }
+    ]
+   }
   },
   {
    "slug": "occupational-therapy",
@@ -475,7 +505,20 @@
      "results": "Dec 2, 2027",
      "places": "NCR, Baguio, Cebu, Davao, and Legazpi"
     }
-   ]
+   ],
+   "latest": {
+    "label": "Disyembre 2026",
+    "facts": [
+     {
+      "text": "356 ang pumasa mula sa 473 na kumuha.",
+      "url": "https://gmanetwork.com/news/topstories/nation/1011960/ust-grad-takes-top-spot-in-occupational-therapists-licensure-exam/story/"
+     },
+     {
+      "text": "UST graduate ang No. 1 (88.50%); 100% passing ang UST, Velez College at UP Manila.",
+      "url": "https://gmanetwork.com/news/topstories/nation/1011960/ust-grad-takes-top-spot-in-occupational-therapists-licensure-exam/story/"
+     }
+    ]
+   }
   },
   {
    "slug": "respiratory-therapy",
@@ -528,7 +571,28 @@
      "places": "NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pangasinan, and Tuguegarao",
      "part": "X-Ray Technologists"
     }
-   ]
+   ],
+   "latest": {
+    "label": "Disyembre 2026",
+    "facts": [
+     {
+      "text": "Radiologic Technologists: 3,306 ang pumasa mula sa 4,821 na kumuha.",
+      "url": "https://www.prc.gov.ph/article/december-2026-radiologic-technologists-licensure-examination-and-x-ray-technologists"
+     },
+     {
+      "text": "X-Ray Technologists (computer-based): 13 ang pumasa mula sa 81.",
+      "url": "https://www.prc.gov.ph/article/december-2026-radiologic-technologists-licensure-examination-and-x-ray-technologists"
+     },
+     {
+      "text": "No. 1: Jochie Estrelles Baylon ng Holy Infant College, Tacloban City (95.20).",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012890/prc-announced-december-2026-radiologists-licensure-exam-x-ray-technologists-computer-based-licensure-e/story/"
+     },
+     {
+      "text": "Online registration para sa PRC ID: simula Feb. 5, 2027; iaanunsyo pa ang oath-taking.",
+      "url": "https://www.prc.gov.ph/article/december-2026-radiologic-technologists-licensure-examination-and-x-ray-technologists"
+     }
+    ]
+   }
   },
   {
    "slug": "nutrition-dietetics",
@@ -978,6 +1042,34 @@
     "professional mechanical engineer"
    ],
    "next": [
+    {
+     "exam": "Nov 25–27, 2026",
+     "deadline": "Nov 18, 2026",
+     "results": "Dec 17, 2026",
+     "places": "Tacloban",
+     "part": "Technical Evaluation (2026 schedule)"
+    },
+    {
+     "exam": "Nov 30 – Dec 4, 2026",
+     "deadline": "Nov 23, 2026",
+     "results": "Dec 17, 2026",
+     "places": "Cagayan de Oro, Cebu",
+     "part": "Technical Evaluation (2026 schedule)"
+    },
+    {
+     "exam": "Dec 7–9, 2026",
+     "deadline": "Nov 27, 2026",
+     "results": "Dec 17, 2026",
+     "places": "Cebu",
+     "part": "Technical Evaluation (2026 schedule)"
+    },
+    {
+     "exam": "Dec 14–16, 2026",
+     "deadline": "Dec 7, 2026",
+     "results": "Dec 17, 2026",
+     "places": "NCR",
+     "part": "Technical Evaluation (2026 schedule)"
+    },
     {
      "exam": "Jan 20–22, 2027",
      "deadline": "Jan 13, 2027",
@@ -1547,7 +1639,24 @@
      "results": "Dec 16, 2027",
      "places": "NCR, Baguio, Butuan, Cagayan de Oro, Calapan, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Palawan, Pangasinan, Tacloban, Tuguegarao, Zamboanga, and Santiago (Isabela)"
     }
-   ]
+   ],
+   "latest": {
+    "label": "Disyembre 2026",
+    "facts": [
+     {
+      "text": "Ginanap noong Disyembre 1–3, 2026 sa 19 testing centers.",
+      "url": "https://www.prc.gov.ph/2026-schedule-examination"
+     },
+     {
+      "text": "8,390 ang pumasa mula sa 11,574 na kumuha.",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012278/three-up-los-ba-os-grads-excel-in-december-2026-agriculturists-licensure-exam/story/"
+     },
+     {
+      "text": "Tatlong UP Los Baños graduates ang nanguna; 92.84 ang pinakamataas na rating.",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012278/three-up-los-ba-os-grads-excel-in-december-2026-agriculturists-licensure-exam/story/"
+     }
+    ]
+   }
   },
   {
    "slug": "forestry",

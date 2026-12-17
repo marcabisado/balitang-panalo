@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:25:00+08:00",
+ "updated": "2026-12-17T11:57:17+08:00",
  "weekly": {
   "label": "Dec 14–20, 2026",
   "top": [
@@ -16,6 +16,84 @@
   ]
  },
  "stories": [
+  {
+   "id": "s196",
+   "date": "2026-12-15",
+   "category": "Achievers",
+   "sourceType": "gov",
+   "source": "PRC",
+   "title": "134 sa 135, pumasa sa Dental Technologists board exam",
+   "summary": "Halos lahat ng kumuha ang pumasa: 134 sa 135 sa December 2026 Dental Technologists computer-based licensure exam sa NCR, ayon sa PRC. Inilabas ang resulta dalawang working days matapos ang exam.",
+   "url": "https://www.prc.gov.ph/article/december-2026-dental-technologists-computer-based-licensure-examination-results-released",
+   "exam": "dentistry",
+   "howto": {
+    "steps": [
+     "Hanapin ang pangalan mo sa official list of passers sa PRC announcement (link sa ibaba).",
+     "Online registration para sa PRC ID at Certificate of Registration: simula Feb. 15, 2027 sa PRC website; dalhin ang screenshot ng Registration Form at valid government ID.",
+     "Iaanunsyo pa ng PRC ang oath-taking."
+    ],
+    "note": "I-confirm ang schedules sa prc.gov.ph.",
+    "links": [
+     {
+      "label": "PRC: resulta at listahan ng pumasa",
+      "url": "https://www.prc.gov.ph/article/december-2026-dental-technologists-computer-based-licensure-examination-results-released"
+     },
+     {
+      "label": "Gabay: Pasado ka na! Ano ang next?",
+      "url": "https://balita.dunong.org/board-exam-results/pasado-ka-na.html"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2027-02-15",
+     "what": "Simula ng online registration ng bagong dentists at dental technologists",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "134-sa-135-pumasa-sa-dental-technologists-board-exam-s196",
+   "added": "2026-12-17T11:57:18+08:00",
+   "bg": "inspiring"
+  },
+  {
+   "id": "s195",
+   "date": "2026-12-15",
+   "category": "Achievers",
+   "sourceType": "gov",
+   "source": "PRC",
+   "title": "1,465 bagong dentists: lumabas na ang Dentists board exam results",
+   "summary": "Inilabas ng PRC ang resulta ng November 2026 Dentists Licensure Exam: 1,465 sa 1,567 na kumuha ang pumasa. Ginanap ang exam sa NCR, Baguio, Cebu at Davao.",
+   "url": "https://www.prc.gov.ph/article/november-2026-dentists-licensure-examination-results-released-five-5-working-days",
+   "exam": "dentistry",
+   "howto": {
+    "steps": [
+     "Hanapin ang pangalan mo sa official list of passers sa PRC announcement (link sa ibaba).",
+     "Online registration para sa PRC ID at Certificate of Registration: simula Feb. 15, 2027 sa PRC website; dalhin ang screenshot ng Registration Form at valid government ID.",
+     "Iaanunsyo pa ng PRC ang oath-taking."
+    ],
+    "note": "I-confirm ang schedules sa prc.gov.ph.",
+    "links": [
+     {
+      "label": "PRC: resulta at listahan ng pumasa",
+      "url": "https://www.prc.gov.ph/article/november-2026-dentists-licensure-examination-results-released-five-5-working-days"
+     },
+     {
+      "label": "Gabay: Pasado ka na! Ano ang next?",
+      "url": "https://balita.dunong.org/board-exam-results/pasado-ka-na.html"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2027-02-15",
+     "what": "Simula ng online registration ng bagong dentists at dental technologists",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "1-465-bagong-dentists-lumabas-na-ang-dentists-board-s195",
+   "added": "2026-12-17T11:57:18+08:00",
+   "bg": "inspiring"
+  },
   {
    "id": "s194",
    "date": "2026-12-16",
@@ -54,7 +132,33 @@
    "url": "https://www.gmanetwork.com/news/topstories/nation/1012890/prc-announced-december-2026-radiologists-licensure-exam-x-ray-technologists-computer-based-licensure-e/story/",
    "slug": "3-306-bagong-pasado-sa-radiologists-board-exam-no-s192",
    "added": "2026-12-17T07:59:06+08:00",
-   "bg": "inspiring"
+   "bg": "inspiring",
+   "exam": "radiologic-technology",
+   "howto": {
+    "steps": [
+     "Hanapin ang pangalan mo sa official list of passers sa PRC announcement (link sa ibaba).",
+     "Online registration para sa PRC ID at Certificate of Registration: simula Feb. 5, 2027 sa PRC website; dalhin ang screenshot ng Registration Form at valid government ID.",
+     "Iaanunsyo pa ng PRC ang oath-taking."
+    ],
+    "note": "I-confirm ang schedules sa prc.gov.ph.",
+    "links": [
+     {
+      "label": "PRC: resulta at listahan ng pumasa",
+      "url": "https://www.prc.gov.ph/article/december-2026-radiologic-technologists-licensure-examination-and-x-ray-technologists"
+     },
+     {
+      "label": "Gabay: Pasado ka na! Ano ang next?",
+      "url": "https://balita.dunong.org/board-exam-results/pasado-ka-na.html"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2027-02-05",
+     "what": "Simula ng online registration ng bagong radiologic at x-ray technologists",
+     "type": "Paalala"
+    }
+   ]
   },
   {
    "id": "s191",
@@ -593,7 +697,8 @@
    "url": "https://www.sunstar.com.ph/davao/sp-honors-18-dabawenyo-customs-brokers-exam-toppers",
    "slug": "18-dabawenyo-topnotchers-sa-customs-brokers-exam-no-1-s175",
    "added": "2026-12-15T07:58:43+08:00",
-   "bg": "inspiring"
+   "bg": "inspiring",
+   "exam": "customs-brokers"
   },
   {
    "id": "s176",
@@ -621,7 +726,8 @@
    "url": "https://mb.com.ph/2026/12/13/from-average-student-to-no-1-tuguegarao-lass-tops-agriculture-biosystems-licensure-exam-with-9436-rating",
    "slug": "dating-average-student-no-1-sa-agricultural-engineers-board-s177",
    "added": "2026-12-15T07:58:43+08:00",
-   "bg": "inspiring"
+   "bg": "inspiring",
+   "exam": "agricultural-biosystems-engineering"
   },
   {
    "id": "s166",
@@ -1427,7 +1533,8 @@
    "url": "https://www.gmanetwork.com/news/topstories/nation/1012278/three-up-los-ba-os-grads-excel-in-december-2026-agriculturists-licensure-exam/story/",
    "slug": "8-390-bagong-agriculturists-pumasa-sa-december-2026-board-s131",
    "added": "2026-12-11T07:58:28+08:00",
-   "bg": "education"
+   "bg": "education",
+   "exam": "agriculture"
   },
   {
    "id": "s132",
@@ -1680,7 +1787,8 @@
    "url": "https://www.gmanetwork.com/news/topstories/nation/1012147/4-tie-for-top-spot-in-december-2026-physical-therapists-licensure-exam/story/",
    "slug": "1-292-pumasa-sa-physical-therapists-board-exam-4-s118",
    "added": "2026-12-10T07:57:34+08:00",
-   "bg": "education"
+   "bg": "education",
+   "exam": "physical-therapy"
   },
   {
    "id": "s119",
@@ -2192,7 +2300,8 @@
    },
    "slug": "356-bagong-occupational-therapists-pumasa-sa-december-2026-board-s097",
    "added": "2026-12-08T07:58:14+08:00",
-   "bg": "education"
+   "bg": "education",
+   "exam": "occupational-therapy"
   },
   {
    "id": "s098",
