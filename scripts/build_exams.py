@@ -331,6 +331,44 @@ def results_first(exams, today):
             + '<p class="note"><a href="#resulta">Tingnan ang resulta ng lahat ng board exams ↓</a></p></section>')
 
 
+# ---- Pagbati: congratulations card maker from Dunong Agapay, shown inside our pages (added Dec 17, 2026) ----
+PAGBATI = "https://agapay.dunong.org/pagbati/"
+TITLES = {"nursing": "Registered Nurse", "let": "Licensed Professional Teacher", "cpa": "Certified Public Accountant",
+          "criminology": "Registered Criminologist", "civil-engineering": "Licensed Civil Engineer", "physicians": "Licensed Physician",
+          "dentistry": "Licensed Dentist", "pharmacy": "Licensed Pharmacist", "medical-technology": "Registered Medical Technologist",
+          "physical-therapy": "Licensed Physical Therapist", "occupational-therapy": "Licensed Occupational Therapist",
+          "radiologic-technology": "Registered Radiologic Technologist", "midwifery": "Registered Midwife", "bar": "Attorney"}
+PAGBATI_CSS = """.pagbati form{display:grid;gap:8px;margin:10px 0}.pagbati label{font-weight:700;font-size:14px}
+.pagbati input{font:inherit;padding:10px;border-radius:10px;border:1px solid var(--line);width:100%;box-sizing:border-box}
+.pagbati .row{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.pagbati button{font:inherit;font-weight:800;padding:12px 16px;border-radius:10px;border:0;background:#e8553e;color:#fff;cursor:pointer;justify-self:start}
+.pbframe iframe{width:100%;height:88vh;min-height:640px;border:1px solid var(--line);border-radius:12px;background:#fff}"""
+PAGBATI_JS = """<script>(function(){var f=document.getElementById('pbform');if(!f)return;f.addEventListener('submit',function(ev){ev.preventDefault();
+var q=new URLSearchParams({occ:'board',lang:'tl',embed:'1',name:f.pbname.value.trim(),sub:f.pbsub.value.trim(),from:f.pbfrom.value.trim()});
+var u='""" + PAGBATI + """?'+q.toString(),w=document.getElementById('pbwrap'),fr=w.querySelector('iframe');fr.src=u;w.hidden=false;
+document.getElementById('pbopen').href=u.replace('&embed=1','');w.scrollIntoView({behavior:'smooth',block:'start'});});})();</script>"""
+
+
+def pagbati_box(x=None, lt=None):
+    sub = ""
+    if x:
+        t = TITLES.get(x["slug"])
+        sub = t if t else f'Pasado sa {x["short"]} Board Exam'
+        if lt and lt.get("label"):
+            sub += f' · {lt["label"]}'
+    who = f' sa {e(x["short"])} board exam' if x else " sa board exam"
+    return ('<section class="box pagbati" id="pagbati"><h2>🎓 Pumasa ang kakilala mo? Gumawa ng pagbati</h2>'
+            f'<p>Gumawa ng congratulations card para sa pumasa{who}: may pangalan, Bible verse at puwedeng lagyan ng litrato. '
+            'Libre, walang sign-up. I-download, i-share sa Facebook o Messenger, o i-print.</p>'
+            '<form id="pbform"><div class="row"><div><label for="pbname">Pangalan ng pumasa</label><input id="pbname" name="pbname" maxlength="80" placeholder="hal. Maria Santos" required></div>'
+            f'<div><label for="pbsub">Linya sa ilalim ng pangalan</label><input id="pbsub" name="pbsub" maxlength="80" value="{e(sub)}"></div>'
+            '<div><label for="pbfrom">Mula kay / sa (optional)</label><input id="pbfrom" name="pbfrom" maxlength="80" placeholder="hal. Pamilya Santos"></div></div>'
+            '<button type="submit">🎉 Gumawa ng card</button></form>'
+            '<div class="pbframe" id="pbwrap" hidden><iframe title="Pagbati: congratulations card maker" loading="lazy" allow="web-share; clipboard-write"></iframe>'
+            f'<p class="note">Puwede mong palitan ang kulay, font, size at mensahe, at maglagay ng litrato. <a id="pbopen" href="{PAGBATI}" rel="noopener" target="_blank">Buksan nang buo sa bagong tab →</a></p></div>'
+            f'<p class="note">Gamit ang <a href="{PAGBATI}" rel="noopener">Pagbati</a> ng Dunong Agapay. Nasa device mo lang ang mga litrato.</p></section>')
+
+
 GROUPS = ["Pinaka-inaabangan", "Health", "Engineering", "Architecture at Design", "Business at Real Estate",
           "Education at Social Sciences", "Agriculture, Science at Environment"]
 
@@ -381,6 +419,7 @@ def build(stories, css):
                 + (find_name_box(x, lt) if has else "")
                 + (f'<section class="box"><h2>Buod ng resulta: {e(lt.get("label"))}</h2><ul class="facts">{facts}</ul></section>' if facts else "")
                 + (top10_box(x, lt) if has else "")
+                + (pagbati_box(x, lt) if has else "")
                 + (f'<p>{e(x["about"])}</p>' if has else "")
                 + (f'<h2>Mga balita tungkol sa {e(x["short"])} board exam</h2>{story_list(mine)}' if mine else "")
                 + ("" if has else f'<p class="btnrow"><a class="btn" href="{official_link(x)[0]}" rel="noopener">📋 Buong listahan ng mga pumasa ({e(official_link(x)[1].split(":")[0])})</a></p>')
@@ -389,7 +428,7 @@ def build(stories, css):
                 + (sch_note if x["board"] == "PRC" else "")
                 + f'<p>{official}</p>'
                 + '<section class="box"><h2>🎉 Pasado ka na? Ano ang next?</h2><p>Oath-taking, registration at paano kunin ang PRC ID: <a href="pasado-ka-na.html">basahin ang step-by-step guide →</a></p></section>'
-                + faq_html + (EMBED_JS if has else ""))
+                + faq_html + ((EMBED_JS + PAGBATI_JS) if has else ""))
         lab_en = en_label(lt.get("label"))
         if has:
             title = f'{a + " " if a and a not in x["short"] else ""}{x["short"]} Board Exam Result {lab_en}: List of Passers, Top 10'
@@ -404,7 +443,7 @@ def build(stories, css):
         if faq_ld:
             ld.append(faq_ld)
         open(os.path.join(ROOT, DIR, f"{x['slug']}.html"), "w", encoding="utf-8").write(
-            page(f"{DIR}/{x['slug']}.html", title, desc, body, css + PASSERS_CSS, ld=ld))
+            page(f"{DIR}/{x['slug']}.html", title, desc, body, css + PASSERS_CSS + PAGBATI_CSS, ld=ld))
         out.append(f"{DIR}/{x['slug']}.html")
 
     # hub
@@ -434,6 +473,7 @@ def build(stories, css):
     body = ('<h1>Board Exam Results 2026–2027: List of Passers, Top 10 at Schedule</h1>'
             f'<p class="sum">Hanapin ang pangalan mo sa opisyal na list of passers ng PRC, tingnan ang Top 10, at alamin ang schedule ng {len(exams)} board exams at ang Bar. Ina-update tuwing may bagong resulta.</p>'
             + results_first(exams, today)
+            + pagbati_box()
             + (f'<h2>Pinakabagong balita sa board exams</h2>{story_list(srt[:6])}' if srt else "")
             + '<section class="box"><h2>🎉 Pasado ka na?</h2><p><a href="pasado-ka-na.html">Step-by-step: oath-taking, PRC registration at PRC ID →</a></p></section>'
             + results_table(exams, srt, today)
@@ -442,7 +482,7 @@ def build(stories, css):
             f'<p>Opisyal na resulta ng PRC: <a href="{PRC_RESULTS}" rel="noopener">prc.gov.ph</a>. Ang Bar results ay mula sa Supreme Court.</p>')
     desc = ("Board exam results, list of passers at Top 10 ng lahat ng PRC board exams at Bar: Nursing, LET, Criminology, CPA, Engineering, "
             "Medical Technology, Pharmacy, Architecture at iba pa. Petsa ng exam, filing deadline at labas ng resulta.")
-    open(os.path.join(ROOT, DIR, "index.html"), "w", encoding="utf-8").write(page(f"{DIR}/", "Board Exam Results 2026–2027: List of Passers, Top 10 at Schedule", desc, body, css + HUB_CSS))
+    open(os.path.join(ROOT, DIR, "index.html"), "w", encoding="utf-8").write(page(f"{DIR}/", "Board Exam Results 2026–2027: List of Passers, Top 10 at Schedule", desc, body + PAGBATI_JS, css + HUB_CSS + PAGBATI_CSS))
     out.insert(0, f"{DIR}/")
 
     # passers guide
