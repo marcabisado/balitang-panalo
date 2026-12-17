@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:57:17+08:00",
+ "updated": "2026-12-17T12:30:00+08:00",
  "weekly": {
   "label": "Dec 14–20, 2026",
   "top": [
@@ -16,6 +16,122 @@
   ]
  },
  "stories": [
+  {
+   "id": "s197",
+   "date": "2026-12-15",
+   "category": "Achievers",
+   "sourceType": "gov",
+   "source": "PRC",
+   "title": "65 bagong Professional Electrical Engineers, pumasa sa oral exam",
+   "summary": "Inanunsyo ng PRC na 65 ang pumasa sa December 2026 Professional Electrical Engineers oral exam at technical evaluation, na ginanap sa NCR, Davao at Dubai.",
+   "url": "https://www.prc.gov.ph/article/december-2026-professional-electrical-engineers-oral-examinationtechnical-evaluation",
+   "exam": "professional-electrical-engineers",
+   "howto": {
+    "steps": [
+     "Hanapin ang pangalan mo sa official list of passers sa PRC announcement (link sa ibaba).",
+     "Online registration para sa PRC ID at Certificate of Registration: simula June 14, 2027 sa PRC website."
+    ],
+    "note": "I-confirm ang schedules sa prc.gov.ph.",
+    "links": [
+     {
+      "label": "PRC: resulta at listahan ng pumasa",
+      "url": "https://www.prc.gov.ph/article/december-2026-professional-electrical-engineers-oral-examinationtechnical-evaluation"
+     },
+     {
+      "label": "Gabay: Pasado ka na! Ano ang next?",
+      "url": "https://balita.dunong.org/board-exam-results/pasado-ka-na.html"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2027-06-14",
+     "what": "Simula ng online registration ng bagong Professional Electrical Engineers",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "65-bagong-professional-electrical-engineers-pumasa-sa-oral-exam-s197",
+   "added": "2026-12-17T11:59:43+08:00",
+   "bg": "inspiring"
+  },
+  {
+   "id": "s198",
+   "date": "2026-12-02",
+   "category": "Achievers",
+   "sourceType": "gov",
+   "source": "PRC",
+   "title": "105 bagong speech-language pathologists, pumasa sa board exam",
+   "summary": "Pumasa ang 105 sa 120 na kumuha ng November 2026 Speech-Language Pathologists computer-based licensure exam na ginanap sa NCR, Cebu at Lucena.",
+   "url": "https://www.prc.gov.ph/article/november-2026-speech-language-pathologists-computer-based-licensure-examination-results",
+   "exam": "speech-language-pathology",
+   "howto": {
+    "steps": [
+     "Hanapin ang pangalan mo sa official list of passers sa PRC announcement (link sa ibaba).",
+     "Online registration para sa PRC ID at Certificate of Registration: simula Jan. 25, 2027 sa PRC website; dalhin ang screenshot ng Registration Form at valid government ID.",
+     "Iaanunsyo pa ng PRC ang oath-taking."
+    ],
+    "note": "I-confirm ang schedules sa prc.gov.ph.",
+    "links": [
+     {
+      "label": "PRC: resulta at listahan ng pumasa",
+      "url": "https://www.prc.gov.ph/article/november-2026-speech-language-pathologists-computer-based-licensure-examination-results"
+     },
+     {
+      "label": "Gabay: Pasado ka na! Ano ang next?",
+      "url": "https://balita.dunong.org/board-exam-results/pasado-ka-na.html"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2027-01-25",
+     "what": "Simula ng online registration ng bagong speech-language pathologists",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "105-bagong-speech-language-pathologists-pumasa-sa-board-exam-s198",
+   "added": "2026-12-17T11:59:43+08:00",
+   "bg": "inspiring"
+  },
+  {
+   "id": "s199",
+   "date": "2026-12-01",
+   "category": "Achievers",
+   "sourceType": "gov",
+   "source": "PRC",
+   "title": "218 bagong geologists, pumasa sa November 2026 board exam",
+   "summary": "Pumasa ang 218 sa 308 na kumuha ng November 2026 Geologists computer-based licensure exam na ibinigay ng Board of Geology sa NCR.",
+   "url": "https://www.prc.gov.ph/article/november-2026-geologists-computer-based-licensure-examination-results-released-one-1",
+   "exam": "geology",
+   "howto": {
+    "steps": [
+     "Hanapin ang pangalan mo sa official list of passers sa PRC announcement (link sa ibaba).",
+     "Online registration para sa PRC ID at Certificate of Registration: simula Jan. 11, 2027 sa PRC website; dalhin ang screenshot ng Registration Form at valid government ID.",
+     "Iaanunsyo pa ng PRC ang oath-taking."
+    ],
+    "note": "I-confirm ang schedules sa prc.gov.ph.",
+    "links": [
+     {
+      "label": "PRC: resulta at listahan ng pumasa",
+      "url": "https://www.prc.gov.ph/article/november-2026-geologists-computer-based-licensure-examination-results-released-one-1"
+     },
+     {
+      "label": "Gabay: Pasado ka na! Ano ang next?",
+      "url": "https://balita.dunong.org/board-exam-results/pasado-ka-na.html"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2027-01-11",
+     "what": "Simula ng online registration ng bagong geologists",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "218-bagong-geologists-pumasa-sa-november-2026-board-exam-s199",
+   "added": "2026-12-17T11:59:43+08:00",
+   "bg": "inspiring"
+  },
   {
    "id": "s196",
    "date": "2026-12-15",
@@ -62,7 +178,7 @@
    "sourceType": "gov",
    "source": "PRC",
    "title": "1,465 bagong dentists: lumabas na ang Dentists board exam results",
-   "summary": "Inilabas ng PRC ang resulta ng November 2026 Dentists Licensure Exam: 1,465 sa 1,567 na kumuha ang pumasa. Ginanap ang exam sa NCR, Baguio, Cebu at Davao.",
+   "summary": "Pumasa ang 1,465 sa 1,567 na kumuha ng November 2026 Dentists Licensure Exam. Topnotcher si Glee Helani Timcang ng Southwestern University (90.23%), at nag-tie ang UE-Manila at CEU-Makati bilang top schools na may 100% passing rate.",
    "url": "https://www.prc.gov.ph/article/november-2026-dentists-licensure-examination-results-released-five-5-working-days",
    "exam": "dentistry",
    "howto": {
@@ -76,6 +192,10 @@
      {
       "label": "PRC: resulta at listahan ng pumasa",
       "url": "https://www.prc.gov.ph/article/november-2026-dentists-licensure-examination-results-released-five-5-working-days"
+     },
+     {
+      "label": "GMA News: topnotchers",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012759/southwestern-university-grad-tops-november-2026-dentists-licensure-exam/story/"
      },
      {
       "label": "Gabay: Pasado ka na! Ano ang next?",

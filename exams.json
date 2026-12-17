@@ -1,6 +1,6 @@
 {
  "about": "Data for balita.dunong.org/board-exam-results/ (built by scripts/build_exams.py, run from build_pages.py). Only verified facts, each with a source URL. Update 'latest' when new results come out and 'next' when PRC or the Supreme Court changes the schedule. Stories about an exam's results get an \"exam\": \"<slug>\" field in stories.json and then appear on that exam's page automatically. 'watch' windows (YYYY-MM-DD) make scripts/search_plan.py search for an exam's results on those days, on top of the 'next' results dates.",
- "updated": "2026-12-03",
+ "updated": "2026-12-17",
  "scheduleSource": {
   "label": "PRC Resolution No. 2270 s. 2026: Schedule of Licensure Examinations for 2027",
   "url": "https://www.prc.gov.ph/2027-schedule-examination"
@@ -434,6 +434,10 @@
       "url": "https://www.prc.gov.ph/article/november-2026-dentists-licensure-examination-results-released-five-5-working-days"
      },
      {
+      "text": "No. 1: Glee Helani Timcang ng Southwestern University (90.23%); top schools ang UE-Manila at CEU-Makati (parehong 100% passing).",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012759/southwestern-university-grad-tops-november-2026-dentists-licensure-exam/story/"
+     },
+     {
       "text": "Dental Technologists (Disyembre 2026, computer-based): 134 ang pumasa mula sa 135 na kumuha.",
       "url": "https://www.prc.gov.ph/article/december-2026-dental-technologists-computer-based-licensure-examination-results-released"
      },
@@ -673,7 +677,20 @@
      "results": "Dec 1, 2027",
      "places": "NCR, Cebu, and Davao"
     }
-   ]
+   ],
+   "latest": {
+    "label": "Nobyembre 2026",
+    "facts": [
+     {
+      "text": "105 ang pumasa mula sa 120 na kumuha; ginanap sa NCR, Cebu at Lucena (inilabas Dec 2, 2026).",
+      "url": "https://www.prc.gov.ph/article/november-2026-speech-language-pathologists-computer-based-licensure-examination-results"
+     },
+     {
+      "text": "Online registration para sa PRC ID at Certificate of Registration: simula Jan. 25, 2027; iaanunsyo pa ang oath-taking.",
+      "url": "https://www.prc.gov.ph/article/november-2026-speech-language-pathologists-computer-based-licensure-examination-results"
+     }
+    ]
+   }
   },
   {
    "slug": "veterinary",
@@ -1320,7 +1337,20 @@
      "places": "NCR",
      "part": "FOE"
     }
-   ]
+   ],
+   "latest": {
+    "label": "Disyembre 2026",
+    "facts": [
+     {
+      "text": "65 ang pumasa sa oral exam at technical evaluation sa NCR, Davao at Dubai (inilabas Dec 15, 2026).",
+      "url": "https://www.prc.gov.ph/article/december-2026-professional-electrical-engineers-oral-examinationtechnical-evaluation"
+     },
+     {
+      "text": "Online registration para sa PRC ID at Certificate of Registration: simula June 14, 2027.",
+      "url": "https://www.prc.gov.ph/article/december-2026-professional-electrical-engineers-oral-examinationtechnical-evaluation"
+     }
+    ]
+   }
   },
   {
    "slug": "professional-electronics-engineers",
@@ -1743,7 +1773,20 @@
      "results": "Dec 1, 2027",
      "places": "NCR"
     }
-   ]
+   ],
+   "latest": {
+    "label": "Nobyembre 2026",
+    "facts": [
+     {
+      "text": "218 ang pumasa mula sa 308 na kumuha (inilabas Dec 1, 2026).",
+      "url": "https://www.prc.gov.ph/article/november-2026-geologists-computer-based-licensure-examination-results-released-one-1"
+     },
+     {
+      "text": "Online registration para sa PRC ID at Certificate of Registration: simula Jan. 11, 2027; iaanunsyo pa ang oath-taking.",
+      "url": "https://www.prc.gov.ph/article/november-2026-geologists-computer-based-licensure-examination-results-released-one-1"
+     }
+    ]
+   }
   },
   {
    "slug": "food-technology",
