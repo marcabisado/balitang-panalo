@@ -125,6 +125,72 @@ def page(events, lws, today):
         months.setdefault((ev["start"].year, ev["start"].month), []).append(ev)
     for (y, m), evs in months.items():
         body.append(f'<section class="mon"><h2>{MONTHS[m - 1]} {y}</h2><ul class="cal">' + "".join(item(x) for x in evs) + "</ul></section>")
+    # --- the month-grid calendar (a real wall calendar, Sunday first like Philippine calendars) ---
+    WK = ["Lin", "Lun", "Mar", "Miy", "Huw", "Biy", "Sab"]
+    gridev = [x for x in allev if x["type"] != "Long weekend"]
+    data = []
+    for i, x in enumerate(gridev):
+        x["_i"] = i
+        data.append({"s": str(x["start"]), "e": str(x["end"]), "t": x["title"], "y": x["type"], "r": x.get("region") or "",
+                     "n": x.get("note") or "", "l": x.get("link") or "", "lt": x.get("linktext") or "",
+                     "h": 1 if x.get("howto") else 0, "g": GROUP.get(x["type"], "lahat"), "c": COLORS.get(x["type"], "#5b6b80")})
+    for x in lws:
+        data.append({"s": str(x["start"]), "e": str(x["end"]), "t": x["title"], "y": x["type"], "r": "", "n": x["note"], "l": "",
+                     "lt": "", "h": 0, "g": "holiday", "c": COLORS["Long weekend"]})
+    off = {}
+    for x in gridev:
+        if x["type"] in ("Holiday", "Special day") and not x.get("region"):
+            k = x["start"]
+            while k <= x["end"]:
+                off.setdefault(k, x["type"]); k += timedelta(days=1)
+    lwdays = set()
+    for x in lws:
+        k = x["start"]
+        while k <= x["end"]:
+            lwdays.add(k); k += timedelta(days=1)
+    rank = {"Holiday": 0, "Special day": 1, "Deadline": 2, "Payout": 3, "Benefits": 3}
+    last = max([x["end"] for x in allev if x["end"] >= today] + [today])
+    last = min(last, today + timedelta(days=400))
+    months_list, y, m = [], today.year, today.month
+    while (y, m) <= (last.year, last.month):
+        months_list.append((y, m)); m += 1
+        if m == 13: y, m = y + 1, 1
+    grids = []
+    for gi, (y, m) in enumerate(months_list):
+        first = date(y, m, 1)
+        nxt = date(y + (m == 12), m % 12 + 1, 1)
+        cur = first - timedelta(days=(first.weekday() + 1) % 7)
+        cells = []
+        while cur < nxt or cur.weekday() != 6:
+            if cur.month != m:
+                cells.append('<div class="cd out" aria-hidden="true"></div>')
+            else:
+                todays = [x for x in gridev if x["start"] <= cur <= x["end"]
+                          and ((x["end"] - x["start"]).days <= 6 or cur == x["start"] or cur == first)]
+                todays.sort(key=lambda x: (rank.get(x["type"], 5), x["start"]))
+                cls = "cd" + (" hol" if cur in off else "") + (" lw" if cur in lwdays else "") + (" sun" if cur.weekday() == 6 else "")
+                chips = "".join(
+                    f'<span class="c" data-g="{GROUP.get(x["type"], "lahat")}" style="--c:{COLORS.get(x["type"], "#5b6b80")}" title="{e(x["title"])}">'
+                    f'<i>{e(x["title"])}</i></span>' for x in todays)
+                lbl = f'{cur.day} {MONTHS[m - 1]}' + (f', {len(todays)} petsa' if todays else '')
+                cells.append(f'<div class="{cls}" data-d="{cur}" tabindex="0" role="button" aria-label="{e(lbl)}">'
+                             f'<span class="dn">{cur.day}</span><span class="cs">{chips}</span><span class="more" hidden></span></div>')
+            cur += timedelta(days=1)
+        grids.append(f'<section class="mg" data-ym="{y}-{m:02d}"><h2 class="mh">{MONTHS[m - 1]} {y}</h2>'
+                     '<div class="wk">' + "".join(f'<span>{w}</span>' for w in WK) + '</div>'
+                     f'<div class="gd">{"".join(cells)}</div></section>')
+    legend = "".join(f'<span><i style="background:{COLORS[k]}"></i>{e(v)}</span>' for k, v in
+                     [("Holiday", "Holiday"), ("Special day", "Special day"), ("Long weekend", "Long weekend"),
+                      ("Benefits", "Benefits at payout"), ("Deadline", "Deadline"), ("Trabaho", "Trabaho"),
+                      ("Event", "Event"), ("Festival", "Festival"), ("Sale", "Sale"), ("Paalala", "Paalala")])
+    calendar_html = ('<section class="kal" aria-label="Kalendaryo">'
+                     '<div class="nav"><button type="button" class="pv" aria-label="Nakaraang buwan">‹</button>'
+                     '<b class="mt"></b><button type="button" class="nx" aria-label="Susunod na buwan">›</button>'
+                     '<button type="button" class="td">Ngayon</button></div>'
+                     + "".join(grids) +
+                     f'<p class="lg">{legend}</p>'
+                     '<div id="dp" class="dp" hidden aria-live="polite"></div></section>'
+                     f'<script type="application/json" id="kal-data">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>')
     nextlw = [x for x in lws if x["end"] >= today][:3]
     lwbox = ""
     if nextlw:
@@ -140,7 +206,27 @@ def page(events, lws, today):
 .dt{text-align:center;border:1px solid var(--line);border-radius:12px;padding:6px 0;height:max-content;background:var(--chip)}.dt b{display:block;font-size:24px;line-height:1.1}.dt span{font-size:13px;color:var(--soft)}
 .ev h3{font-size:19px;line-height:1.3;margin:4px 0}.ev p{margin:2px 0}.tag{color:#fff;border-radius:6px;padding:1px 8px;font-weight:700;font-size:13px}.how{background:var(--sun);color:#0f2a4a;border-radius:6px;padding:1px 8px;font-weight:700;font-size:13px}.lnk a{font-weight:700}
 [hidden]{display:none!important}
-.lw{margin:0;padding-left:20px}.sub{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}"""
+.lw{margin:0;padding-left:20px}.sub{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.kal{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);padding:14px;margin:8px 0 26px}
+.kal .nav{display:flex;align-items:center;gap:8px;margin-bottom:10px}.kal .nav .mt{flex:1;text-align:center;font-family:Outfit,inherit;font-size:22px}
+.kal .nav button{font:inherit;font-weight:700;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:10px;min-width:42px;height:40px;font-size:20px;cursor:pointer}
+.kal .nav button.td{font-size:14px;padding:0 12px}.kal .nav button:disabled{opacity:.35;cursor:default}
+.js .mg .mh{display:none}.mg .mh{font-size:22px;margin:18px 0 8px}
+.wk,.gd{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.wk span{text-align:center;font-size:13px;font-weight:700;color:var(--soft);padding:2px 0}.wk span:first-child{color:var(--coral)}
+.cd{min-height:96px;border:1px solid var(--line);border-radius:10px;padding:4px;background:var(--bg);cursor:pointer;display:flex;flex-direction:column;gap:3px;overflow:hidden;position:relative}
+.cd.out{background:transparent;border-color:transparent;cursor:default}.cd:hover,.cd:focus-visible{outline:2px solid var(--link);outline-offset:-1px}
+.cd .dn{font-weight:800;font-size:15px;line-height:1}.cd.sun .dn,.cd.hol .dn{color:var(--coral)}
+.cd.hol{background:color-mix(in srgb,#e8553d 13%,var(--card))}.cd.lw{box-shadow:inset 0 -4px 0 #e8553d}
+.cd.today{outline:3px solid var(--sun);outline-offset:-2px}.cd.today .dn{background:var(--sun);color:#0f2a4a;border-radius:999px;padding:3px 6px;align-self:flex-start}
+.cd.sel{outline:3px solid var(--navy);outline-offset:-2px}
+.cd.past{opacity:.55}.cs{display:flex;flex-direction:column;gap:2px;min-width:0}
+.c{display:block;background:var(--c);color:#fff;border-radius:5px;font-size:11.5px;font-weight:600;line-height:1.25;padding:1px 5px;min-width:0}.c i{font-style:normal;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.more{font-size:11.5px;font-weight:700;color:var(--soft)}
+.lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--soft);margin:12px 0 0}.lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.dp{margin-top:14px;border-top:3px solid var(--ink);padding-top:6px}.dp h3.dh{font-size:20px;margin:6px 0}.dp .cal .ev{padding:10px 0}
+.lst{font-size:24px;margin:10px 0 0}
+@media (max-width:640px){.kal{padding:10px 6px}.wk,.gd{gap:2px}.cd{min-height:58px;padding:3px 2px;border-radius:7px}.cd .dn{font-size:13px}
+.cs{flex-direction:row;flex-wrap:wrap;gap:3px}.c{width:8px;height:8px;padding:0;border-radius:999px}.c i{display:none}.more{font-size:10px}.kal .nav .mt{font-size:19px}}"""
     return f"""<!DOCTYPE html>
 <html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/assets/icon-192.png?v=dl"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=dl">
 <title>Kalendaryo: holidays, long weekends, payouts at events | Balitang Panalo</title>
@@ -156,14 +242,41 @@ def page(events, lws, today):
 <p class="note">I-share ito sa family group chat para walang makaligtaan. Na-update: {fmt(today)}, {today.year}.</p>
 {share_bar(SITE + "/kalendaryo/", "Kalendaryo ng Balitang Panalo: holidays, long weekends, payouts at events", "I-share ang kalendaryo:")}
 {lwbox}{chips}
+{calendar_html}
+<h2 class="lst">Lahat ng petsa, isa-isa</h2>
 {''.join(body)}<p id="empty" class="note"{'' if not body else ' hidden'}>Wala pang nakalistang petsa dito sa ngayon. Bumalik ulit; araw-araw itong nadadagdagan.</p>
 <section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script></section>
 <p><a href="../">← Lahat ng good news</a></p></main>
+<script>(function(){{document.documentElement.classList.add('js');
+var D=JSON.parse(document.getElementById('kal-data').textContent),t=new Date(),T=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);
+var MS=['Enero','Pebrero','Marso','Abril','Mayo','Hunyo','Hulyo','Agosto','Setyembre','Oktubre','Nobyembre','Disyembre'],WD=['Linggo','Lunes','Martes','Miyerkules','Huwebes','Biyernes','Sabado'];
+var gs=[].slice.call(document.querySelectorAll('.mg')),kal=document.querySelector('.kal'),dp=document.getElementById('dp'),F='lahat',cur=0;
+function esc(s){{return String(s||'').replace(/[&<>"]/g,function(c){{return{{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}}[c]}})}}
+function md(s){{var p=s.split('-');return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+p[1]-1]+' '+(+p[2])}}
+function show(i){{cur=Math.max(0,Math.min(gs.length-1,i));gs.forEach(function(g,j){{g.hidden=j!==cur}});var p=gs[cur].dataset.ym.split('-');
+kal.querySelector('.mt').textContent=MS[+p[1]-1]+' '+p[0];kal.querySelector('.pv').disabled=cur===0;kal.querySelector('.nx').disabled=cur===gs.length-1;fit()}}
+function fit(){{var lim=window.matchMedia('(max-width:640px)').matches?6:3;gs[cur].querySelectorAll('.cd[data-d]').forEach(function(c){{var n=0,h=0;
+c.querySelectorAll('.c').forEach(function(x){{var ok=F==='lahat'||x.dataset.g===F;if(ok&&n<lim){{x.hidden=false;n++}}else{{x.hidden=true;if(ok)h++}}}});
+var m=c.querySelector('.more');m.hidden=!h;m.textContent='+'+h+' pa'}})}}
+function day(d){{document.querySelectorAll('.cd.sel').forEach(function(c){{c.classList.remove('sel')}});var c=document.querySelector('.cd[data-d="'+d+'"]');if(c)c.classList.add('sel');
+var L=D.filter(function(x){{return x.s<=d&&d<=x.e&&(F==='lahat'||x.g===F)}}),p=d.split('-'),dt=new Date(+p[0],+p[1]-1,+p[2]);
+var h='<h3 class="dh">'+WD[dt.getDay()]+', '+(+p[2])+' '+MS[+p[1]-1]+' '+p[0]+'</h3>';
+if(!L.length)h+='<p class="note">Walang nakalistang petsa sa araw na ito'+(F!=='lahat'?' para sa filter na ito':'')+'.</p>';
+else h+='<ul class="cal">'+L.map(function(x){{var w=x.s===x.e?'':(md(x.s)+'–'+md(x.e));var ext=x.l&&x.l.indexOf('https://balita.dunong.org')!==0;
+return '<li class="ev"><div class="dt"><b>'+(+p[2])+'</b><span>'+WD[dt.getDay()].slice(0,3)+'</span></div><div><div class="meta"><span class="tag" style="background:'+x.c+'">'+esc(x.y)+'</span>'+(w?'<span>'+w+'</span>':'')+(x.r?'<span>'+esc(x.r)+'</span>':'')+(x.h?'<span class="how">May Paano i-claim</span>':'')+'</div><h3>'+esc(x.t)+'</h3>'+(x.n?'<p class="note">'+esc(x.n)+'</p>':'')+(x.l?'<p class="lnk"><a href="'+esc(x.l)+'"'+(ext?' rel="noopener"':'')+'>'+esc(x.lt||'Basahin')+'</a></p>':'')+'</div></li>'}}).join('')+'</ul>';
+dp.innerHTML=h;dp.hidden=false}}
+document.querySelectorAll('.cd[data-d]').forEach(function(c){{if(c.dataset.d<T)c.classList.add('past');if(c.dataset.d===T)c.classList.add('today');
+function go(){{day(c.dataset.d);if(window.matchMedia('(max-width:640px)').matches)dp.scrollIntoView({{behavior:'smooth',block:'nearest'}})}}
+c.addEventListener('click',go);c.addEventListener('keydown',function(ev){{if(ev.key==='Enter'||ev.key===' '){{ev.preventDefault();go()}}}})}});
+kal.querySelector('.pv').onclick=function(){{show(cur-1)}};kal.querySelector('.nx').onclick=function(){{show(cur+1)}};
+var ti=gs.findIndex(function(g){{return g.dataset.ym===T.slice(0,7)}});kal.querySelector('.td').onclick=function(){{show(ti<0?0:ti);day(T)}};
+show(ti<0?0:ti);if(ti>=0)day(T);window.addEventListener('resize',fit);
+window.kalFilter=function(f){{F=f;fit();var s=document.querySelector('.cd.sel');if(s)day(s.dataset.d)}}}})()</script>
 <script>(function(){{var t=new Date(),k=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);
 document.querySelectorAll('.ev').forEach(function(li){{if(li.dataset.end<k)li.remove()}});
 document.querySelectorAll('.mon').forEach(function(s){{if(!s.querySelector('.ev'))s.remove()}});
 var bs=document.querySelectorAll('.chips button');bs.forEach(function(b){{b.addEventListener('click',function(){{
-bs.forEach(function(x){{x.setAttribute('aria-pressed',x===b?'true':'false')}});var f=b.dataset.f;
+bs.forEach(function(x){{x.setAttribute('aria-pressed',x===b?'true':'false')}});var f=b.dataset.f;if(window.kalFilter)window.kalFilter(f);
 document.querySelectorAll('.ev').forEach(function(li){{li.hidden=!(f==='lahat'||li.dataset.g===f)}});
 document.querySelectorAll('.mon').forEach(function(s){{s.hidden=!s.querySelector('.ev:not([hidden])')}});
 document.getElementById('empty').hidden=!!document.querySelector('.ev:not([hidden])')}})}})}})()</script>
