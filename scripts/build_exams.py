@@ -338,13 +338,18 @@ TITLES = {"nursing": "Registered Nurse", "let": "Licensed Professional Teacher",
           "dentistry": "Licensed Dentist", "pharmacy": "Licensed Pharmacist", "medical-technology": "Registered Medical Technologist",
           "physical-therapy": "Licensed Physical Therapist", "occupational-therapy": "Licensed Occupational Therapist",
           "radiologic-technology": "Registered Radiologic Technologist", "midwifery": "Registered Midwife", "bar": "Attorney"}
+PB_STYLES = [("classic", "🎓 Klasik"), ("licensed", "🪪 Licensed na!"), ("top", "🏆 Topnotcher"), ("family", "👨‍👩‍👧 Mula sa pamilya"),
+             ("church", "⛪ Mula sa church"), ("retake", "💪 Hindi sumuko"), ("self", "🙌 Para sa sarili kong post")]
 PAGBATI_CSS = """.pagbati form{display:grid;gap:8px;margin:10px 0}.pagbati label{font-weight:700;font-size:14px}
 .pagbati input{font:inherit;padding:10px;border-radius:10px;border:1px solid var(--line);width:100%;box-sizing:border-box}
 .pagbati .row{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
 .pagbati button{font:inherit;font-weight:800;padding:12px 16px;border-radius:10px;border:0;background:#e8553e;color:#fff;cursor:pointer;justify-self:start}
+.pbstyles{display:flex;flex-wrap:wrap;gap:6px;border:0;padding:0;margin:4px 0}.pbstyles legend{font-weight:700;font-size:14px;margin-bottom:4px}
+.pbstyles label{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer;font-weight:600;font-size:14px}
+.pbstyles input{width:auto;margin:0}.pbstyles label:has(input:checked){border-color:#e8553e;background:#fff1ee}
 .pbframe iframe{width:100%;height:88vh;min-height:640px;border:1px solid var(--line);border-radius:12px;background:#fff}"""
 PAGBATI_JS = """<script>(function(){var f=document.getElementById('pbform');if(!f)return;f.addEventListener('submit',function(ev){ev.preventDefault();
-var q=new URLSearchParams({occ:'board',lang:'tl',embed:'1',name:f.pbname.value.trim(),sub:f.pbsub.value.trim(),from:f.pbfrom.value.trim()});
+var st=f.querySelector('input[name=pbstyle]:checked');var q=new URLSearchParams({occ:'board',bx:'1',lang:'tl',embed:'1',prof:f.dataset.prof||'',style:st?st.value:'classic',name:f.pbname.value.trim(),sub:f.pbsub.value.trim(),from:f.pbfrom.value.trim()});
 var u='""" + PAGBATI + """?'+q.toString(),w=document.getElementById('pbwrap'),fr=w.querySelector('iframe');fr.src=u;w.hidden=false;
 document.getElementById('pbopen').href=u.replace('&embed=1','');w.scrollIntoView({behavior:'smooth',block:'start'});});})();</script>"""
 
@@ -358,9 +363,12 @@ def pagbati_box(x=None, lt=None):
             sub += f' · {lt["label"]}'
     who = f' sa {e(x["short"])} board exam' if x else " sa board exam"
     return ('<section class="box pagbati" id="pagbati"><h2>🎓 Pumasa ang kakilala mo? Gumawa ng pagbati</h2>'
-            f'<p>Gumawa ng congratulations card para sa pumasa{who}: may pangalan, Bible verse at puwedeng lagyan ng litrato. '
+            f'<p>Gumawa ng congratulations card para sa pumasa{who}: 7 estilo (pati Topnotcher, mula sa pamilya o church, at para sa sarili mong post), may titulo gaya ng Engr., Atty. o RN, Bible verse, at puwedeng lagyan ng litrato. '
             'Libre, walang sign-up. I-download, i-share sa Facebook o Messenger, o i-print.</p>'
-            '<form id="pbform"><div class="row"><div><label for="pbname">Pangalan ng pumasa</label><input id="pbname" name="pbname" maxlength="80" placeholder="hal. Maria Santos" required></div>'
+            f'<form id="pbform" data-prof="{e(x["slug"]) if x else ""}">'
+            + '<fieldset class="pbstyles"><legend>Estilo ng card</legend>'
+            + "".join(f'<label><input type="radio" name="pbstyle" value="{v}"{" checked" if v == "classic" else ""}> {lab}</label>' for v, lab in PB_STYLES)
+            + '</fieldset><div class="row"><div><label for="pbname">Pangalan ng pumasa</label><input id="pbname" name="pbname" maxlength="80" placeholder="hal. Maria Santos" required></div>'
             f'<div><label for="pbsub">Linya sa ilalim ng pangalan</label><input id="pbsub" name="pbsub" maxlength="80" value="{e(sub)}"></div>'
             '<div><label for="pbfrom">Mula kay / sa (optional)</label><input id="pbfrom" name="pbfrom" maxlength="80" placeholder="hal. Pamilya Santos"></div></div>'
             '<button type="submit">🎉 Gumawa ng card</button></form>'
