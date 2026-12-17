@@ -14,7 +14,7 @@ SITES = [
      "Libreng tools para sa church, school at iba pang organization", "#e3c786"),
     ("presyo", "https://presyo.dunong.org/",
      '<img src="https://dunong.org/assets/strands/presyo-128.png" alt="" width="20" height="20">', "Dunong Presyo",
-     "Libreng tools sa presyo: gas, utang, ₱20 na bigas, padala at papeles", "#2f7fd0"),
+     "Libreng tools sa presyo: gas, ₱20 na bigas, padala at papeles", "#2f7fd0"),
     ("laro", "https://laro.dunong.org/", "🎮", "Dunong Laro",
      "Libreng Bible games para sa mga bata at kabataan", "#8fcf6a"),
     ("bantay", "https://bantay.dunong.org/", "🛡️", "Dunong Bantay",
