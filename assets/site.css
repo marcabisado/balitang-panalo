@@ -100,8 +100,29 @@ img{max-width:100%}
 main>.meta:first-child,main>p.meta:first-child{margin-top:0}.crumb a:hover{text-decoration:underline}
 
 /* generated pages (story, topic, place, date, gabay, exams, kalendaryo) */
-main{max-width:800px;margin:0 auto;padding:30px max(4vw,14px) 20px}
+main{max-width:860px;margin:0 auto;padding:30px max(4vw,14px) 20px}
 main.wide{max-width:1240px}
+/* page widths for laptop, tablet and phone (Dec 17, 2026): the page header text lines up with the content below it;
+   tool and list pages use the full width; story pages and Gabay hubs get a side column on wide screens */
+.phero .in{max-width:calc(860px - 2*max(4vw,14px))}
+main:has(.kal),main:has(.sched),main:has(>ul.cards){max-width:1240px}
+body:has(main.wide) .phero .in,body:has(.kal) .phero .in,body:has(.sched) .phero .in,body:has(main>ul.cards) .phero .in{max-width:calc(1240px - 2*max(4vw,14px))}
+main:has(.kal)>p,main:has(.sched)>p,main:has(>ul.cards)>p{max-width:52em}
+@media(min-width:1100px){
+main:has(>article),main:has(>.toc){max-width:1240px;display:grid;column-gap:56px;align-items:start}
+main:has(>article){grid-template-columns:minmax(0,1fr) 340px}
+main:has(>article)>article{grid-column:1;grid-row:1/span 30}
+main:has(>article)>:not(article){grid-column:2}
+main:has(>article)>.rel{margin-top:0}
+main:has(>article)>.rel .cards{grid-template-columns:1fr}
+main:has(>.toc){grid-template-columns:250px minmax(0,1fr)}
+main:has(>.toc)>*{grid-column:2}
+main:has(>.toc)>.toc{grid-column:1;grid-row:1/span 60;position:sticky;top:18px;align-self:start;display:flex;flex-direction:column;flex-wrap:nowrap;gap:2px;margin:0;padding:14px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);box-shadow:var(--sh)}
+main:has(>.toc)>.toc::before{content:"Sa gabay na ito";font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.04em;color:var(--soft);padding:2px 8px 6px}
+main:has(>.toc)>.toc a{display:block;border:0;background:none;border-radius:8px;padding:7px 8px;font-size:15px;line-height:1.35}
+main:has(>.toc)>.toc a:hover{background:var(--chip)}
+body:has(main>article) .phero .in,body:has(main>.toc) .phero .in{max-width:calc(1240px - 2*max(4vw,14px))}
+}
 h1{font-size:clamp(30px,5vw,46px);line-height:1.08;margin:8px 0 14px;text-wrap:balance;font-weight:800}
 main>h1:first-child{margin-top:4px}
 .sum{font-size:18.5px;line-height:1.6}

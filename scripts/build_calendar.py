@@ -183,12 +183,12 @@ def page(events, lws, today):
                      [("Holiday", "Holiday"), ("Special day", "Special day"), ("Long weekend", "Long weekend"),
                       ("Benefits", "Benefits at payout"), ("Deadline", "Deadline"), ("Trabaho", "Trabaho"),
                       ("Event", "Event"), ("Festival", "Festival"), ("Sale", "Sale"), ("Paalala", "Paalala")])
-    calendar_html = ('<section class="kal" aria-label="Kalendaryo">'
+    calendar_html = ('<section class="kal" aria-label="Kalendaryo"><div class="kl">'
                      '<div class="nav"><button type="button" class="pv" aria-label="Nakaraang buwan">‹</button>'
                      '<b class="mt"></b><button type="button" class="nx" aria-label="Susunod na buwan">›</button>'
                      '<button type="button" class="td">Ngayon</button></div>'
                      + "".join(grids) +
-                     f'<p class="lg">{legend}</p>'
+                     f'<p class="lg">{legend}</p></div>'
                      '<div id="dp" class="dp" hidden aria-live="polite"></div></section>'
                      f'<script type="application/json" id="kal-data">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>')
     nextlw = [x for x in lws if x["end"] >= today][:3]
@@ -225,6 +225,12 @@ def page(events, lws, today):
 .lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--soft);margin:12px 0 0}.lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
 .dp{margin-top:14px;border-top:3px solid var(--ink);padding-top:6px}.dp h3.dh{font-size:20px;margin:6px 0}.dp .cal .ev{padding:10px 0}
 .lst{font-size:24px;margin:10px 0 0}
+.lsts .mon h2{margin-top:22px}
+@media (min-width:1000px){.cd{min-height:112px}.c{font-size:12.5px}}
+@media (min-width:1100px){.kal{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start;padding:18px}
+.kal .dp{margin-top:0;border-top:0;border-left:3px solid var(--ink);padding:0 0 0 20px;position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto}
+.kal .dp[hidden]{display:block!important}.lsts{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;align-items:start}
+.lsts .mon:first-child h2{margin-top:22px}}
 @media (max-width:640px){.kal{padding:10px 6px}.wk,.gd{gap:2px}.cd{min-height:58px;padding:3px 2px;border-radius:7px}.cd .dn{font-size:13px}
 .cs{flex-direction:row;flex-wrap:wrap;gap:3px}.c{width:8px;height:8px;padding:0;border-radius:999px}.c i{display:none}.more{font-size:10px}.kal .nav .mt{font-size:19px}}"""
     return f"""<!DOCTYPE html>
