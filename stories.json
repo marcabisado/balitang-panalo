@@ -1,21 +1,172 @@
 {
- "updated": "2026-12-16T13:25:00+08:00",
+ "updated": "2026-12-17T08:25:00+08:00",
  "weekly": {
   "label": "Dec 14–20, 2026",
   "top": [
    "s180",
-   "s159",
+   "s178",
    "s170",
+   "s188",
+   "s159",
    "s166",
    "s181",
-   "s171",
    "s172",
    "s167",
-   "s173",
-   "s174"
+   "s173"
   ]
  },
  "stories": [
+  {
+   "id": "s194",
+   "date": "2026-12-16",
+   "category": "Inspiring",
+   "sourceType": "gov",
+   "source": "PIA MIMAROPA",
+   "title": "Working student sa Mindoro, nakabayad ng utang dahil sa SPES",
+   "summary": "Nangutang noon sa kamag-anak si Joseph Sancho III ng PUP Bansud para sa medical exam at uniform bago ang OJT. Sa kinita niya sa SPES ng DOLE, nabayaran niya ang mga utang, at kinilala siya bilang SPES Youth Achiever ng DOLE MIMAROPA.",
+   "url": "https://pia.gov.ph/features/how-spes-helped-a-working-student-from-borrowed-money-to-paid-debts/",
+   "region": "Oriental Mindoro",
+   "slug": "working-student-sa-mindoro-nakabayad-ng-utang-dahil-sa-s194",
+   "added": "2026-12-17T07:59:06+08:00",
+   "bg": "inspiring"
+  },
+  {
+   "id": "s193",
+   "date": "2026-12-16",
+   "category": "Achievers",
+   "sourceType": "gov",
+   "source": "Philippine News Agency",
+   "title": "PCG sea marshals, pinarangalan ng IMO sa pagsagip ng 300 pasahero",
+   "summary": "Tinanggap nina Seaman Second Class Nick-Nick Udasan at Ian Glenn Morfe ng Philippine Coast Guard ang IMO award for Exceptional Bravery at Sea sa London noong Dec. 14. Kinilala sila sa pagtulong na mailigtas ang mga 300 pasahero ng lumubog na ferry malapit sa Basilan noong Enero.",
+   "url": "https://www.pna.gov.ph/article/pcg-sea-marshals-bag-imo-award-for-saving-300-in-basilan-ferry-sinking",
+   "slug": "pcg-sea-marshals-pinarangalan-ng-imo-sa-pagsagip-ng-s193",
+   "added": "2026-12-17T07:59:06+08:00",
+   "bg": "inspiring"
+  },
+  {
+   "id": "s192",
+   "date": "2026-12-17",
+   "category": "Achievers",
+   "sourceType": "news",
+   "source": "GMA News",
+   "title": "3,306 bagong pasado sa radiologists board exam; No. 1 mula Tacloban",
+   "summary": "Inilabas ng PRC ang resulta ng December 2026 Radiologists licensure exam: 3,306 ang pumasa, at topnotcher si Jochie Estrelles Baylon ng Holy Infant College ng Tacloban City (95.20). Sa X-Ray Technologists computer-based exam, 13 sa 81 ang pumasa.",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1012890/prc-announced-december-2026-radiologists-licensure-exam-x-ray-technologists-computer-based-licensure-e/story/",
+   "slug": "3-306-bagong-pasado-sa-radiologists-board-exam-no-s192",
+   "added": "2026-12-17T07:59:06+08:00",
+   "bg": "inspiring"
+  },
+  {
+   "id": "s191",
+   "date": "2026-12-16",
+   "category": "Infrastructure",
+   "sourceType": "gov",
+   "source": "Philippine News Agency",
+   "title": "Aganan flyover sa Pavia, Iloilo: southbound lane, bukas na",
+   "summary": "Bukas na ang mga 700-meter southbound lane ng Aganan flyover sa Pavia, Iloilo, papuntang Iloilo City at airport; puwedeng bumaba sa mga 30 minuto ang biyahe mula isang oras. Bawal dito ang motorsiklo, tricycle, bisikleta, e-bikes at mabibigat na trak, at target buksan ang northbound lane bago ang Dinagyang.",
+   "url": "https://www.pna.gov.ph/article/aganan-flyover-southbound-lane-opens-in-iloilo-ahead-of-christmas-rush",
+   "region": "Iloilo",
+   "slug": "aganan-flyover-sa-pavia-iloilo-southbound-lane-bukas-na-s191",
+   "added": "2026-12-17T07:59:06+08:00",
+   "bg": "infrastructure"
+  },
+  {
+   "id": "s190",
+   "date": "2026-12-16",
+   "category": "Infrastructure",
+   "sourceType": "news",
+   "source": "Cebu Daily News (Ayala Land press release)",
+   "title": "Bagong Integrated Transport Terminal sa Gatewalk, Mandaue, bukas na",
+   "summary": "Pinasinayaan noong Dec. 16 ang terminal ng Gatewalk sa Mandaue City para sa Ceres buses papuntang Northern Cebu, Bantayan, Leyte at Bacolod, pati jeepneys, taxis at TNVS. May air-conditioned restrooms at covered loading bays, at buong lilipat dito ang Ceres operations simula Jan. 4, 2027.",
+   "url": "https://cebudailynews.inquirer.net/794657/ayala-lands-gatewalk-opens-integrated-transport-terminal-transforming-mobility-and-connectivity-in-metro-cebu",
+   "region": "Mandaue City",
+   "when": [
+    {
+     "date": "2027-01-04",
+     "what": "Ceres buses, simula nang buong lumipat sa Gatewalk terminal sa Mandaue",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "bagong-integrated-transport-terminal-sa-gatewalk-mandaue-bukas-na-s190",
+   "added": "2026-12-17T07:59:06+08:00",
+   "bg": "infrastructure"
+  },
+  {
+   "id": "s189",
+   "date": "2026-12-15",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "SunStar Davao",
+   "title": "DOT-Davao Holiday Table bazaar, bukas na sa SM City Davao",
+   "summary": "Mga 20 merchants, kasama ang LGUs mula sa limang probinsya ng Davao Region, hotels at restaurants, ang magbebenta ng food at non-food products sa Christmas bazaar ng DOT-Davao sa SM City Davao Annex activity center. Soft opening ngayong Dec. 17 at grand opening sa Dec. 18.",
+   "url": "https://www.sunstar.com.ph/davao/dot-davao-to-hold-holiday-table-christmas-bazaar",
+   "region": "Davao City",
+   "howto": {
+    "steps": [
+     "Pumunta sa activity center ng SM City Davao Annex.",
+     "Soft opening sa Thursday, Dec. 17; grand opening sa Friday, Dec. 18.",
+     "Mabibili rito ang food at non-food products mula sa LGUs ng limang probinsya ng Davao Region, hotels at restaurants."
+    ],
+    "note": "Hindi sinabi ng report ang oras at kung hanggang kailan ang bazaar; i-confirm sa DOT-Davao o sa SM City Davao.",
+    "links": [
+     {
+      "label": "SunStar Davao report",
+      "url": "https://www.sunstar.com.ph/davao/dot-davao-to-hold-holiday-table-christmas-bazaar"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-17",
+     "what": "Soft opening: DOT-Davao Holiday Table bazaar sa SM City Davao Annex",
+     "type": "Event"
+    },
+    {
+     "date": "2026-12-18",
+     "what": "Grand opening: DOT-Davao Holiday Table bazaar sa SM City Davao Annex",
+     "type": "Event"
+    }
+   ],
+   "slug": "dot-davao-holiday-table-bazaar-bukas-na-sa-sm-s189",
+   "added": "2026-12-17T07:59:06+08:00",
+   "bg": "holiday"
+  },
+  {
+   "id": "s188",
+   "date": "2026-12-16",
+   "category": "Jobs & Economy",
+   "sourceType": "gov",
+   "source": "Philippine News Agency",
+   "title": "Dagdag-sahod sa Cordillera at Caraga; kasambahay, ₱7,000 na",
+   "summary": "Sa Cordillera, ₱545 na ang daily minimum wage sa private sector (dagdag ₱40), habang sa Caraga, dagdag ₱43 sa dalawang tranche hanggang ₱518. Sa parehong rehiyon, ₱7,000 na ang monthly minimum ng kasambahays, ayon sa DOLE.",
+   "url": "https://www.pna.gov.ph/article/minimum-wage-hikes-for-cordillera-caraga-workers-kasambahays-dole",
+   "region": "Cordillera at Caraga",
+   "howto": {
+    "steps": [
+     "Para sa minimum wage earners sa private sector at kasambahays sa Cordillera (CAR) at Caraga.",
+     "Cordillera: ₱505 → ₱545 kada araw; kasambahay ₱6,600 → ₱7,000 kada buwan.",
+     "Caraga: dagdag ₱23 sa effectivity at ₱20 pa sa May 1, 2027 (₱475 → ₱518); kasambahay ₱6,500 → ₱7,000.",
+     "Epektibo ang bagong rates 15 araw matapos ma-publish sa diyaryo; awtomatiko itong dapat ibigay ng employer."
+    ],
+    "note": "Hindi binanggit sa report ang eksaktong petsa ng publication at effectivity. Kung hindi naibigay ang bagong rate, magtanong sa DOLE regional office ng inyong rehiyon.",
+    "links": [
+     {
+      "label": "PNA report",
+      "url": "https://www.pna.gov.ph/article/minimum-wage-hikes-for-cordillera-caraga-workers-kasambahays-dole"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2027-05-01",
+     "what": "Caraga: 2nd tranche ng dagdag-sahod (+₱20, ₱518 na ang minimum)",
+     "type": "Benefits"
+    }
+   ],
+   "slug": "dagdag-sahod-sa-cordillera-at-caraga-kasambahay-7-000-s188",
+   "added": "2026-12-17T07:59:06+08:00",
+   "bg": "jobs"
+  },
   {
    "id": "s186",
    "date": "2026-12-16",
@@ -2572,200 +2723,6 @@
    "slug": "negrense-sculptor-ginawang-17-terracotta-ang-bayanihan-matapos-ang-s085",
    "added": "2026-12-06T07:59:03+08:00",
    "bg": "inspiring"
-  },
-  {
-   "id": "s069",
-   "date": "2026-12-04",
-   "category": "Benefits",
-   "sourceType": "news",
-   "source": "SunStar Davao",
-   "title": "Libreng anti-rabies vaccine at livestock care sa Davao City barangays",
-   "summary": "Inilabas ng Davao City Veterinarian's Office ang December schedule ng libreng anti-rabies vaccination para sa aso at pusa, pati Vibes services para sa livestock at poultry sa iba't ibang barangays.",
-   "url": "https://www.sunstar.com.ph/davao/davao-city-vet-rolling-out-services-in-brgys-december-schedule-bared",
-   "region": "Davao City",
-   "howto": {
-    "steps": [
-     "Pet owners: dalhin ang aso o pusa sa anti-rabies schedule sa barangay ninyo, hal. Dec. 7 sa Wilfredo Aquino at Marilog, Dec. 15 sa Mandug at Baganihan, at Dec. 30 sa Palm Village, Obrero.",
-     "Livestock raisers: may Vibes services (deworming, vitamins, Hemosep vaccination, consultation, artificial insemination para sa baka at kalabaw) sa Catalunan Grande sa Dec. 9 at sa Waan sa Dec. 14 at 17.",
-     "Makipag-coordinate sa barangay o sa CVO district office para sa oras at requirements; CVO: 225-3050, City Hall Annex Building."
-    ],
-    "note": "Hindi nakasaad sa report ang eksaktong oras at venue sa bawat barangay, kaya i-confirm muna sa barangay o sa CVO bago pumunta.",
-    "links": [
-     {
-      "label": "SunStar Davao report",
-      "url": "https://www.sunstar.com.ph/davao/davao-city-vet-rolling-out-services-in-brgys-december-schedule-bared"
-     }
-    ]
-   },
-   "when": [
-    {
-     "date": "2026-12-07",
-     "what": "Libreng anti-rabies vaccine: Wilfredo Aquino at Marilog, Davao City",
-     "type": "Event"
-    },
-    {
-     "date": "2026-12-09",
-     "what": "Vibes livestock services sa Catalunan Grande, Davao City",
-     "type": "Event"
-    },
-    {
-     "date": "2026-12-14",
-     "what": "Vibes sa Waan at Paquibato Proper; anti-rabies sa Tamugan",
-     "type": "Event"
-    },
-    {
-     "date": "2026-12-15",
-     "what": "Libreng anti-rabies vaccine: Mandug at Baganihan, Davao City",
-     "type": "Event"
-    },
-    {
-     "date": "2026-12-30",
-     "what": "Libreng anti-rabies vaccine: Palm Village, Obrero, Davao City",
-     "type": "Event"
-    }
-   ],
-   "slug": "libreng-anti-rabies-vaccine-at-livestock-care-sa-davao-s069",
-   "added": "2026-12-05T07:59:28+08:00",
-   "bg": "benefits"
-  },
-  {
-   "id": "s070",
-   "date": "2026-12-04",
-   "category": "Community",
-   "sourceType": "news",
-   "source": "SunStar Davao",
-   "title": "Holiday Bazaar sa Magsaysay Park, Davao City, bukas hanggang Dec. 25",
-   "summary": "Bukas na ang Pasko Fiesta Holiday Bazaar ng City Economic Enterprise sa Magsaysay Park, R. Magsaysay Ave., simula 3 p.m. hanggang Dec. 25, may kakanin, rice meals, street food, kiddie playgrounds at photo booths.",
-   "url": "https://www.sunstar.com.ph/davao/holiday-bazaar-opens-in-magsaysay-park",
-   "region": "Davao City",
-   "when": [
-    {
-     "date": "2026-12-01",
-     "end": "2026-12-25",
-     "what": "Pasko Fiesta Holiday Bazaar sa Magsaysay Park, Davao City (simula 3 p.m.)",
-     "type": "Event"
-    }
-   ],
-   "slug": "holiday-bazaar-sa-magsaysay-park-davao-city-bukas-hanggang-s070",
-   "added": "2026-12-05T07:59:28+08:00",
-   "bg": "holiday"
-  },
-  {
-   "id": "s071",
-   "date": "2026-12-04",
-   "category": "Community",
-   "sourceType": "news",
-   "source": "Panay News",
-   "title": "G-Merkado Night Market sa downtown Bacolod, bukas hanggang Dec. 30",
-   "summary": "Bukas ang G-Merkado Night Market sa Gonzaga at Araneta streets mula Dec. 1 hanggang 30 para dagdag-kita ng micro-entrepreneurs ngayong holidays. Sarado sa sasakyan ang area mula 7 p.m. hanggang hatinggabi.",
-   "url": "https://www.panaynews.net/bacolod-opens-downtown-night-market-for-holiday-season/",
-   "region": "Bacolod City",
-   "when": [
-    {
-     "date": "2026-12-01",
-     "end": "2026-12-30",
-     "what": "G-Merkado Night Market, Gonzaga at Araneta streets, Bacolod",
-     "type": "Event"
-    }
-   ],
-   "slug": "g-merkado-night-market-sa-downtown-bacolod-bukas-hanggang-s071",
-   "added": "2026-12-05T07:59:28+08:00",
-   "bg": "festival"
-  },
-  {
-   "id": "s072",
-   "date": "2026-12-04",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "SunStar Superbalita Cebu",
-   "title": "Lapu-Lapu PESO: 2,857 jobseekers, hired on the spot ngayong 2026",
-   "summary": "Kinilala ng DOLE 7 ang Lapu-Lapu City PESO bilang top LGU sa Central Visayas sa hired-on-the-spot applicants: 2,857 ngayong 2026 mula 1,760 noong nakaraang taon, sa tulong ng 22 job fairs.",
-   "url": "https://www.sunstar.com.ph/superbalita-cebu/2857-ka-aplikante-sa-lapu-peso-ang-hired-on-the-spot-sa-2026",
-   "region": "Lapu-Lapu City",
-   "slug": "lapu-lapu-peso-2-857-jobseekers-hired-on-the-s072",
-   "added": "2026-12-05T07:59:28+08:00",
-   "bg": "jobs"
-  },
-  {
-   "id": "s073",
-   "date": "2026-12-03",
-   "category": "Jobs & Economy",
-   "sourceType": "gov",
-   "source": "Philippine News Agency",
-   "title": "US, naglaan ng $126M para sa PH infrastructure at Luzon corridor",
-   "summary": "Pumirma ang Pilipinas at US ng limang taong economic cooperation agreement na may mahigit $126 million na initial funding para sa infrastructure, kasama ang Luzon Economic Corridor, pati trade, energy, transport at workforce development.",
-   "url": "https://www.pna.gov.ph/article/us-commits-126-m-inks-5-year-economic-cooperation-deal-with-ph",
-   "slug": "us-naglaan-ng-126m-para-sa-ph-infrastructure-at-s073",
-   "added": "2026-12-05T07:59:28+08:00",
-   "bg": "jobs"
-  },
-  {
-   "id": "s074",
-   "date": "2026-12-02",
-   "category": "Sports",
-   "sourceType": "gov",
-   "source": "Philippine News Agency",
-   "title": "Libreng panood sa East Asia Baseball Cup sa Rizal Memorial, Dec. 7",
-   "summary": "Halos tapos na ang renovation ng Rizal Memorial Baseball Stadium sa Manila para sa 15th East Asia Baseball Cup na magbubukas sa Dec. 7, at libre ang admission sa games, ayon sa PSC.",
-   "url": "https://www.pna.gov.ph/article/rizal-baseball-stadium-rehab-to-finish-ahead-of-east-asia-cup",
-   "region": "Manila",
-   "howto": {
-    "steps": [
-     "Pumunta sa Rizal Memorial Baseball Stadium sa Manila; magbubukas ang 15th East Asia Baseball Cup sa Dec. 7, 2026.",
-     "Libre ang admission sa games, ayon sa PSC, kaya puwedeng manood at sumuporta sa Team Philippines.",
-     "Kalaban ng Pilipinas ang Hong Kong, Indonesia, Singapore, Thailand at Vietnam."
-    ],
-    "note": "Hindi nakasaad sa report ang buong game schedule at kung may limit sa upuan; i-check ang anunsyo ng PSC bago pumunta.",
-    "links": [
-     {
-      "label": "PNA report",
-      "url": "https://www.pna.gov.ph/article/rizal-baseball-stadium-rehab-to-finish-ahead-of-east-asia-cup"
-     }
-    ]
-   },
-   "when": [
-    {
-     "date": "2026-12-07",
-     "what": "Opening ng East Asia Baseball Cup sa Rizal Memorial (libreng admission)",
-     "type": "Event"
-    }
-   ],
-   "slug": "libreng-panood-sa-east-asia-baseball-cup-sa-rizal-s074",
-   "added": "2026-12-05T07:59:28+08:00",
-   "bg": "sports"
-  },
-  {
-   "id": "s068",
-   "date": "2026-12-04",
-   "category": "Benefits",
-   "sourceType": "gov",
-   "source": "Radyo Pilipinas",
-   "title": "Manila: Pamaskong food box para sa 750,000+ pamilya, simula Dec. 9",
-   "summary": "Mahigit 750,000 pamilyang Manileño ang makatatanggap ng Pamaskong food box mula sa Manila city government. Sisimulan ang paghahatid sa barangays sa Dec. 9, at hinikayat ang barangay officials na ipamigay agad ito pagdating.",
-   "url": "https://radyopilipinas.ph/2026/12/04/mahigit-750000-pamilya-sa-maynila-makatatanggap-ng-pamaskong-food-box-mula-sa-city-government/",
-   "region": "Manila",
-   "howto": {
-    "steps": [
-     "Para sa pamilyang Manileño: idadaan ng city government ang Pamaskong food boxes sa inyong barangay.",
-     "Inaasahang magsisimula ang paghahatid sa barangays sa Dec. 9; abangan ang anunsyo ng inyong barangay kung kailan at paano ito ipamimigay."
-    ],
-    "note": "Hindi nakasaad sa report ang laman ng box, sino ang qualified at kung may requirements; kumpirmahin sa inyong barangay o sa Manila city government.",
-    "links": [
-     {
-      "label": "Radyo Pilipinas report",
-      "url": "https://radyopilipinas.ph/2026/12/04/mahigit-750000-pamilya-sa-maynila-makatatanggap-ng-pamaskong-food-box-mula-sa-city-government/"
-     }
-    ]
-   },
-   "when": [
-    {
-     "date": "2026-12-09",
-     "what": "Simula ng paghahatid ng Pamaskong food box sa Manila barangays"
-    }
-   ],
-   "slug": "manila-pamaskong-food-box-para-sa-750-000-pamilya-s068",
-   "added": "2026-12-04T13:01:07+08:00",
-   "bg": "benefits"
   }
  ]
 }
