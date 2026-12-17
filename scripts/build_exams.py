@@ -288,6 +288,49 @@ def faq(x, lt, rows):
     return html_, ld
 
 
+HUB_CSS = """.rescards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:12px;list-style:none;padding:0;margin:12px 0 6px}
+.rescards li{border:2px solid var(--line);border-radius:14px;padding:14px;background:#fff;display:flex;flex-direction:column;gap:6px}
+.rescards li.fresh{border-color:var(--sun,#ffb733)}.rescards h3{margin:0;font-size:18px}.rescards h3 a{text-decoration:none}
+.rescards .when{font-size:13px;color:var(--soft)}.rescards .fact{font-size:15px;margin:0}.rescards .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.rescards .acts a{display:inline-block;padding:9px 12px;border-radius:10px;font-weight:700;text-decoration:none;font-size:14px}
+.rescards .acts a.main{background:#e8553e;color:#fff}.rescards .acts a.sec{border:1px solid var(--line);background:var(--chip)}
+.bago{display:inline-block;background:var(--sun,#ffb733);color:#14386c;font-weight:800;font-size:12px;border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:middle}
+.jump{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 4px}.jump select{font:inherit;padding:10px;border-radius:10px;border:1px solid var(--line);max-width:100%}
+.jump button{font:inherit;font-weight:700;padding:10px 14px;border-radius:10px;border:0;background:#14386c;color:#fff;cursor:pointer}"""
+
+
+def results_first(exams, today):
+    """Top of the hub: newest results as cards with straight links to the list of passers and Top 10,
+    plus a picker that jumps to any exam's 'Hanapin ang pangalan mo' box."""
+    have = [x for x in exams if (x.get("latest") or {}).get("released") and (x.get("latest") or {}).get("facts")]
+    have.sort(key=lambda x: x["latest"]["released"], reverse=True)
+    if not have:
+        return ""
+    cards = []
+    for x in have[:9]:
+        lt = x["latest"]
+        d0 = datetime.strptime(lt["released"], "%Y-%m-%d").date()
+        fresh = (today - d0).days <= 7
+        lists = [l for l in lt.get("lists", []) if l.get("list")]
+        acts = [f'<a class="main" href="{x["slug"]}.html#hanapin">🔎 List of passers</a>']
+        if lt.get("top10") or any(l.get("top10") for l in lists):
+            acts.append(f'<a class="sec" href="{x["slug"]}.html#top10">🏆 Top 10</a>')
+        if lists:
+            acts.append(f'<a class="sec" href="https://drive.google.com/file/d/{e(lists[0]["list"])}/view" rel="noopener" target="_blank">PRC file</a>')
+        cards.append(f'<li class="{"fresh" if fresh else ""}"><h3><a href="{x["slug"]}.html#hanapin">{e(x["short"])}</a>{"<span class=bago>BAGO</span>" if fresh else ""}</h3>'
+                     f'<span class="when">{e(lt.get("label"))} · inilabas {e(fil_date(lt["released"]))}</span>'
+                     f'<p class="fact">{e(next((f["text"] for f in lt["facts"] if "pumasa" in f["text"].lower()), lt["facts"][0]["text"]))}</p><div class="acts">{"".join(acts)}</div></li>')
+    opts = "".join(f'<option value="{x["slug"]}.html#hanapin">{e(x["short"])} ({e(x["latest"].get("label"))})</option>'
+                   for x in sorted(have, key=lambda x: x["short"].lower()))
+    jump = ('<form class="jump" onsubmit="var v=this.q.value;if(v)location.href=v;return false">'
+            f'<label for="q"><strong>Hanapin ang resulta ng exam mo:</strong></label><select id="q" name="q"><option value="">Piliin ang board exam…</option>{opts}</select>'
+            '<button type="submit">Tingnan ang listahan</button></form>')
+    return ('<section id="listahan"><h2>📋 Pinakabagong resulta: list of passers at Top 10</h2>'
+            '<p>I-tap ang exam mo para makita ang <strong>opisyal na listahan ng pumasa</strong> mula sa PRC at hanapin ang pangalan mo, dito mismo sa Balitang Panalo.</p>'
+            + jump + f'<ul class="rescards">{"".join(cards)}</ul>'
+            + '<p class="note"><a href="#resulta">Tingnan ang resulta ng lahat ng board exams ↓</a></p></section>')
+
+
 GROUPS = ["Pinaka-inaabangan", "Health", "Engineering", "Architecture at Design", "Business at Real Estate",
           "Education at Social Sciences", "Agriculture, Science at Environment"]
 
@@ -388,17 +431,18 @@ def build(stories, css):
             r, _ = upcoming(x)
             lis.append(f'<li><a href="{x["slug"]}.html">{e(x["short"])}<small>Susunod: {e(r["exam"] if r else "TBA")}</small></a></li>')
         secs.append(f'<h2>{e(g)}</h2><ul class="cards">{"".join(lis)}</ul>')
-    body = ('<h1>Board Exam Results at Schedule 2027</h1>'
-            f'<p class="sum">Lahat ng {len(exams)} board exam ng PRC at ang Bar: schedule ng 2027 exams, filing deadline, target na labas ng resulta, testing centers, at mga pinakabagong resulta at topnotchers. Ina-update tuwing may bagong resulta.</p>'
-            '<section class="box"><h2>🎉 Pasado ka na?</h2><p><a href="pasado-ka-na.html">Step-by-step: oath-taking, PRC registration at PRC ID →</a></p></section>'
-            + (f'<h2>Pinakabagong balita sa board exams</h2>{story_list(srt[:12])}' if srt else "")
+    body = ('<h1>Board Exam Results 2026–2027: List of Passers, Top 10 at Schedule</h1>'
+            f'<p class="sum">Hanapin ang pangalan mo sa opisyal na list of passers ng PRC, tingnan ang Top 10, at alamin ang schedule ng {len(exams)} board exams at ang Bar. Ina-update tuwing may bagong resulta.</p>'
+            + results_first(exams, today)
+            + (f'<h2>Pinakabagong balita sa board exams</h2>{story_list(srt[:6])}' if srt else "")
+            + '<section class="box"><h2>🎉 Pasado ka na?</h2><p><a href="pasado-ka-na.html">Step-by-step: oath-taking, PRC registration at PRC ID →</a></p></section>'
             + results_table(exams, srt, today)
             + (f'<h2>Mga exam sa susunod na 75 araw</h2>{sched_table([r for _, r in soon], with_name=True)}' if soon else "")
             + "".join(secs) + sch_note +
             f'<p>Opisyal na resulta ng PRC: <a href="{PRC_RESULTS}" rel="noopener">prc.gov.ph</a>. Ang Bar results ay mula sa Supreme Court.</p>')
-    desc = ("Board exam results at schedule 2027 ng lahat ng PRC board exams at Bar: Nursing, LET, Criminology, CPA, Engineering, "
+    desc = ("Board exam results, list of passers at Top 10 ng lahat ng PRC board exams at Bar: Nursing, LET, Criminology, CPA, Engineering, "
             "Medical Technology, Pharmacy, Architecture at iba pa. Petsa ng exam, filing deadline at labas ng resulta.")
-    open(os.path.join(ROOT, DIR, "index.html"), "w", encoding="utf-8").write(page(f"{DIR}/", "Board Exam Results at Schedule 2027", desc, body, css))
+    open(os.path.join(ROOT, DIR, "index.html"), "w", encoding="utf-8").write(page(f"{DIR}/", "Board Exam Results 2026–2027: List of Passers, Top 10 at Schedule", desc, body, css + HUB_CSS))
     out.insert(0, f"{DIR}/")
 
     # passers guide
