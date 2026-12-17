@@ -1,4 +1,4 @@
-"""The "Bahagi ng Dunong" strip shared by balita, basa, agapay, presyo, laro, bantay and asenso.dunong.org.
+"""The "Bahagi ng Dunong" strip shared by balita, basa, agapay, damayan, presyo, laro, bantay and asenso.dunong.org.
 
 One self-contained block (its own scoped CSS, no fonts or scripts), placed just before </body>.
 Marked with <!-- dunong-family --> comments so it can be replaced on every build without duplicates.
@@ -12,6 +12,9 @@ SITES = [
      "Bible-based reading practice para sa mga bata", "#63cccb"),
     ("lingkod", "https://agapay.dunong.org/", "⭐", "Dunong Agapay",
      "Libreng tools para sa church, school at iba pang organization", "#e3c786"),
+    ("damayan", "https://damayan.dunong.org/",
+     '<img src="https://dunong.org/assets/strands/damayan-128.png" alt="" width="20" height="20">', "Dunong Damayan",
+     "Tulong-tulong sa oras ng pangangailangan: Akay burol at abuloy page, at mga gabay", "#d9842f"),
     ("presyo", "https://presyo.dunong.org/",
      '<img src="https://dunong.org/assets/strands/presyo-128.png" alt="" width="20" height="20">', "Dunong Presyo",
      "Libreng tools sa presyo: gas, ₱20 na bigas, padala at papeles", "#2f7fd0"),
