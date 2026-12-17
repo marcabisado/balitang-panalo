@@ -13,7 +13,7 @@ SITES = [
     ("lingkod", "https://agapay.dunong.org/", "⭐", "Dunong Agapay",
      "Libreng tools para sa church, school at iba pang organization", "#e3c786"),
     ("presyo", "https://presyo.dunong.org/",
-     '<img src="https://presyo.dunong.org/assets/icon-180.png" alt="" width="20" height="20">', "Dunong Presyo",
+     '<img src="https://dunong.org/assets/strands/presyo-128.png" alt="" width="20" height="20">', "Dunong Presyo",
      "Libreng tools sa presyo. Krudo: saan pinakamura ang gas ngayon", "#2f7fd0"),
     ("laro", "https://laro.dunong.org/", "🎮", "Dunong Laro",
      "Libreng Bible games para sa mga bata at kabataan", "#8fcf6a"),
