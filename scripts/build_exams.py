@@ -109,6 +109,9 @@ def first_date(text):
 
 
 def official_link(x):
+    lists = [l for l in (x.get("latest") or {}).get("lists", []) if l.get("list")]
+    if x["board"] == "PRC" and lists:
+        return (f"https://drive.google.com/file/d/{lists[0]['list']}/view", "PRC: listahan ng pumasa")
     return (PRC_RESULTS, "PRC: listahan ng pumasa") if x["board"] == "PRC" else ("https://sc.judiciary.gov.ph/", "Supreme Court")
 
 
@@ -143,6 +146,146 @@ def results_table(exams, srt, today):
             'ilan ang pumasa, passing rate, topnotchers at top schools.</p>'
             '<table class="sched"><thead><tr><th>Board exam</th><th>Pinakabagong resulta</th><th>Opisyal na listahan</th></tr></thead>'
             f'<tbody>{"".join(trs)}</tbody></table>')
+
+
+# ---- Passers lists, Top 10 and search wording (added Dec 17, 2026) ----
+# exams.json "latest" may carry: "released" (YYYY-MM-DD), "prc" (PRC announcement URL),
+# "lists": [{"label", "list": Google Drive file id of PRC's List of Successful Examinees, "top10": Drive id of PRC's Top 10 file}],
+# "top10": [{"rank", "name", "school", "rating"}] (names as printed by PRC or a major outlet), "top10Source", "top10Label".
+# We never copy the full list of passers: PRC's own file is shown inside our page (Google Drive preview) and linked.
+FIL_MON = {"enero": "January", "pebrero": "February", "marso": "March", "abril": "April", "mayo": "May", "hunyo": "June",
+           "hulyo": "July", "agosto": "August", "setyembre": "September", "oktubre": "October", "nobyembre": "November",
+           "disyembre": "December"}
+FIL_MON_OF = ["", "Enero", "Pebrero", "Marso", "Abril", "Mayo", "Hunyo", "Hulyo", "Agosto", "Setyembre", "Oktubre", "Nobyembre", "Disyembre"]
+drive_view = lambda i: f"https://drive.google.com/file/d/{i}/view"
+drive_prev = lambda i: f"https://drive.google.com/file/d/{i}/preview"
+
+PASSERS_CSS = """.findbox{border:2px solid var(--sun,#ffb733);border-radius:14px;padding:16px;margin:18px 0;background:var(--chip)}
+.findbox h2{margin-top:0}.listbtns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.listbtns .btn{margin:0}
+.embed{margin:10px 0}.embed iframe{width:100%;height:80vh;min-height:520px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.showlist{font:inherit;font-weight:700;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer}
+table.top10{width:100%;border-collapse:collapse;font-size:15px}.top10 th,.top10 td{text-align:left;padding:8px;border-bottom:1px solid var(--line)}
+.top10 td.rk{font-weight:800;width:44px}.faq h3{font-size:17px;margin:16px 0 4px}"""
+
+EMBED_JS = """<script>document.querySelectorAll('.showlist').forEach(function(b){b.addEventListener('click',function(){var w=document.getElementById(b.dataset.for);
+if(!w)return;if(!w.firstChild){var f=document.createElement('iframe');f.src=b.dataset.src;f.title=b.dataset.title;f.loading='lazy';f.allow='autoplay';w.appendChild(f)}
+var open=w.hidden;w.hidden=!open;b.textContent=open?'Itago ang listahan':b.dataset.label;});});</script>"""
+
+
+def en_label(label):
+    """'Nobyembre–Disyembre 2026' -> 'November–December 2026' (for English search words)."""
+    out = str(label or "")
+    for f, en in FIL_MON.items():
+        out = out.replace(f.capitalize(), en).replace(f, en)
+    return out
+
+
+def fil_date(iso):
+    try:
+        d0 = datetime.strptime(iso, "%Y-%m-%d").date()
+    except (TypeError, ValueError):
+        return ""
+    return f"{FIL_MON_OF[d0.month]} {d0.day}, {d0.year}"
+
+
+def abbr(x):
+    import re
+    m = re.search(r"\(([^)]+)\)", x.get("name", ""))
+    return m.group(1).split("/")[-1].strip() if m else ""
+
+
+def find_name_box(x, lt):
+    lists = [l for l in lt.get("lists", []) if l.get("list")]
+    prc = safe(lt.get("prc")) if lt.get("prc") else official_link(x)[0]
+    if x["board"] != "PRC":
+        return ""
+    btns, embeds = [], []
+    for i, l in enumerate(lists):
+        wid = f"list-{i}"
+        lab = f'Listahan ng pumasa: {l["label"]}' if len(lists) > 1 else "Listahan ng pumasa"
+        btns.append(f'<a class="btn" href="{drive_view(e(l["list"]))}" rel="noopener" target="_blank">📋 Buksan ang {e(lab)} (PRC)</a>')
+        embeds.append(f'<button type="button" class="showlist" data-for="{wid}" data-src="{drive_prev(e(l["list"]))}" data-title="{e(lab)} – opisyal na file ng PRC" '
+                      f'data-label="👀 Ipakita dito ang {e(lab)}">👀 Ipakita dito ang {e(lab)}</button><div class="embed" id="{wid}" hidden></div>')
+    if not lists:
+        btns.append(f'<a class="btn" href="{prc}" rel="noopener" target="_blank">📋 Buksan ang listahan ng pumasa (PRC)</a>')
+    label = lt.get("label")
+    return ('<section class="findbox" id="hanapin"><h2>🔎 Hanapin ang pangalan mo</h2>'
+            f'<p>Narito ang <strong>opisyal na listahan ng pumasa</strong> sa {e(x["short"])} board exam{(" (" + e(label) + ")") if label else ""}, mula mismo sa PRC. '
+            'Puwede mo itong buksan o tingnan dito mismo sa page na ito.</p>'
+            f'<div class="listbtns">{"".join(btns)}</div>{"".join(embeds)}'
+            '<ol class="steps"><li><strong>Sa cellphone:</strong> i-tap ang button sa itaas para buksan ang listahan. Naka-alphabetical ito ayon sa apelyido, kaya mag-scroll sa unang letra ng apelyido mo. '
+            'Kung bubukas sa Google Drive o PDF viewer, gamitin ang search (🔍) o ang menu (⋮) › &quot;Find&quot; at i-type ang apelyido mo.</li>'
+            '<li><strong>Sa computer:</strong> buksan ang listahan, pindutin ang <strong>Ctrl + F</strong> (o <strong>⌘ + F</strong> sa Mac), at i-type ang apelyido mo.</li>'
+            '<li>Wala ang pangalan mo? I-check ang spelling at gitnang pangalan. Ang resulta ng ilang examinees ay puwedeng &quot;withheld&quot; muna ng PRC. '
+            f'Para sa rating mo (pasado man o hindi), mag-log in sa <a href="{LERIS}" rel="noopener">LERIS (online.prc.gov.ph)</a> ilang araw matapos ang release.</li></ol>'
+            f'<p class="note">Ang listahan ay file ng PRC; hindi namin kinokopya o binabago ang mga pangalan. Opisyal na anunsyo: <a href="{prc}" rel="noopener">prc.gov.ph</a>.</p></section>')
+
+
+def top10_box(x, lt):
+    rows = lt.get("top10") or []
+    t10 = [l for l in lt.get("lists", []) if l.get("top10")]
+    if not rows and not t10:
+        return ""
+    out = [f'<section class="box" id="top10"><h2>🏆 Top 10 (topnotchers): {e(x["short"])} board exam {e(lt.get("label"))}</h2>']
+    if rows:
+        cap = f' ({e(lt["top10Label"])})' if lt.get("top10Label") else ""
+        trs = "".join(f'<tr><td class="rk">{e(r.get("rank"))}</td><td>{e(r.get("name"))}</td><td>{e(r.get("school") or "—")}</td><td>{e(r.get("rating"))}</td></tr>' for r in rows)
+        out.append(f'<table class="top10"><thead><tr><th>#</th><th>Pangalan{cap}</th><th>Paaralan</th><th>Rating</th></tr></thead><tbody>{trs}</tbody></table>')
+        n = len({r.get("rank") for r in rows})
+        more = " Kumpletong Top 10 sa opisyal na file ng PRC sa ibaba." if n < 10 and t10 else ""
+        out.append(f'<p class="note">Source: <a href="{e(safe(lt.get("top10Source")))}" rel="noopener">report</a>.{more}</p>')
+    else:
+        out.append('<p>Ang mga examinee na may pinakamataas na rating ay nasa opisyal na Top 10 file ng PRC:</p>')
+    if t10:
+        btns, embeds = [], []
+        for i, l in enumerate(t10):
+            lab = f'Top 10: {l["label"]}' if len(t10) > 1 else "Top 10"
+            btns.append(f'<a class="btn" href="{drive_view(e(l["top10"]))}" rel="noopener" target="_blank">🏆 Opisyal na {e(lab)} (PRC)</a>')
+            embeds.append(f'<button type="button" class="showlist" data-for="top-{i}" data-src="{drive_prev(e(l["top10"]))}" data-title="{e(lab)} – opisyal na file ng PRC" '
+                          f'data-label="👀 Ipakita dito ang {e(lab)}">👀 Ipakita dito ang {e(lab)}</button><div class="embed" id="top-{i}" hidden></div>')
+        out.append(f'<div class="listbtns">{"".join(btns)}</div>{"".join(embeds)}')
+    out.append("</section>")
+    return "".join(out)
+
+
+def results_intro(x, lt):
+    if not lt.get("facts"):
+        return ""
+    rel = fil_date(lt.get("released"))
+    first = lt["facts"][0]["text"]
+    a = abbr(x)
+    return (f'<p class="sum">Lumabas na ang resulta ng <strong>{e(x["name"])}</strong> para sa {e(lt.get("label"))}'
+            + (f", inilabas ng {e(x['board'])} noong {e(rel)}" if rel else "") + f". {e(first)} "
+            + f'Sa page na ito: ang <a href="#hanapin">opisyal na listahan ng pumasa</a> (list of passers), ang <a href="#top10">Top 10</a>, '
+            + f'passing rate, at ang schedule ng susunod na {e(a or x["short"])} exam.</p>')
+
+
+def faq(x, lt, rows):
+    a = abbr(x)
+    nm = a or x["short"]
+    qa = []
+    lab, lab_en = lt.get("label"), en_label(lt.get("label"))
+    if lt.get("facts"):
+        if lt.get("released"):
+            qa.append((f'Kailan lumabas ang {nm} results {lab_en}?', f'Inilabas ng {x["board"]} ang resulta ng {x["name"]} ({lab}) noong {fil_date(lt["released"])}.'))
+        qa.append((f'Ilan ang pumasa sa {nm} {lab_en}?', " ".join(f["text"] for f in lt["facts"][:2])))
+        if x["board"] == "PRC":
+            qa.append((f'Saan makikita ang list of passers ng {nm} {lab_en}?',
+                       'Nasa opisyal na listahan ng PRC, na puwede mong buksan o tingnan mismo sa page na ito (Hanapin ang pangalan mo). Naka-alphabetical ito ayon sa apelyido.'))
+        if lt.get("top10"):
+            r = lt["top10"][0]
+            qa.append((f'Sino ang topnotcher ng {nm} {lab_en}?', f'No. 1 si {r["name"]}' + (f' ng {r["school"]}' if r.get("school") else "") + f' ({r["rating"]}).'))
+    nr = next((r for r in rows if r.get("results")), None)
+    if nr:
+        qa.append((f'Kailan ang susunod na {nm} board exam?', f'Ayon sa PRC schedule: exam sa {nr["exam"]}, huling araw ng filing {nr.get("deadline") or "TBA"}, at target na labas ng resulta {nr["results"]}.'))
+    if x["board"] == "PRC":
+        qa.append(('Pasado na ako. Ano ang next?', 'Mag-oath-taking at mag-initial registration sa PRC (LERIS) para makuha ang PRC ID at Certificate of Registration. Nasa aming gabay na "Pasado ka na! Ano ang next?" ang step-by-step.'))
+    if not qa:
+        return "", None
+    html_ = '<section class="faq"><h2>Mga madalas itanong</h2>' + "".join(f'<h3>{e(q)}</h3><p>{e(ans)}</p>' for q, ans in qa) + "</section>"
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fil",
+          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in qa]}
+    return html_, ld
 
 
 GROUPS = ["Pinaka-inaabangan", "Health", "Engineering", "Architecture at Design", "Business at Real Estate",
@@ -184,22 +327,41 @@ def build(stories, css):
                     if x["board"] == "PRC" else 'Opisyal na resulta: inilalabas ng Supreme Court sa website nito at sa verified social media accounts nito.')
         rows = x.get("next", [])
         srcs = "".join(f' <a class="src" href="{e(safe(r["source"]))}" rel="noopener">source</a>' for r in rows if r.get("source"))
-        body = (f'<div class="meta"><a class="cat" href="./">Board Exam Results</a><span>{e(x["board"])}</span></div>'
-                f'<h1>{e(x["short"])} Board Exam Results at Schedule 2027</h1><p class="sum">{e(x["about"])}</p>'
-                + (f'<section class="box"><h2>Pinakabagong resulta: {e(lt.get("label"))}</h2><ul class="facts">{facts}</ul></section>' if facts else "")
+        a = abbr(x)
+        has = bool(facts)
+        h1 = (f'{x["short"]} Board Exam Results {en_label(lt.get("label"))}: List of Passers at Top 10' if has
+              else f'{x["short"]} Board Exam Results at Schedule 2027')
+        faq_html, faq_ld = faq(x, lt, x.get("next", []))
+        body = (f'<div class="meta"><a class="cat" href="./">Board Exam Results</a><span>{e(x["board"])}</span>'
+                + (f'<span>Inilabas: {e(fil_date(lt.get("released")))}</span>' if lt.get("released") else "") + '</div>'
+                f'<h1>{e(h1)}</h1>' + (results_intro(x, lt) if has else f'<p class="sum">{e(x["about"])}</p>')
+                + (find_name_box(x, lt) if has else "")
+                + (f'<section class="box"><h2>Buod ng resulta: {e(lt.get("label"))}</h2><ul class="facts">{facts}</ul></section>' if facts else "")
+                + (top10_box(x, lt) if has else "")
+                + (f'<p>{e(x["about"])}</p>' if has else "")
                 + (f'<h2>Mga balita tungkol sa {e(x["short"])} board exam</h2>{story_list(mine)}' if mine else "")
-                + f'<p class="btnrow"><a class="btn" href="{official_link(x)[0]}" rel="noopener">📋 Buong listahan ng mga pumasa ({e(official_link(x)[1].split(":")[0])})</a></p>'
+                + ("" if has else f'<p class="btnrow"><a class="btn" href="{official_link(x)[0]}" rel="noopener">📋 Buong listahan ng mga pumasa ({e(official_link(x)[1].split(":")[0])})</a></p>')
                 + f'<h2>Schedule ng {e(x["short"])} board exam</h2>{sched_table(rows, places=any(r.get("places") for r in rows))}'
                 + (f'<p class="note">{e(x.get("nextNote"))}{srcs}</p>' if x.get("nextNote") or srcs else "")
                 + (sch_note if x["board"] == "PRC" else "")
                 + f'<p>{official}</p>'
-                + '<section class="box"><h2>🎉 Pasado ka na? Ano ang next?</h2><p>Oath-taking, registration at paano kunin ang PRC ID: <a href="pasado-ka-na.html">basahin ang step-by-step guide →</a></p></section>')
-        desc = f'{x["name"]}: pinakabagong resulta, topnotchers, at schedule ng susunod na exam sa 2027 (petsa, filing deadline at target na labas ng resulta).'
-        ld = {"@context": "https://schema.org", "@type": "WebPage", "name": f'{x["short"]} Board Exam Results at Schedule 2027', "description": desc,
+                + '<section class="box"><h2>🎉 Pasado ka na? Ano ang next?</h2><p>Oath-taking, registration at paano kunin ang PRC ID: <a href="pasado-ka-na.html">basahin ang step-by-step guide →</a></p></section>'
+                + faq_html + (EMBED_JS if has else ""))
+        lab_en = en_label(lt.get("label"))
+        if has:
+            title = f'{a + " " if a and a not in x["short"] else ""}{x["short"]} Board Exam Result {lab_en}: List of Passers, Top 10'
+            desc = (f'{x["name"]} result {lab_en}: opisyal na list of passers ng PRC (hanapin ang pangalan mo), Top 10 topnotchers, '
+                    f'passing rate, at schedule ng susunod na exam.')[:300]
+        else:
+            title = f'{x["short"]} Board Exam Results at Schedule 2027'
+            desc = f'{x["name"]}: pinakabagong resulta, topnotchers, at schedule ng susunod na exam sa 2027 (petsa, filing deadline at target na labas ng resulta).'
+        ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": h1, "description": desc,
               "inLanguage": "fil", "url": f"{SITE}/{DIR}/{x['slug']}.html", "dateModified": data.get("updated"),
-              "publisher": {"@type": "Organization", "name": "Balitang Panalo", "url": SITE + "/"}}
+              "publisher": {"@type": "Organization", "name": "Balitang Panalo", "url": SITE + "/"}}]
+        if faq_ld:
+            ld.append(faq_ld)
         open(os.path.join(ROOT, DIR, f"{x['slug']}.html"), "w", encoding="utf-8").write(
-            page(f"{DIR}/{x['slug']}.html", f'{x["short"]} Board Exam Results at Schedule 2027', desc, body, css, ld=ld))
+            page(f"{DIR}/{x['slug']}.html", title, desc, body, css + PASSERS_CSS, ld=ld))
         out.append(f"{DIR}/{x['slug']}.html")
 
     # hub
