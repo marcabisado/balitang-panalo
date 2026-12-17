@@ -1,4 +1,4 @@
-"""The "Bahagi ng Dunong" strip shared by balita, basa, agapay, laro, bantay and asenso.dunong.org.
+"""The "Bahagi ng Dunong" strip shared by balita, basa, agapay, presyo, laro, bantay and asenso.dunong.org.
 
 One self-contained block (its own scoped CSS, no fonts or scripts), placed just before </body>.
 Marked with <!-- dunong-family --> comments so it can be replaced on every build without duplicates.
@@ -12,6 +12,9 @@ SITES = [
      "Bible-based reading practice para sa mga bata", "#63cccb"),
     ("lingkod", "https://agapay.dunong.org/", "⭐", "Dunong Agapay",
      "Libreng tools para sa church, school at iba pang organization", "#e3c786"),
+    ("presyo", "https://presyo.dunong.org/",
+     '<img src="https://presyo.dunong.org/assets/icon-180.png" alt="" width="20" height="20">', "Dunong Presyo",
+     "Libreng tools sa presyo. Krudo: saan pinakamura ang gas ngayon", "#2f7fd0"),
     ("laro", "https://laro.dunong.org/", "🎮", "Dunong Laro",
      "Libreng Bible games para sa mga bata at kabataan", "#8fcf6a"),
     ("bantay", "https://bantay.dunong.org/", "🛡️", "Dunong Bantay",
@@ -37,7 +40,8 @@ START, END = "<!-- dunong-family -->", "<!-- /dunong-family -->"
 def block(current):
     items = []
     for key, url, icon, name, line, color in SITES:
-        inner = f'<b>{icon} {name}</b><span>{line}</span>'
+        sep = "" if icon.startswith("<img") else " "  # an icon picture sits right before the name
+        inner = f'<b>{icon}{sep}{name}</b><span>{line}</span>'
         if key == current:
             # the current site's card links back to its own home page
             items.append(f'<li style="--dfc:{color}"><a class="dfam-c" href="{url}">{inner}<em>Nandito ka · Home ›</em></a></li>')
