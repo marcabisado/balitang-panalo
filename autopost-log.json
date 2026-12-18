@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:30:37+08:00",
+ "updated": "2026-12-18T17:40:59+08:00",
  "posts": {
   "2026-12-04|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Fri, Dec 4",
@@ -2257,12 +2257,12 @@
    "date": "2026-12-18",
    "time": "5:30 PM",
    "fb": {
-    "error": "HTTP 400 on 1730519732133672: GraphMethodException 100: Unsupported get request. Object with ID '1730519732133672' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
-    "tries": 1
+    "id": "1181860997546301",
+    "at": "2026-12-18T17:40:59+08:00"
    },
    "ig": {
     "error": "No Instagram account linked to the Page.",
-    "tries": 1
+    "tries": 2
    }
   }
  }
