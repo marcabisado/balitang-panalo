@@ -16,8 +16,10 @@ background:radial-gradient(circle at 8% 110%,rgba(64,224,208,.16),transparent 38
 .hero h1{font-size:clamp(44px,7vw,78px);line-height:.98;margin:12px 0 14px;color:#fff;font-weight:800;letter-spacing:-.02em}
 .tagline{margin:0;font-size:clamp(17px,1.6vw,19.5px);color:#d6e2f3;max-width:32em}
 .hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
-.wb{margin:18px 0 0;display:inline-flex;align-items:center;gap:8px;background:rgba(255,183,51,.14);border:1px solid rgba(255,183,51,.45);color:#ffe3a6;border-radius:999px;padding:7px 14px;font-weight:700;font-size:14.5px}
-.wb a{color:#fff}
+.wb{margin:18px 0 0;display:block;width:fit-content;max-width:100%;box-sizing:border-box;background:rgba(255,183,51,.14);border:1px solid rgba(255,183,51,.45);color:#ffe3a6;border-radius:16px;padding:9px 16px;font-weight:600;font-size:15px;line-height:1.5}
+.wb[hidden]{display:none}
+.wb b{display:inline-block;background:#ffb733;color:#14213d;border-radius:999px;padding:0 9px;margin:0 2px;font-weight:800;line-height:1.45}
+.wb a{color:#fff;font-weight:700;white-space:nowrap;text-underline-offset:3px}
 .stats{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 24px;color:#b8c8df;font-size:14.5px}
 .stats b{display:block;color:#fff;font:800 26px/1.1 Outfit,sans-serif}
 .hl{position:relative;display:block;border-radius:22px;overflow:hidden;aspect-ratio:16/11;color:#fff;text-decoration:none;box-shadow:0 30px 60px -28px rgba(0,0,0,.7);background:#0d2649;outline-offset:4px}

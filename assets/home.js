@@ -114,7 +114,7 @@ fetch("/stories.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;retu
   if(!isNaN(up))$("upd").textContent="Na-update "+up.toLocaleTimeString("en-PH",{hour:"numeric",minute:"2-digit"})+(up.toDateString()===now.toDateString()?"":", "+up.toLocaleDateString("en-PH",{month:"short",day:"numeric"}));
   // welcome back: how many stories were added since the last visit
   var last=store.get("bp-last",0),n=last?stories.filter(function(s){var t=Date.parse(s.added);return !isNaN(t)&&t>last}).length:0;
-  if(n>0){$("welcome").innerHTML="👋 Welcome back! May <b>&nbsp;"+n+"&nbsp;</b> bagong good news mula nang huli kang bumisita. <a href=\"#latest\">Tingnan ›</a>";$("welcome").hidden=false}
+  if(n>0){$("welcome").innerHTML="👋 Welcome back! May <b>"+n+"</b> bagong good news mula nang huli kang bumisita. <a href=\"#latest\">Tingnan ›</a>";$("welcome").hidden=false}
   setTimeout(function(){store.set("bp-last",Date.now())},4000);
   chips();render();syncCount();fromHash();
 }).catch(function(){$("feed").insertAdjacentHTML("afterbegin",'<div class="empty">Hindi ma-load ang pinakabagong listahan ngayon. Subukang i-refresh mamaya.</div>')});
