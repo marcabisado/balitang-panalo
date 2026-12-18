@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:00:00+08:00",
+ "updated": "2026-12-18T13:05:00+08:00",
  "weekly": {
   "label": "Dec 14–20, 2026",
   "top": [
@@ -16,6 +16,83 @@
   ]
  },
  "stories": [
+  {
+   "id": "s211",
+   "date": "2026-12-18",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Banat News (Philstar)",
+   "title": "₱20 na bigas sa bagong Benteng Bigas outlet sa Brgy. Guba, Cebu City",
+   "summary": "Bukas na ang bagong satellite outlet ng \"Benteng Bigas, Meron Na!\" sa Barangay Guba, northern Cebu City, katuwang ang Food Terminal Inc. ₱20 kada kilo ang bigas, hanggang 30 kilos bawat transaksyon ngayong Disyembre, para sa seniors, PWDs, solo parents, 4Ps beneficiaries at iba pang sektor.",
+   "url": "https://www.philstar.com/banat/balita/2026/12/18/2577634/barangay-guba-duna-nay-outlet-nga-nagbaligya-og-p20-nga-bugas",
+   "region": "Cebu City",
+   "howto": {
+    "steps": [
+     "Para sa senior citizens, PWDs, solo parents, 4Ps beneficiaries, registered farmers at farm workers, fisherfolk, PUV drivers, minimum wage earners, at DepEd teaching at non-teaching personnel.",
+     "Pumunta sa bagong outlet sa Barangay Guba (northern Cebu City) o sa outlet sa Plaza Sugbo grounds malapit sa Cebu City Hall.",
+     "₱20 kada kilo, hanggang 30 kilos bawat transaksyon, para sa buwan ng Disyembre."
+    ],
+    "note": "Hindi sinabi sa report ang oras ng bentahan o kung anong ID ang kailangan; magdala ng ID na nagpapakita ng sektor mo at i-confirm sa Cebu City government o sa outlet.",
+    "links": [
+     {
+      "label": "Banat News report (Cebuano)",
+      "url": "https://www.philstar.com/banat/balita/2026/12/18/2577634/barangay-guba-duna-nay-outlet-nga-nagbaligya-og-p20-nga-bugas"
+     }
+    ]
+   },
+   "slug": "20-na-bigas-sa-bagong-benteng-bigas-outlet-sa-s211",
+   "added": "2026-12-18T12:56:21+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s212",
+   "date": "2026-12-18",
+   "category": "Benefits",
+   "sourceType": "gov",
+   "source": "PIA",
+   "title": "Cajidiocan, Romblon: Christmas aid sa 6,000+ pamilya sa Dec. 20",
+   "summary": "Lahat ng mahigit 6,000 households sa Cajidiocan, Romblon ay makakatanggap ng Christmas assistance mula sa munisipyo ngayong Linggo, Dec. 20, nang walang pre-registration. May dagdag pang ₱500 para sa bawat daycare at kinder pupil, na ibibigay sa magulang o guardian.",
+   "url": "https://pia.gov.ph/news/cajidiocan-to-distribute-christmas-aid-to-over-6000-households-provide-%E2%82%B1500-to-daycare-kinder-pupils/",
+   "region": "Romblon",
+   "howto": {
+    "steps": [
+     "Para sa lahat ng households sa Cajidiocan, Romblon; walang pre-registration at walang limitadong slots, ayon sa munisipyo.",
+     "Ang distribution ng Christmas assistance ay sa Linggo, Dec. 20.",
+     "May ₱500 para sa bawat daycare at kindergarten pupil, ibibigay sa magulang o guardian para sa school supplies at pangangailangan."
+    ],
+    "note": "Hindi sinabi sa report ang oras, venue at laman ng package; abangan ang anunsyo ng munisipyo o magtanong sa inyong barangay.",
+    "links": [
+     {
+      "label": "PIA: Cajidiocan Christmas aid",
+      "url": "https://pia.gov.ph/news/cajidiocan-to-distribute-christmas-aid-to-over-6000-households-provide-%E2%82%B1500-to-daycare-kinder-pupils/"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-20",
+     "what": "Christmas aid sa lahat ng households sa Cajidiocan, Romblon",
+     "type": "Payout"
+    }
+   ],
+   "slug": "cajidiocan-romblon-christmas-aid-para-sa-6-000-households-s212",
+   "added": "2026-12-18T12:56:21+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s213",
+   "date": "2026-12-18",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "747 pamilya sa Caloocan, may bagong bahay bago mag-Pasko",
+   "summary": "Naiturn-over ng SHFC at DHSUD ang 747 housing units sa Barangay 171 at 175, Caloocan City, para sa informal settler families na dating nakatira sa tabing-ilog at danger zones. Bahagi ito ng High-Density Housing program ng Expanded 4PH.",
+   "url": "https://tribune.net.ph/2026/12/18/700-families-secure-homes-ahead-of-christmas",
+   "region": "Caloocan City",
+   "slug": "747-pamilya-sa-caloocan-may-bagong-bahay-bago-mag-s213",
+   "added": "2026-12-18T12:56:21+08:00",
+   "bg": "festival"
+  },
   {
    "id": "s203",
    "date": "2026-12-17",
@@ -2855,56 +2932,6 @@
    "slug": "35k-na-interest-free-loan-at-libreng-binhi-para-s088",
    "added": "2026-12-07T07:58:36+08:00",
    "bg": "benefits"
-  },
-  {
-   "id": "s089",
-   "date": "2026-12-07",
-   "category": "Community",
-   "sourceType": "news",
-   "source": "The Freeman (Philstar)",
-   "title": "Cebu City, tumatanggap ng nominasyon para sa 90th Charter Day awards",
-   "summary": "Bukas na ang nominasyon para sa Outstanding Individual at Outstanding Institution awards na igagawad sa ika-90 Charter Day ng Cebu City sa February 2027.",
-   "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/07/2575141/city-opens-nominations-charter-day-awards",
-   "region": "Cebu City",
-   "howto": {
-    "steps": [
-     "Outstanding Individual: taga-Cebu City o nakatira sa lungsod nang hindi bababa sa tatlong taon, na may natatanging kabutihan, kabayanihan o integridad.",
-     "Outstanding Institution: government agencies, private companies, foundations, NGOs at iba pang grupong may naiambag sa lungsod.",
-     "Isumite ang nominasyon kasama ang supporting documents ng achievements; susuriin ito ng Cultural and Historical Affairs Commission at aaprubahan ng City Council."
-    ],
-    "note": "Walang nakasaad na deadline, address o form sa report; kumpirmahin sa Cebu City Public Information Office o sa Cultural and Historical Affairs Office (CHAO).",
-    "links": [
-     {
-      "label": "The Freeman report",
-      "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/07/2575141/city-opens-nominations-charter-day-awards"
-     }
-    ]
-   },
-   "slug": "cebu-city-tumatanggap-ng-nominasyon-para-sa-90th-charter-s089",
-   "added": "2026-12-07T07:58:36+08:00",
-   "bg": "festival"
-  },
-  {
-   "id": "s090",
-   "date": "2026-12-07",
-   "category": "Sports",
-   "sourceType": "news",
-   "source": "Panay News",
-   "title": "Batang Pinoy 2026 sa Bacolod, Dec. 12–18: halos 36,000 delegates",
-   "summary": "Handa na ang Bacolod City sa Batang Pinoy National Championships sa Dec. 12 hanggang 18, na may inaasahang 35,894 delegates mula sa 207 LGUs, 44 billeting schools at 31 sports venues.",
-   "url": "https://www.panaynews.net/bacolod-steps-up-batang-pinoy-preps-samal-delegates-first-to-arrive/",
-   "region": "Bacolod City",
-   "when": [
-    {
-     "date": "2026-12-12",
-     "end": "2026-12-18",
-     "what": "Batang Pinoy 2026 National Championships sa Bacolod City",
-     "type": "Event"
-    }
-   ],
-   "slug": "batang-pinoy-2026-sa-bacolod-dec-1218-halos-36-s090",
-   "added": "2026-12-07T07:58:36+08:00",
-   "bg": "sports"
   }
  ]
 }
