@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-17T13:25:00+08:00",
+ "updated": "2026-12-18T08:00:00+08:00",
  "weekly": {
   "label": "Dec 14–20, 2026",
   "top": [
+   "s203",
    "s180",
    "s178",
    "s170",
@@ -11,11 +12,165 @@
    "s166",
    "s181",
    "s172",
-   "s167",
-   "s173"
+   "s167"
   ]
  },
  "stories": [
+  {
+   "id": "s203",
+   "date": "2026-12-17",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "title": "UPLIFT: ₱4,000 para sa Nov–Dec, ibibigay bago mag-Pasko",
+   "summary": "Pagsasamahin ng DSWD ang 5th at 6th tranche ng UPLIFT Assistance kaya tig-₱4,000 ang matatanggap para sa Nobyembre at Disyembre. Manual payout sa Dec. 18 para sa Group 2 na walang registered account, at Dec. 22 naman ang padala sa e-wallet o bank account ng Group 2 at Group 3.",
+   "url": "https://mb.com.ph/2026/12/17/5th-6th-uplift-assistance-payments-to-be-released-before-christmas-dswd",
+   "howto": {
+    "steps": [
+     "Group 2 (hindi 4Ps o Walang Gutom beneficiary pero poor o near-poor sa 2024 CBMS ng PSA) na walang registered e-wallet o bank account: abangan ang manual payout sa Dec. 18.",
+     "Group 2 na may enrolled e-wallet o bank account: inaasahang papasok ang ₱4,000 sa Dec. 22.",
+     "Group 3 (qualified low-income SSS members): inaasahan din sa Dec. 22, sa account na naka-register sa Disbursement Account Enrolment Module."
+    ],
+    "note": "Walang binanggit na payout venues o hotline sa report; i-confirm ang schedule sa DSWD field office o sa LGU ninyo, at huwag magbigay ng personal info sa hindi opisyal na pages.",
+    "links": [
+     {
+      "label": "Manila Bulletin report",
+      "url": "https://mb.com.ph/2026/12/17/5th-6th-uplift-assistance-payments-to-be-released-before-christmas-dswd"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-18",
+     "what": "UPLIFT ₱4,000: manual payout para sa Group 2 na walang registered account",
+     "type": "Payout"
+    },
+    {
+     "date": "2026-12-22",
+     "what": "UPLIFT ₱4,000: padala sa e-wallet o bank ng Group 2 at Group 3",
+     "type": "Payout"
+    }
+   ],
+   "slug": "uplift-4-000-para-sa-novdec-ibibigay-bago-mag-s203",
+   "added": "2026-12-18T08:00:03+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s204",
+   "date": "2026-12-17",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Interaksyon (Philstar)",
+   "title": "Holiday mall hours: schedule sa Dec. 24, 25, 31 at Jan. 1",
+   "summary": "May adjusted holiday hours ang malls ngayong Pasko at Bagong Taon. Halimbawa, bukas ang Eastwood City 11 AM–8 PM sa Dec. 24 at 11 AM–2 AM sa Dec. 31, habang ang SM, Robinsons, Ayala at iba pa ay may sariling schedule sa kanilang official pages.",
+   "url": "https://interaksyon.philstar.com/trends-spotlights/2026/12/17/323570/rundown-2026-holiday-mall-schedules-across-the-philippines/",
+   "slug": "holiday-mall-hours-schedule-sa-dec-24-25-31-s204",
+   "added": "2026-12-18T08:00:03+08:00",
+   "bg": "holiday"
+  },
+  {
+   "id": "s205",
+   "date": "2026-12-17",
+   "category": "Education",
+   "sourceType": "gov",
+   "source": "PIA Northern Mindanao",
+   "region": "Mindanao",
+   "title": "Fully funded leadership program sa New Zealand para sa Mindanao youth",
+   "summary": "Bukas na ang applications para sa 2027 cohort ng Mindanao Young Leaders Programme: fully funded na training na may 14-week study program sa New Zealand at seed funding para sa community project. Para sa edad 23–30 na nakatira at nagtatrabaho sa Mindanao; deadline sa Jan. 24, 2027.",
+   "url": "https://pia.gov.ph/news/minylp-opens-applications-for-2027-cohort-of-young-mindanao-leaders/",
+   "howto": {
+    "steps": [
+     "Qualified ka kung 23 hanggang 30 taong gulang, nakatira at nagtatrabaho sa Mindanao, at kasapi ng community-based organization o NGO.",
+     "Pumunta sa UnionAID website at hanapin ang Mindanao Young Leaders Programme; basahin ang prospectus, FAQs at application guide.",
+     "Mag-apply sa \"Apply Now\" section ng website bago mag-Jan. 24, 2027."
+    ],
+    "note": "May dagdag na requirements sa English proficiency, suporta ng organisasyon at availability; basahin nang buo ang prospectus. 10 participants lang ang pinipili kada taon.",
+    "links": [
+     {
+      "label": "PIA report",
+      "url": "https://pia.gov.ph/news/minylp-opens-applications-for-2027-cohort-of-young-mindanao-leaders/"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2027-01-24",
+     "what": "Deadline ng applications sa Mindanao Young Leaders Programme 2027",
+     "type": "Deadline"
+    }
+   ],
+   "slug": "fully-funded-leadership-program-sa-new-zealand-para-sa-s205",
+   "added": "2026-12-18T08:00:03+08:00",
+   "bg": "education"
+  },
+  {
+   "id": "s206",
+   "date": "2026-12-17",
+   "category": "Jobs & Economy",
+   "sourceType": "gov",
+   "source": "PCO via PIA",
+   "region": "Zambales",
+   "title": "Unang barkong gawa sa HD Hyundai shipyard sa Subic, pinangalanan na",
+   "summary": "Pinangalanan na ang 'Orion Jade', ang unang barko ng HD Hyundai Heavy Industries Philippines sa Subic Bay Freeport: isang 115,000-deadweight-ton na crude oil tanker na gawa ng Filipino workers. Mahigit 11,000 ang trabahador sa shipyards ng bansa noong Nov. 2025, at mga 70% sa kanila ay skilled.",
+   "url": "https://pia.gov.ph/news/president-marcos-advances-local-shipbuilding-industry-to-expand-jobs-for-filipino-workers/",
+   "slug": "unang-barkong-gawa-sa-hd-hyundai-shipyard-sa-subic-s206",
+   "added": "2026-12-18T08:00:03+08:00",
+   "bg": "jobs"
+  },
+  {
+   "id": "s207",
+   "date": "2026-12-16",
+   "category": "Arts",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "title": "'Filipiñana' at 'Agapito', pasok sa Oscars shortlist",
+   "summary": "Kasama ang 'Filipiñana' sa 15 pelikula sa International Feature Film shortlist ng 99th Academy Awards, at ang 'Agapito' sa 15 titles ng Live Action Short Film shortlist. Lalabas ang final nominations sa Jan. 21, 2027.",
+   "url": "https://mb.com.ph/2026/12/16/ph-films-filipinana-agapito-make-oscars-history",
+   "slug": "filipinana-at-agapito-pasok-sa-oscars-shortlist-s207",
+   "added": "2026-12-18T08:00:03+08:00",
+   "bg": "festival"
+  },
+  {
+   "id": "s208",
+   "date": "2026-12-17",
+   "category": "Achievers",
+   "sourceType": "news",
+   "source": "Philstar",
+   "title": "Pinay Rina delos Santos, itinanghal na Miss Earth Water 2026",
+   "summary": "Si Rina delos Santos ng Pilipinas ang Miss Earth Water 2026 sa coronation night sa Quirino Grandstand, Manila. Si Helena Ristevski ng Australia naman ang bagong Miss Earth.",
+   "url": "https://www.philstar.com/lifestyle/fashion-and-beauty/2026/12/17/2577438/australia-miss-earth-2026-philippines-wins-water-title",
+   "slug": "pinay-rina-delos-santos-itinanghal-na-miss-earth-water-s208",
+   "added": "2026-12-18T08:00:03+08:00",
+   "bg": "inspiring"
+  },
+  {
+   "id": "s209",
+   "date": "2026-12-18",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "Philstar",
+   "region": "Quezon City",
+   "title": "Quezon City, nangunguna sa Batang Pinoy 2026 na may 108 gold",
+   "summary": "Sa huling araw ng Batang Pinoy sa Bacolod, nangunguna ang Quezon City na may 108 gold medals, kasama ang 3 gold sa wushu ng 13-anyos na si Shakira Malonzo. Ang 12-anyos na swimmer ng Imus na si Charles Nathan Boneo naman, may 5 gold at bagong meet record sa 200m freestyle.",
+   "url": "https://www.philstar.com/sports/2026/12/18/2577513/wushu-team-helps-quezon-city-lead-batang-pinoy-medal-race",
+   "slug": "quezon-city-nangunguna-sa-batang-pinoy-2026-na-may-s209",
+   "added": "2026-12-18T08:00:03+08:00",
+   "bg": "sports"
+  },
+  {
+   "id": "s210",
+   "date": "2026-12-17",
+   "category": "Education",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "region": "Cagayan",
+   "title": "100 estudyante sa Cagayan, tig-₱3,500 na educational aid",
+   "summary": "Tig-₱3,500 na educational assistance ang natanggap ng 100 estudyante sa Cagayan noong Dec. 15 para sa gastusin sa school year 2026–2027. Galing ang ₱350,000 sa pondo ng provincial government.",
+   "url": "https://tribune.net.ph/2026/12/16/100-cagayan-scholars-receive-p350000-educational-assistance",
+   "slug": "100-estudyante-sa-cagayan-tig-3-500-na-educational-s210",
+   "added": "2026-12-18T08:00:03+08:00",
+   "bg": "education"
+  },
   {
    "id": "s200",
    "date": "2026-12-17",
@@ -2763,179 +2918,6 @@
    "slug": "batang-pinoy-2026-sa-bacolod-dec-1218-halos-36-s090",
    "added": "2026-12-07T07:58:36+08:00",
    "bg": "sports"
-  },
-  {
-   "id": "s091",
-   "date": "2026-12-07",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "The Philippine Star",
-   "title": "Samsung supplier, maglalagak ng ₱100-B+ para palakihin ang Clark plant",
-   "summary": "Mahigit ₱100 billion ang ilalagak ng SFA Semicon Philippines para dagdagan ng mga limang ektarya ang 14-hectare na planta nito sa Clark, na target matapos sa loob ng dalawang taon.",
-   "url": "https://www.philstar.com/business/2026/12/07/2575001/sfa-semicon-invests-over-p100-billion-expand-clark-site",
-   "region": "Pampanga",
-   "slug": "samsung-supplier-maglalagak-ng-100-b-para-palakihin-ang-s091",
-   "added": "2026-12-07T07:58:36+08:00",
-   "bg": "jobs"
-  },
-  {
-   "id": "s092",
-   "date": "2026-12-07",
-   "category": "Education",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "392 bagong automotive technicians, nagtapos sa Toyota Tech sa Laguna",
-   "summary": "Nagtapos ang 392 students ng Toyota Motor Philippines School of Technology sa Santa Rosa, Laguna; 224 Filipino technicians na ang naipadala nito sa Toyota at Hino dealerships sa Japan mula 2022.",
-   "url": "https://tribune.net.ph/2026/12/06/toyota-tech-produces-392-new-graduates",
-   "region": "Santa Rosa, Laguna",
-   "slug": "392-bagong-automotive-technicians-nagtapos-sa-toyota-tech-sa-s092",
-   "added": "2026-12-07T07:58:36+08:00",
-   "bg": "education"
-  },
-  {
-   "id": "s093",
-   "date": "2026-12-07",
-   "category": "Community",
-   "sourceType": "news",
-   "source": "The Philippine Star",
-   "title": "Ateneo Class of 1986, nag-donate ng ₱14M para sa scholarship at iba pa",
-   "summary": "Nagbigay ang Ateneo College Class of 1986 ng ₱14 million sa kanilang 40th anniversary, kasama ang pondo para sa graduate scholarship endowment at food subsidy; ito ang pinakamalaki mula sa isang jubilarian batch.",
-   "url": "https://www.philstar.com/headlines/2026/12/07/2575096/ateneo-class-1986-marks-40th-anniversary-p14-million-donation",
-   "region": "Quezon City",
-   "slug": "ateneo-class-of-1986-nag-donate-ng-14m-para-s093",
-   "added": "2026-12-07T07:58:36+08:00",
-   "bg": "festival"
-  },
-  {
-   "id": "s086",
-   "date": "2026-12-06",
-   "category": "Community",
-   "sourceType": "news",
-   "source": "Pang-Masa (Philstar)",
-   "title": "MMDA: Walang number coding sa Martes, Dec. 8, holiday",
-   "summary": "Suspendido ang Expanded Number Coding Scheme sa Metro Manila sa Martes, Dec. 8, dahil special non-working day ito para sa Feast of the Immaculate Conception, kaya puwedeng bumiyahe anuman ang dulo ng plaka.",
-   "url": "https://www.philstar.com/pang-masa/police-metro/2026/12/06/2574889/number-coding-suspendido-sa-dis-8-mmda",
-   "region": "Metro Manila",
-   "when": [
-    {
-     "date": "2026-12-08",
-     "what": "Walang number coding sa Metro Manila (special non-working day)",
-     "type": "Paalala"
-    }
-   ],
-   "slug": "mmda-walang-number-coding-sa-martes-dec-8-holiday-s086",
-   "added": "2026-12-06T12:56:31+08:00",
-   "bg": "holiday"
-  },
-  {
-   "id": "s087",
-   "date": "2026-12-06",
-   "category": "Achievers",
-   "sourceType": "news",
-   "source": "Philstar.com",
-   "title": "Apriel Smith, unang Miss Charm International ng Pilipinas",
-   "summary": "Tinalo ni Apriel Smith ang 44 na delegates sa 4th Miss Charm International sa Ho Chi Minh City, Vietnam, at siya ang unang Pinay na nakasungkit ng korona; nanalo rin siya ng Best Smile.",
-   "url": "https://www.philstar.com/lifestyle/fashion-and-beauty/2026/12/06/2574973/apriel-smith-wins-philippines-1st-miss-charm-crown",
-   "slug": "apriel-smith-unang-miss-charm-international-ng-pilipinas-s087",
-   "added": "2026-12-06T12:56:31+08:00",
-   "bg": "inspiring"
-  },
-  {
-   "id": "s075",
-   "date": "2026-12-05",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "Daily Guardian",
-   "title": "5,177 trabaho sa DOLE-6 job fair sa Robinsons Place Iloilo, Dec. 7",
-   "summary": "May 2,298 local at 2,879 overseas na bakanteng trabaho mula sa 57 employers sa DOLE-6 job fair sa Lunes, Dec. 7, sa Robinsons Place Iloilo.",
-   "url": "https://www.dailyguardian.com.ph/blog/dole-6-job-fair-offers-5177-vacancies-in-iloilo",
-   "region": "Iloilo City",
-   "howto": {
-    "steps": [
-     "Pumunta sa Robinsons Place Iloilo (Ledesma Street, City Proper) sa Lunes, Dec. 7, mula 10 a.m. hanggang 5 p.m.",
-     "Magdala ng ilang kopya ng résumé at maghanda para sa karaniwang interview questions.",
-     "Mag-pre-register online kung kaya para iwas mahabang pila, ayon sa DOLE-6."
-    ],
-    "note": "Hindi nakasaad sa report ang link ng online pre-registration; i-check ang official pages ng DOLE-6 o ng PESO bago pumunta.",
-    "links": [
-     {
-      "label": "Daily Guardian report",
-      "url": "https://www.dailyguardian.com.ph/blog/dole-6-job-fair-offers-5177-vacancies-in-iloilo"
-     }
-    ]
-   },
-   "when": [
-    {
-     "date": "2026-12-07",
-     "what": "DOLE-6 job fair sa Robinsons Place Iloilo (5,177 trabaho)"
-    }
-   ],
-   "slug": "5-177-trabaho-sa-dole-6-job-fair-sa-s075",
-   "added": "2026-12-06T07:59:03+08:00",
-   "bg": "jobs"
-  },
-  {
-   "id": "s076",
-   "date": "2026-12-05",
-   "category": "Benefits",
-   "sourceType": "gov",
-   "source": "Philippine News Agency",
-   "title": "Gov't workers: CNA incentive na hanggang ₱30K, puwede simula Dec. 15",
-   "summary": "Puwede nang ibigay ng government agencies, kasama ang LGUs, GOCCs, SUCs at water districts, ang CNA incentive na hanggang ₱30,000 kada qualified employee mula Dec. 15 hanggang 31, depende sa savings ng agency.",
-   "url": "https://www.pna.gov.ph/article/govt-agencies-may-release-cna-incentive-starting-dec-15",
-   "howto": {
-    "steps": [
-     "Qualified ang regular, contractual at casual civilian personnel (full- o part-time) sa national agencies, SUCs, GOCCs, local water districts, LGUs at constitutional offices na may fiscal autonomy.",
-     "Kasama ang members ng accredited union, non-members na nagbayad ng agency fee, at managerial personnel.",
-     "Kailangang may valid CNA ang agency na registered sa CSC at may napagkasunduang cost-cutting measures; manggagaling ang pondo sa allowable savings.",
-     "I-release ito ng agency mula Dec. 15 hanggang Dec. 31, 2026."
-    ],
-    "note": "Maximum ang ₱30,000 at hindi guaranteed; depende ang halaga sa savings, performance, length of service at criteria ng agency. Magtanong sa HR o union ninyo.",
-    "links": [
-     {
-      "label": "PNA report",
-      "url": "https://www.pna.gov.ph/article/govt-agencies-may-release-cna-incentive-starting-dec-15"
-     }
-    ]
-   },
-   "when": [
-    {
-     "date": "2026-12-15",
-     "end": "2026-12-31",
-     "what": "Release window ng CNA incentive (hanggang ₱30K) sa gov't agencies",
-     "type": "Payout"
-    }
-   ],
-   "slug": "gov-t-workers-cna-incentive-na-hanggang-30k-puwede-s076",
-   "added": "2026-12-06T07:59:03+08:00",
-   "bg": "benefits"
-  },
-  {
-   "id": "s077",
-   "date": "2026-12-05",
-   "category": "Benefits",
-   "sourceType": "news",
-   "source": "Philippine Star",
-   "title": "BSP: sapat ang pera ngayong Pasko, libreng palit ng lumang bills sa banks",
-   "summary": "Tiniyak ng BSP na sapat ang banknotes at coins para sa aguinaldo season, at puwedeng ipapalit nang libre sa banks ang luma o sirang pera sa bago.",
-   "url": "https://www.philstar.com/headlines/2026/12/05/2574686/bsp-assures-public-sufficient-cash-supply-christmas",
-   "howto": {
-    "steps": [
-     "Dalhin sa bangko ang luma, gusot o unfit na banknotes at coins para ipapalit sa bago; libre ito ayon sa BSP.",
-     "I-check ang pera gamit ang feel-look-tilt method para iwas pekeng bills.",
-     "Puwede ring magbigay ng e-aguinaldo sa e-wallet, online banking o QR code."
-    ],
-    "note": "Hindi nakasaad sa report ang listahan ng banks o limit sa dami ng papalitan; i-confirm muna sa branch ninyo.",
-    "links": [
-     {
-      "label": "Philstar report",
-      "url": "https://www.philstar.com/headlines/2026/12/05/2574686/bsp-assures-public-sufficient-cash-supply-christmas"
-     }
-    ]
-   },
-   "slug": "bsp-sapat-ang-pera-ngayong-pasko-libreng-palit-ng-s077",
-   "added": "2026-12-06T07:59:03+08:00",
-   "bg": "benefits"
   }
  ]
 }
