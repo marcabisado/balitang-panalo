@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:20:21+08:00",
+ "updated": "2026-12-18T10:30:57+08:00",
  "posts": {
   "2026-12-04|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Fri, Dec 4",
@@ -2185,6 +2185,19 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-18|10:30 AM|reels/story-s203.mp4": {
+   "title": "UPLIFT: ₱4,000 para sa Nov–Dec, ibibigay bago mag-Pasko",
+   "date": "2026-12-18",
+   "time": "10:30 AM",
+   "fb": {
+    "id": "1481138170106754",
+    "at": "2026-12-18T10:30:57+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
