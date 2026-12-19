@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:40:00+08:00",
+ "updated": "2026-12-19T13:20:00+08:00",
  "weekly": {
   "label": "Dec 14–20, 2026",
   "top": [
@@ -16,6 +16,20 @@
   ]
  },
  "stories": [
+  {
+   "id": "s220",
+   "date": "2026-12-19",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "Pang-Masa (Philstar)",
+   "title": "Quezon City, overall champion ng Batang Pinoy 2026; ₱5M ang premyo",
+   "summary": "Kampeon ang Quezon City sa 17th Batang Pinoy sa Bacolod na may 125 gold, 86 silver at 82 bronze, at tumanggap ng ₱5 milyon mula sa PSC. Ikatlong Batang Pinoy title na ito ng QC; pumangalawa ang Pasig at pangatlo ang Baguio.",
+   "url": "https://www.philstar.com/pang-masa/pm-sports/2026/12/19/2577765/batang-pinoy-crown-inangkin-ng-quezon-city",
+   "region": "Quezon City",
+   "slug": "quezon-city-overall-champion-ng-batang-pinoy-2026-5m-s220",
+   "added": "2026-12-19T12:57:40+08:00",
+   "bg": "sports"
+  },
   {
    "id": "s214",
    "date": "2026-12-18",
@@ -2897,27 +2911,6 @@
    "slug": "dole-18-4m-para-sa-3-600-spes-students-s099",
    "added": "2026-12-08T07:58:14+08:00",
    "bg": "jobs"
-  },
-  {
-   "id": "s100",
-   "date": "2026-12-08",
-   "category": "Sports",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "Hataw Pilipinas, panalo 11-4 vs Indonesia",
-   "summary": "Bumawi mula 2-4 ang Philippine men's baseball team at tinalo ang Indonesia, 11-4, sa pagbubukas ng title defense nila sa 15th East Asia Cup sa Rizal Memorial Baseball Stadium. Susunod nilang kalaban ang Singapore sa Dec. 8, 7 PM.",
-   "url": "https://tribune.net.ph/2026/12/07/hataw-pilipinas-opens-east-asia-cup-title-defense-with-win-over-indonesia",
-   "region": "Manila",
-   "when": [
-    {
-     "date": "2026-12-08",
-     "what": "Hataw Pilipinas vs Singapore, 7 PM sa Rizal Memorial",
-     "type": "Event"
-    }
-   ],
-   "slug": "hataw-pilipinas-panalo-11-4-vs-indonesia-sa-east-s100",
-   "added": "2026-12-08T07:58:14+08:00",
-   "bg": "sports"
   }
  ]
 }
