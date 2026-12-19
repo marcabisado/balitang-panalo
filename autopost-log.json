@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:40:27+08:00",
+ "updated": "2026-12-19T13:00:55+08:00",
  "posts": {
   "2026-12-05|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Sat, Dec 5",
@@ -2211,6 +2211,19 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-19|1 PM|reels/story-s215.mp4": {
+   "title": "Isabela: 2,403 TUPAD workers, tig-₱7,500; may SPES at livelihood aid din",
+   "date": "2026-12-19",
+   "time": "1 PM",
+   "fb": {
+    "id": "1724855649201347",
+    "at": "2026-12-19T13:00:55+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
