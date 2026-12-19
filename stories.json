@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:05:00+08:00",
+ "updated": "2026-12-19T08:40:00+08:00",
  "weekly": {
   "label": "Dec 14–20, 2026",
   "top": [
@@ -16,6 +16,104 @@
   ]
  },
  "stories": [
+  {
+   "id": "s214",
+   "date": "2026-12-18",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Panay News",
+   "title": "25 umuwing OFWs sa Western Visayas, tig-₱20,000 na puhunan mula DMW-6",
+   "summary": "Tig-₱20,000 na livelihood assistance ang natanggap ng 25 returning OFWs sa reintegration seminar ng DMW-6 sa Iloilo noong Dec. 14. Katuwang ang DTI, DOST at TESDA para sa loans, tech support at libreng training.",
+   "url": "https://www.panaynews.net/dmw-6-taps-agencies-to-boost-returning-ofw-employment-livelihood-opportunities/",
+   "region": "Iloilo",
+   "howto": {
+    "steps": [
+     "Para sa returning OFWs sa Western Visayas ang reintegration program ng DMW-6, sa pamamagitan ng Welfare and Reintegration Services Division nito.",
+     "Ang ₱20,000 ay ibinigay sa ilalim ng SPIMS program, kasabay ng seminar na \"Towards Sustainable Reintegration\" sa Iloilo.",
+     "Puwede ring itanong ang SBC loans ng DTI, ang iFWD PH ng DOST at ang libreng training ng TESDA, na katuwang ng DMW-6."
+    ],
+    "note": "Hindi sinabi ng report ang requirements at kung paano mag-apply; kumpirmahin muna sa DMW-6 bago pumunta.",
+    "links": [
+     {
+      "label": "Panay News report",
+      "url": "https://www.panaynews.net/dmw-6-taps-agencies-to-boost-returning-ofw-employment-livelihood-opportunities/"
+     }
+    ]
+   },
+   "slug": "25-umuwing-ofws-sa-western-visayas-tig-20-000-s214",
+   "added": "2026-12-19T07:58:27+08:00",
+   "bg": "ofw"
+  },
+  {
+   "id": "s215",
+   "date": "2026-12-19",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "Isabela: 2,403 TUPAD workers, tig-₱7,500; may SPES at livelihood aid din",
+   "summary": "Namahagi ang DOLE Region 2 noong Dec. 18 ng tig-₱7,500 sa 2,403 TUPAD beneficiaries sa Ilagan City, Cabagan at Reina Mercedes, ₱1.59 million para sa 310 SPES beneficiaries at ₱373,000 para sa 42 GIP interns. May ₱15.8 million din na livelihood grants para sa siyam na bayan ng Isabela.",
+   "url": "https://tribune.net.ph/2026/12/18/dole-delivers-p44-million-in-wages-and-livelihood-aid-to-isabela",
+   "region": "Isabela",
+   "slug": "isabela-2-403-tupad-workers-tig-7-500-may-s215",
+   "added": "2026-12-19T07:58:27+08:00",
+   "bg": "jobs"
+  },
+  {
+   "id": "s216",
+   "date": "2026-12-18",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "Pang-Masa (Philstar)",
+   "title": "PCSO: 141 bagong patient transport vehicles para sa LGUs",
+   "summary": "Ipinamahagi ng PCSO ang 141 Patient Transport Vehicles sa LGUs: 105 sa Calabarzon, 35 sa Camarines Sur at 1 sa Leyte. Uunahin dito ang buntis, seniors, PWDs, indigent patients at taga-liblib na lugar.",
+   "url": "https://www.philstar.com/pang-masa/police-metro/2026/12/18/2577005/141-karagdagang-ambulansya-ipinamahagi-ng-pcso-sa-mga-lgu",
+   "region": "Calabarzon at Camarines Sur",
+   "slug": "pcso-141-bagong-patient-transport-vehicles-para-sa-lgus-s216",
+   "added": "2026-12-19T07:58:27+08:00",
+   "bg": "health"
+  },
+  {
+   "id": "s217",
+   "date": "2026-12-19",
+   "category": "Education",
+   "sourceType": "news",
+   "source": "The Freeman (Philstar)",
+   "title": "2,600+ teachers at DepEd staff sa Mandaue, tig-₱10,000 na cash aid",
+   "summary": "Mahigit 2,600 public school teachers at non-teaching personnel sa Mandaue City ang nakatanggap ng tig-₱10,000 na annual financial assistance mula sa city government noong Dec. 18.",
+   "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/19/2577865/mandaue-teachers-get-cash-aid",
+   "region": "Mandaue City",
+   "slug": "2-600-teachers-at-deped-staff-sa-mandaue-tig-s217",
+   "added": "2026-12-19T07:58:27+08:00",
+   "bg": "education"
+  },
+  {
+   "id": "s218",
+   "date": "2026-12-18",
+   "category": "Jobs & Economy",
+   "sourceType": "gov",
+   "source": "Philippine News Agency",
+   "title": "Bagong container yard sa Parañaque, bubuksan sa Enero",
+   "summary": "Bubuksan sa unang working week ng Enero ang temporary container exchange sa SMDC Festival Grounds, Parañaque. Kakayanin nitong maglaman ng mga 7,000 empty containers ng shipping lines.",
+   "url": "https://www.pna.gov.ph/article/paranaque-container-exchange-to-open-in-january",
+   "region": "Parañaque",
+   "slug": "bagong-container-yard-sa-paranaque-bubuksan-sa-enero-s218",
+   "added": "2026-12-19T07:58:27+08:00",
+   "bg": "jobs"
+  },
+  {
+   "id": "s219",
+   "date": "2026-12-18",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "Cebu Daily News",
+   "title": "Cebu Province: referrals sa 16 hospitals, babantayan sa online dashboard",
+   "summary": "Masusubaybayan na sa electronic dashboard ang pending patient referrals sa 16 hospitals ng Cebu Provincial Government. Pumirma ang Capitol at DOH-7 ng data sharing agreement noong Dec. 17 para rito.",
+   "url": "https://cebudailynews.inquirer.net/795410/cebu-hospitals-patient-referrals-to-be-monitored-electronically",
+   "region": "Cebu",
+   "slug": "cebu-province-referrals-sa-16-hospitals-babantayan-sa-online-s219",
+   "added": "2026-12-19T07:58:27+08:00",
+   "bg": "health"
+  },
   {
    "id": "s211",
    "date": "2026-12-18",
@@ -2820,118 +2918,6 @@
    "slug": "hataw-pilipinas-panalo-11-4-vs-indonesia-sa-east-s100",
    "added": "2026-12-08T07:58:14+08:00",
    "bg": "sports"
-  },
-  {
-   "id": "s101",
-   "date": "2026-12-06",
-   "category": "Education",
-   "sourceType": "news",
-   "source": "Mindanao Times",
-   "title": "Davao City: School kitchens at bagong classrooms",
-   "summary": "Pumirma ang Davao City at DepEd-Davao City Division ng agreements para sa Project ALAGA, na magtatayo ng school kitchens para sa feeding, isang 3-storey na 9-classroom building sa Paquibato, at tulong sa lupa para sa siksikang F. Bangoy National High School.",
-   "url": "https://www.mindanaotimes.com.ph/davao-city-deped-davao-seal-agreements-for-school-feeding-classrooms-site-expansion/",
-   "region": "Davao City",
-   "slug": "davao-city-school-kitchens-para-sa-feeding-at-bagong-s101",
-   "added": "2026-12-08T07:58:14+08:00",
-   "bg": "education"
-  },
-  {
-   "id": "s102",
-   "date": "2026-12-08",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "The Philippine Star",
-   "title": "VinFast EV hub sa New Clark City, groundbreaking sa unang quarter ng 2027",
-   "summary": "Target ng Vietnamese EV maker na VinFast na simulan sa first quarter ng 2027 ang 500-hectare EV manufacturing facility at supplier park sa New Clark City. Tutulong ang DTI sa permits at incentives para makabuo ng EV ecosystem sa bansa.",
-   "url": "https://www.philstar.com/business/2026/12/08/2575264/vinfast-soon-break-ground-ev-hub-clark",
-   "region": "Tarlac",
-   "slug": "vinfast-ev-hub-sa-new-clark-city-groundbreaking-sa-s102",
-   "added": "2026-12-08T07:58:14+08:00",
-   "bg": "jobs"
-  },
-  {
-   "id": "s103",
-   "date": "2026-12-08",
-   "category": "Nature",
-   "sourceType": "news",
-   "source": "Pilipino Star Ngayon",
-   "title": "MMDA riding academy sa Pasig, magiging solar-powered",
-   "summary": "Pumirma ang MMDA, DOE at Meralco (One Meralco Foundation) ng kasunduan para lagyan ng 37.61-kWp rooftop solar ang MMDA Motorcycle Riding Academy sa Pasig. Magbibigay din ito ng kuryente sa libreng MMDA Love Bus na bumibiyahe mula Robinsons Galleria hanggang Eastwood.",
-   "url": "https://www.philstar.com/pilipino-star-ngayon/metro/2026/12/08/2575355/mmda-doe-meralco-nagsanib-puwersa-sa-solar-powered-riding-academy",
-   "region": "Pasig City",
-   "slug": "mmda-riding-academy-sa-pasig-magiging-solar-powered-s103",
-   "added": "2026-12-08T07:58:14+08:00",
-   "bg": "nature"
-  },
-  {
-   "id": "s094",
-   "date": "2026-12-07",
-   "category": "Community",
-   "sourceType": "news",
-   "source": "Pilipino Star Ngayon",
-   "title": "Caloocan: Bote, karton at lata, puwedeng ipalit sa grocery items",
-   "summary": "May Mobile Material Recovery Facility truck na ang Caloocan na umiikot sa iba't ibang lugar ng lungsod, kung saan puwedeng ipalit ng residents ang recyclables gaya ng plastic at glass bottles, lata, karton at papel sa grocery items.",
-   "url": "https://www.philstar.com/pilipino-star-ngayon/metro/2026/12/07/2575035/bote-karton-palit-grocery-sa-caloocan",
-   "region": "Caloocan City",
-   "howto": {
-    "steps": [
-     "Para sa residents ng Caloocan: ipunin ang malinis na plastic bottles, glass bottles, lata, karton at papel.",
-     "Abangan ang Mobile Material Recovery Facility (MMRF) truck na umiikot sa iba't ibang bahagi ng lungsod, at doon ipalit ang recyclables sa grocery items.",
-     "Maglalaan din ang Caloocan City Environmental Management Department (CEMD) ng permanenteng lugar kung saan puwedeng dalhin ang recyclables."
-    ],
-    "note": "Walang nakasaad sa report na schedule, eksaktong lugar o palitan kada kilo; kumpirmahin muna sa CEMD o sa official pages ng Caloocan City government.",
-    "links": [
-     {
-      "label": "Pilipino Star Ngayon report",
-      "url": "https://www.philstar.com/pilipino-star-ngayon/metro/2026/12/07/2575035/bote-karton-palit-grocery-sa-caloocan"
-     }
-    ]
-   },
-   "slug": "caloocan-bote-karton-at-lata-puwedeng-ipalit-sa-grocery-s094",
-   "added": "2026-12-07T12:55:50+08:00",
-   "bg": "festival"
-  },
-  {
-   "id": "s095",
-   "date": "2026-12-07",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "The Philippine Star",
-   "title": "Cebu airport, may direct flights na sa Nagoya at Shanghai",
-   "summary": "Nagsimula na ang bagong Cebu Pacific flights mula Mactan-Cebu International Airport papuntang Nagoya (4x kada linggo) at Shanghai (3x kada linggo), kaya mas mabilis na makarating sa Japan at China ang taga-Visayas at Mindanao nang hindi dumadaan sa Manila.",
-   "url": "https://www.philstar.com/business/2026/12/07/2575004/cebu-airport-widens-reach-east-asia",
-   "region": "Cebu",
-   "slug": "cebu-airport-may-direct-flights-na-sa-nagoya-at-s095",
-   "added": "2026-12-07T12:55:50+08:00",
-   "bg": "jobs"
-  },
-  {
-   "id": "s088",
-   "date": "2026-12-06",
-   "category": "Benefits",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "₱35K na interest-free loan at libreng binhi para sa General Nakar farmers",
-   "summary": "Nasa 300 rice farmers sa Brgy. Umiray, General Nakar, Quezon ang nakatanggap ng libreng palay seeds, at 120 RSBSA-registered farmers ang nabigyan ng ₱35,000 na loan na walang interes at walang collateral.",
-   "url": "https://tribune.net.ph/2026/12/06/da-brings-farm-assistance-interest-free-loans-to-quezon-farmers",
-   "region": "General Nakar, Quezon",
-   "howto": {
-    "steps": [
-     "Para ito sa RSBSA-registered farmers; sa General Nakar, ang nabigyan ng loan ay may sakahang dalawang ektarya pababa.",
-     "Ang ₱35,000 loan ay mula sa Agri-RECOVER Program ng ACPC, walang interes at walang collateral para sa qualified RSBSA farmers.",
-     "Ang conduit bank sa probinsya ay ang Cooperative Bank of Quezon Province; magtanong din sa Office of the Municipal Agriculturist."
-    ],
-    "note": "Walang nakasaad na application steps o deadline sa report; kumpirmahin muna sa Municipal Agriculturist o sa DA Regional Field Office 4-A bago mag-apply.",
-    "links": [
-     {
-      "label": "Daily Tribune report",
-      "url": "https://tribune.net.ph/2026/12/06/da-brings-farm-assistance-interest-free-loans-to-quezon-farmers"
-     }
-    ]
-   },
-   "slug": "35k-na-interest-free-loan-at-libreng-binhi-para-s088",
-   "added": "2026-12-07T07:58:36+08:00",
-   "bg": "benefits"
   }
  ]
 }
