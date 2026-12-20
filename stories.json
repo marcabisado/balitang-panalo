@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:40:00+08:00",
+ "updated": "2026-12-20T13:20:00+08:00",
  "weekly": {
   "label": "Dec 14–20, 2026",
   "top": [
@@ -16,6 +16,44 @@
   ]
  },
  "stories": [
+  {
+   "id": "s227",
+   "date": "2026-12-20",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "Philippine Daily Inquirer (PNA)",
+   "title": "PhilHealth: APD coverage para sa batang nagda-dialysis, extended",
+   "summary": "Pinalawig ng PhilHealth hanggang July 31, 2027 ang pilot ng Z Benefits Package para sa mga batang sumasailalim sa automated peritoneal dialysis (APD). Nasa ₱763,000 hanggang ₱1.269 milyon kada taon ang APD coverage, at tuloy ang benepisyo sa NKTI, Philippine Children's Medical Center at PGH.",
+   "url": "https://newsinfo.inquirer.net/2360480/philhealth-extends-pilot-coverage-for-childrens-automated-peritoneal-dialysis",
+   "howto": {
+    "steps": [
+     "Para sa batang pasyente na sumasailalim sa automated peritoneal dialysis (APD) sa ilalim ng pilot ng PhilHealth Z Benefits Package.",
+     "Pumunta sa pilot hospitals: National Kidney and Transplant Institute at Philippine Children's Medical Center sa Quezon City, o Philippine General Hospital sa Maynila. Sila lang ang puwedeng mag-file ng claims sa pilot.",
+     "Tuloy ang benepisyo sa ilalim ng kasalukuyang pilot guidelines hanggang July 31, 2027, habang wala pang bagong instruction mula sa PhilHealth."
+    ],
+    "note": "Hindi sinabi ng balita ang age limit at eksaktong requirements; magtanong sa pilot hospital, sa PhilHealth Action Center o sa pinakamalapit na PhilHealth office (LHIO).",
+    "links": [
+     {
+      "label": "Inquirer: PhilHealth APD pilot extension",
+      "url": "https://newsinfo.inquirer.net/2360480/philhealth-extends-pilot-coverage-for-childrens-automated-peritoneal-dialysis"
+     },
+     {
+      "label": "PhilHealth official website",
+      "url": "https://www.philhealth.gov.ph/"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2027-07-31",
+     "what": "Huling araw ng PhilHealth APD pilot coverage para sa bata",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "philhealth-apd-coverage-para-sa-batang-nagda-dialysis-extended-s227",
+   "added": "2026-12-20T12:57:16+08:00",
+   "bg": "health"
+  },
   {
    "id": "s221",
    "date": "2026-12-19",
@@ -2877,20 +2915,6 @@
    "slug": "boi-investment-approvals-lampas-1-trillion-na-ngayong-2026-s112",
    "added": "2026-12-09T07:58:52+08:00",
    "bg": "jobs"
-  },
-  {
-   "id": "s113",
-   "date": "2026-12-07",
-   "category": "Education",
-   "sourceType": "news",
-   "source": "Philstar.com",
-   "title": "Pahamuddin, dating conflict area, may bagong school at government center",
-   "summary": "Binuksan noong Dec. 6 ang bagong two-storey, four-classroom school building at government center sa Barangay Datu Binasing, Pahamuddin, sa Bangsamoro Special Geographic Area. Namigay rin ng school bags, learning kits at supplies sa students.",
-   "url": "https://www.philstar.com/nation/2026/12/07/2575366/once-conflict-hit-moro-town-gets-new-school-government-center",
-   "region": "Pahamuddin, BARMM",
-   "slug": "pahamuddin-dating-conflict-area-may-bagong-school-at-government-s113",
-   "added": "2026-12-09T07:58:52+08:00",
-   "bg": "education"
   }
  ]
 }
