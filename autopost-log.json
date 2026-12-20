@@ -1,111 +1,6 @@
 {
- "updated": "2026-12-19T23:20:24+08:00",
+ "updated": "2026-12-20T10:00:45+08:00",
  "posts": {
-  "2026-12-05|10 AM|assets/top10-latest.png": {
-   "title": "Ano'ng bago sa Top 10 (Nov 30–Dec 6, 2026) · updated Sat, Dec 5",
-   "date": "2026-12-05",
-   "time": "10 AM",
-   "fb_photo": "122111454213556504",
-   "fb": {
-    "id": "1529742570216001_122111454237556504",
-    "at": "2026-12-05T10:00:45+08:00"
-   },
-   "ig": {
-    "id": "18134762953754483",
-    "at": "2026-12-05T10:01:03+08:00"
-   }
-  },
-  "2026-12-05|10:30 AM|reels/story-s074.mp4": {
-   "title": "Libreng panood sa East Asia Baseball Cup sa Rizal Memorial, Dec. 7",
-   "date": "2026-12-05",
-   "time": "10:30 AM",
-   "fb": {
-    "id": "1054840934309243",
-    "at": "2026-12-05T10:31:16+08:00"
-   },
-   "ig": {
-    "id": "18013800827777791",
-    "at": "2026-12-05T10:32:00+08:00"
-   }
-  },
-  "2026-12-05|1 PM|reels/story-s069.mp4": {
-   "title": "Libreng anti-rabies vaccine at livestock care sa Davao City barangays",
-   "date": "2026-12-05",
-   "time": "1 PM",
-   "fb": {
-    "id": "1750656079821986",
-    "at": "2026-12-05T13:01:09+08:00"
-   },
-   "ig": {
-    "id": "18096439211203260",
-    "at": "2026-12-05T13:01:52+08:00"
-   }
-  },
-  "2026-12-05|3:30 PM|reels/story-s071.mp4": {
-   "title": "G-Merkado Night Market sa downtown Bacolod, bukas hanggang Dec. 30",
-   "date": "2026-12-05",
-   "time": "3:30 PM",
-   "fb": {
-    "id": "1037596698591174",
-    "at": "2026-12-05T15:30:48+08:00"
-   },
-   "ig": {
-    "id": "18656764663026931",
-    "at": "2026-12-05T15:31:58+08:00"
-   }
-  },
-  "2026-12-05|5:30 PM|reels/story-s070.mp4": {
-   "title": "Holiday Bazaar sa Magsaysay Park, Davao City, bukas hanggang Dec. 25",
-   "date": "2026-12-05",
-   "time": "5:30 PM",
-   "fb": {
-    "id": "3346516178873783",
-    "at": "2026-12-05T17:30:48+08:00"
-   },
-   "ig": {
-    "id": "17898925833638623",
-    "at": "2026-12-05T17:31:28+08:00"
-   }
-  },
-  "2026-12-05|7 PM|reels/top10-latest.mp4": {
-   "title": "Ano'ng bago sa Top 10 · reel ng bagong pasok (Nov 30–Dec 6, 2026) · updated Sat, Dec 5",
-   "date": "2026-12-05",
-   "time": "7 PM",
-   "fb": {
-    "id": "2478218039252469",
-    "at": "2026-12-05T19:01:08+08:00"
-   },
-   "ig": {
-    "id": "18088977812329596",
-    "at": "2026-12-05T19:01:51+08:00"
-   }
-  },
-  "2026-12-05|8:30 PM|reels/story-s072.mp4": {
-   "title": "Lapu-Lapu PESO: 2,857 jobseekers, hired on the spot ngayong 2026",
-   "date": "2026-12-05",
-   "time": "8:30 PM",
-   "fb": {
-    "id": "1665596248629559",
-    "at": "2026-12-05T20:31:08+08:00"
-   },
-   "ig": {
-    "id": "17996068701098257",
-    "at": "2026-12-05T20:31:50+08:00"
-   }
-  },
-  "2026-12-05|11 PM|reels/story-s073.mp4": {
-   "title": "US, naglaan ng $126M para sa PH infrastructure at Luzon corridor",
-   "date": "2026-12-05",
-   "time": "11 PM",
-   "fb": {
-    "id": "1477862283671840",
-    "at": "2026-12-05T23:01:06+08:00"
-   },
-   "ig": {
-    "id": "18652326811032200",
-    "at": "2026-12-05T23:01:47+08:00"
-   }
-  },
   "2026-12-06|10 AM|assets/top10-latest.png": {
    "title": "Final Top 10 (Nov 30–Dec 6, 2026) · updated Sun, Dec 6",
    "date": "2026-12-06",
@@ -2289,6 +2184,20 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-20|10 AM|assets/top10-latest.png": {
+   "title": "Final Top 10 (Dec 14–20, 2026) · updated Sun, Dec 20",
+   "date": "2026-12-20",
+   "time": "10 AM",
+   "fb_photo": "122117412585556504",
+   "fb": {
+    "id": "1529742570216001_122117412609556504",
+    "at": "2026-12-20T10:00:45+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
