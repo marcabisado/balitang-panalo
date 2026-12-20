@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:40:25+08:00",
+ "updated": "2026-12-20T19:01:11+08:00",
  "posts": {
   "2026-12-06|10 AM|assets/top10-latest.png": {
    "title": "Final Top 10 (Nov 30–Dec 6, 2026) · updated Sun, Dec 6",
@@ -2263,6 +2263,19 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-20|7 PM|reels/top10-latest.mp4": {
+   "title": "Final Top 10 · reel (Dec 14–20, 2026) · updated Sun, Dec 20",
+   "date": "2026-12-20",
+   "time": "7 PM",
+   "fb": {
+    "id": "1874186226950428",
+    "at": "2026-12-20T19:01:11+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
