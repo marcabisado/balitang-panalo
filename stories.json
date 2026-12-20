@@ -1,21 +1,151 @@
 {
- "updated": "2026-12-19T13:20:00+08:00",
+ "updated": "2026-12-20T08:40:00+08:00",
  "weekly": {
   "label": "Dec 14–20, 2026",
   "top": [
    "s203",
    "s180",
+   "s221",
    "s178",
    "s170",
    "s188",
    "s159",
    "s166",
    "s181",
-   "s172",
-   "s167"
+   "s172"
   ]
  },
  "stories": [
+  {
+   "id": "s221",
+   "date": "2026-12-19",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "GMA News",
+   "title": "Diesel, posibleng bumaba ng ₱2.80–₱3.00 kada litro bago mag-Pasko",
+   "summary": "Ayon sa oil industry estimates, puwedeng bumaba ang diesel ng ₱2.80–₱3.00 at ang gasoline ng ₱0.20–₱0.40 kada litro sa susunod na linggo, bago mag-Pasko. Hindi pa kasama sa estimate ang freight, insurance at biofuel costs, kaya puwede pang magbago ang final na rollback.",
+   "url": "https://www.gmanetwork.com/news/money/economy/1013141/up-to-p3-liter-diesel-p0-40-liter-gasoline-rollback-seen-next-week/story/",
+   "slug": "diesel-posibleng-bumaba-ng-2-803-00-kada-litro-s221",
+   "added": "2026-12-20T07:59:37+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s222",
+   "date": "2026-12-17",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "title": "Maynilad: libreng septic tank cleaning ngayong Disyembre sa piling lugar",
+   "summary": "Walang dagdag-bayad ang septic tank desludging para sa residential at semi-business customers ng Maynilad sa piling barangay ng Caloocan, Las Piñas, Maynila, Muntinlupa, Parañaque, Pasay, Quezon City, Valenzuela, Bacoor at Imus. Karaniwang nasa ₱4,700 kada truck ang serbisyong ito.",
+   "url": "https://mb.com.ph/2026/12/17/maynilad-offers-free-septic-tank-cleaning-in-select-areas-this-december",
+   "region": "Metro Manila at Cavite",
+   "howto": {
+    "steps": [
+     "Para sa residential at semi-business customers ng Maynilad sa mga barangay na nakalista sa anunsyo: piling lugar sa Caloocan, Las Piñas, Maynila, Muntinlupa, Parañaque, Pasay, Quezon City, Valenzuela, at Bacoor at Imus sa Cavite.",
+     "Tumawag sa Maynilad Hotline 1626 para malaman ang requirements at proseso ng pag-avail.",
+     "Puwede ring tingnan ang www.mayniladwater.com.ph o ang Facebook page na MayniladWater para sa detalye."
+    ],
+    "note": "Ngayong Disyembre lang ang alok at piling barangay lang ang sakop, kaya i-check muna sa Maynilad kung kasama ang lugar ninyo.",
+    "links": [
+     {
+      "label": "Manila Bulletin report",
+      "url": "https://mb.com.ph/2026/12/17/maynilad-offers-free-septic-tank-cleaning-in-select-areas-this-december"
+     }
+    ]
+   },
+   "slug": "maynilad-libreng-septic-tank-cleaning-ngayong-disyembre-sa-piling-s222",
+   "added": "2026-12-20T07:59:37+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s223",
+   "date": "2026-12-18",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "title": "Visa-free na sa Hainan, China ang Pinoy travelers, hanggang 30 araw",
+   "summary": "Kasama na ang Pilipinas sa 81 bansang puwedeng pumasok sa Hainan, China nang walang visa hanggang 30 araw, para sa tourism, business, family visit, medical treatment, conferences at sports events. Hindi sakop ang trabaho at pag-aaral, na kailangan pa rin ng visa.",
+   "url": "https://mb.com.ph/2026/12/18/heads-up-filipinos-can-visit-chinas-hainan-visa-free-for-up-to-30-days",
+   "howto": {
+    "steps": [
+     "Para sa Pilipinong may ordinary passport na pupunta sa Hainan para sa tourism, business, family visit, medical treatment, conference, exhibition o sports event.",
+     "Hanggang 30 araw ang puwedeng stay nang walang visa; kailangan pa rin ng tamang visa kung trabaho o pag-aaral ang pakay.",
+     "Simula Feb. 1, 2027, puwede ring pumasok sa Guangzhou Baiyun International Airport at sumakay ng domestic flight papuntang Hainan sa loob ng 24 oras."
+    ],
+    "note": "Galing ito sa announcement ng Chinese Embassy sa Manila; i-confirm ang iba pang entry requirements sa embassy o sa airline bago bumiyahe.",
+    "links": [
+     {
+      "label": "Manila Bulletin report",
+      "url": "https://mb.com.ph/2026/12/18/heads-up-filipinos-can-visit-chinas-hainan-visa-free-for-up-to-30-days"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2027-02-01",
+     "what": "Visa-free sa Hainan via Guangzhou Baiyun airport, simula na",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "visa-free-na-sa-hainan-china-ang-pinoy-travelers-s223",
+   "added": "2026-12-20T07:59:37+08:00",
+   "bg": "festival"
+  },
+  {
+   "id": "s224",
+   "date": "2026-12-17",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "SunStar Davao",
+   "title": "1,089 Davao City farmers, tig-₱5,000 na fuel aid mula DA-11",
+   "summary": "Makakatanggap ng ₱5,000 fuel assistance ang 1,089 corn, rice at high-value crop farmers sa Davao City sa ilalim ng Fuel Assistance to Farmers Program ng DA-11. Naka-load ito sa DA Intervention Monitoring Card at pambili lang ng fuel para sa farm machinery.",
+   "url": "https://www.sunstar.com.ph/davao/da-gives-davao-farmers-p5000-fuel-aid-each",
+   "region": "Davao City",
+   "howto": {
+    "steps": [
+     "Para sa farmers na nakarehistro sa RSBSA at may sarili o inuupahang farm machinery na certified ng City Agriculture Office; puwede ang individual o miyembro ng kooperatiba o asosasyon.",
+     "Ilalagay ang ₱5,000 sa DA Intervention Monitoring Card; hindi ito puwedeng i-withdraw bilang cash.",
+     "Gamitin ang card sa fuel stations na tinukoy ng DOE o sa local stations na may point-of-sale terminal na inayos ng city."
+    ],
+    "note": "Wala pang inanunsyong distribution schedule sa report; makipag-ugnayan sa City Agriculture Office o sa DA-11 para sa detalye.",
+    "links": [
+     {
+      "label": "SunStar Davao report",
+      "url": "https://www.sunstar.com.ph/davao/da-gives-davao-farmers-p5000-fuel-aid-each"
+     }
+    ]
+   },
+   "slug": "1-089-davao-city-farmers-tig-5-000-na-s224",
+   "added": "2026-12-20T07:59:37+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s225",
+   "date": "2026-12-19",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Inquirer",
+   "title": "2,040 farmers sa Palawan, may sariling e-titles na bago mag-Pasko",
+   "summary": "Namahagi ang DAR ng 2,209 electronic land titles para sa mahigit 4,153 ektarya ng sakahan sa Busuanga at mainland Palawan. Sa ilalim ng SPLIT Project, may sariling titulo na ang 2,040 agrarian reform beneficiaries na dati ay nasa collective titles.",
+   "url": "https://newsinfo.inquirer.net/2360269/over-2000-palawan-farmers-receive-land-titles-ahead-of-christmas",
+   "region": "Palawan",
+   "slug": "2-040-farmers-sa-palawan-may-sariling-e-titles-s225",
+   "added": "2026-12-20T07:59:37+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s226",
+   "date": "2026-12-19",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "1,945 national athletes at coaches, may ₱18,000 Christmas gift mula PSC",
+   "summary": "Tig-₱18,000 na cash gift ang natanggap ng 1,945 national athletes at coaches mula sa Philippine Sports Commission bilang pasasalamat sa pagrepresenta nila sa bansa ngayong 2026. Diretsong ipinasok ang pera sa kanilang accounts.",
+   "url": "https://tribune.net.ph/2026/12/19/national-athletes-coaches-get-psc-bonus",
+   "slug": "1-945-national-athletes-at-coaches-may-18-000-s226",
+   "added": "2026-12-20T07:59:37+08:00",
+   "bg": "sports"
+  },
   {
    "id": "s220",
    "date": "2026-12-19",
@@ -2761,156 +2891,6 @@
    "slug": "pahamuddin-dating-conflict-area-may-bagong-school-at-government-s113",
    "added": "2026-12-09T07:58:52+08:00",
    "bg": "education"
-  },
-  {
-   "id": "s114",
-   "date": "2026-12-08",
-   "category": "Sports",
-   "sourceType": "news",
-   "source": "SunStar Davao",
-   "title": "829 Davao City athletes at coaches, sasabak sa Batang Pinoy 2026",
-   "summary": "Nag-send-off na ang Davao City sa 829-member delegation nito, kabilang ang 679 student-athletes, para sa Batang Pinoy National Championships sa Bacolod City sa Dec. 12–18. Third overall ang Davao noong nakaraang taon.",
-   "url": "https://www.sunstar.com.ph/davao/sports/829-member-city-delegation-sent-off-for-batang-pinoy-2026",
-   "region": "Davao City",
-   "slug": "829-davao-city-athletes-at-coaches-sasabak-sa-batang-s114",
-   "added": "2026-12-09T07:58:52+08:00",
-   "bg": "sports"
-  },
-  {
-   "id": "s104",
-   "date": "2026-12-08",
-   "category": "Infrastructure",
-   "sourceType": "news",
-   "source": "GMA News",
-   "title": "EDSA rehab works, tigil muna mula Dec. 8 hanggang 24",
-   "summary": "Ipinahinto ng DPWH ang lahat ng EDSA rehabilitation works, araw man o gabi, mula Dec. 8 hanggang Dec. 24 para lumuwag ang holiday traffic. Babalik ang trabaho sa umaga ng Dec. 25 at tuloy-tuloy nang 24 oras hanggang Jan. 2.",
-   "url": "https://www.gmanetwork.com/news/topstories/metro/1011977/dpwh-edsa-rehab-works-suspended-from-dec-8-to-24-2026-to-ease-holiday-traffic/story/",
-   "region": "Metro Manila",
-   "when": [
-    {
-     "date": "2026-12-08",
-     "end": "2026-12-24",
-     "what": "Walang EDSA rehab works, araw at gabi",
-     "type": "Paalala"
-    },
-    {
-     "date": "2026-12-25",
-     "end": "2027-01-02",
-     "what": "EDSA rehab works, balik nang 24 oras",
-     "type": "Paalala"
-    }
-   ],
-   "slug": "edsa-rehab-works-tigil-muna-mula-dec-8-hanggang-s104",
-   "added": "2026-12-08T12:55:18+08:00",
-   "bg": "infrastructure"
-  },
-  {
-   "id": "s096",
-   "date": "2026-12-07",
-   "category": "Community",
-   "sourceType": "news",
-   "source": "Top Gear Philippines",
-   "title": "Libreng sakay sa MRT-3 at LRT-2 sa Dec. 10",
-   "summary": "Walang bayad ang sakay sa MRT-3 at LRT-2 sa Huwebes, Dec. 10, mula 7–9 AM at 5–7 PM, bilang pagdiriwang ng International Human Rights Day. Puwede ito sa lahat ng commuters.",
-   "url": "https://www.topgear.com.ph/news/motoring-news/mrt3-lrt2-dec-10-libreng-sakay-a6888-20261207",
-   "region": "Metro Manila",
-   "howto": {
-    "steps": [
-     "Bukas ang libreng sakay sa lahat ng commuters ng MRT-3 at LRT-2 sa Dec. 10, 2026.",
-     "Sumakay sa loob ng libreng oras: 7:00–9:00 AM at 5:00–7:00 PM.",
-     "Sa MRT-3, walang kailangang ipakitang ID para makasakay nang libre."
-    ],
-    "note": "Hindi pa kumpirmado kung kasama ang LRT-1. Ang LRT-2 Bus Augmentation buses ay may sariling bayad (₱80, may discount ang seniors, PWDs at students); bantayan ang official pages ng MRT-3 at LRT-2 para sa updates.",
-    "links": [
-     {
-      "label": "Top Gear Philippines report",
-      "url": "https://www.topgear.com.ph/news/motoring-news/mrt3-lrt2-dec-10-libreng-sakay-a6888-20261207"
-     },
-     {
-      "label": "GMA News (MRT-3 free rides)",
-      "url": "https://www.gmanetwork.com/lifestyle/news/141765/mrt-3-announces-free-rides-on-december-10/story"
-     }
-    ]
-   },
-   "when": [
-    {
-     "date": "2026-12-10",
-     "what": "Libreng sakay sa MRT-3 at LRT-2 (7–9 AM at 5–7 PM)",
-     "type": "Event"
-    }
-   ],
-   "slug": "libreng-sakay-sa-mrt-3-at-lrt-2-sa-s096",
-   "added": "2026-12-08T07:58:14+08:00",
-   "bg": "festival"
-  },
-  {
-   "id": "s097",
-   "date": "2026-12-08",
-   "category": "Education",
-   "sourceType": "news",
-   "source": "GMA News",
-   "title": "356 pumasa sa occupational therapists board exam",
-   "summary": "Ayon sa PRC, 356 sa 473 examinees ang pumasa sa occupational therapists licensure exam. Topnotcher ang UST graduate na may 88.50%, at 100% passing ang UST, Velez College at UP Manila.",
-   "url": "https://gmanetwork.com/news/topstories/nation/1011960/ust-grad-takes-top-spot-in-occupational-therapists-licensure-exam/story/",
-   "howto": {
-    "steps": [
-     "Hanapin ang pangalan sa complete list of passers na naka-link sa GMA News report (alphabetical, nasa dulo ang Ñ pagkatapos ng Z).",
-     "Ang exam ay ibinigay sa Metro Manila, Baguio, Cebu, Davao at Pampanga ng Board of Occupational Therapy ng PRC."
-    ],
-    "note": "Walang detalye sa report tungkol sa oath-taking at registration; abangan ang official announcement ng PRC para rito.",
-    "links": [
-     {
-      "label": "GMA News report",
-      "url": "https://gmanetwork.com/news/topstories/nation/1011960/ust-grad-takes-top-spot-in-occupational-therapists-licensure-exam/story/"
-     }
-    ]
-   },
-   "slug": "356-bagong-occupational-therapists-pumasa-sa-december-2026-board-s097",
-   "added": "2026-12-08T07:58:14+08:00",
-   "bg": "education",
-   "exam": "occupational-therapy"
-  },
-  {
-   "id": "s098",
-   "date": "2026-12-07",
-   "category": "Benefits",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "DOLE: ₱5.43M livelihood aid sa Tangub City",
-   "summary": "Nakatanggap ang 132 disadvantaged workers sa Tangub City, Misamis Occidental ng ₱5.43 million na tulong mula sa DOLE Integrated Livelihood (Kabuhayan) Program: 72 starter kits at 4 na group livelihood projects. May dagdag na ₱1.85 million pa sa unang quarter ng 2027.",
-   "url": "https://tribune.net.ph/2026/12/07/dole-distributes-p543m-in-livelihood-aid-to-132-misamis-occidental-beneficiaries",
-   "region": "Tangub City",
-   "howto": {
-    "steps": [
-     "Para ito sa disadvantaged at informal sector workers sa ilalim ng DOLE Integrated Livelihood o Kabuhayan Program.",
-     "Sa Tangub City, ang PESO at ang LGU ang tumukoy sa mga susunod na beneficiaries ng dagdag na ₱1.85 million.",
-     "Target ng DOLE na ilabas ang susunod na tulong sa first quarter ng 2027."
-    ],
-    "note": "Walang nakasaad na application steps o requirements sa report; magtanong muna sa PESO ng inyong lungsod o sa DOLE field office.",
-    "links": [
-     {
-      "label": "Daily Tribune report",
-      "url": "https://tribune.net.ph/2026/12/07/dole-distributes-p543m-in-livelihood-aid-to-132-misamis-occidental-beneficiaries"
-     }
-    ]
-   },
-   "slug": "dole-5-43m-livelihood-aid-para-sa-132-workers-s098",
-   "added": "2026-12-08T07:58:14+08:00",
-   "bg": "benefits"
-  },
-  {
-   "id": "s099",
-   "date": "2026-12-08",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "₱18.4M para sa 3,600 SPES students sa Laguna",
-   "summary": "Ibinigay ng DOLE CALABARZON sa Laguna provincial government ang ₱18.4 million na counterpart para sa sahod ng 3,600 SPES students na nagtrabaho ngayong taon. Sa Trabaho Agad Job Fair sa Calamba noong Dec. 7, 49 applicants ang hired on the spot.",
-   "url": "https://tribune.net.ph/2026/12/07/dole-reportys-49-job-fair-hires-turns-over-p18m-for-laguna-students",
-   "region": "Laguna",
-   "slug": "dole-18-4m-para-sa-3-600-spes-students-s099",
-   "added": "2026-12-08T07:58:14+08:00",
-   "bg": "jobs"
   }
  ]
 }
