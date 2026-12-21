@@ -1,202 +1,6 @@
 {
- "updated": "2026-12-20T23:20:38+08:00",
+ "updated": "2026-12-21T10:00:48+08:00",
  "posts": {
-  "2026-12-06|10 AM|assets/top10-latest.png": {
-   "title": "Final Top 10 (Nov 30–Dec 6, 2026) · updated Sun, Dec 6",
-   "date": "2026-12-06",
-   "time": "10 AM",
-   "fb_photo": "122111888673556504",
-   "fb": {
-    "id": "1529742570216001_122111888691556504",
-    "at": "2026-12-06T10:00:39+08:00"
-   },
-   "ig": {
-    "id": "18141504718644868",
-    "at": "2026-12-06T10:00:59+08:00"
-   }
-  },
-  "2026-12-06|10:30 AM|reels/story-s075.mp4": {
-   "title": "5,177 trabaho sa DOLE-6 job fair sa Robinsons Place Iloilo, Dec. 7",
-   "date": "2026-12-06",
-   "time": "10:30 AM",
-   "fb": {
-    "id": "1679356523970332",
-    "at": "2026-12-06T10:30:58+08:00"
-   },
-   "ig": {
-    "id": "18124686031962602",
-    "at": "2026-12-06T10:32:01+08:00"
-   }
-  },
-  "2026-12-06|11:30 AM|reels/story-s076.mp4": {
-   "title": "Gov't workers: CNA incentive na hanggang ₱30K, puwede simula Dec. 15",
-   "date": "2026-12-06",
-   "time": "11:30 AM",
-   "fb": {
-    "id": "1614552993771877",
-    "at": "2026-12-06T11:30:54+08:00"
-   },
-   "ig": {
-    "id": "18099622607152207",
-    "at": "2026-12-06T11:31:33+08:00"
-   }
-  },
-  "2026-12-06|1 PM|reels/story-s078.mp4": {
-   "title": "Lazada 12.12 All Out Pasko Sale: hanggang 90% off, Dec. 7–14",
-   "date": "2026-12-06",
-   "time": "1 PM",
-   "fb": {
-    "id": "1159976496665116",
-    "at": "2026-12-06T13:01:07+08:00"
-   },
-   "ig": {
-    "id": "18658396540001872",
-    "at": "2026-12-06T13:01:38+08:00"
-   }
-  },
-  "2026-12-06|1:30 PM|reels/story-s086.mp4": {
-   "title": "MMDA: Walang number coding sa Martes, Dec. 8, holiday",
-   "date": "2026-12-06",
-   "time": "1:30 PM",
-   "fb": {
-    "id": "994901933266581",
-    "at": "2026-12-06T13:30:59+08:00"
-   },
-   "ig": {
-    "id": "17880372588635979",
-    "at": "2026-12-06T13:32:20+08:00"
-   }
-  },
-  "2026-12-06|2 PM|reels/story-s077.mp4": {
-   "title": "BSP: sapat ang pera ngayong Pasko, libreng palit ng lumang bills sa banks",
-   "date": "2026-12-06",
-   "time": "2 PM",
-   "fb": {
-    "id": "1184751577437594",
-    "at": "2026-12-06T14:00:52+08:00"
-   },
-   "ig": {
-    "id": "17974316108961835",
-    "at": "2026-12-06T14:02:13+08:00"
-   }
-  },
-  "2026-12-06|3:30 PM|reels/story-s080.mp4": {
-   "title": "LTFRB: 313 dagdag na bus units para sa holiday biyahe, Dec. 18–Jan. 8",
-   "date": "2026-12-06",
-   "time": "3:30 PM",
-   "fb": {
-    "id": "4585290941758501",
-    "at": "2026-12-06T15:31:02+08:00"
-   },
-   "ig": {
-    "id": "17890150146685345",
-    "at": "2026-12-06T15:32:13+08:00"
-   }
-  },
-  "2026-12-06|4:30 PM|reels/story-s081.mp4": {
-   "title": "Bagong rules sa class suspension: automatic na kapag may official warning",
-   "date": "2026-12-06",
-   "time": "4:30 PM",
-   "fb": {
-    "id": "3074107372924194",
-    "at": "2026-12-06T16:31:02+08:00"
-   },
-   "ig": {
-    "id": "18122922911091211",
-    "at": "2026-12-06T16:32:01+08:00"
-   }
-  },
-  "2026-12-06|5:30 PM|reels/story-s083.mp4": {
-   "title": "Mon Confiado at PH version ng It's Okay Not to Be Okay, wagi sa Asia",
-   "date": "2026-12-06",
-   "time": "5:30 PM",
-   "fb": {
-    "id": "1506785071544763",
-    "at": "2026-12-06T17:31:01+08:00"
-   },
-   "ig": {
-    "id": "18113287712281452",
-    "at": "2026-12-06T17:31:53+08:00"
-   }
-  },
-  "2026-12-06|7 PM|reels/top10-latest.mp4": {
-   "title": "Final Top 10 · reel (Nov 30–Dec 6, 2026) · updated Sun, Dec 6",
-   "date": "2026-12-06",
-   "time": "7 PM",
-   "fb": {
-    "id": "1482455463364367",
-    "at": "2026-12-06T19:01:04+08:00"
-   },
-   "ig": {
-    "id": "17963252880256795",
-    "at": "2026-12-06T19:01:47+08:00"
-   }
-  },
-  "2026-12-06|7:30 PM|reels/story-s079.mp4": {
-   "title": "World Bazaar Festival sa WTC Pasay, Dec. 11–20, may Laguna cocopreneurs",
-   "date": "2026-12-06",
-   "time": "7:30 PM",
-   "fb": {
-    "id": "1171110138844886",
-    "at": "2026-12-06T19:31:13+08:00"
-   },
-   "ig": {
-    "id": "18092482415278407",
-    "at": "2026-12-06T19:31:54+08:00"
-   }
-  },
-  "2026-12-06|8:30 PM|reels/story-s082.mp4": {
-   "title": "22 pamilya sa Sablayan, Occidental Mindoro, may land titles na",
-   "date": "2026-12-06",
-   "time": "8:30 PM",
-   "fb": {
-    "id": "1964244631652185",
-    "at": "2026-12-06T20:30:59+08:00"
-   },
-   "ig": {
-    "id": "18111438995200312",
-    "at": "2026-12-06T20:32:01+08:00"
-   }
-  },
-  "2026-12-06|10 PM|reels/story-s085.mp4": {
-   "title": "Negrense sculptor, pinarangalan ang bayanihan sa terracotta",
-   "date": "2026-12-06",
-   "time": "10 PM",
-   "fb": {
-    "id": "1691286245698473",
-    "at": "2026-12-06T22:01:01+08:00"
-   },
-   "ig": {
-    "id": "18162424435451817",
-    "at": "2026-12-06T22:01:42+08:00"
-   }
-  },
-  "2026-12-06|10:30 PM|reels/story-s087.mp4": {
-   "title": "Apriel Smith, unang Miss Charm International ng Pilipinas",
-   "date": "2026-12-06",
-   "time": "10:30 PM",
-   "fb": {
-    "id": "1152536934038434",
-    "at": "2026-12-06T22:30:50+08:00"
-   },
-   "ig": {
-    "id": "17902669293611026",
-    "at": "2026-12-06T22:31:30+08:00"
-   }
-  },
-  "2026-12-06|11 PM|reels/story-s084.mp4": {
-   "title": "CIT-U sa Cebu, may 798 board exam topnotchers na",
-   "date": "2026-12-06",
-   "time": "11 PM",
-   "fb": {
-    "id": "1038279221863941",
-    "at": "2026-12-06T23:00:54+08:00"
-   },
-   "ig": {
-    "id": "18136798783781669",
-    "at": "2026-12-06T23:01:25+08:00"
-   }
-  },
   "2026-12-07|10 AM|assets/top10-latest.png": {
    "title": "Bagong Top 10 (Dec 7–13, 2026) · updated Mon, Dec 7",
    "date": "2026-12-07",
@@ -2302,6 +2106,20 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-21|10 AM|assets/top10-latest.png": {
+   "title": "Bagong Top 10 (Dec 21–27, 2026) · updated Mon, Dec 21",
+   "date": "2026-12-21",
+   "time": "10 AM",
+   "fb_photo": "122117738715556504",
+   "fb": {
+    "id": "1529742570216001_122117738751556504",
+    "at": "2026-12-21T10:00:48+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
