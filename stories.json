@@ -1,21 +1,178 @@
 {
- "updated": "2026-12-20T13:20:00+08:00",
+ "updated": "2026-12-21T08:40:00+08:00",
  "weekly": {
-  "label": "Dec 14–20, 2026",
+  "label": "Dec 21–27, 2026",
   "top": [
+   "s229",
+   "s230",
+   "s232",
    "s203",
    "s180",
    "s221",
    "s178",
    "s170",
    "s188",
-   "s159",
-   "s166",
-   "s181",
-   "s172"
+   "s159"
   ]
  },
  "stories": [
+  {
+   "id": "s228",
+   "date": "2026-12-20",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "DSWD-7 via Cebu Daily News",
+   "region": "Cebu at Bohol",
+   "title": "UPLIFT ₱4,000 sa Cebu at Bohol: payout schedule, Dec. 21–23",
+   "summary": "Inilabas ng DSWD-7 ang schedule ng manual payout ng 5th at 6th tranche ng UPLIFT (₱2,000 bawat tranche, ₱4,000 lahat) para sa Group 2 sa 22 LGUs ng Cebu at Bohol. Dec. 21 hanggang 23 ang natitirang payout days.",
+   "url": "https://cebudailynews.inquirer.net/795890/bohol-cebu-uplift-aid-when-is-payout-of-tranches-5-and-6",
+   "howto": {
+    "steps": [
+     "Cebu: Dec. 21 sa Liloan, Catmon at Consolacion; Dec. 22 sa Carcar City, Badian, Aloguinsan, Talisay City, Mandaue City at Minglanilla; Dec. 23 sa Cordova at Toledo City.",
+     "Bohol: Dec. 21 sa Balilihan, Sagbayan, Trinidad at Clarin (Dec. 19 ang ibang bayan sa Bohol).",
+     "Para sa Group 2: poor at near-poor households sa 2024 CBMS ng PSA na hindi 4Ps; sakop din ang ilang 4Ps, Walang Gutom at low-income SSS members ayon sa DSWD-7.",
+     "Magdala ng National ID o ibang valid government ID (halimbawa passport, UMID, SSS, PhilHealth, Voter's o PWD ID)."
+    ],
+    "note": "Puwedeng magbago ang oras at venue; i-confirm ang eksaktong schedule sa inyong LGU o sa DSWD Field Office 7 bago pumunta.",
+    "links": [
+     {
+      "label": "Cebu Daily News report",
+      "url": "https://cebudailynews.inquirer.net/795890/bohol-cebu-uplift-aid-when-is-payout-of-tranches-5-and-6"
+     }
+    ]
+   },
+   "when": [
+    {
+     "date": "2026-12-21",
+     "what": "UPLIFT payout: Liloan, Catmon, Consolacion, at 4 bayan sa Bohol",
+     "type": "Payout"
+    },
+    {
+     "date": "2026-12-22",
+     "what": "UPLIFT payout: Carcar, Badian, Aloguinsan, Talisay, Mandaue, Minglanilla",
+     "type": "Payout"
+    },
+    {
+     "date": "2026-12-23",
+     "what": "UPLIFT payout: Cordova at Toledo City",
+     "type": "Payout"
+    }
+   ],
+   "slug": "uplift-4-000-sa-cebu-at-bohol-payout-schedule-s228",
+   "added": "2026-12-21T08:05:02+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s229",
+   "date": "2026-12-21",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "region": "Zambales",
+   "title": "Subic General Hospital, DOH na ang hawak; libre ang ward care",
+   "summary": "Ipinasa na ng LGU ng Subic sa DOH ang Subic General Hospital, ang unang DOH-run hospital sa Zambales. Libre ang basic o ward care dito sa ilalim ng No Balance Billing, para sa Subic, karatig-bayan at Olongapo City.",
+   "url": "https://tribune.net.ph/2026/12/20/subic-turns-over-first-doh-run-hospital",
+   "howto": {
+    "steps": [
+     "Pumunta sa Subic General Hospital sa Barangay Asinan Proper, Subic, Zambales.",
+     "Sa basic o ward accommodation, walang babayaran ang pasyente sa ilalim ng Zero/No Balance Billing program.",
+     "Para sa residente ng Subic, karatig na munisipyo at Olongapo City."
+    ],
+    "note": "Walang binanggit na listahan ng requirements o hotline sa report; magtanong sa admitting o billing section ng ospital. Unti-unti pa itong palalakihin hanggang 150-bed Level III.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/20/subic-turns-over-first-doh-run-hospital"
+     }
+    ]
+   },
+   "slug": "subic-general-hospital-doh-na-ang-hawak-libre-ang-s229",
+   "added": "2026-12-21T08:05:02+08:00",
+   "bg": "health"
+  },
+  {
+   "id": "s230",
+   "date": "2026-12-21",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Philippine Star",
+   "title": "₱20 na bigas ng DA, umabot na sa 5.6 million households",
+   "summary": "Ayon sa DA, umabot sa 5.6 million households (mga 22.4 million katao) ang Benteng Bigas, Meron Na! sa unang 11 buwan ng 2026. May 827 active selling stations ito, karamihan hawak ng Food Terminal Inc.",
+   "url": "https://www.philstar.com/headlines/2026/12/21/2578156/da-expanded-subsidized-rice-distribution-2026",
+   "slug": "20-na-bigas-ng-da-umabot-na-sa-5-s230",
+   "added": "2026-12-21T08:05:02+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s231",
+   "date": "2026-12-19",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "SunStar Cebu",
+   "region": "Mandaue City",
+   "title": "Mandaue business renewal 2027: barangay clearance, sa BPLO na",
+   "summary": "Konektado na sa eBPLS ng Mandaue City ang lahat ng 27 barangay. Simula sa 2027 renewals, sa Business Permits and Licensing Office na ipoproseso at ire-release ang barangay clearance ng nagre-renew na negosyo.",
+   "url": "https://www.sunstar.com.ph/cebu/all-27-mandaue-barangays-now-integrated-into-ebpls",
+   "howto": {
+    "steps": [
+     "Kung magre-renew ng business permit para sa 2027: sa Mandaue City BPLO na kunin ang barangay clearance, hindi na sa barangay hall.",
+     "Kung bagong negosyo: sa barangay hall pa rin kukunin ang barangay clearance.",
+     "Ang penalties at ibang transaksyon ay may hiwalay na proseso."
+    ],
+    "note": "Walang binanggit na deadline o listahan ng requirements sa report; i-confirm sa Mandaue City BPLO.",
+    "links": [
+     {
+      "label": "SunStar Cebu report",
+      "url": "https://www.sunstar.com.ph/cebu/all-27-mandaue-barangays-now-integrated-into-ebpls"
+     }
+    ]
+   },
+   "slug": "mandaue-business-renewal-2027-barangay-clearance-sa-bplo-na-s231",
+   "added": "2026-12-21T08:05:02+08:00",
+   "bg": "jobs"
+  },
+  {
+   "id": "s232",
+   "date": "2026-12-21",
+   "category": "Arts",
+   "sourceType": "news",
+   "source": "Panay News",
+   "region": "Bacolod City",
+   "title": "Bacolod, PH entry sa 2027 UNESCO Creative Cities (Gastronomy)",
+   "summary": "Pinili ang Bacolod City mula sa siyam na aplikante bilang isa sa dalawang entry ng Pilipinas sa 2027 UNESCO Creative Cities Network, sa Gastronomy category. Kasama ang Makati para sa Media Arts; ipapakilala ng Bacolod ang inasal, kansi at iba pang food culture nito.",
+   "url": "https://www.panaynews.net/bacolod-endorsed-as-ph-entry-for-2027-unesco-creative-cities-bid/",
+   "slug": "bacolod-ph-entry-sa-2027-unesco-creative-cities-gastronomy-s232",
+   "added": "2026-12-21T08:05:02+08:00",
+   "bg": "festival"
+  },
+  {
+   "id": "s233",
+   "date": "2026-12-20",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "Cebu Daily News",
+   "region": "Cebu City",
+   "title": "Cebu City, top 5 sa Batang Pinoy 2026 na may 39 gold",
+   "summary": "Pang-lima ang Cebu City sa 205 delegations ng Batang Pinoy 2026 na may 39 gold, 51 silver at 61 bronze, mula pang-siyam noong nakaraang taon. Umakyat din ang Cebu Province sa ika-25 mula ika-129, dahil sa grassroots program at maagang tryouts.",
+   "url": "https://cebudailynews.inquirer.net/795944/batang-pinoy-dejano-credits-grassroots-program-for-cebu-citys-cebu-provinces-medal-haul",
+   "slug": "cebu-city-top-5-sa-batang-pinoy-2026-na-s233",
+   "added": "2026-12-21T08:05:02+08:00",
+   "bg": "sports"
+  },
+  {
+   "id": "s234",
+   "date": "2026-12-19",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "region": "Occidental Mindoro",
+   "title": "36 Mangyan families sa Occidental Mindoro, may bagong bahay",
+   "summary": "Nakatanggap ng libreng bahay at livelihood aid ang 36 Alangan Mangyan families sa Sta. Cruz, Occidental Mindoro na nasunugan ng tirahan. Pinangunahan ito ng 76th Infantry Battalion ng Army kasama ang isang foundation at ilang ahensya.",
+   "url": "https://tribune.net.ph/2026/12/19/36-mangyan-families-receive-new-homes-livelihood-aid-after-fire",
+   "slug": "36-mangyan-families-sa-occidental-mindoro-may-bagong-bahay-s234",
+   "added": "2026-12-21T08:05:02+08:00",
+   "bg": "festival"
+  },
   {
    "id": "s227",
    "date": "2026-12-20",
@@ -2802,119 +2959,6 @@
    "slug": "naia-e-gates-bukas-na-sa-mas-maraming-pinoy-s105",
    "added": "2026-12-09T07:58:52+08:00",
    "bg": "ofw"
-  },
-  {
-   "id": "s106",
-   "date": "2026-12-08",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "DOLE job fairs: 82,524 hired on the spot ngayong 2026",
-   "summary": "Umabot sa 82,524 jobseekers ang na-hire on the spot sa 2,089 DOLE job fairs ngayong taon. Hanggang Dec. 9 pa ang 28 anniversary job fairs sa 17 regions, na may 57,606 bakanteng trabaho mula sa 600 employers.",
-   "url": "https://tribune.net.ph/2026/12/08/over-82000-filipinos-hired-on-the-spot-at-dole-job-fairs",
-   "howto": {
-    "steps": [
-     "May 28 DOLE job fairs sa 17 regions mula Dec. 1 hanggang Dec. 9, 2026, na may 57,606 vacancies (local at overseas).",
-     "Alamin sa DOLE regional office o PESO sa inyong lugar kung saan at kailan ang pinakamalapit na job fair."
-    ],
-    "note": "Walang listahan ng venues at requirements sa report; kumpirmahin muna sa DOLE regional office o PESO bago pumunta.",
-    "links": [
-     {
-      "label": "Daily Tribune report",
-      "url": "https://tribune.net.ph/2026/12/08/over-82000-filipinos-hired-on-the-spot-at-dole-job-fairs"
-     }
-    ]
-   },
-   "when": [
-    {
-     "date": "2026-12-09",
-     "what": "Huling araw ng DOLE anniversary job fairs (57,606 trabaho)",
-     "type": "Trabaho"
-    }
-   ],
-   "slug": "dole-job-fairs-82-524-hired-on-the-spot-s106",
-   "added": "2026-12-09T07:58:52+08:00",
-   "bg": "jobs"
-  },
-  {
-   "id": "s107",
-   "date": "2026-12-09",
-   "category": "Infrastructure",
-   "sourceType": "news",
-   "source": "The Philippine Star",
-   "title": "Bagong Northwin Boulevard sa Marilao, 10 minuto na lang mula NLEX",
-   "summary": "Bukas na ang six-lane Northwin Boulevard na nagdudugtong sa NLEX Marilao exit at MacArthur Highway. Mula 3.3 km, mga 2 km na lang ang biyahe, at mula 30 minuto ay mga 10 minuto na lang.",
-   "url": "https://www.philstar.com/nation/2026/12/09/2575570/new-marilao-boulevard-opened-motorists",
-   "region": "Marilao, Bulacan",
-   "slug": "bagong-northwin-boulevard-sa-marilao-10-minuto-na-lang-s107",
-   "added": "2026-12-09T07:58:52+08:00",
-   "bg": "infrastructure"
-  },
-  {
-   "id": "s108",
-   "date": "2026-12-08",
-   "category": "Infrastructure",
-   "sourceType": "news",
-   "source": "GMA News",
-   "title": "DOE: 43 dagdag na EV charging stations sa Luzon at Visayas",
-   "summary": "Pinondohan ng DOE ang 43 bagong EV charging stations malapit sa major roads, sa government properties sa Cebu, Iloilo, Albay, Pangasinan, Metro Manila at iba pa. May 479 accredited charging stations na sa bansa na may 1,980 charging points.",
-   "url": "https://www.gmanetwork.com/news/money/motoring/1011937/doe-funds-43-more-ev-charging-stations-in-luzon-visayas/story/",
-   "slug": "doe-43-dagdag-na-ev-charging-stations-sa-luzon-s108",
-   "added": "2026-12-09T07:58:52+08:00",
-   "bg": "infrastructure"
-  },
-  {
-   "id": "s109",
-   "date": "2026-12-09",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "The Freeman (Philstar)",
-   "title": "Cebu Capitol: 737 health workers, permanent na sa trabaho",
-   "summary": "Nabigyan ng permanent appointment ang 737 health workers ng Cebu provincial government ngayong 2026, kasama ang 341 nanumpa ngayong Disyembre sa CPH-Carcar at CPH-Danao. May ilang dating job order at outsourced workers na naging permanent din.",
-   "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/09/2575643/over-700-capitol-health-workers-now-permanent",
-   "region": "Cebu",
-   "slug": "cebu-capitol-737-health-workers-permanent-na-sa-trabaho-s109",
-   "added": "2026-12-09T07:58:52+08:00",
-   "bg": "jobs"
-  },
-  {
-   "id": "s110",
-   "date": "2026-12-09",
-   "category": "Sports",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "Rose Jean Ramos, 3 gold sa IWF weightlifting qualifier sa Doha",
-   "summary": "Sinungkit ng 21-anyos na Pinay weightlifter na si Rose Jean Ramos ang tatlong gold sa women's 49 kg ng IWF Qualifier 1 sa Doha, na may 187 kg total. Unang qualifier ito para sa 2028 Los Angeles Olympics.",
-   "url": "https://tribune.net.ph/2026/12/08/ramos-dominates-with-3-golds",
-   "slug": "rose-jean-ramos-3-gold-sa-iwf-weightlifting-qualifier-s110",
-   "added": "2026-12-09T07:58:52+08:00",
-   "bg": "sports"
-  },
-  {
-   "id": "s111",
-   "date": "2026-12-09",
-   "category": "Achievers",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "Potato Corner, Outstanding Global Filipino Brand of the Year",
-   "summary": "Kinilala ang Potato Corner bilang Outstanding Global Filipino Brand of the Year sa 45th Agora Awards ng Philippine Marketing Association. Mula sa isang stall noong 1992, may mahigit 2,100 stores na ito sa bansa at halos 500 outlets sa 17 countries.",
-   "url": "https://tribune.net.ph/2026/12/08/potato-corner-wins-global-filipino-brand-award",
-   "slug": "potato-corner-outstanding-global-filipino-brand-of-the-year-s111",
-   "added": "2026-12-09T07:58:52+08:00",
-   "bg": "inspiring"
-  },
-  {
-   "id": "s112",
-   "date": "2026-12-09",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "The Philippine Star",
-   "title": "BOI investment approvals, lampas ₱1 trillion na ngayong 2026",
-   "summary": "Umabot sa ₱1.003 trillion ang investments na inaprubahan ng Board of Investments hanggang Nov. 24, lampas sa target ngayong taon. 90.6% nito ay mula sa local firms, at nangunguna ang power sector, kasunod ang transport at real estate.",
-   "url": "https://www.philstar.com/business/2026/12/09/2575483/boi-investment-approvals-hit-p1-trillion-end-november",
-   "slug": "boi-investment-approvals-lampas-1-trillion-na-ngayong-2026-s112",
-   "added": "2026-12-09T07:58:52+08:00",
-   "bg": "jobs"
   }
  ]
 }
