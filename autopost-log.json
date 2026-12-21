@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:44:28+08:00",
+ "updated": "2026-12-21T16:30:56+08:00",
  "posts": {
   "2026-12-07|10 AM|assets/top10-latest.png": {
    "title": "Bagong Top 10 (Dec 7–13, 2026) · updated Mon, Dec 7",
@@ -2172,6 +2172,19 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-21|4:30 PM|reels/story-s230.mp4": {
+   "title": "₱20 na bigas ng DA, umabot na sa 5.6 million households",
+   "date": "2026-12-21",
+   "time": "4:30 PM",
+   "fb": {
+    "id": "1710863697503892",
+    "at": "2026-12-21T16:30:56+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
