@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:40:00+08:00",
+ "updated": "2026-12-21T13:20:00+08:00",
  "weekly": {
   "label": "Dec 21–27, 2026",
   "top": [
@@ -16,6 +16,61 @@
   ]
  },
  "stories": [
+  {
+   "id": "s235",
+   "date": "2026-12-21",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "GMA News",
+   "region": "Metro Manila",
+   "title": "MMDA: walang number coding sa Dec. 24, 25, 30, 31 at Jan. 1",
+   "summary": "Suspendido ang expanded number coding scheme sa Metro Manila sa limang holidays ngayong Pasko at Bagong Taon, ayon sa advisory ng MMDA. Pinaalalahanan ang motorists na planuhin nang maaga ang biyahe at mag-ingat sa daan.",
+   "url": "https://www.gmanetwork.com/news/topstories/metro/1013252/mmda-suspends-expanded-number-coding-on-5-holidays/story/",
+   "when": [
+    {
+     "date": "2026-12-24",
+     "what": "Walang number coding sa Metro Manila (Christmas Eve)",
+     "type": "Paalala"
+    },
+    {
+     "date": "2026-12-25",
+     "what": "Walang number coding sa Metro Manila (Pasko)",
+     "type": "Paalala"
+    },
+    {
+     "date": "2026-12-30",
+     "what": "Walang number coding sa Metro Manila (Rizal Day)",
+     "type": "Paalala"
+    },
+    {
+     "date": "2026-12-31",
+     "what": "Walang number coding sa Metro Manila (New Year's Eve)",
+     "type": "Paalala"
+    },
+    {
+     "date": "2027-01-01",
+     "what": "Walang number coding sa Metro Manila (Bagong Taon)",
+     "type": "Paalala"
+    }
+   ],
+   "slug": "mmda-walang-number-coding-sa-dec-24-25-30-s235",
+   "added": "2026-12-21T12:56:39+08:00",
+   "bg": "festival"
+  },
+  {
+   "id": "s236",
+   "date": "2026-12-21",
+   "category": "Benefits",
+   "sourceType": "gov",
+   "source": "Philippine Information Agency",
+   "region": "Quirino",
+   "title": "Quirino farmers at fisherfolk, may ₱22-M na makinarya at fuel aid",
+   "summary": "Nakatanggap ang farmer groups sa Quirino ng tractors, harvesters at 12 solar-powered irrigation systems mula sa provincial government, DA, PhilMech at BFAR. May tig-₱5,000 fuel subsidy din ang 912 farmers at 436,000 tilapia fingerlings para sa fishpond beneficiaries.",
+   "url": "https://pia.gov.ph/news/quirino-farmers-fisherfolk-gain-p22-m-boost-for-better-harvests-stronger-livelihoods/",
+   "slug": "quirino-farmers-at-fisherfolk-may-22-m-na-makinarya-s236",
+   "added": "2026-12-21T12:56:39+08:00",
+   "bg": "benefits"
+  },
   {
    "id": "s228",
    "date": "2026-12-20",
@@ -2902,63 +2957,6 @@
    "slug": "13th-month-pay-dapat-matanggap-on-or-before-dec-s115",
    "added": "2026-12-09T12:57:05+08:00",
    "bg": "benefits"
-  },
-  {
-   "id": "s116",
-   "date": "2026-12-09",
-   "category": "Benefits",
-   "sourceType": "news",
-   "source": "Cebu Daily News",
-   "title": "Cebu City senior aid na ₱12,000, puwede na sa voters hanggang 2014",
-   "summary": "Inaprubahan ng Cebu City Council ang ordinance na ginawang 2014 (mula 2013) ang voter-registration cutoff para sa ₱12,000 na taunang financial assistance ng seniors. Mas maraming lolo at lola ang posibleng maging qualified, pero dadaan pa rin sa verification ng city.",
-   "url": "https://cebudailynews.inquirer.net/792405/cebu-city-senior-aid-now-includes-voters-registered-by-2014",
-   "region": "Cebu City",
-   "howto": {
-    "steps": [
-     "Para sa seniors na may Cebu City-issued senior citizen ID at rehistradong Cebu City voter hanggang 2014.",
-     "Ihanda ang accomplished application form, photocopy ng Cebu City senior citizen ID at Comelec voter's certification.",
-     "Ang bedridden seniors na nakatira sa Cebu City pero hindi rehistradong voter: kailangan ng medical certificate mula sa medical officer ng barangay health center.",
-     "I-verify ng DSWS ang application; ang payout ay inaayos ng OSCA, DSWS at City Treasurer's Office."
-    ],
-    "note": "Magiging epektibo ang bagong ordinance 15 araw matapos ma-publish o mai-post sa City Hall; wala pang petsa kung kailan magsisimulang tumanggap ng bagong applicants, kaya kumpirmahin muna sa OSCA o DSWS.",
-    "links": [
-     {
-      "label": "Cebu Daily News report",
-      "url": "https://cebudailynews.inquirer.net/792405/cebu-city-senior-aid-now-includes-voters-registered-by-2014"
-     }
-    ]
-   },
-   "slug": "cebu-city-senior-aid-na-12-000-puwede-na-s116",
-   "added": "2026-12-09T12:57:05+08:00",
-   "bg": "benefits"
-  },
-  {
-   "id": "s105",
-   "date": "2026-12-08",
-   "category": "Infrastructure",
-   "sourceType": "gov",
-   "source": "Philippine News Agency",
-   "title": "NAIA e-gates, bukas na sa mas maraming Pinoy travelers, hindi lang OFWs",
-   "summary": "Hindi na lang para sa OFWs ang immigration e-gates sa NAIA; puwede na rin ang ibang eligible na Filipino passengers. May 78 e-gates na ngayon (18 sa Terminal 1, 60 sa Terminal 3) at puwedeng matapos ang processing sa loob ng mga 20 segundo.",
-   "url": "https://pna.gov.ph/article/marcos-expands-e-gate-access-to-more-filipino-travelers-hails-naia-upgrades",
-   "region": "Pasay City",
-   "howto": {
-    "steps": [
-     "Paalis ng bansa: kailangang may Philippine passport, 18 years old pataas, updated ang eTravel registration, at may dati nang international travel.",
-     "Pagdating sa bansa: puwede ang adults; ang minors na 17 pababa ay puwede kung 1.2 meters pataas ang tangkad.",
-     "Pumila sa e-gate lanes sa NAIA Terminal 1 o Terminal 3 at sundin ang instructions sa gate."
-    ],
-    "note": "Hindi puwede sa e-gates ang may derogatory record. Kung hindi ka pumasa sa e-gate, dumiretso sa regular immigration counter; sundan ang Bureau of Immigration para sa updates.",
-    "links": [
-     {
-      "label": "PNA report",
-      "url": "https://pna.gov.ph/article/marcos-expands-e-gate-access-to-more-filipino-travelers-hails-naia-upgrades"
-     }
-    ]
-   },
-   "slug": "naia-e-gates-bukas-na-sa-mas-maraming-pinoy-s105",
-   "added": "2026-12-09T07:58:52+08:00",
-   "bg": "ofw"
   }
  ]
 }
