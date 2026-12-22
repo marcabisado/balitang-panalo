@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:50:27+08:00",
+ "updated": "2026-12-22T22:31:04+08:00",
  "posts": {
   "2026-12-08|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Dec 7–13, 2026) · updated Tue, Dec 8",
@@ -2276,6 +2276,19 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-22|10:30 PM|reels/story-s248.mp4": {
+   "title": "Australia Awards: hanggang 30 Pinoy kada taon, scholarship simula 2027",
+   "date": "2026-12-22",
+   "time": "10:30 PM",
+   "fb": {
+    "id": "1501307082105415",
+    "at": "2026-12-22T22:31:04+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
