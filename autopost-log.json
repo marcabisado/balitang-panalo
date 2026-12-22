@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:40:43+08:00",
+ "updated": "2026-12-22T23:01:12+08:00",
  "posts": {
   "2026-12-08|10 AM|assets/top10-latest.png": {
    "title": "Ano'ng bago sa Top 10 (Dec 7–13, 2026) · updated Tue, Dec 8",
@@ -2289,6 +2289,19 @@
    "ig": {
     "error": "No Instagram account linked to the Page.",
     "tries": 3
+   }
+  },
+  "2026-12-22|11 PM|reels/story-s246.mp4": {
+   "title": "Tagaytay teen, gold sa kickboxing kahit apat na buwan pa lang nagsasanay",
+   "date": "2026-12-22",
+   "time": "11 PM",
+   "fb": {
+    "id": "1170493512396331",
+    "at": "2026-12-22T23:01:12+08:00"
+   },
+   "ig": {
+    "error": "No Instagram account linked to the Page.",
+    "tries": 1
    }
   }
  }
