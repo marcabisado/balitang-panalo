@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:00:00+08:00",
+ "updated": "2026-12-22T13:05:00+08:00",
  "weekly": {
   "label": "Dec 21–27, 2026",
   "top": [
@@ -16,6 +16,55 @@
   ]
  },
  "stories": [
+  {
+   "id": "s247",
+   "date": "2026-12-22",
+   "category": "Benefits",
+   "sourceType": "gov",
+   "source": "PIA-NCR",
+   "region": "Malabon",
+   "title": "Malabon Blue Card holders: Noche Buena package, Dec. 22–Jan. 13",
+   "summary": "Simula ngayong Dec. 22, puwede nang kunin ng qualified Malabon Ahon Blue Card holders ang kanilang Noche Buena package sa Fisher Mall Malabon. Ito na ang ikalimang tranche ng programa, at tatagal ang claiming hanggang Jan. 13, 2027.",
+   "url": "https://pia.gov.ph/news/malabon-spreads-christmas-cheer-with-noche-buena-packages-for-blue-card-holders/",
+   "when": [
+    {
+     "date": "2026-12-22",
+     "end": "2027-01-13",
+     "what": "Malabon Blue Card: claiming ng Noche Buena package sa Fisher Mall",
+     "type": "Payout"
+    }
+   ],
+   "howto": {
+    "steps": [
+     "Para sa qualified Malabon Ahon Blue Card holders na nasa listahang inilabas ng city government.",
+     "Pumunta sa Fisher Mall Malabon, 4th Floor Mezzanine, mula Dec. 22, 2026 hanggang Jan. 13, 2027.",
+     "Oras: 9 AM–7 PM sa karamihan ng araw; 9 AM–5 PM sa Dec. 24 at Dec. 31; tanghali–7 PM sa Jan. 1."
+    ],
+    "note": "Hindi sinabi sa report kung saan makikita ang listahan ng qualified beneficiaries o ang dapat dalhin; abangan ang official channels ng Malabon City bago pumunta.",
+    "links": [
+     {
+      "label": "PIA report",
+      "url": "https://pia.gov.ph/news/malabon-spreads-christmas-cheer-with-noche-buena-packages-for-blue-card-holders/"
+     }
+    ]
+   },
+   "slug": "malabon-blue-card-holders-noche-buena-package-dec-22jan-s247",
+   "added": "2026-12-22T12:56:37+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s248",
+   "date": "2026-12-22",
+   "category": "Education",
+   "sourceType": "news",
+   "source": "GMA News",
+   "title": "Australia Awards: hanggang 30 Pinoy kada taon, scholarship simula 2027",
+   "summary": "Pinalawak ang Australia Awards Philippines program: simula 2027, hanggang 30 Pilipino kada taon ang makakapag-postgraduate studies sa Australia, sa pondong mga AUD 80.7 million. Bibigyang-prayoridad din ang partisipasyon ng kababaihan, PWDs at marginalized communities.",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013358/up-to-30-filipinos-to-receive-australia-scholarship-starting-2027/story/",
+   "slug": "australia-awards-hanggang-30-pinoy-kada-taon-scholarship-simula-s248",
+   "added": "2026-12-22T12:56:37+08:00",
+   "bg": "education"
+  },
   {
    "id": "s237",
    "date": "2026-12-22",
@@ -2860,55 +2909,6 @@
    "slug": "marikina-may-bagong-ambulance-at-fire-truck-mula-sa-s130",
    "added": "2026-12-10T12:55:46+08:00",
    "bg": "festival"
-  },
-  {
-   "id": "s117",
-   "date": "2026-12-08",
-   "category": "Infrastructure",
-   "sourceType": "gov",
-   "source": "Philippine Information Agency",
-   "title": "Barrier-less RFID lanes sa NLEX, Skyway, CAVITEX at TPLEX simula Dec. 11",
-   "summary": "Simula Dec. 11, nakataas na ang barrier sa kalahati ng RFID lanes sa piling toll plazas para mas mabilis ang biyahe ngayong holidays. Anim na buwan ang pilot, hanggang June 2027, at bukas pa rin ang cash lanes.",
-   "url": "https://pia.gov.ph/news/dotr-launches-barrier-less-tollway-pilot-on-dec-11-to-speed-up-holiday-travel/",
-   "region": "Metro Manila",
-   "howto": {
-    "steps": [
-     "Saan: Balintawak at Bocaue (NLEX), Parañaque (CAVITEX), Nichols at C5 (Skyway), at Tarlac (TPLEX).",
-     "Kailangan: valid na RFID sticker at sapat na load sa account bago dumaan sa barrier-less lane.",
-     "Walang RFID? Bukas pa rin ang cash lanes habang may pilot."
-    ],
-    "note": "Ayon sa DOTr, puwedeng mapatawan ng penalty at ma-flag ang sasakyan kapag kulang ang load. I-check muna ang RFID balance bago bumiyahe.",
-    "links": [
-     {
-      "label": "PIA report",
-      "url": "https://pia.gov.ph/news/dotr-launches-barrier-less-tollway-pilot-on-dec-11-to-speed-up-holiday-travel/"
-     }
-    ]
-   },
-   "when": [
-    {
-     "date": "2026-12-11",
-     "what": "Simula ng barrier-less RFID lanes pilot sa NLEX, Skyway, CAVITEX at TPLEX",
-     "type": "Paalala"
-    }
-   ],
-   "slug": "barrier-less-rfid-lanes-sa-nlex-skyway-cavitex-at-s117",
-   "added": "2026-12-10T07:57:34+08:00",
-   "bg": "infrastructure"
-  },
-  {
-   "id": "s118",
-   "date": "2026-12-09",
-   "category": "Education",
-   "sourceType": "news",
-   "source": "GMA News",
-   "title": "1,292 pumasa sa physical therapists board exam, 4 ang nag-top",
-   "summary": "Pumasa ang 1,292 sa 1,392 na kumuha ng December 2026 Physical Therapists Licensure Exam. Apat ang nag-tie sa top spot na may 94.70%, at Silliman University ang top school na may 98.80% passing rate.",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1012147/4-tie-for-top-spot-in-december-2026-physical-therapists-licensure-exam/story/",
-   "slug": "1-292-pumasa-sa-physical-therapists-board-exam-4-s118",
-   "added": "2026-12-10T07:57:34+08:00",
-   "bg": "education",
-   "exam": "physical-therapy"
   }
  ]
 }
