@@ -4,7 +4,7 @@
 Usage (from the repo root):
   python3 scripts/build_story_card.py s019 [s020 ...]
 Writes assets/story-<id>.png for each story id in stories.json.
-Look: the story's themed photo background (scripts/style.py photo_bg / bg_key), gold wordmark,
+Look: the story's themed photo background (scripts/style.py photo_bg / bg_key), Dunong | Balitang Panalo masthead,
 category tag, white headline, a bar in the category color, summary, source, and a gold footer line.
 """
 import json, os, sys
@@ -19,7 +19,7 @@ def card(s, out):
     d = ImageDraw.Draw(img)
     X = 64; TW = W - 2 * X - 40
     wordmark(d, X, 60, 46)
-    d.text((X, 118), "Good news naman para good mood", font=font(30, 600), fill="#E6EBF5")
+    d.text((X, 132), "Good news naman para good mood", font=font(30, 600), fill="#E6EBF5")
     c = s.get("category", "")
     x = tag(d, X, 200, c, c, size=28)
     if (s.get("howto") or {}).get("steps"):   # tells readers there is a how-to on the story page

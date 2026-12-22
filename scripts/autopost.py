@@ -26,6 +26,7 @@ Only the Python standard library is used.
 """
 import argparse, datetime, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MANILA = datetime.timezone(datetime.timedelta(hours=8))
 CFG_PATH = os.path.join(ROOT, "autopost.json")
@@ -49,6 +50,24 @@ DEFAULTS = {
 
 
 # ---------- helpers ----------
+
+BRAND_LINE = "Bahagi ng Dunong 🪔 dunong.org"
+
+
+def brand_caption(text, link=True):
+    """Every caption names Dunong (owner's rule, Dec 22, 2026): adds the line above the hashtags, and #Dunong,
+    unless the caption already says Dunong. kit/index.html has the same rule (brandCap). Kept in this file
+    because the workflow checks out only this script."""
+    text = (text or "").strip()
+    if not text or re.search(r"\bDunong\b", text):   # case-sensitive: links such as balita.dunong.org don't count
+        return text
+    line = BRAND_LINE if link else "Bahagi ng Dunong 🪔"
+    m = re.search(r"\n+(?=#[^\n]*\s*$)", text)        # a last line made of hashtags
+    if m:
+        return text[:m.start()] + "\n" + line + "\n" + text[m.end():] + " #Dunong"
+    return text + "\n" + line + "\n#Dunong"
+
+
 
 def now_manila():
     return datetime.datetime.now(MANILA)
@@ -348,7 +367,7 @@ def main():
             changed = True
             continue
         url = f"{cfg['site'].rstrip('/')}/{path}?v={version_tag(path, p['date'])}"
-        cap_ig = p["fbig"].strip()
+        cap_ig = brand_caption(p["fbig"])
         cap_fb = IG_ONLY_LINE.sub("", cap_ig).replace("\n\n\n", "\n\n").strip()
         jpeg_url = None
         for pl in need:

@@ -105,7 +105,7 @@ def render(items, label, out, now=None, new_ids=frozenset()):
     d = ImageDraw.Draw(img)
     now = now or datetime.now(MNL)
     kind, title, sub = phase(now)
-    wordmark(d, 64, 44, 42)
+    wordmark(d, 64, 34, 42)
     tf = bebas(112 if kind != "update" else 96)
     d.text((64, 96), title.upper(), font=tf, fill=GOLD)
     d.text((64, 206), sub, font=font(40, 700), fill=WHITE)
@@ -145,7 +145,7 @@ def render(items, label, out, now=None, new_ids=frozenset()):
 def caption(items, label):
     lines = [f"{i}. {s['title']}" for i, s in enumerate(items, 1)]
     return (f"☀️ TOP 10 GOOD NEWS NGAYONG LINGGO ({label})\n\n" + "\n".join(lines) +
-            f"\n\nBasahin lahat at alamin kung paano i-claim: {SITE}/\n\n#BalitangPanalo #GoodNewsPH")
+            f"\n\nBasahin lahat at alamin kung paano i-claim: {SITE}/\n\nBahagi ng Dunong 🪔 dunong.org\n#BalitangPanalo #Dunong #GoodNewsPH")
 
 def slug(label):
     return re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")

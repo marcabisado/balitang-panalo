@@ -100,12 +100,12 @@ def slide_item(n, s, is_new=False):
 def slide_outro(line1="I-follow ang Balitang Panalo", line2="para sa araw-araw na good news"):
     # Main message first (encourages viewers to keep choosing good news), details under it; centered,
     # on the sunrise end-screen background (assets/bg/end-v.jpg).
-    from style import shade, serif, wordmark, bebas, GOLD
+    from style import shade, wordmark, wordmark_width, GOLD
     img, d = base(key="end", dim=0.25)
     shade(img, 0, 300, 0.5, 0.0); shade(img, 360, H, 0.0, 0.6); d = ImageDraw.Draw(img)
     def center(text, f, y, fill):
         d.text(((W - d.textlength(text, font=f)) / 2, y), text, font=f, fill=fill)
-    bw = d.textlength("BALITANG PANALO", font=bebas(48)) + 48 * 0.7
+    bw = wordmark_width(48)
     wordmark(d, (W - bw) / 2, 90, 48)
     y = 520; f = font(54, 800)
     center("Good news naman", f, y, WHITE)

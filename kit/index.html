@@ -135,6 +135,12 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
     if(p.date<manilaToday())return '';
     return '<div class="auto wait">⏳ Automatic: ipo-post sa '+(AUTO.fb&&AUTO.ig?'Facebook at Instagram':AUTO.fb?'Facebook':'Instagram')+' bandang '+esc(p.time||'')+(parts.length?' (na-post na sa '+parts.join(', ')+')':'')+'. Huwag nang i-post nang mano-mano.</div>';
   }
+  // Every caption names Dunong (same rule as brand_caption() in scripts/autopost.py)
+  function brandCap(t,link){
+    t=String(t||'').trim();if(!t||/\bDunong\b/.test(t))return t;
+    var line='Bahagi ng Dunong 🪔'+(link?' dunong.org':''),m=t.match(/\n+(#[^\n]*)$/);
+    return m?t.slice(0,m.index)+'\n'+line+'\n'+m[1]+' #Dunong':t+'\n'+line+'\n#Dunong';
+  }
   function field(label,text){
     var i=texts.push(text)-1;
     return '<div class="field"><div class="flabel">'+esc(label)+' <button class="btn copy" data-i="'+i+'">Copy</button></div><pre>'+esc(text)+'</pre></div>';
@@ -156,12 +162,12 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
       h+='<div class="media"><img src="../'+esc(p.image)+'" alt="">'+
          '<a class="btn dl" href="../'+esc(p.image)+'" download="'+esc(dlName(p,p.image,'graphic'))+'">⬇ Download graphic</a></div>';
     }
-    if(p.fbig)h+='<div class="ch fb"><div class="ch-h">Facebook + Instagram <small>· '+(AUTO.enabled?'automatic':'isang post, tick both')+'</small></div>'+autoLine(p)+field('Caption',p.fbig)+'</div>';
-    if(p.tiktok)h+='<div class="ch tt"><div class="ch-h">TikTok</div>'+field('Caption',p.tiktok)+'</div>';
+    if(p.fbig)h+='<div class="ch fb"><div class="ch-h">Facebook + Instagram <small>· '+(AUTO.enabled?'automatic':'isang post, tick both')+'</small></div>'+autoLine(p)+field('Caption',brandCap(p.fbig,true))+'</div>';
+    if(p.tiktok)h+='<div class="ch tt"><div class="ch-h">TikTok</div>'+field('Caption',brandCap(p.tiktok,false))+'</div>';
     if(p.ytTitle||p.ytDesc){
       h+='<div class="ch yt"><div class="ch-h">YouTube Shorts</div>';
       if(p.ytTitle)h+=field('Title',p.ytTitle);
-      if(p.ytDesc)h+=field('Description',p.ytDesc);
+      if(p.ytDesc)h+=field('Description',brandCap(p.ytDesc,true));
       h+='<div class="playlist"><b>Playlist:</b> '+esc(p.playlist||'wala')+'</div></div>';
     }
     if(p.emailSubject||p.emailBody){

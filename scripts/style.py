@@ -148,13 +148,45 @@ def serif(size):
     from PIL import ImageFont
     return ImageFont.truetype(os.path.join(_ROOT, "assets", "fonts", "DMSerifDisplay-Regular.ttf"), size)
 
-def wordmark(d, x, y, size, color=GOLD):
-    """Gold diamond + BALITANG PANALO in Bebas Neue. Returns the right edge."""
-    f = bebas(size); r = size * 0.2; cy = y + size * 0.42
-    d.polygon([(x + r, cy - r), (x + 2 * r, cy), (x + r, cy + r), (x, cy)], fill=color)
-    x2 = x + 2 * r + size * 0.3
-    d.text((x2, y), "BALITANG PANALO", font=f, fill=color)
-    return x2 + d.textlength("BALITANG PANALO", font=f)
+# ---------- Dunong masthead ----------
+# Owner's rule (Dec 22, 2026): every Dunong and Balitang Panalo kit item shows the DUNONG brand first.
+# Same lockup as scripts/kit/build.py (mast_img) in dunong-hub: white pill, Dunong logo, "Dunong", divider, strand.
+# Every graphic and reel slide draws its brand through wordmark(), so nothing can go out without it.
+_MAST = {}
+
+def masthead(size, strand="Balitang Panalo"):
+    from PIL import ImageFont
+    key = (size, strand)
+    if key in _MAST: return _MAST[key]
+    fdir = os.path.join(_ROOT, "assets", "fonts")
+    ls, pad, gap = round(size * 1.24), round(size * 0.24), round(size * 0.28)
+    fw = ImageFont.truetype(os.path.join(fdir, "outfit-latin-800-normal.woff"), round(size * 0.86))
+    fs = ImageFont.truetype(os.path.join(fdir, "outfit-latin-600-normal.woff"), round(size * 0.66))
+    m = ImageDraw.Draw(Image.new("RGB", (4, 4)))
+    w1, w2 = m.textlength("Dunong", font=fw), m.textlength(strand, font=fs)
+    bar = max(2, round(size * 0.05))
+    w, h = round(pad + ls + gap + w1 + gap * 2 + bar + w2 + pad * 1.8), ls + pad * 2
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((0, 0, w - 1, h - 1), h // 2, fill=(255, 255, 255, 245))
+    k = 4; mask = Image.new("L", (ls * k, ls * k), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, ls * k - 1, ls * k - 1), round(ls * k * 0.24), fill=255)
+    logo = Image.open(os.path.join(_ROOT, "assets", "dunong-logo.webp")).convert("RGB").resize((ls, ls), Image.LANCZOS)
+    im.paste(logo, (pad, pad), mask.resize((ls, ls), Image.LANCZOS))
+    x = pad + ls + gap
+    d.text((x, h / 2), "Dunong", font=fw, fill=(19, 41, 75), anchor="lm"); x += w1 + gap
+    d.rectangle((x, h * .28, x + bar, h * .72), fill=(200, 205, 215)); x += bar + gap
+    d.text((x, h / 2), strand, font=fs, fill=(70, 90, 120), anchor="lm")
+    _MAST[key] = im
+    return im
+
+def wordmark_width(size):
+    return masthead(size).width
+
+def wordmark(d, x, y, size, color=None):
+    """The Dunong | Balitang Panalo masthead, top-left near (x, y). Returns the right edge."""
+    m = masthead(size); x, y = round(x), round(y - size * 0.35)
+    d._image.paste(m, (x, y), m)
+    return x + m.width
 
 def tag(d, x, y, text, category=None, colors=None, size=30, pad=(16, 8)):
     """A square-cornered category tag; colors = (background, text). Returns its right edge."""
