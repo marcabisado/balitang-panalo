@@ -246,7 +246,12 @@ def fb_reel(graph, page_id, page_token, url, caption):
         raise GraphError(f"Reel publish failed: {fin}")
     # wait for processing so errors show up in this run
     for _ in range(30):
-        st = graph.call("GET", vid, {"fields": "status"}, token=page_token).get("status") or {}
+        # Facebook has already accepted the reel here. If only this look-up fails, the post still counts as
+        # done: treating it as failed would post the reel a second time.
+        try:
+            st = graph.call("GET", vid, {"fields": "status"}, token=page_token).get("status") or {}
+        except (GraphError, urllib.error.URLError, TimeoutError) as e:
+            print(f"status look-up failed, trying again: {e}"); time.sleep(10); continue
         if st.get("video_status") == "error" or (st.get("processing_phase") or {}).get("status") == "error":
             raise GraphError(f"Facebook couldn't process the reel: {json.dumps(st)[:300]}")
         if (st.get("publishing_phase") or {}).get("status") == "complete" or st.get("video_status") == "ready":

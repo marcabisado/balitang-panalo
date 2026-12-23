@@ -28,6 +28,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main   # a run that waited in the queue must see the newest posting log, not the one from when it was queued
           fetch-depth: 1
           sparse-checkout: |
             scripts/autopost.py
