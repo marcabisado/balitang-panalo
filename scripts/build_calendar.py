@@ -81,7 +81,7 @@ def same_event(a, b):
     if ra and rb and ra != rb and "Metro Manila" not in (ra, rb): return False
     w = [set(re.findall(r"[a-z0-9ñ]+", x["title"].lower())) - STOP for x in (a, b)]
     small = min(w, key=len)
-    return len(small) >= 3 and len(w[0] & w[1]) / len(small) >= 0.7
+    return len(small) >= 3 and len(w[0] & w[1]) / len(small) >= 0.65
 
 def drop_repeats(events):
     """Keeps one entry per event: the one linked to a story with claim steps, else the first."""

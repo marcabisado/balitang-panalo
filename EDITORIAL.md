@@ -21,6 +21,6 @@ A story is actionable when a reader can DO something with it: apply, claim, regi
 ## Ranking (Top 10 and the posting kit)
 - Actionable stories rank above feel-good ones, the most time-sensitive first (the sooner the date or deadline, the higher), then by how many people can use it.
 - Top 10: at least 7 actionable stories when there are enough; at most 2 Sale at Promo and at most 1 Faith story.
-- Posting kit: actionable stories get the earlier and better time slots.
+- Posting kit: five posts a day, chosen and timed by POSTING.md (Dec 23, 2026). Most stories are for the website only.
 
 Everything in the content rules still applies: verify every story, facts only from the source, politically neutral, no officials' names in titles, the Faith rules, and the Taglish rule (no "mga" before plural English words).

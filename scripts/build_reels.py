@@ -359,10 +359,10 @@ def main():
             if os.path.exists(out): os.remove(out)
             print("no Top 10 reel today (no changes); removed", out); return
         if kind == "full":
-            # Top 10: 4-5 s per story (title + category), so the whole reel stays under 60 s for Shorts
-            slides = ([(slide_intro(label, now, len(new_ids)), 4.0)]
-                      + [(slide_item(n, s, s["id"] in new_ids), read_secs(s["title"], 4.0, 5.0)) for n, s in enumerate(items, 1)]
-                      + [(slide_outro(), 4.0)])
+            # Top 10: about 3 s per story, so the whole reel stays under 40 s
+            slides = ([(slide_intro(label, now, len(new_ids)), 2.6)]
+                      + [(slide_item(n, s, s["id"] in new_ids), read_secs(s["title"], 2.6, 3.3)) for n, s in enumerate(items, 1)]
+                      + [(slide_outro(), 2.8)])
         else:
             # Tue-Sat: only the new entries (rank + title, then what the news is), then the full-list slide
             slides = [(slide_intro(label, now, len(new_list)), 4.0)]
