@@ -2,7 +2,7 @@
  "enabled": true,
  "start_date": "2026-12-04",
  "facebook": true,
- "instagram": true,
+ "instagram": false,
  "page_id": "1529742570216001",
  "site": "https://balita.dunong.org",
  "graph_version": "v23.0",
