@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:01:00+08:00",
+ "updated": "2026-12-23T13:25:00+08:00",
  "weekly": {
   "label": "Dec 21–27, 2026",
   "top": [
@@ -16,6 +16,62 @@
   ]
  },
  "stories": [
+  {
+   "id": "s257",
+   "date": "2026-12-23",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "region": "Bohol",
+   "title": "Bohol Light: bumaba ng ₱1.32 kada kWh ang singil ngayong Disyembre",
+   "summary": "Bumaba ng ₱1.3159 kada kWh ang average residential rate ng Bohol Light Company Inc. (BLCI) sa December billing, mula ₱15.5187 papuntang ₱14.2028 kada kWh. Dahil ito sa mas mababang transmission charges matapos ma-suspend ang reserve market.",
+   "url": "https://tribune.net.ph/2026/12/23/bohol-power-rates-fall-despite-higher-generation-charges",
+   "howto": {
+    "steps": [
+     "Para sa residential customers ng Bohol Light Company Inc. (BLCI).",
+     "Awtomatiko ang bawas sa December billing cycle; walang kailangang i-apply.",
+     "Tingnan sa bill mo ang rate na ₱14.2028 kada kWh."
+    ],
+    "note": "Average rate ito; puwedeng iba ang aktuwal na bawas depende sa konsumo mo. Para sa tanong, makipag-ugnayan sa BLCI.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/23/bohol-power-rates-fall-despite-higher-generation-charges"
+     }
+    ]
+   },
+   "slug": "bohol-light-bumaba-ng-1-32-kada-kwh-ang-s257",
+   "added": "2026-12-23T12:56:10+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s258",
+   "date": "2026-12-23",
+   "category": "Nature",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "region": "Bulacan",
+   "title": "Bagong museo sa Biak-na-Bato National Park: arkeolohiya at kalikasan",
+   "summary": "Binuksan ng DENR at mga partner nito ang Museo ng Arkeolohiya at Samu't Saring Buhay ng Biak-na-Bato sa San Miguel, Bulacan. May artifacts, biological at historical collections, at malaking diorama ng parke; kasama na rin ito sa Bulacan Pamana Pass.",
+   "url": "https://tribune.net.ph/2026/12/23/new-archaeology-biodiversity-museum-opens-in-biak-na-bato",
+   "howto": {
+    "steps": [
+     "Pumunta sa Biak-na-Bato National Park sa San Miguel, Bulacan.",
+     "Hanapin ang Museo ng Arkeolohiya at Samu't Saring Buhay ng Biak-na-Bato sa loob ng parke.",
+     "Kasama ang museo sa Bulacan Pamana Pass."
+    ],
+    "note": "Walang oras ng bukas, entrance fee o requirements sa report; kumpirmahin muna sa park management o sa DENR bago pumunta, lalo na ngayong holidays.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/23/new-archaeology-biodiversity-museum-opens-in-biak-na-bato"
+     }
+    ]
+   },
+   "slug": "bagong-museo-sa-biak-na-bato-national-park-arkeolohiya-s258",
+   "added": "2026-12-23T12:56:10+08:00",
+   "bg": "nature"
+  },
   {
    "id": "s249",
    "date": "2026-12-22",
@@ -3037,56 +3093,6 @@
    "url": "https://www.gmanetwork.com/news/topstories/nation/1012304/edsa-sidewalks-in-makati-now-wider-open-to-cyclists/story/",
    "slug": "edsa-sidewalks-sa-makati-mas-malapad-na-at-puwede-s139",
    "added": "2026-12-11T13:03:01+08:00",
-   "bg": "infrastructure"
-  },
-  {
-   "id": "s131",
-   "date": "2026-12-10",
-   "category": "Education",
-   "sourceType": "news",
-   "source": "GMA News / The Philippine Star (PRC)",
-   "title": "8,390 bagong agriculturists, pumasa sa December 2026 board exam",
-   "summary": "Pumasa ang 8,390 sa 11,574 na kumuha ng Agriculturists Licensure Exam na ginanap mula Dec. 1 sa 19 testing centers. Tatlong UP Los Baños graduates ang nanguna, at 92.84 ang pinakamataas na rating.",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1012278/three-up-los-ba-os-grads-excel-in-december-2026-agriculturists-licensure-exam/story/",
-   "slug": "8-390-bagong-agriculturists-pumasa-sa-december-2026-board-s131",
-   "added": "2026-12-11T07:58:28+08:00",
-   "bg": "education",
-   "exam": "agriculture"
-  },
-  {
-   "id": "s132",
-   "date": "2026-12-10",
-   "category": "Infrastructure",
-   "sourceType": "news",
-   "source": "GMA News",
-   "region": "Metro Manila",
-   "title": "MRT-3: maagang last trip sa Dec. 24 at Dec. 31",
-   "summary": "May adjusted at mas maikling biyahe ang MRT-3 ngayong Pasko at Bagong Taon. Sa Dec. 24, 7:45 PM ang last train sa North Avenue; sa Dec. 31, 8:23 PM ang last train sa Taft Avenue; at sa Jan. 1, 6:30 AM ang first train sa Taft.",
-   "url": "https://www.gmanetwork.com/news/serbisyopubliko/transportation/1012242/mrt-3-announces-holiday-schedule-for-istmas-new-year/story/",
-   "when": [
-    {
-     "date": "2026-12-24",
-     "what": "MRT-3: last train 7:45 PM sa North Avenue (Christmas Eve)",
-     "type": "Paalala"
-    },
-    {
-     "date": "2026-12-25",
-     "what": "MRT-3: adjusted at bawas na biyahe sa Pasko",
-     "type": "Paalala"
-    },
-    {
-     "date": "2026-12-31",
-     "what": "MRT-3: last train 8:23 PM sa Taft Avenue (New Year's Eve)",
-     "type": "Paalala"
-    },
-    {
-     "date": "2027-01-01",
-     "what": "MRT-3: first train 6:30 AM, last train 11:09 PM sa Taft Avenue",
-     "type": "Paalala"
-    }
-   ],
-   "slug": "mrt-3-holiday-schedule-maagang-last-trip-sa-dec-s132",
-   "added": "2026-12-11T07:58:28+08:00",
    "bg": "infrastructure"
   }
  ]
