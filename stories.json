@@ -1,21 +1,208 @@
 {
- "updated": "2026-12-22T13:05:00+08:00",
+ "updated": "2026-12-23T08:01:00+08:00",
  "weekly": {
   "label": "Dec 21–27, 2026",
   "top": [
    "s237",
+   "s249",
    "s230",
    "s229",
-   "s238",
    "s235",
+   "s250",
    "s239",
    "s240",
-   "s236",
-   "s232",
+   "s251",
    "s245"
   ]
  },
  "stories": [
+  {
+   "id": "s249",
+   "date": "2026-12-22",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "DOTr via Inquirer",
+   "region": "Metro Manila",
+   "title": "Libreng sakay sa MRT-3, LRT-1, LRT-2 ngayong Dec. 23 hanggang Pasko",
+   "summary": "Ngayong Dec. 23, libre ang sakay sa MRT-3, LRT-1 at LRT-2 para sa private sector employees (ipakita lang ang company ID) at domestic workers (walang requirement). Sa Dec. 24 libre naman ang uniformed personnel, veterans at kanilang pamilya, at sa Pasko, Dec. 25, libre ang lahat ng pasahero.",
+   "url": "https://newsinfo.inquirer.net/2361949/free-train-rides-for-private-employees-domestic-workers-on-dec-23",
+   "when": [
+    {
+     "date": "2026-12-23",
+     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: private employees at domestic workers",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-24",
+     "what": "Libreng sakay sa tren: uniformed personnel, veterans at pamilya nila",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-25",
+     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2 para sa lahat ng pasahero",
+     "type": "Benefits"
+    }
+   ],
+   "howto": {
+    "steps": [
+     "Dec. 23 (Wednesday): private sector employees, ipakita ang company ID; domestic workers, walang kailangang requirement ayon sa DOTr.",
+     "Dec. 24 (Thursday): libre ang uniformed personnel, veterans at kanilang pamilya.",
+     "Dec. 25 (Pasko): libre ang lahat ng pasahero sa MRT-3, LRT-1 at LRT-2."
+    ],
+    "note": "Bahagi ito ng '12 Days of Christmas: Libreng Sakay' ng DOTr. Hindi sinabi sa report kung anong ID ang hihingin sa Dec. 24; bantayan ang advisories ng DOTr at ng train lines, lalo na ang mas maikling operating hours sa Christmas Eve.",
+    "links": [
+     {
+      "label": "Inquirer report",
+      "url": "https://newsinfo.inquirer.net/2361949/free-train-rides-for-private-employees-domestic-workers-on-dec-23"
+     }
+    ]
+   },
+   "slug": "libreng-sakay-sa-mrt-3-lrt-1-lrt-2-s249",
+   "added": "2026-12-23T07:58:11+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s250",
+   "date": "2026-12-23",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "The Freeman (Philstar)",
+   "region": "Cebu",
+   "title": "Cebu Capitol: libreng sakay, pagkain at tubig sa CSBT at CNBT ngayong holidays",
+   "summary": "May libreng sakay ang Cebu Provincial Government para sa mga pasahero sa Cebu South at Cebu North Bus Terminals ngayong Pasko at Bagong Taon, at prayoridad ang PWDs, buntis, seniors at magulang na may kasamang maliliit na anak. May libreng pagkain mula PDRRMO, inuming tubig at mobile clinic din, at suspendido pa ang terminal fees.",
+   "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/23/2578615/capitol-offers-free-holiday-rides",
+   "when": [
+    {
+     "date": "2026-12-28",
+     "end": "2026-12-30",
+     "what": "Holiday peak sa CSBT at CNBT: may libreng sakay, pagkain at tubig",
+     "type": "Benefits"
+    }
+   ],
+   "howto": {
+    "steps": [
+     "Prayoridad sa libreng sakay ang PWDs, buntis, senior citizens at magulang na may kasamang maliliit na anak.",
+     "Pumunta sa Cebu South Bus Terminal (CSBT) o Cebu North Bus Terminal (CNBT); may libreng pagkain, tubig at mobile clinic doon.",
+     "Inaasahan ang pinakamaraming pasahero sa Dec. 21–23 at Dec. 28–30, kaya agahan ang punta."
+    ],
+    "note": "Hindi sinabi sa report kung paano mag-register o ang schedule ng bawat libreng biyahe; magtanong sa terminal management pagdating. Suspendido ang terminal fees hanggang may bagong abiso.",
+    "links": [
+     {
+      "label": "The Freeman report",
+      "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/23/2578615/capitol-offers-free-holiday-rides"
+     }
+    ]
+   },
+   "slug": "cebu-capitol-libreng-sakay-pagkain-at-tubig-sa-csbt-s250",
+   "added": "2026-12-23T07:58:11+08:00",
+   "bg": "holiday"
+  },
+  {
+   "id": "s251",
+   "date": "2026-12-22",
+   "category": "Education",
+   "sourceType": "gov",
+   "source": "PIA Region 3",
+   "region": "Pampanga",
+   "title": "4Ps students: ₱10,000 Tuloy Kolehiyo at ₱5,000 Tuloy Aral mula DSWD",
+   "summary": "Mga 400 student 4Ps beneficiaries sa Pampanga ang nakatanggap ng educational aid mula DSWD sa digital payout sa Porac. Sa 'Tuloy ang Pag-asa sa 4Ps', ₱10,000 ang para sa college freshmen, ₱5,000 sa tuloy-tuloy na nag-aaral, at one-time ₱10,000 sa bagong graduates at TVET completers; may provincial roadshows pa ang DSWD.",
+   "url": "https://pia.gov.ph/news/400-4ps-beneficiaries-in-pampanga-receive-educational-aid-from-dswd/",
+   "howto": {
+    "steps": [
+     "Para sa student beneficiaries ng 4Ps.",
+     "Tuloy Kolehiyo: ₱10,000 sa papasok sa first year college. Tuloy Aral: ₱5,000 sa eligible na nagpapatuloy ng undergraduate studies.",
+     "Tuloy Trabaho: one-time ₱10,000 sa qualified graduates ng undergraduate at diploma programs at TVET completers.",
+     "Digital ang payout (via GCash), at may kasamang career guidance at job-search preparation."
+    ],
+    "note": "Walang application steps o deadline sa report; magtanong sa DSWD field office o sa 4Ps staff sa inyong lugar, at abangan ang provincial roadshows ng DSWD.",
+    "links": [
+     {
+      "label": "PIA report",
+      "url": "https://pia.gov.ph/news/400-4ps-beneficiaries-in-pampanga-receive-educational-aid-from-dswd/"
+     }
+    ]
+   },
+   "slug": "4ps-students-10-000-tuloy-kolehiyo-at-5-000-s251",
+   "added": "2026-12-23T07:58:11+08:00",
+   "bg": "education"
+  },
+  {
+   "id": "s252",
+   "date": "2026-12-22",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Cebu Daily News",
+   "region": "Cebu City",
+   "title": "Sinulog 2027 Grand Parade sa Jan. 17: 22 contingents, may fireworks",
+   "summary": "Inilabas na ng Sinulog Foundation ang 22 contingents ng Sinulog 2027 Grand Parade sa Jan. 17 sa Cebu City Sports Center: 8 mula Cebu Province, 9 mula sa iba't ibang lugar gaya ng Zamboanga, Tacloban at Bais, at 5 guest performers. May street dancing, cultural presentations at fireworks sa grand finale.",
+   "url": "https://cebudailynews.inquirer.net/796273/list-sinulog-2027-grand-parade-contingents",
+   "when": [
+    {
+     "date": "2027-01-17",
+     "what": "Sinulog 2027 Grand Parade sa Cebu City Sports Center",
+     "type": "Festival"
+    }
+   ],
+   "slug": "sinulog-2027-grand-parade-sa-jan-17-22-contingents-s252",
+   "added": "2026-12-23T07:58:11+08:00",
+   "bg": "festival"
+  },
+  {
+   "id": "s253",
+   "date": "2026-12-22",
+   "category": "Education",
+   "sourceType": "news",
+   "source": "SunStar Davao",
+   "region": "Davao Oriental",
+   "title": "Davao Oriental: 713 college at professional students, sinuportahan sa 2026",
+   "summary": "Sinuportahan ng Davao Oriental provincial government ang 713 college at professional degree students ngayong 2026, at 172 na ang nakatapos; 10 sa kanila ang nag-aaral ng medisina at abogasya. Umabot din sa 1,061 students ang educational assistance, at 250 ang nagkaroon ng temporary job sa SPES.",
+   "url": "https://www.sunstar.com.ph/davao/davao-oriental-supports-713-college-professional-degree-students",
+   "slug": "davao-oriental-713-college-at-professional-students-sinuportahan-sa-s253",
+   "added": "2026-12-23T07:58:11+08:00",
+   "bg": "education"
+  },
+  {
+   "id": "s254",
+   "date": "2026-12-22",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "region": "Isabela",
+   "title": "Isabela, ₱9-M incentives para sa athletes, coaches at trainers",
+   "summary": "Nagbigay ang Isabela provincial government ng ₱9 million na cash incentives at allowances sa athletes, coaches at trainers na lumaban sa CAVRAA, Palarong Pambansa at Batang Pinoy 2026. Ikatlong beses nang overall champion ang Isabela sa CAVRAA, na may 107 gold, 91 silver at 118 bronze.",
+   "url": "https://tribune.net.ph/2026/12/22/isabela-gives-p9m-incentives-to-athletes-coaches-trainers",
+   "slug": "isabela-9-m-incentives-para-sa-athletes-coaches-at-s254",
+   "added": "2026-12-23T07:58:11+08:00",
+   "bg": "sports"
+  },
+  {
+   "id": "s255",
+   "date": "2026-12-22",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Inquirer",
+   "region": "Oriental Mindoro",
+   "title": "Paaralan sa Calapan, naghatid ng Pamasko sa 185 Mangyan families",
+   "summary": "Naghatid ang Holy Infant Academy ng Calapan City ng bigas, de-lata, damit at laruan sa 60 Iraya-Mangyan families sa San Teodoro at 125 Alangan-Mangyan families at 144 pupils sa Naujan, mula sa kanilang Christmas Fund Drive. Pormal na ring aampunin ng school ang Paminhian school ng mga Iraya.",
+   "url": "https://newsinfo.inquirer.net/2361843/school-brings-christmas-to-mangyan-families-in-mindoro-villages",
+   "slug": "paaralan-sa-calapan-naghatid-ng-pamasko-sa-185-mangyan-s255",
+   "added": "2026-12-23T07:58:11+08:00",
+   "bg": "festival"
+  },
+  {
+   "id": "s256",
+   "date": "2026-12-23",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "Philstar",
+   "region": "Pampanga",
+   "title": "Clark World Trade Center, itatayo sa 26 ektarya; unang event sa 2028",
+   "summary": "Pumirma ang Clark International Airport Corp. ng lease deals para sa 26-hectare Clark World Trade Center Complex, na may exhibition at convention venue at mixed-use project, at isang 30-hectare Aero Logistics Park para sa aviation firms. Target ang unang event sa convention center pagsapit ng 2028 para dumami ang bisita sa Clark.",
+   "url": "https://www.philstar.com/business/2026/12/23/2578512/clark-host-own-world-trade-center-boost-tourist-arrivals",
+   "slug": "clark-world-trade-center-itatayo-sa-26-ektarya-unang-s256",
+   "added": "2026-12-23T07:58:11+08:00",
+   "bg": "jobs"
+  },
   {
    "id": "s247",
    "date": "2026-12-22",
@@ -2740,175 +2927,6 @@
    "slug": "mrt-3-holiday-schedule-maagang-last-trip-sa-dec-s132",
    "added": "2026-12-11T07:58:28+08:00",
    "bg": "infrastructure"
-  },
-  {
-   "id": "s133",
-   "date": "2026-12-10",
-   "category": "Benefits",
-   "sourceType": "news",
-   "source": "GMA News",
-   "region": "Lucena City, Quezon",
-   "title": "4Ps Tuloy Aral ₱5,000, padala na sa e-wallet",
-   "summary": "Sinimulan na ang digital na pagpapadala ng ₱5,000 Tuloy Aral sa 4Ps students na nasa college o TVET; unang nakatanggap sa e-wallet ang 740 students sa Quezon. Kasama ito sa Tuloy ang Pag-asa sa 4Ps, may ₱10,000 din para sa freshmen at bagong graduates.",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1012226/740-student-beneficiaries-to-get-p5k-aid-via-digital-disbursement/story/",
-   "howto": {
-    "steps": [
-     "Para ito sa 4Ps student-beneficiaries na nasa college, diploma course o TVET training.",
-     "Tuloy Aral: ₱5,000 kada semester o training period, para sa pag-aaral, pamasahe, pagkain at iba pang pangangailangan.",
-     "Tuloy Kolehiyo: ₱10,000 para sa qualified na first-year college students. Tuloy Trabaho: one-time ₱10,000 para sa graduates na naghahanap ng trabaho o magnenegosyo.",
-     "Sa Quezon, ipinadala ang ₱5,000 sa e-wallet ng 740 students; abangan ang abiso ng DSWD kung kailan sa inyong lugar."
-    ],
-    "note": "Walang nakasaad na application steps o payout schedule sa ulat; magtanong sa inyong 4Ps City/Municipal Link o DSWD office, at huwag magbigay ng detalye sa hindi opisyal na page.",
-    "links": [
-     {
-      "label": "GMA News report",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1012226/740-student-beneficiaries-to-get-p5k-aid-via-digital-disbursement/story/"
-     }
-    ]
-   },
-   "slug": "4ps-tuloy-aral-5-000-kada-semester-ipinapadala-na-s133",
-   "added": "2026-12-11T07:58:28+08:00",
-   "bg": "benefits"
-  },
-  {
-   "id": "s134",
-   "date": "2026-12-10",
-   "category": "Infrastructure",
-   "sourceType": "news",
-   "source": "Manila Bulletin",
-   "region": "San Juan City",
-   "title": "San Juan, may ₱94.6M linear park na sumasalo ng baha sa Batis",
-   "summary": "Binuksan ang San Juan Linear Park sa tabi ng San Juan River sa Barangay Batis, malapit sa F. Manalo St. na madalas bahain. May tatlong cisterns ito na kayang mag-ipon ng 500,000 litro ng tubig-ulan, rain garden, viewing decks, greenhouse at public toilets.",
-   "url": "https://mb.com.ph/2026/12/10/san-juan-unveils-94-m-anti-flood-linear-park",
-   "slug": "san-juan-may-94-6m-linear-park-na-sumasalo-s134",
-   "added": "2026-12-11T07:58:28+08:00",
-   "bg": "infrastructure"
-  },
-  {
-   "id": "s135",
-   "date": "2026-12-10",
-   "category": "Health",
-   "sourceType": "news",
-   "source": "Manila Bulletin",
-   "region": "Quezon",
-   "title": "Landing craft para sa pasyente sa isla ng Quezon at Batangas",
-   "summary": "Dalawang landing craft vessels ang ibinigay ng PCSO sa Quezon at Batangas para direktang madala ang pasyente mula sa isla papunta sa ospital sa mainland, kasama ang ambulansya. Nakatanggap din ang Quezon ng dalawang portable X-ray machines na de-baterya.",
-   "url": "https://mb.com.ph/2026/12/10/pbbm-leads-turnover-of-landing-craft-vessels-for-island-patient-transport",
-   "slug": "landing-craft-para-sa-pasyente-sa-isla-ng-quezon-s135",
-   "added": "2026-12-11T07:58:28+08:00",
-   "bg": "health"
-  },
-  {
-   "id": "s136",
-   "date": "2026-12-10",
-   "category": "Arts",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "region": "Las Piñas City",
-   "title": "Las Piñas Elementary School Central, champion sa Parol Festival dance",
-   "summary": "Nanalo ng ₱50,000 at best costume award ang Las Piñas Elementary School Central sa street dance ng Parol Festival, laban sa 15 public elementary schools. Panalo rin ng ₱50,000 ang higanteng parol na gawa sa butil, shells at native fans.",
-   "url": "https://tribune.net.ph/2026/12/10/las-pi%C3%B1as-elementary-school-central-wins-21st-parol-festival-street-dance-crown",
-   "slug": "las-pinas-elementary-school-central-champion-sa-parol-festival-s136",
-   "added": "2026-12-11T07:58:28+08:00",
-   "bg": "festival"
-  },
-  {
-   "id": "s137",
-   "date": "2026-12-10",
-   "category": "Education",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "region": "Occidental Mindoro",
-   "title": "70 laptops para sa digital skills training sa Occidental Mindoro",
-   "summary": "Nag-donate ang Go Digital Philippines ng 70 laptops sa DICT para sa digital literacy at skills training sa apat na barangay sa Santa Cruz, Sablayan, Calintaan at Magsaysay. Kasama sa makikinabang ang mga nagbabagong-buhay na gustong magsimula ng bagong kabuhayan.",
-   "url": "https://tribune.net.ph/2026/12/10/dict-receives-70-laptops-for-underserved-mindoro-communities",
-   "slug": "70-laptops-para-sa-digital-skills-training-sa-occidental-s137",
-   "added": "2026-12-11T07:58:28+08:00",
-   "bg": "education"
-  },
-  {
-   "id": "s128",
-   "date": "2026-12-10",
-   "category": "Benefits",
-   "sourceType": "news",
-   "source": "Cebu Daily News",
-   "title": "₱20 rice sa DA-7 Cebu City: hanggang 30 kilos, tuwing Lunes at Miyerkules",
-   "summary": "Puwede nang bumili ng hanggang 30 kilos ng ₱20 kada kilong bigas sa DA-7 compound sa Guadalupe, Cebu City, sa ilalim ng Kadiwa ng Pangulo. Para ito sa seniors, PWDs, solo parents, 4Ps members at registered farmers at fishers.",
-   "url": "https://cebudailynews.inquirer.net/792712/cebu-city-p20-rice-now-available-buyers-can-get-up-to-30-kilos",
-   "region": "Cebu City",
-   "howto": {
-    "steps": [
-     "Qualified: senior citizens, PWDs, solo parents, 4Ps members, RSBSA-registered farmers at BFAR-registered fishers.",
-     "Pumunta sa DA-7 compound, M. Velez St., Brgy. Guadalupe, Cebu City, 9 a.m. hanggang 3 p.m. tuwing Lunes at Miyerkules.",
-     "Magdala ng ID na nagpapakitang kabilang ka sa sector, at sariling sako o eco-bag.",
-     "Hanggang 30 kilos kada tao; isang beses lang makakabili ang bawat beneficiary (one person, one ID)."
-    ],
-    "note": "Hindi nakasaad sa report kung anong eksaktong ID ang tinatanggap; kumpirmahin sa DA-7 bago pumunta.",
-    "links": [
-     {
-      "label": "Cebu Daily News report",
-      "url": "https://cebudailynews.inquirer.net/792712/cebu-city-p20-rice-now-available-buyers-can-get-up-to-30-kilos"
-     }
-    ]
-   },
-   "when": [
-    {
-     "date": "2026-12-14",
-     "what": "₱20 rice sa DA-7 compound, Cebu City (9 a.m.–3 p.m.)",
-     "type": "Benefits"
-    },
-    {
-     "date": "2026-12-16",
-     "what": "₱20 rice sa DA-7 compound, Cebu City (9 a.m.–3 p.m.)",
-     "type": "Benefits"
-    },
-    {
-     "date": "2026-12-21",
-     "what": "₱20 rice sa DA-7 compound, Cebu City (9 a.m.–3 p.m.)",
-     "type": "Benefits"
-    },
-    {
-     "date": "2026-12-23",
-     "what": "₱20 rice sa DA-7 compound, Cebu City (9 a.m.–3 p.m.)",
-     "type": "Benefits"
-    },
-    {
-     "date": "2026-12-28",
-     "what": "₱20 rice sa DA-7 compound, Cebu City (9 a.m.–3 p.m.)",
-     "type": "Benefits"
-    }
-   ],
-   "slug": "20-rice-sa-da-7-cebu-city-hanggang-30-s128",
-   "added": "2026-12-10T12:55:46+08:00",
-   "bg": "benefits"
-  },
-  {
-   "id": "s129",
-   "date": "2026-12-10",
-   "category": "Health",
-   "sourceType": "news",
-   "source": "SunStar Cebu",
-   "title": "Himsug Sugbo: isang healthcare system na para sa buong Cebu province",
-   "summary": "Pumirma ang Cebu Provincial Government at mga LGU ng kasunduan para pag-isahin ang health services ng probinsya sa ilalim ng \"Himsug Sugbo,\" katuwang ang DOH at PhilHealth. Susunod na target ang Special Health Fund at mas maraming residente na ma-register sa PhilHealth YAKAP, lalo na sa malalayong barangay.",
-   "url": "https://www.sunstar.com.ph/cebu/cebu-launches-province-wide-integrated-healthcare-system-under-himsug-sugbo",
-   "region": "Cebu",
-   "slug": "himsug-sugbo-isang-healthcare-system-na-para-sa-buong-s129",
-   "added": "2026-12-10T12:55:46+08:00",
-   "bg": "health"
-  },
-  {
-   "id": "s130",
-   "date": "2026-12-10",
-   "category": "Community",
-   "sourceType": "news",
-   "source": "Manila Bulletin",
-   "title": "Marikina, may bagong ambulance at fire truck mula sa sister city sa Japan",
-   "summary": "Nag-donate ang Sakai Town sa Ibaraki, Japan ng isang ambulance at isang fire truck sa Marikina City para palakasin ang emergency response at rescue. Magkapatid na lungsod ang dalawa mula pa noong 2017.",
-   "url": "https://mb.com.ph/2026/12/10/marikina-receives-emergency-vehicles-from-japanese-sister-city",
-   "region": "Marikina",
-   "slug": "marikina-may-bagong-ambulance-at-fire-truck-mula-sa-s130",
-   "added": "2026-12-10T12:55:46+08:00",
-   "bg": "festival"
   }
  ]
 }
