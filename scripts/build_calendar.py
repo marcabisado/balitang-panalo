@@ -15,7 +15,7 @@ Sources of dates:
 Writes kalendaryo/index.html and kalendaryo.ics (a calendar feed people can add to their phone).
 Run by build_pages.py; can also be run alone: python3 scripts/build_calendar.py
 """
-import json, os, sys, html, hashlib
+import re, json, os, sys, html, hashlib
 from datetime import date, datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -70,6 +70,26 @@ def collect(stories):
                         "link": f"{SITE}/kuwento/{s['slug']}.html", "story": s,
                         "linktext": "Basahin" + (" at alamin kung paano i-claim" if (s.get("howto") or {}).get("steps") else ""),
                         "uid": f"{s['id']}-{i}@balita.dunong.org"})
+    return drop_repeats(out)
+
+STOP = set("ng sa mga ang na at para o kay ni si the of and libre libreng 2026 2027".split())
+
+def same_event(a, b):
+    """Two entries for one thing: same dates, and most of the shorter title's words are in the other one."""
+    if a["start"] != b["start"] or a["end"] != b["end"]: return False
+    ra, rb = a.get("region"), b.get("region")
+    if ra and rb and ra != rb and "Metro Manila" not in (ra, rb): return False
+    w = [set(re.findall(r"[a-z0-9ñ]+", x["title"].lower())) - STOP for x in (a, b)]
+    small = min(w, key=len)
+    return len(small) >= 3 and len(w[0] & w[1]) / len(small) >= 0.7
+
+def drop_repeats(events):
+    """Keeps one entry per event: the one linked to a story with claim steps, else the first."""
+    out = []
+    for ev in events:
+        k = next((i for i, x in enumerate(out) if same_event(x, ev)), None)
+        if k is None: out.append(ev)
+        elif ev.get("howto") and not out[k].get("howto"): out[k] = ev
     return out
 
 def long_weekends(events, today, until):

@@ -7,7 +7,18 @@ fading in over 0.5 s and out over the last 2 s. Without that file the reels are 
 
 Usage (from the repo root):
   python3 scripts/build_reels.py top10            -> reels/top10-latest.mp4 (the day's Top 10 reel; see top10_plan)
-  python3 scripts/build_reels.py story s019 s020  -> reels/story-<id>.mp4 (one story, ~20-40 s)
+  python3 scripts/build_reels.py story s019 s020  -> reels/story-<id>.mp4 (one story, 12-20 s)
+  python3 scripts/build_reels.py claim s1 s2 s3   -> reels/claim-<YYYY-MM-DD>.mp4 and assets/claim-<YYYY-MM-DD>.png
+                                                     ("3 na pwede mong i-claim ngayon", the daily 10 AM post)
+
+Short reels (owner's plan, Dec 23, 2026): one short line per screen, never a paragraph and never cut-off text.
+A story needs a "reel" field in stories.json before its reel can be made:
+  "reel": {"hook": "4Ps ka ba at nasa college?",            # the first words on screen: "is this you?", 12 words at most
+           "beats": [["Sino ang pwede?", "..."],            # 2 to 4 screens of [question, short answer], answer 14 words at most
+                     ["Ano ang makukuha?", "..."], ["Kailan at saan?", "..."], ["Ano ang dadalhin?", "..."]],
+           "claim": {"what": "...", "who": "...", "until": "Hanggang Jan. 13"}}   # only for the "claim" reel
+Only facts from the story's own source. When the source doesn't say what to bring or where, leave that screen out or say
+where to ask. A story with nothing to claim uses its own questions ("Ano ang nangyari?", "Bakit panalo?").
 """
 import json, os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw
@@ -158,6 +169,103 @@ def slide_story_text(heading, text_or_steps, s=None):
         lines(d, text_or_steps, font(40, 500), y, 54, 11, WHITE)
     return img
 
+def too_long(text, n):
+    return len(text.split()) > n
+
+def progress(img, i, n):
+    """Thin segments along the top: viewers see how short the reel is, so more of them finish it."""
+    d = ImageDraw.Draw(img); gap = 8; w = (W - 2 * X - gap * (n - 1)) / n
+    for k in range(n):
+        x = X + k * (w + gap)
+        d.rounded_rectangle([x, 26, x + w, 33], radius=3, fill="#F2B705" if k <= i else "#5d6675")
+    return img
+
+def big_text(d, text, y, sizes, max_h, width=TW + 40, fill=WHITE):
+    """Draws text as large as fits in max_h; the whole text is always shown (raises when it can't fit)."""
+    for size in sizes:
+        f = font(size, 800); out, cur = [], ""
+        for w in text.split():
+            t = (cur + " " + w).strip()
+            if d.textlength(t, font=f) <= width: cur = t
+            else: out.append(cur); cur = w
+        out.append(cur); step = round(size * 1.17)
+        if len(out) * step <= max_h and all(d.textlength(l, font=f) <= width for l in out):
+            for l in out: d.text((X, y), l, font=f, fill=fill); y += step
+            return y
+    raise SystemExit(f"Too long for one screen, shorten it: {text}")
+
+def slide_hook(text, s, key=None):
+    from style import bg_key, GOLD
+    img, d = base(key=key or bg_key(s), dim=0.36); brand(d)
+    y = big_text(d, text, 300, (92, 84, 76, 68), 560)
+    d.rectangle([X, y + 24, X + 140, y + 33], fill=GOLD)
+    return img
+
+def slide_beat(q, a, s, src=None):
+    from style import bg_key, GOLD
+    img, d = base(key=bg_key(s), dim=0.52); brand(d)
+    d.text((X, 270), q, font=font(42, 800), fill=GOLD)
+    big_text(d, a, 345, (72, 66, 60, 54), 500)
+    if src: d.text((X, 910), wrap(d, "Source: " + src, font(26, 500), TW, 1)[0], font=font(26, 500), fill="#B8C4D8")
+    return img
+
+def slide_claim(n, c):
+    from style import bebas, GOLD
+    img, d = base(key="benefits", dim=0.5); brand(d)
+    d.text((X, 170), str(n), font=bebas(200), fill=GOLD)
+    y = big_text(d, c["what"], 400, (68, 62, 56, 50), 260)
+    y = lines(d, c["who"], font(38, 600), y + 16, 48, 4, "#E6EBF5", width=TW + 40)
+    f = font(34, 800); w = d.textlength(c["until"], font=f)
+    d.rounded_rectangle([X, y + 22, X + w + 36, y + 80], radius=8, fill=CORAL); d.text((X + 18, y + 30), c["until"], font=f, fill=WHITE)
+    return img
+
+def slide_end(line1, line2="I-follow: may bagong pwedeng i-claim araw-araw"):
+    from style import shade, wordmark, wordmark_width, GOLD
+    img, d = base(key="end", dim=0.35); shade(img, 300, H, 0.1, 0.6); d = ImageDraw.Draw(img)
+    def center(text, f, y, fill): d.text(((W - d.textlength(text, font=f)) / 2, y), text, font=f, fill=fill)
+    wordmark(d, (W - wordmark_width(48)) / 2, 120, 48)
+    y = 440
+    for ln in wrap(d, line1, font(56, 800), W - 110, 3): center(ln, font(56, 800), y, WHITE); y += 68
+    center("balita.dunong.org", font(52, 800), y + 14, GOLD); y += 110
+    for ln in wrap(d, line2, font(34, 700), W - 140, 2): center(ln, font(34, 700), y, "#E6EBF5"); y += 44
+    return img
+
+def short_reel(slides, out):
+    n = len(slides); slides = [(progress(im, i, n), t) for i, (im, t) in enumerate(slides)]
+    total = sum(t for _, t in slides)
+    print(f"{os.path.basename(out)}: {total:.1f} s" + ("" if total <= 20.5 else "  TOO LONG: shorten the texts or use fewer screens"))
+    render(slides, out)
+
+def story_slides(s):
+    c = s.get("reel") or {}
+    if not c.get("hook") or not c.get("beats"):
+        raise SystemExit(f"{s['id']}: add a \"reel\" field (hook + beats) in stories.json first; see the top of this file")
+    if too_long(c["hook"], 12) or any(too_long(a, 14) for _, a in c["beats"]) or not 2 <= len(c["beats"]) <= 4:
+        raise SystemExit(f"{s['id']}: hook 12 words at most, 2 to 4 beats, each answer 14 words at most")
+    secs = lambda t: round(min(3.8, max(2.4, 1.1 + len(t.split()) / 3.4)), 1)
+    out = [(slide_hook(c["hook"], s), 2.8)]
+    for i, (q, a) in enumerate(c["beats"]):
+        out.append((slide_beat(q, a, s, s.get("source") if i == len(c["beats"]) - 1 else None), secs(q + " " + a)))
+    has = bool((s.get("howto") or {}).get("steps"))
+    out.append((slide_end("Kumpleto ang steps sa" if has else "Buong kuwento sa", *([] if has else ["I-follow ang Balitang Panalo para sa good news araw-araw"])), 2.6))
+    return out
+
+def claim_image(items, path, now):
+    """4:5 graphic of the same three items, for photo posts and Stories."""
+    from style import photo_bg, wordmark, GOLD
+    w, h = 1080, 1350; img = photo_bg(w, h, "benefits", dim=0.6); d = ImageDraw.Draw(img)
+    wordmark(d, 60, 70, 46)
+    d.text((60, 180), "3 na pwede mong", font=font(72, 800), fill=WHITE); d.text((60, 262), "i-claim ngayon", font=font(72, 800), fill=GOLD)
+    y = 400
+    for n, s in enumerate(items, 1):
+        c = s["reel"]["claim"]; d.rounded_rectangle([50, y, w - 50, y + 266], radius=22, fill=(14, 28, 56))
+        d.text((82, y + 26), f"{n}.", font=font(46, 800), fill=GOLD); yy = y + 26
+        for ln in wrap(d, c["what"], font(42, 800), w - 270, 2): d.text((150, yy), ln, font=font(42, 800), fill=WHITE); yy += 51
+        for ln in wrap(d, c["who"], font(30, 500), w - 270, 2): d.text((150, yy + 4), ln, font=font(30, 500), fill="#D5DDEC"); yy += 38
+        d.text((150, yy + 12), c["until"], font=font(32, 800), fill="#FF8A73"); y += 286
+    d.text((60, 1284), "Kumpleto ang steps: balita.dunong.org", font=font(34, 700), fill=WHITE)
+    img.save(path)
+
 def slide_fulllist(label):
     """Tue-Sat 'new entries' reel: send viewers to the full list (the link is also in every caption)."""
     from style import shade, bebas, serif, GOLD
@@ -269,15 +377,18 @@ def main():
         for sid in sys.argv[2:]:
             s = by.get(sid)
             if not s: print("unknown id", sid); continue
-            slides = [(slide_story_title(s), read_secs(s["title"], 4.5, 6.0)),
-                      (slide_story_text("Ang balita", s["summary"], s), read_secs(s["summary"], 7.0, 14.0))]
-            h = s.get("howto") or {}
-            if h.get("steps"):
-                slides.append((slide_story_text("Paano i-claim", h["steps"], s), read_secs(h["steps"], 8.0, 16.0)))
-                slides.append((slide_outro("Buong detalye at paano i-claim:", "nasa link sa caption"), 4.0))
-            else:
-                slides.append((slide_outro(), 4.0))
-            render(slides, os.path.join(ROOT, "reels", f"story-{sid}.mp4"))
+            short_reel(story_slides(s), os.path.join(ROOT, "reels", f"story-{sid}.mp4"))
+    elif mode == "claim":
+        items = [by[i] for i in sys.argv[2:]]
+        if len(items) != 3 or any(not (x.get("reel") or {}).get("claim") for x in items):
+            raise SystemExit('give 3 story ids that each have "reel": {"claim": {what, who, until}}')
+        day = datetime.now(MNL).strftime("%Y-%m-%d")
+        sl = [(slide_hook("3 na pwede mong i-claim ngayon", None, key="benefits"), 2.6)]
+        for n, x in enumerate(items, 1):
+            c = x["reel"]["claim"]; sl.append((slide_claim(n, c), round(min(4.4, max(3.2, 1.2 + len((c["what"] + " " + c["who"] + " " + c["until"]).split()) / 3.6)), 1)))
+        sl.append((slide_end("Kumpleto ang steps sa"), 2.6))
+        short_reel(sl, os.path.join(ROOT, "reels", f"claim-{day}.mp4"))
+        claim_image(items, os.path.join(ROOT, "assets", f"claim-{day}.png"), day)
     else:
         print(__doc__)
 

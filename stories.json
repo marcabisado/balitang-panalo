@@ -59,7 +59,29 @@
    },
    "slug": "libreng-sakay-sa-mrt-3-lrt-1-lrt-2-s249",
    "added": "2026-12-23T07:58:11+08:00",
-   "bg": "benefits"
+   "bg": "benefits",
+   "reel": {
+    "hook": "Sasakay ka ba ng MRT o LRT ngayong Pasko?",
+    "beats": [
+     [
+      "Sino ang libre?",
+      "Dec. 24: uniformed personnel, veterans at pamilya nila"
+     ],
+     [
+      "Sa araw ng Pasko?",
+      "Dec. 25: libre ang lahat ng pasahero"
+     ],
+     [
+      "Aling tren?",
+      "MRT-3, LRT-1 at LRT-2"
+     ]
+    ],
+    "claim": {
+     "what": "Libreng sakay sa MRT-3, LRT-1 at LRT-2",
+     "who": "Lahat ng pasahero sa araw ng Pasko",
+     "until": "Dec. 25 lang"
+    }
+   }
   },
   {
    "id": "s250",
@@ -124,7 +146,33 @@
    },
    "slug": "4ps-students-10-000-tuloy-kolehiyo-at-5-000-s251",
    "added": "2026-12-23T07:58:11+08:00",
-   "bg": "education"
+   "bg": "education",
+   "reel": {
+    "hook": "4Ps ang pamilya mo at may nag-aaral sa college?",
+    "beats": [
+     [
+      "Sino ang pwede?",
+      "Mga estudyanteng 4Ps beneficiaries at bagong graduates"
+     ],
+     [
+      "Ano ang makukuha?",
+      "₱10,000 sa papasok ng first year. ₱5,000 sa nagpapatuloy."
+     ],
+     [
+      "Kapag graduate na?",
+      "One-time ₱10,000 sa qualified graduates at TVET completers"
+     ],
+     [
+      "Saan magtatanong?",
+      "Sa 4Ps staff sa inyong lugar o sa DSWD field office"
+     ]
+    ],
+    "claim": {
+     "what": "₱5,000–₱10,000 educational aid",
+     "who": "Para sa estudyanteng 4Ps beneficiaries",
+     "until": "Magtanong sa 4Ps staff o DSWD"
+    }
+   }
   },
   {
    "id": "s252",
@@ -187,7 +235,24 @@
    "url": "https://newsinfo.inquirer.net/2361843/school-brings-christmas-to-mangyan-families-in-mindoro-villages",
    "slug": "paaralan-sa-calapan-naghatid-ng-pamasko-sa-185-mangyan-s255",
    "added": "2026-12-23T07:58:11+08:00",
-   "bg": "festival"
+   "bg": "festival",
+   "reel": {
+    "hook": "Isang school, 185 pamilyang Mangyan ang pinasaya ngayong Pasko",
+    "beats": [
+     [
+      "Ano ang ginawa nila?",
+      "Nag-ipon ng bigas, de-lata, damit at laruan"
+     ],
+     [
+      "Saan nila dinala?",
+      "Sa mga komunidad ng Mangyan sa San Teodoro at Naujan"
+     ],
+     [
+      "Hindi lang ngayong Pasko",
+      "Aampunin din nila ang isang school ng mga Iraya"
+     ]
+    ]
+   }
   },
   {
    "id": "s256",
@@ -237,7 +302,29 @@
    },
    "slug": "malabon-blue-card-holders-noche-buena-package-dec-22jan-s247",
    "added": "2026-12-22T12:56:37+08:00",
-   "bg": "benefits"
+   "bg": "benefits",
+   "reel": {
+    "hook": "May Malabon Ahon Blue Card ka ba?",
+    "beats": [
+     [
+      "Ano ang makukuha?",
+      "Noche Buena package para sa qualified cardholders"
+     ],
+     [
+      "Saan?",
+      "Fisher Mall Malabon, 4th Floor Mezzanine"
+     ],
+     [
+      "Hanggang kailan?",
+      "Hanggang Jan. 13, 2027"
+     ]
+    ],
+    "claim": {
+     "what": "Noche Buena package sa Malabon",
+     "who": "Qualified Malabon Ahon Blue Card holders, sa Fisher Mall Malabon",
+     "until": "Hanggang Jan. 13"
+    }
+   }
   },
   {
    "id": "s248",
@@ -1079,7 +1166,33 @@
    ],
    "slug": "fully-funded-leadership-program-sa-new-zealand-para-sa-s205",
    "added": "2026-12-18T08:00:03+08:00",
-   "bg": "education"
+   "bg": "education",
+   "reel": {
+    "hook": "Taga-Mindanao ka ba, edad 23 hanggang 30?",
+    "beats": [
+     [
+      "Ano ang makukuha?",
+      "14 na linggong pag-aaral sa New Zealand, fully funded"
+     ],
+     [
+      "Sino ang pwede?",
+      "Nakatira at nagtatrabaho sa Mindanao, at kasapi ng NGO o community group"
+     ],
+     [
+      "Paano mag-apply?",
+      "Sa UnionAID website: Mindanao Young Leaders Programme"
+     ],
+     [
+      "Hanggang kailan?",
+      "Jan. 24, 2027. Sampu lang ang pipiliin."
+     ]
+    ],
+    "claim": {
+     "what": "Fully funded program sa New Zealand",
+     "who": "Edad 23–30, nakatira at nagtatrabaho sa Mindanao",
+     "until": "Deadline: Jan. 24"
+    }
+   }
   },
   {
    "id": "s206",
@@ -1661,7 +1774,29 @@
    ],
    "slug": "dbm-5-000-pei-para-sa-gov-t-workers-s186",
    "added": "2026-12-16T12:56:08+08:00",
-   "bg": "benefits"
+   "bg": "benefits",
+   "reel": {
+    "hook": "Government employee ka ba?",
+    "beats": [
+     [
+      "Ano ang makukuha?",
+      "Hanggang ₱5,000 na Productivity Enhancement Incentive (PEI)"
+     ],
+     [
+      "Sino ang qualified?",
+      "Regular, casual at contractual na civilian, pati uniformed personnel"
+     ],
+     [
+      "Hanggang kailan?",
+      "Dapat mailabas ng ahensya mo hanggang Dec. 31"
+     ]
+    ],
+    "claim": {
+     "what": "Hanggang ₱5,000 na PEI",
+     "who": "Qualified government employees, regular, casual o contractual",
+     "until": "Release hanggang Dec. 31"
+    }
+   }
   },
   {
    "id": "s187",
@@ -2118,7 +2253,33 @@
    },
    "slug": "nag-resign-o-natanggal-may-13th-month-pay-pa-s166",
    "added": "2026-12-14T12:56:01+08:00",
-   "bg": "jobs"
+   "bg": "jobs",
+   "reel": {
+    "hook": "Wala pa rin ang 13th month pay mo?",
+    "beats": [
+     [
+      "Kailan ang deadline?",
+      "Bukas na, Dec. 24. Hanggang doon lang ang employer mo."
+     ],
+     [
+      "Sino ang dapat makatanggap?",
+      "Rank-and-file sa private sector na nakapagtrabaho ng kahit isang buwan"
+     ],
+     [
+      "Nag-resign o natanggal?",
+      "May makukuha ka pa rin: prorated, sa dati mong employer"
+     ],
+     [
+      "Hindi nabayaran o kulang?",
+      "Tumawag sa DOLE hotline 1530"
+     ]
+    ],
+    "claim": {
+     "what": "13th month pay",
+     "who": "Rank-and-file sa private sector, kahit nag-resign na",
+     "until": "Deadline ng employer: bukas, Dec. 24"
+    }
+   }
   },
   {
    "id": "s167",
