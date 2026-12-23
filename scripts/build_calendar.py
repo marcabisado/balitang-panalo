@@ -114,7 +114,7 @@ def long_weekends(events, today, until):
 
 def page(events, lws, today):
     """Ongoing items (started before today) show "hanggang <end>" in the date box."""
-    from build_pages import CSS, FB, TT, YT, IG
+    from build_pages import CSS, FB, TT, YT
     def item(ev):
         t = ev["type"]; col = COLORS.get(t, "#5b6b80")
         dd, lab = ev["start"], DAYS[ev["start"].weekday()]

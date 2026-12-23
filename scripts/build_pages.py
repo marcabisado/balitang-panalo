@@ -27,7 +27,6 @@ SITE = "https://balita.dunong.org"
 FB = "https://www.facebook.com/profile.php?id=61596695147756"
 TT = "https://www.tiktok.com/@balitang.panalo"
 YT = "https://www.youtube.com/@BalitangPanalo"
-IG = "https://www.instagram.com/balitangpanalo/"
 MNL = timezone(timedelta(hours=8))
 e = lambda s: html.escape(str(s or ""), quote=True)
 safe = lambda u: u if isinstance(u, str) and u.startswith("https://") else "#"
@@ -83,7 +82,7 @@ def story_page(s, related, guide=None, newer=None, older=None):
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": s["title"], "description": desc,
           "datePublished": s["date"], "image": [img], "inLanguage": "fil", "mainEntityOfPage": url,
           "author": {"@type": "Organization", "name": "Balitang Panalo", "url": SITE + "/tungkol.html"},
-          "publisher": {"@type": "Organization", "name": "Balitang Panalo", "url": SITE + "/", "sameAs": [FB, TT, YT, IG]},
+          "publisher": {"@type": "Organization", "name": "Balitang Panalo", "url": SITE + "/", "sameAs": [FB, TT, YT]},
           "isBasedOn": safe(s.get("url"))}
     bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Balitang Panalo", "item": SITE + "/"},
@@ -140,7 +139,7 @@ def story_page(s, related, guide=None, newer=None, older=None):
 </article>
 {f'<section class="rel"><h2>Iba pang {e(s.get("category"))} na balita</h2><div class="cards two">{rel}</div><p><a href="../kategorya/{tslug(s.get("category"))}.html"><b>Tingnan lahat ng {e(s.get("category"))} na balita →</b></a></p></section>' if rel else ""}
 <section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script><script>(function(s){{function c(){{s.style.display='';var v=[].some.call(s.children,function(n){{return n.tagName!=='SCRIPT'&&n.offsetHeight>0}});s.style.display=v?'':'none'}}setTimeout(c,4000);new MutationObserver(function(){{setTimeout(c,300)}}).observe(s,{{childList:true,subtree:true}})}})(document.currentScript.closest('section')||document.currentScript.parentNode)</script></section>
-<section class="box follow-box"><h2>Gusto mo pa ng good news?</h2><p>I-follow ang Balitang Panalo para sa araw-araw na Top 10 at mga bagong &quot;Paano i-claim&quot; guide.</p><p class="follow"><a class="btn" href="{FB}" rel="noopener">Facebook</a> <a class="btn" href="{TT}" rel="noopener">TikTok</a> <a class="btn" href="{YT}" rel="noopener">YouTube</a> <a class="btn" href="{IG}" rel="noopener">Instagram</a></p></section>
+<section class="box follow-box"><h2>Gusto mo pa ng good news?</h2><p>I-follow ang Balitang Panalo para sa araw-araw na Top 10 at mga bagong &quot;Paano i-claim&quot; guide.</p><p class="follow"><a class="btn" href="{FB}" rel="noopener">Facebook</a> <a class="btn" href="{TT}" rel="noopener">TikTok</a> <a class="btn" href="{YT}" rel="noopener">YouTube</a></p></section>
 </main>{NEW_JS}{SHARE_JS}{save_js}
 {site_footer()}
 </body></html>

@@ -83,7 +83,7 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
     <ol>
       <li>Buksan ang araw ngayon. Naka-grupo ang posts ayon sa scan na nagdagdag nito (Morning scan, Top 10 reminder, Midday scan, iba pang dagdag). Ang pinakabagong scan ang nasa itaas, kaya doon makikita ang mga bagong dagdag. Sa loob ng bawat grupo, naka-ayos ang posts ayon sa oras.</li>
       <li>I-tap ang <b>Download</b> para sa reel o image.</li>
-      <li id="how-fbig">Sa bawat channel, i-tap ang <b>Copy</b> at i-paste sa app. Facebook + Instagram: isang post lang sa Meta Business Suite, naka-tick ang dalawa.</li>
+      <li id="how-fbig">Sa bawat channel, i-tap ang <b>Copy</b> at i-paste sa app. Facebook lang ang naka-automatic; walang Instagram.</li>
       <li>Reels: may background music na ang file ("Pass the Kindness"), kaya huwag nang magdagdag ng ibang music sa app.</li>
       <li>I-tick ang <b>Na-post na</b> pagkatapos.</li>
     </ol>
@@ -162,7 +162,7 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
       h+='<div class="media"><img src="../'+esc(p.image)+'" alt="">'+
          '<a class="btn dl" href="../'+esc(p.image)+'" download="'+esc(dlName(p,p.image,'graphic'))+'">⬇ Download graphic</a></div>';
     }
-    if(p.fbig)h+='<div class="ch fb"><div class="ch-h">Facebook + Instagram <small>· '+(AUTO.enabled?'automatic':'isang post, tick both')+'</small></div>'+autoLine(p)+field('Caption',brandCap(p.fbig,true))+'</div>';
+    if(p.fbig)h+='<div class="ch fb"><div class="ch-h">Facebook <small>· '+(AUTO.enabled?'automatic':'i-post sa page')+'</small></div>'+autoLine(p)+field('Caption',brandCap(p.fbig,true))+'</div>';
     if(p.tiktok)h+='<div class="ch tt"><div class="ch-h">TikTok</div>'+field('Caption',brandCap(p.tiktok,false))+'</div>';
     if(p.ytTitle||p.ytDesc){
       h+='<div class="ch yt"><div class="ch-h">YouTube Shorts</div>';
@@ -190,7 +190,7 @@ footer{text-align:center;font-size:13px;color:var(--muted);margin-top:24px}
   Promise.all([getJSON('autopost.json'),getJSON('autopost-log.json')]).then(function(x){
     var c=x[0]||{};AUTO={enabled:!!c.enabled,fb:c.facebook!==false,ig:c.instagram!==false,tries:c.max_tries||3,start:c.start_date||''};
     ALOG=(x[1]&&x[1].posts)||{};
-    if(AUTO.enabled&&manilaToday()>=AUTO.start){var li=document.getElementById('how-fbig');if(li)li.innerHTML='<b>Facebook at Instagram: automatic na.</b> Kusa itong ipo-post sa oras ng bawat card. Ang TikTok at YouTube na lang ang i-post: i-tap ang <b>Copy</b> at i-paste sa app. Kapag may pulang ⚠️ sa card, i-post iyon nang mano-mano sa Facebook o Instagram.';}
+    if(AUTO.enabled&&manilaToday()>=AUTO.start){var li=document.getElementById('how-fbig');if(li)li.innerHTML='<b>Facebook: automatic na.</b> Kusa itong ipo-post sa oras ng bawat card. Ang TikTok at YouTube na lang ang i-post: i-tap ang <b>Copy</b> at i-paste sa app. Kapag may pulang ⚠️ sa card, i-post iyon nang mano-mano sa Facebook.';}
     return fetch('../kit.json',{cache:'no-store'});
   }).then(function(r){return r.json();}).then(function(k){
     document.getElementById('upd').textContent='Huling update: '+(k.updated||'—').replace('T',' ').slice(0,16)+(k.label?' · '+k.label:'');

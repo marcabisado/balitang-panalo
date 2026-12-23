@@ -23,7 +23,6 @@ e = lambda s: html.escape(str(s or ""), quote=True)
 FB = "https://www.facebook.com/profile.php?id=61596695147756"
 TT = "https://www.tiktok.com/@balitang.panalo"
 YT = "https://www.youtube.com/@BalitangPanalo"
-IG = "https://www.instagram.com/balitangpanalo/"
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">')
@@ -87,7 +86,7 @@ SAVED_JS = ("<script>(function(){try{var n=JSON.parse(localStorage.getItem('mb-s
 
 def footer():
     soc = "".join(f'<a class="bp-soc" href="{u}" target="_blank" rel="noopener">{t}</a>' for t, u in
-                  (("Facebook", FB), ("Instagram", IG), ("TikTok", TT), ("YouTube", YT)))
+                  (("Facebook", FB), ("TikTok", TT), ("YouTube", YT)))
     return ('<!-- bp-footer --><footer class="bp-f"><div class="bp-fin">'
             '<div class="bp-fbrand"><a class="bp-brand" href="/"><img src="/assets/icon-192.png?v=dl" alt="" width="40" height="40">'
             '<span><b>Balitang Panalo</b><small>Good news para sa bawat Pilipino</small></span></a>'
