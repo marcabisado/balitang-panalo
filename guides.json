@@ -39,7 +39,14 @@
      "h": "Special non-working days at special working day 2027",
      "auto": "special-days",
      "year": 2027,
-     "p": "Walo (8) ang special non-working days: apat sa regular na listahan at apat na idinagdag (Chinese New Year, Black Saturday, All Souls' Day at Christmas Eve). Ang EDSA People Power anniversary sa Pebrero 25 ay special WORKING day, kaya may pasok."
+     "p": "Walo (8) ang special non-working days: apat sa regular na listahan at apat na idinagdag (Chinese New Year, Black Saturday, All Souls' Day at Christmas Eve). Ang EDSA People Power anniversary sa Pebrero 25 ay special WORKING day, kaya may pasok.",
+     "note": "May dagdag na local special non-working days sa 2027: June 15 sa San Luis, Agusan del Sur (Araw ng San Luis, Proclamation No. 1578) at June 21 sa Santa Praxedes, Cagayan (founding anniversary, Proclamation No. 1579). Para lang ito sa mga bayang iyon.",
+     "sources": [
+      {
+       "label": "Manila Bulletin: special non-working days sa 3 bayan",
+       "url": "https://mb.com.ph/2026/12/23/marcos-declares-non-working-days-in-3-towns-for-local-festivities"
+      }
+     ]
     },
     {
      "h": "Long weekends 2027",

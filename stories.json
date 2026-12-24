@@ -1,21 +1,305 @@
 {
- "updated": "2026-12-23T13:25:00+08:00",
+ "updated": "2026-12-24T08:10:00+08:00",
  "weekly": {
   "label": "Dec 21–27, 2026",
   "top": [
-   "s237",
+   "s259",
    "s249",
-   "s230",
-   "s229",
+   "s237",
    "s235",
+   "s230",
+   "s260",
+   "s229",
    "s250",
-   "s239",
-   "s240",
-   "s251",
-   "s245"
+   "s262",
+   "s251"
   ]
  },
  "stories": [
+  {
+   "id": "s259",
+   "date": "2026-12-23",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "GMA News",
+   "region": "Luzon",
+   "title": "Libreng toll sa NLEX, SLEX at iba pa: 10 PM–6 AM sa Dec. 24 at Dec. 31",
+   "summary": "Walang toll sa expressways ng SMC (NAIAX, SLEX, TPLEX) at MPTC (NLEX, SCTEX, NLEX Connector, CALAX, CAVITEX, CAVITEX C5 Link) mula 10 PM ng Dec. 24 hanggang 6 AM ng Pasko, at mula 10 PM ng Dec. 31 hanggang 6 AM ng Jan. 1. Para ito sa motorists na may active na electronic toll account.",
+   "url": "https://www.gmanetwork.com/news/serbisyopubliko/transportation/1013528/smc-mptc-waive-expressway-toll-fees-for-istmas-eve-new-year-s-eve-2026/story/",
+   "when": [
+    {
+     "date": "2026-12-24",
+     "what": "Libreng toll sa SMC at MPTC expressways, 10 PM hanggang 6 AM ng Dec. 25",
+     "type": "Benefits"
+    },
+    {
+     "date": "2026-12-31",
+     "what": "Libreng toll sa SMC at MPTC expressways, 10 PM hanggang 6 AM ng Jan. 1",
+     "type": "Benefits"
+    }
+   ],
+   "howto": {
+    "steps": [
+     "Bumiyahe sa toll-free hours: Dec. 24, 10 PM hanggang Dec. 25, 6 AM, at Dec. 31, 10 PM hanggang Jan. 1, 6 AM.",
+     "SMC expressways (NAIAX, SLEX, TPLEX): para sa may active na electronic toll collection account at sapat na load. Sa barrier-free lanes sa Nichols, C5 at Tarlac, mag-load muna ng Autosweep bago bumiyahe.",
+     "MPTC expressways (NLEX, SCTEX, NLEX Connector, CALAX, CAVITEX, CAVITEX C5 Link): Class 1, 2 at 3 na may account in good standing. Ibabalik sa account ang masisingil sa loob ng 7 araw."
+    ],
+    "note": "Walang sinabi ang report tungkol sa cash lanes; siguraduhing may RFID account at load. Bantayan ang advisories ng SMC Infrastructure at NLEX Corp.",
+    "links": [
+     {
+      "label": "GMA News report",
+      "url": "https://www.gmanetwork.com/news/serbisyopubliko/transportation/1013528/smc-mptc-waive-expressway-toll-fees-for-istmas-eve-new-year-s-eve-2026/story/"
+     }
+    ]
+   },
+   "reel": {
+    "hook": "Bibiyahe ka ba sa expressway ngayong Noche Buena?",
+    "beats": [
+     [
+      "Ano ang libre?",
+      "Toll sa NLEX, SLEX, SCTEX, TPLEX, CALAX, CAVITEX at NAIAX"
+     ],
+     [
+      "Kailan?",
+      "Gabi ng Dec. 24 at Dec. 31, mula 10 PM hanggang 6 AM"
+     ],
+     [
+      "Ano ang kailangan?",
+      "Active na RFID account na may sapat na load"
+     ]
+    ],
+    "claim": {
+     "what": "Libreng toll sa expressways",
+     "who": "May active na RFID account, 10 PM–6 AM",
+     "until": "Dec. 24–25 at Dec. 31"
+    }
+   },
+   "slug": "libreng-toll-sa-nlex-slex-at-iba-pa-10-s259",
+   "added": "2026-12-24T07:59:38+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s260",
+   "date": "2026-12-23",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "GMA News",
+   "title": "Bangko ngayong holidays: BDO, Security Bank sarado sa Dec. 25 at Jan. 1",
+   "summary": "Sarado ang karamihan ng bank branches simula Dec. 24, pero bukas pa rin ang ATMs at digital banking. Sa BDO, sarado lahat sa Dec. 25 at Jan. 1 at may piling branches na bukas hanggang 2 PM sa Dec. 24 at 31; sa Security Bank, sarado lahat sa Dec. 24, 25, 31 at Jan. 1.",
+   "url": "https://www.gmanetwork.com/news/money/companies/1013482/list-bank-schedules-for-istmas-2026-holidays/story/",
+   "when": [
+    {
+     "date": "2026-12-31",
+     "what": "BDO: piling branches bukas hanggang 2 PM; Security Bank sarado",
+     "type": "Paalala"
+    },
+    {
+     "date": "2027-01-01",
+     "what": "Sarado ang BDO at Security Bank branches (Bagong Taon)",
+     "type": "Paalala"
+    }
+   ],
+   "howto": {
+    "steps": [
+     "BDO: sarado lahat ng branches sa Dec. 25 at Jan. 1; piling branches bukas hanggang 2 PM sa Dec. 24 at Dec. 31.",
+     "Security Bank: sarado lahat sa Dec. 24, 25, 31 at Jan. 1; ang Surigao branch lang ang bukas sa Dec. 30, 9 AM–12 NN.",
+     "PNB: may piling branches na bukas sa Pasko at Bagong Taon.",
+     "Gamitin ang ATMs at online o mobile banking habang sarado ang branches."
+    ],
+    "note": "Tatlong bangko pa lang ang may anunsyo sa report at puwede pa itong ma-update; tingnan ang official page ng bangko mo bago pumunta.",
+    "links": [
+     {
+      "label": "GMA News: bank schedules",
+      "url": "https://www.gmanetwork.com/news/money/companies/1013482/list-bank-schedules-for-istmas-2026-holidays/story/"
+     }
+    ]
+   },
+   "reel": {
+    "hook": "May aasikasuhin ka ba sa bangko bago mag-Bagong Taon?",
+    "beats": [
+     [
+      "BDO?",
+      "Sarado sa Dec. 25 at Jan. 1. Dec. 31: piling branches, hanggang 2 PM"
+     ],
+     [
+      "Security Bank?",
+      "Sarado lahat sa Dec. 24, 25, 31 at Jan. 1"
+     ],
+     [
+      "Paano kung sarado?",
+      "Bukas pa rin ang ATMs at digital banking"
+     ]
+    ]
+   },
+   "slug": "bangko-ngayong-holidays-bdo-security-bank-sarado-sa-dec-s260",
+   "added": "2026-12-24T07:59:38+08:00",
+   "bg": "holiday"
+  },
+  {
+   "id": "s261",
+   "date": "2026-12-23",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "region": "Misamis Occidental, Agusan del Sur at Cagayan",
+   "title": "Walang pasok: Tudela sa Dec. 28, San Luis at Sta. Praxedes sa Hunyo 2027",
+   "summary": "Special non-working day ang Dec. 28, 2026 sa Tudela, Misamis Occidental para sa founding anniversary nito (Proclamation No. 1576). Sa 2027, walang pasok sa San Luis, Agusan del Sur sa June 15 (Araw ng San Luis) at sa Santa Praxedes, Cagayan sa June 21 (founding anniversary).",
+   "url": "https://mb.com.ph/2026/12/23/marcos-declares-non-working-days-in-3-towns-for-local-festivities",
+   "when": [
+    {
+     "date": "2026-12-28",
+     "what": "Special non-working day sa Tudela, Misamis Occidental",
+     "type": "Special day"
+    },
+    {
+     "date": "2027-06-15",
+     "what": "Special non-working day sa San Luis, Agusan del Sur",
+     "type": "Special day"
+    },
+    {
+     "date": "2027-06-21",
+     "what": "Special non-working day sa Santa Praxedes, Cagayan",
+     "type": "Special day"
+    }
+   ],
+   "slug": "walang-pasok-tudela-sa-dec-28-san-luis-at-s261",
+   "added": "2026-12-24T07:59:38+08:00",
+   "bg": "holiday"
+  },
+  {
+   "id": "s262",
+   "date": "2026-12-23",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "SunStar Davao",
+   "region": "Davao City",
+   "title": "Davao City employees: SRI hanggang ₱20K; JO at COS, gratuity hanggang ₱10K",
+   "summary": "Inaprubahan ng Davao City Council ang ₱247.75-M supplemental budget para sa year-end incentives: hanggang ₱20,000 na Service Recognition Incentive sa bawat regular employee, at hanggang ₱10,000 na gratuity pay sa job order at contract of service workers. Inihahanda na ng city hall ang requirements para sa release.",
+   "url": "https://www.sunstar.com.ph/davao/davao-city-approves-p24775m-in-year-end-employee-incentives",
+   "howto": {
+    "steps": [
+     "Regular (plantilla) employees ng Davao City government: hanggang ₱20,000 na SRI.",
+     "Job order at contract of service workers: hanggang ₱10,000 na gratuity pay, prorated ayon sa haba ng serbisyo (halimbawa, ₱6,000 kung 5 buwan pero kulang sa 6).",
+     "Para sa buong ₱10,000: at least 6 na buwan ng satisfactory service at may contract pa as of Dec. 31, 2026."
+    ],
+    "note": "Walang petsa ng release sa report; itanong sa inyong opisina o sa HR ng city hall.",
+    "links": [
+     {
+      "label": "SunStar Davao report",
+      "url": "https://www.sunstar.com.ph/davao/davao-city-approves-p24775m-in-year-end-employee-incentives"
+     }
+    ]
+   },
+   "slug": "davao-city-employees-sri-hanggang-20k-jo-at-cos-s262",
+   "added": "2026-12-24T07:59:38+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s263",
+   "date": "2026-12-23",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "SunStar",
+   "title": "PEZA: ₱6.54-B bagong investments, 1,797 trabaho mula sa 18 projects",
+   "summary": "Inaprubahan ng PEZA sa huling board meeting nito ngayong 2026 ang ₱6.542 bilyong bago at expansion investments mula sa 18 projects, na inaasahang magbubukas ng 1,797 direct jobs. Labing-anim ang nasa Luzon, kasama ang DALI Foods sa Tarlac City, at may tig-isa sa Visayas at Mindanao.",
+   "url": "https://www.sunstar.com.ph/davao/business/peza-oks-p654b-in-dec-investments",
+   "slug": "peza-6-54-b-bagong-investments-1-797-trabaho-s263",
+   "added": "2026-12-24T07:59:38+08:00",
+   "bg": "jobs"
+  },
+  {
+   "id": "s264",
+   "date": "2026-12-24",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "region": "Nueva Ecija",
+   "title": "Larga Pilipinas cycling sa Nueva Ecija, Dec. 28–30; walang entry fee",
+   "summary": "Tatlong stage at mahigit 700 km ang Smart Sports Larga Pilipinas 2026: The Grand Nueva Ecija Tour sa Dec. 28 hanggang 30, mula Cabanatuan hanggang Cuyapo at Pantabangan. Mga 10,000 siklista ang inaasahan; walang entry fee ang riders at may libreng shelter at almusal para sa People's Race participants.",
+   "url": "https://tribune.net.ph/2026/12/23/larga-pilipinas-ready-to-hit-road",
+   "when": [
+    {
+     "date": "2026-12-28",
+     "end": "2026-12-30",
+     "what": "Larga Pilipinas: Grand Nueva Ecija Tour (cycling)",
+     "type": "Event"
+    }
+   ],
+   "howto": {
+    "steps": [
+     "Dec. 28: Stage 1, Cabanatuan papuntang Cuyapo. Dec. 29: Stage 2, Cuyapo papuntang Pantabangan. Dec. 30: Stage 3, Pantabangan loop.",
+     "May Men Elite, U23, U19 at 19–30 divisions, pati Mountain Bike at Fixed Gear races; walang entry fee ang riders.",
+     "Libre ang shelter para sa People's Race participants, at may libreng almusal."
+    ],
+    "note": "Walang detalye sa report kung paano mag-register; abangan ang anunsyo ng organizers bago pumunta.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/23/larga-pilipinas-ready-to-hit-road"
+     }
+    ]
+   },
+   "slug": "larga-pilipinas-cycling-sa-nueva-ecija-dec-2830-walang-s264",
+   "added": "2026-12-24T07:59:38+08:00",
+   "bg": "sports"
+  },
+  {
+   "id": "s265",
+   "date": "2026-12-23",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "Philstar",
+   "title": "Alex Eala, may 2026 WTA 'Shot of the Year' sa winner vs Fernandez",
+   "summary": "Pinili ng WTA bilang 2026 Shot of the Year ang crosscourt forehand winner ni Alex Eala laban kay Leylah Fernandez sa Mubadala Citi DC Open. Kasabay nito ang WTA Singles Fan Favorite at WTA500 Best Moment awards; susunod siyang lalaro bilang No. 3 seed sa Auckland, Jan. 4–10.",
+   "url": "https://www.philstar.com/sports/2026/12/23/2578709/eala-dc-open-winner-vs-fernandez-named-wta-shot-year",
+   "reel": {
+    "hook": "Isang tira ni Alex Eala, pinili ng buong WTA",
+    "beats": [
+     [
+      "Ano ang nangyari?",
+      "2026 WTA Shot of the Year ang winner niya laban kay Leylah Fernandez"
+     ],
+     [
+      "Saan ito?",
+      "Sa Round of 16 ng Mubadala Citi DC Open sa Washington"
+     ],
+     [
+      "Bakit panalo?",
+      "Nakuha rin niya ang WTA Singles Fan Favorite at WTA500 Best Moment"
+     ]
+    ]
+   },
+   "slug": "alex-eala-may-2026-wta-shot-of-the-year-s265",
+   "added": "2026-12-24T07:59:38+08:00",
+   "bg": "sports"
+  },
+  {
+   "id": "s266",
+   "date": "2026-12-23",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "title": "Robert Bolick, unang Best Player of the Conference sa PBA Governors' Cup",
+   "summary": "Nakuha ni Robert Bolick ng NLEX ang kauna-unahan niyang Best Player of the Conference award sa PBA Season 50 Governors' Cup, na may 1,236 points. Ikaapat na Best Import award naman ito ni Rondae Hollis-Jefferson ng TNT.",
+   "url": "https://mb.com.ph/2026/12/23/robert-bolick-wins-first-bpc-plum-rhj-ties-brownlee-with-fourth-best-import-award",
+   "slug": "robert-bolick-unang-best-player-of-the-conference-sa-s266",
+   "added": "2026-12-24T07:59:38+08:00",
+   "bg": "sports"
+  },
+  {
+   "id": "s267",
+   "date": "2026-12-22",
+   "category": "Achievers",
+   "sourceType": "news",
+   "source": "SunStar Davao",
+   "region": "Davao City",
+   "title": "Davao editor, Newsmaker of the Year sa 13th Globe Media Excellence Awards",
+   "summary": "Si Marianne Saberon-Abalayan ng SunStar Davao ang tinanghal na Newsmaker of the Year sa 13th Globe Media Excellence Awards sa Davao noong Dec. 19. Pangalawang panalo niya ito sa GMEA, matapos maging finalist sa apat na category noong nakaraang taon nang walang naiuwi.",
+   "url": "https://www.sunstar.com.ph/davao/sunstar-davao-editor-wins-13th-globe-media-excellence-awards-newsmaker-of-the-year",
+   "slug": "davao-editor-newsmaker-of-the-year-sa-13th-globe-s267",
+   "added": "2026-12-24T07:59:38+08:00",
+   "bg": "inspiring"
+  },
   {
    "id": "s257",
    "date": "2026-12-23",
@@ -173,7 +457,24 @@
    },
    "slug": "cebu-capitol-libreng-sakay-pagkain-at-tubig-sa-csbt-s250",
    "added": "2026-12-23T07:58:11+08:00",
-   "bg": "holiday"
+   "bg": "holiday",
+   "reel": {
+    "hook": "Uuwi ka ba ng probinsya mula Cebu ngayong holidays?",
+    "beats": [
+     [
+      "Ano ang libre?",
+      "Sakay, pagkain, tubig at mobile clinic sa CSBT at CNBT"
+     ],
+     [
+      "Sino ang prayoridad?",
+      "PWDs, buntis, seniors at magulang na may maliliit na anak"
+     ],
+     [
+      "Kailan pinakamarami?",
+      "Dec. 28–30, kaya agahan ang punta"
+     ]
+    ]
+   }
   },
   {
    "id": "s251",
@@ -2908,192 +3209,6 @@
    "slug": "pag-ibig-mpl-may-raffle-hanggang-50-000-draw-s140",
    "added": "2026-12-12T07:57:48+08:00",
    "bg": "benefits"
-  },
-  {
-   "id": "s141",
-   "date": "2026-12-11",
-   "category": "Benefits",
-   "sourceType": "news",
-   "source": "SunStar Iloilo",
-   "title": "₱10,325 cash aid ng DSWD para sa 686 farmers sa 2 bayan ng Iloilo",
-   "summary": "Tumanggap ng tig-₱10,325 Emergency Cash Transfer ang 686 farmers, landowners at agricultural workers sa San Dionisio at Barotac Viejo na tinamaan ng red-striped soft scale insect. May special payouts pa para sa natitirang 640 beneficiaries sa Iloilo.",
-   "url": "https://www.sunstar.com.ph/iloilo/dswd-targets-686-iloilo-farmers-workers-for-cash-aid",
-   "region": "Iloilo",
-   "howto": {
-    "steps": [
-     "Para ito sa farmers, landowners at agricultural workers sa Iloilo na naapektuhan ng red-striped soft scale insect (RSSI) infestation at nasa listahan ng DSWD.",
-     "Ang mga hindi pa nakakatanggap sa ikatlong batch ng Emergency Cash Transfer ay isasama sa special payouts na plano ng DSWD Field Office 6."
-    ],
-    "note": "Walang nakasaad na petsa o lugar ng special payouts; makipag-ugnayan sa inyong municipal social welfare office o DSWD Field Office 6 para makasigurado.",
-    "links": [
-     {
-      "label": "SunStar Iloilo report",
-      "url": "https://www.sunstar.com.ph/iloilo/dswd-targets-686-iloilo-farmers-workers-for-cash-aid"
-     }
-    ]
-   },
-   "slug": "10-325-cash-aid-ng-dswd-para-sa-686-s141",
-   "added": "2026-12-12T07:57:48+08:00",
-   "bg": "benefits"
-  },
-  {
-   "id": "s142",
-   "date": "2026-12-11",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "SunStar Davao",
-   "title": "Davao City PESO: dagdag trabaho para sa seniors, job fairs sa 2027",
-   "summary": "Nagdadagdag ang Davao City PESO ng mga kompanyang tatanggap ng senior citizens (4 na oras kada araw) at deaf workers. May job fairs sa Calinan Gym (Jan. 29) at Mintal Gym (Feb. 5), at mahigit 1,000 vacancies kada buwan sa Facebook page na 'Peso-Trabaho Dabawenyo'.",
-   "url": "https://www.sunstar.com.ph/davao/local-news/davao-city-peso-targets-more-firms-to-hire-senior-citizens-next-year",
-   "region": "Davao City",
-   "howto": {
-    "steps": [
-     "Seniors: sa ngayon, company-owned Jollibee stores at McDonald's sa Davao City ang kasali; tinatanggap ang seniors na malapit nakatira sa participating store, half-day (4 na oras) ang trabaho.",
-     "Abangan ang job fairs sa Calinan Gym (Jan. 29, 2027) at Mintal Gym (Feb. 5, 2027).",
-     "Tingnan ang job postings sa Facebook page na 'Peso-Trabaho Dabawenyo'; puwede ring mag-apply online kahit taga-labas ng Davao City."
-    ],
-    "note": "Huwag magbayad ng placement fee sa GCash at i-check sa DMW website kung lisensyado ang recruitment agency, paalala ng PESO.",
-    "links": [
-     {
-      "label": "SunStar Davao report",
-      "url": "https://www.sunstar.com.ph/davao/local-news/davao-city-peso-targets-more-firms-to-hire-senior-citizens-next-year"
-     }
-    ]
-   },
-   "when": [
-    {
-     "date": "2027-01-29",
-     "what": "Job fair sa Calinan Gym, Davao City",
-     "type": "Trabaho"
-    },
-    {
-     "date": "2027-02-05",
-     "what": "Job fair sa Mintal Gym, Davao City",
-     "type": "Trabaho"
-    }
-   ],
-   "slug": "davao-city-peso-dagdag-trabaho-para-sa-seniors-job-s142",
-   "added": "2026-12-12T07:57:48+08:00",
-   "bg": "jobs"
-  },
-  {
-   "id": "s143",
-   "date": "2026-12-11",
-   "category": "Sale at Promo",
-   "sourceType": "news",
-   "source": "Manila Bulletin",
-   "title": "12.12 sale: Xiaomi, Anker, Infinix at iba pa sa Shopee, Lazada, TikTok",
-   "summary": "May 12.12 deals ang tech brands tulad ng Xiaomi (hanggang 65% off, hanggang Dec. 14), Anker (hanggang 30% off), Infinix (hanggang 40% off), HONOR at nubia sa Shopee, Lazada at TikTok Shop. May 0% installment din hanggang 6 na buwan sa ilang payment options.",
-   "url": "https://mb.com.ph/2026/12/11/strap-in-shoppers-1212-is-here",
-   "when": [
-    {
-     "date": "2026-12-11",
-     "end": "2026-12-14",
-     "what": "Xiaomi 12.12 Christmas Sale sa Shopee at Lazada (hanggang 65% off)",
-     "type": "Sale"
-    }
-   ],
-   "slug": "12-12-sale-xiaomi-anker-infinix-at-iba-pa-s143",
-   "added": "2026-12-12T07:57:48+08:00",
-   "bg": "sale"
-  },
-  {
-   "id": "s144",
-   "date": "2026-12-11",
-   "category": "Community",
-   "sourceType": "news",
-   "source": "Manila Bulletin",
-   "title": "Christmas Toys and Collectibles Fair sa SM Megamall, hanggang Dec. 13",
-   "summary": "Bukas ang 19th Christmas Toys and Collectibles Fair sa Megatrade Halls ng SM Megamall hanggang Dec. 13, 10 a.m. hanggang 9 p.m. May 400+ booths, 60+ local toy designers, cosplay at charity auctions; ₱200 ang adults, ₱100 ang kids 3–12, libre ang toddlers.",
-   "url": "https://mb.com.ph/2026/12/11/unwrapping-joy-the-19th-christmas-toys-and-collectibles-fair-2026-returns-to-spread-holiday-magic",
-   "region": "Mandaluyong City",
-   "when": [
-    {
-     "date": "2026-12-11",
-     "end": "2026-12-13",
-     "what": "19th Christmas Toys and Collectibles Fair, SM Megamall Megatrade Halls",
-     "type": "Event"
-    }
-   ],
-   "slug": "christmas-toys-and-collectibles-fair-sa-sm-megamall-hanggang-s144",
-   "added": "2026-12-12T07:57:48+08:00",
-   "bg": "festival"
-  },
-  {
-   "id": "s145",
-   "date": "2026-12-11",
-   "category": "Infrastructure",
-   "sourceType": "news",
-   "source": "Manila Bulletin",
-   "title": "Dagdag na Mabuhay Lanes sa Metro Manila, aprubado ng MMDA at LGUs",
-   "summary": "Inaprubahan ng Metro Manila Council ang dagdag na Mabuhay Lanes para lumuwag ang C-5 at EDSA, kasama ang mga kalsadang nagkokonekta sa Quezon City at San Juan, Zabarte Road at Quirino Avenue. Inaprubahan din ang bagong unified solid waste rules para sa Metro Manila.",
-   "url": "https://mb.com.ph/2026/12/11/new-mabuhay-lanes-tougher-waste-rules-approved-in-metro-manila",
-   "region": "Metro Manila",
-   "slug": "dagdag-na-mabuhay-lanes-sa-metro-manila-aprubado-ng-s145",
-   "added": "2026-12-12T07:57:48+08:00",
-   "bg": "infrastructure"
-  },
-  {
-   "id": "s146",
-   "date": "2026-12-12",
-   "category": "Education",
-   "sourceType": "news",
-   "source": "The Freeman (Philstar)",
-   "title": "Cebu SHS students, sinasanay sa data analytics at AI para sa IT-BPM",
-   "summary": "Kasama ang tatlong public senior high schools sa Cebu City sa Career Connect ng JPMorganChase at JA Philippines, na nagsasanay sa 120 Grade 11 students sa Excel data analytics, data visualization at AI. Noong unang taon, Sudlon Integrated School ang nag-champion sa hydroponics project.",
-   "url": "https://www.philstar.com/the-freeman/cebu-business/2026/12/12/2576351/green-jobs-digital-careers-cebu-students-train-future-it-bpm",
-   "region": "Cebu City",
-   "slug": "cebu-shs-students-sinasanay-sa-data-analytics-at-ai-s146",
-   "added": "2026-12-12T07:57:48+08:00",
-   "bg": "education"
-  },
-  {
-   "id": "s147",
-   "date": "2026-12-11",
-   "category": "Education",
-   "sourceType": "news",
-   "source": "Panay News",
-   "title": "Iloilo: college students, magtuturo sa bata sa Tara, Basa! sa 2027",
-   "summary": "Sa Badiangan at Mina, Iloilo, ilulunsad sa 2027 ang Tara, Basa! tutoring ng DSWD: indigent students ng WVSU-Janiuay ang magtuturo sa elementary learners at may cash-for-work sila. Kasama rin ang Tara, Usap! para sa mental health support at sessions para sa mga magulang.",
-   "url": "https://www.panaynews.net/iloilo-province-taps-college-students-to-bridge-literacy-gaps-badiangan-mina-to-roll-out-dswd-tutoring-program-in-2027/",
-   "region": "Iloilo",
-   "slug": "iloilo-college-students-magtuturo-sa-bata-sa-tara-basa-s147",
-   "added": "2026-12-12T07:57:48+08:00",
-   "bg": "education"
-  },
-  {
-   "id": "s138",
-   "date": "2026-12-11",
-   "category": "Benefits",
-   "sourceType": "news",
-   "source": "Manila Bulletin",
-   "title": "Diesel, posibleng bumaba ng ₱3.30–₱3.50 kada litro sa Dec. 15",
-   "summary": "Malaking rollback sa diesel ang inaasahan sa susunod na linggo, ₱3.30 hanggang ₱3.50 kada litro ayon sa industry estimate, habang posibleng tumaas nang ₱0.20 hanggang ₱0.40 ang gasolina. Iaanunsyo ang opisyal na adjustment sa Dec. 14 at karaniwang ipinapatupad tuwing Martes.",
-   "url": "https://mb.com.ph/2026/12/11/diesel-faces-steep-rollback-next-week-but-holiday-demand-lifts-gasoline",
-   "when": [
-    {
-     "date": "2026-12-15",
-     "what": "Inaasahang diesel rollback na ₱3.30–₱3.50 kada litro",
-     "type": "Paalala"
-    }
-   ],
-   "slug": "diesel-posibleng-bumaba-ng-3-303-50-kada-litro-s138",
-   "added": "2026-12-11T13:03:01+08:00",
-   "bg": "benefits"
-  },
-  {
-   "id": "s139",
-   "date": "2026-12-11",
-   "category": "Infrastructure",
-   "sourceType": "news",
-   "source": "GMA News",
-   "region": "Makati City",
-   "title": "EDSA sidewalks sa Makati, mas malapad na at puwede na sa siklista",
-   "summary": "Mahigit tatlong beses nang mas malapad ang sidewalks ng EDSA mula Magallanes Interchange hanggang Ayala, at puwede nang dumaan dito ang cyclists kasabay ng pedestrians. Bawal ang vendors sa sidewalk para manatiling maluwag ang daanan.",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1012304/edsa-sidewalks-in-makati-now-wider-open-to-cyclists/story/",
-   "slug": "edsa-sidewalks-sa-makati-mas-malapad-na-at-puwede-s139",
-   "added": "2026-12-11T13:03:01+08:00",
-   "bg": "infrastructure"
   }
  ]
 }
