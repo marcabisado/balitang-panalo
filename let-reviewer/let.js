@@ -14,6 +14,18 @@
     set:function(k,v){try{localStorage.setItem('let:'+k,JSON.stringify(v))}catch(e){}},
     del:function(k){try{localStorage.removeItem('let:'+k)}catch(e){}}
   };
+  // Missed questions: only which question, by a fingerprint of its text, so a corrected question is never shown in its old form
+  function qid(it){var h=5381,s=it.q+'|'+it.o.join('|');for(var i=0;i<s.length;i++)h=(h*33^s.charCodeAt(i))|0;return (h>>>0).toString(36)}
+  function missAdd(src,it){var m=store.get('miss')||{},k=qid(it),keys;m[k]={s:src,n:(m[k]?m[k].n:0)+1,d:Date.now()};
+    keys=Object.keys(m);if(keys.length>600)keys.sort(function(a,b){return m[a].d-m[b].d}).slice(0,keys.length-600).forEach(function(x){delete m[x]});store.set('miss',m)}
+  function missDel(it){var m=store.get('miss')||{};delete m[qid(it)];store.set('miss',m)}
+  // Study plan: finishing a practice set or a mock exam ticks it off
+  function ymd(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+  function planDone(ref){
+    var p=store.get('plan'),hit=false;if(!p||!p.items)return false;
+    p.items.forEach(function(x){if(x.ref===ref&&(x.t==='lesson'||x.t==='mock')&&!x.done){x.done=ymd(new Date());hit=true}});
+    if(hit)store.set('plan',p);return hit;
+  }
   function pageUrl(id){return SITE?(window.LET_PATHS||{})[id]||'#':'#'+id}
 
   // ---- Menu (phones)
@@ -29,7 +41,7 @@
     var GUIDE=['coverage','which-exam','apply','schedule','exam-day'];
     var tabOf=function(id){return GUIDE.indexOf(id)>=0?'coverage':/-mock$|^sp-tle-core$/.test(id)?'mock-exams':/^ge-/.test(id)?'general-education':/^pe-/.test(id)?'professional-education':/^sp-/.test(id)?'specializations':id};
     var show=function(first){
-      var h=(location.hash||'#home').slice(1), target=null, id=h;
+      var h=(location.hash||'#home').slice(1).split('=')[0], target=null, id=h;
       if(ids.indexOf(h)<0){target=$(h);var p=target&&target.closest('.view');id=p?p.id:'home';if(!p)target=null}
       if(first!==true&&id!==current)onLeave.forEach(function(f){f()});
       var moved=id!==current; current=id;
@@ -133,9 +145,8 @@
   }
   function repBtn(fil,label,it){return btn('linkbtn rep',fil?'Mag-ulat ng mali':'Report an error',function(){report(fil,label,it)})}
   if(rep)rep.addEventListener('click',function(e){e.preventDefault();report(!!document.querySelector('.view[lang="fil"]'))});
-  all('.set').forEach(function(box){
-    var list=ITEMS[box.dataset.set]||[], fil=isFil(box);
-    if(!list.length)return;
+  // opt.src(item): where the question is from. opt.onRight(item): called when it is answered correctly. opt.onEnd(right,total)
+  function practice(box,list,fil,opt){
     function draw(){
       var done=0, right=0; box.textContent='';
       var bar=el('div','setbar'), score=el('span','score'); score.setAttribute('aria-live','polite');
@@ -143,17 +154,18 @@
       bar.appendChild(score);bar.appendChild(again);
       function upd(){
         again.hidden=!done;
-        score.textContent=(fil?'Iskor: ':'Score: ')+right+' / '+list.length+(done<list.length?(fil?' · '+done+' na ang nasagot':' · '+done+' answered'):(fil?' · Tapos na':' · Finished'));
+        score.textContent=(fil?'Iskor: ':'Score: ')+right+' / '+list.length+(done<list.length?(fil?' · '+done+' na ang nasagot':' · '+done+' answered'):(fil?' · Tapos na':' · Finished')+(opt.planned?(fil?', at markado na sa plano mo':', and ticked off in your study plan'):''));
       }
       list.forEach(function(it,n){
-        var q=el('div','q'), first=true, solved=false;
+        var q=el('div','q'), first=true, solved=false;if(it.fil)q.lang='fil';
         q.appendChild(el('div','n',(fil?'Aytem ':'Item ')+(n+1)));q.appendChild(el('p',null,it.q));
         var o=el('div','opts'), v=el('div','verdict'); v.setAttribute('aria-live','polite');
         var d=el('details');
         it.o.forEach(function(t,i){var b=btn(null,t,function(){
           if(solved)return;
           var ok=i===it.a;
-          if(first){first=false;done++;if(ok)right++;upd()}
+          if(first){first=false;done++;if(ok)right++;else missAdd(opt.src(it),it);if(done===list.length&&opt.onEnd)opt.onEnd(right,list.length);upd()}
+          if(ok&&opt.onRight)opt.onRight(it,right);
           b.classList.add(ok?'right':'wrong');
           if(ok){solved=true;d.open=true}
           v.textContent=ok?(fil?'Tama.':'Correct.'):(fil?'Hindi ito. Subukan muli, o buksan ang paliwanag.':'Not this one. Try again, or open the explanation.');
@@ -168,6 +180,11 @@
       upd();box.appendChild(bar);
     }
     draw();
+  }
+  all('.set').forEach(function(box){
+    var k=box.dataset.set, list=ITEMS[k]||[], opt={src:function(){return 'q:'+k}};
+    opt.onEnd=function(r,n){store.set('done:'+k,{r:r,n:n,d:Date.now()});opt.planned=planDone(box.closest('.view').id)};
+    if(list.length)practice(box,list,isFil(box),opt);
   });
 
   // ---- Mock exams
@@ -175,12 +192,12 @@
     blankQ:function(n){return n+(n>1?' items are':' item is')+' still unanswered.'},blankT:'An unanswered item counts as wrong. You can still go back.',goBlank:'Go to the first one',submitNow:'Submit now',quitQ:'Leave this test?',quitT:'Your answers in this test will be erased.',quit:'Leave test',stay:'Keep answering',
     result:'Your result',timeup:'Time ran out, so the test was submitted.',raw:'This is a raw percentage on practice items, not a PRC rating. On the real exam you need a 75% weighted average and no part below 50%.',cols:['Part','Score','Percent',''],again:'Take another test',retry:function(n){return 'Practice the '+n+' missed '+(n>1?'items':'item')+' again'},
     review:'Review',showWrong:function(n){return 'Missed items ('+n+')'},showAll:function(n){return 'All items ('+n+')'},perfect:'You got every item right.',correct:'Correct. ',yours:'Your answer: ',none:'none',ans:'Answer: ',
-    resume:'You have an unfinished test',resumeD:function(a,n,t){return a+' of '+n+' answered'+(t?', '+t+' left on the clock':'')+'.'},cont:'Continue',drop:'Erase and start new',last:'Last score here: ',full:'full exam',saved:'Your answers are saved in this browser as you go. The clock stops while this page is closed or hidden.'};
+    resume:'You have an unfinished test',resumeD:function(a,n,t){return a+' of '+n+' answered'+(t?', '+t+' left on the clock':'')+'.'},cont:'Continue',drop:'Erase and start new',reset:'Reset this result',resetQ:'Reset this result?',resetT:'Your last score here will be erased, and you can take the test again from the start. Your missed questions stay in Missed questions.',resetY:'Reset',resetN:'Keep it',kept:'The questions you missed are saved for later in',keptA:'Missed questions',last:'Last score here: ',full:'full exam',saved:'Your answers are saved in this browser as you go. The clock stops while this page is closed or hidden.'};
   var FI={item:'Aytem',of:' sa ',answered:' nasagot',left:'Natitirang oras ',untimed:'Walang orasan',mark:'Markahan para balikan',marked:'Minarkahan para balikan',nextBlank:'Susunod na walang sagot',nextMark:'Susunod na minarkahan',
     blankQ:function(n){return n+' aytem pa ang walang sagot.'},blankT:'Mali ang bilang ng aytem na walang sagot. Maaari ka pang bumalik.',goBlank:'Pumunta sa una',submitNow:'Ipasa na',quitQ:'Iiwan ang pagsusulit?',quitT:'Mabubura ang mga sagot mo sa pagsusulit na ito.',quit:'Iwan',stay:'Ituloy ang pagsagot',
     result:'Ang iyong resulta',timeup:'Naubos ang oras, kaya kusang naipasa ang pagsusulit.',raw:'Porsiyento lamang ito sa mga aytem na pagsasanay, hindi rating ng PRC. Sa aktuwal na pagsusulit, kailangan ang 75% na weighted average at walang bahaging mas mababa sa 50%.',cols:['Bahagi','Iskor','Porsiyento',''],again:'Kumuha ng ibang pagsusulit',retry:function(n){return 'Sagutan muli ang '+n+' maling aytem'},
     review:'Balikan ang mga aytem',showWrong:function(n){return 'Mga mali ('+n+')'},showAll:function(n){return 'Lahat ('+n+')'},perfect:'Tama ang lahat ng sagot mo.',correct:'Tama. ',yours:'Sagot mo: ',none:'wala',ans:'Tamang sagot: ',
-    resume:'May hindi ka pa natatapos na pagsusulit',resumeD:function(a,n,t){return a+' sa '+n+' ang nasagot'+(t?', '+t+' ang natitirang oras':'')+'.'},cont:'Ituloy',drop:'Burahin at magsimula muli',last:'Huling iskor dito: ',full:'buong pagsusulit',saved:'Kusang nase-save sa browser na ito ang mga sagot mo. Humihinto ang orasan kapag isinara o itinago ang pahina.'};
+    resume:'May hindi ka pa natatapos na pagsusulit',resumeD:function(a,n,t){return a+' sa '+n+' ang nasagot'+(t?', '+t+' ang natitirang oras':'')+'.'},cont:'Ituloy',drop:'Burahin at magsimula muli',reset:'I-reset ang resulta',resetQ:'I-reset ang resultang ito?',resetT:'Mabubura ang huling iskor mo rito, at puwede mong ulitin ang pagsusulit mula sa simula. Mananatili sa Missed questions ang mga nagkamali kang tanong.',resetY:'I-reset',resetN:'Huwag',kept:'Naka-save ang mga nagkamali kang tanong sa',keptA:'Missed questions',last:'Huling iskor dito: ',full:'buong pagsusulit',saved:'Kusang nase-save sa browser na ito ang mga sagot mo. Humihinto ang orasan kapag isinara o itinago ang pahina.'};
   function fmt(s){s=Math.max(0,Math.ceil(s));var h=(s/3600)|0,m=((s%3600)/60)|0,x=s%60;return (h?h+':':'')+(h&&m<10?'0':'')+m+':'+(x<10?'0':'')+x}
   function ask(title,text,yes,no,onYes,onNo){
     var d=el('dialog'), t=el('h2',null,title), acts=el('div','acts'); t.id='dlg-t';d.setAttribute('aria-labelledby','dlg-t');
@@ -256,7 +273,8 @@
       stop();store.del('run:'+P);all('dialog').forEach(function(d){d.remove()});
       exam.hidden=true;res.hidden=false;res.textContent='';
       var by={}, right=0, miss=[];
-      sel.forEach(function(i){var it=MOCK[i];by[it.c]=by[it.c]||[0,0];by[it.c][1]++;if(ans[i]===it.a){by[it.c][0]++;right++}else miss.push(i)});
+      sel.forEach(function(i){var it=MOCK[i];by[it.c]=by[it.c]||[0,0];by[it.c][1]++;if(ans[i]===it.a){by[it.c][0]++;right++}else{miss.push(i);missAdd('m:'+srcId,it)}});
+      if(part==='ALL')planDone(view.id);
       var pct=Math.round(right/sel.length*100);
       if(part!=='RETRY')store.set('last:'+P,{r:right,n:sel.length,p:part,d:Date.now()});
       var h=el('h2',null,L.result);h.tabIndex=-1;res.appendChild(h);
@@ -272,6 +290,7 @@
       var acts=el('div','acts');
       if(miss.length)acts.appendChild(btn('mkbtn',L.retry(miss.length),function(){start(null,miss)}));
       acts.appendChild(btn('mkbtn alt',L.again,home));res.appendChild(acts);
+      if(miss.length&&view.dataset.missed){var mp=el('p',null,L.kept+' '),ma=el('a',null,L.keptA);ma.href=view.dataset.missed;mp.appendChild(ma);res.appendChild(mp)}
       res.appendChild(el('h2',null,L.review));
       var box=el('div');
       var draw=function(wrong){
@@ -301,7 +320,8 @@
         a.appendChild(btn('mkbtn',L.cont,function(){sel=r.sel;ans=r.ans;flag=r.flag||{};part=r.part;left=r.left;build()}));
         a.appendChild(btn('mkbtn alt',L.drop,function(){store.del('run:'+P);offer()}));top.appendChild(a);
       }else if(l){
-        top.className='lastscore';top.textContent=L.last+l.r+' / '+l.n+' ('+Math.round(l.r/l.n*100)+'%), '+(l.p==='ALL'?L.full:NAMES[l.p]?name(l.p):'')+', '+new Date(l.d).toLocaleDateString(L===FI?'fil-PH':'en-PH',{month:'long',day:'numeric',year:'numeric'})+'.';
+        top.className='lastscore';top.textContent=L.last+l.r+' / '+l.n+' ('+Math.round(l.r/l.n*100)+'%), '+(l.p==='ALL'?L.full:NAMES[l.p]?name(l.p):'')+', '+new Date(l.d).toLocaleDateString(L===FI?'fil-PH':'en-PH',{month:'long',day:'numeric',year:'numeric'})+'. ';
+        top.appendChild(btn('linkbtn',L.reset,function(){ask(L.resetQ,L.resetT,L.resetY,L.resetN,function(){store.del('last:'+P);offer()})}));
       }
       top.hidden=!top.textContent;
     }
@@ -337,9 +357,45 @@
     all('[data-mock]').forEach(function(n){
       var k=n.dataset.mock, r=store.get('run:'+k), l=store.get('last:'+k);
       n.textContent=r&&r.sel?'Unfinished: '+Object.keys(r.ans).length+' of '+r.sel.length+' answered':l?'Last score: '+Math.round(l.r/l.n*100)+'%'+(l.p==='ALL'?'':' (one part)'):'';
+      if(n.textContent)open.push(k);
     });
+    var rs=$('mock-reset');if(rs){rs.textContent='';if(open.length)rs.appendChild(btn('mkbtn alt','Reset all my results',function(){ask('Reset all mock exam results?','Your last scores and unfinished tests will be erased, so you can start every mock exam again. Your missed questions stay in Missed questions.','Reset all','Keep them',function(){open.forEach(function(k){store.del('run:'+k);store.del('last:'+k)});scores()})}))}
   }
   scores();onLeave.push(function(){setTimeout(scores)});
+
+  // ---- Today's part of the study plan, on Home
+  var up=root.dataset.up||'';
+  function itemUrl(x){return !x.ref?null:SITE?up+x.p:'#'+x.ref}
+  function today(){
+    var box=$('plan-today'), p=store.get('plan'); if(!box||!p||!p.items)return;
+    var t=ymd(new Date()), now=p.items.filter(function(x){return x.d===t}), late=p.items.filter(function(x){return x.d<t&&!x.done&&x.t!=='review'}).length;
+    var todo=now.filter(function(x){return !x.done}), next=p.items.filter(function(x){return x.d>t&&!x.done}).sort(function(a,b){return a.d<b.d?-1:1})[0], all_=p.items.filter(function(x){return x.t!=='review'}), fin=all_.filter(function(x){return x.done}).length;
+    var plan=box.querySelector('a').getAttribute('href');box.textContent='';
+    box.appendChild(el('h2',null,'Your study plan'));
+    box.appendChild(el('p',null,fin===all_.length?'You have finished everything in your plan.':todo.length?'For today:':now.length?'Done for today.':next?'Nothing is planned for today. Next: '+next.x+', '+new Date(next.d+'T12:00').toLocaleDateString('en-PH',{weekday:'long',month:'long',day:'numeric'})+'.':'Nothing is planned for today.'));
+    if(todo.length){var ul=el('ul');todo.forEach(function(x){var li=el('li'),u=itemUrl(x);if(u){var a=el('a',null,x.x);a.href=u;li.appendChild(a)}else li.textContent=x.x;li.appendChild(document.createTextNode(' · '+x.m+' min'));ul.appendChild(li)});box.appendChild(ul)}
+    box.appendChild(el('p','note',fin+' of '+all_.length+' done'+(late?' · '+late+' overdue':'')));
+    var a=el('a','mkbtn','Open my plan');a.href=plan;box.appendChild(a);
+  }
+  today();onLeave.push(function(){setTimeout(today)});
+
+  // ---- Browser reminder. It can only appear while the reviewer is open in a tab.
+  function remind(){
+    if(!store.get('notify')||!('Notification' in window)||Notification.permission!=='granted')return;
+    var p=store.get('plan');if(!p||!p.items||!p.time)return;
+    var n=new Date(), t=ymd(n), todo=p.items.filter(function(x){return x.d===t&&!x.done}), at=new Date(t+'T'+p.time), late=(n-at)/6e4;
+    if(!todo.length||late<0||late>60||store.get('notified')===t)return;
+    store.set('notified',t);notify('Time to review',todo.map(function(x){return x.x}).join(', '),(todo.length===1&&itemUrl(todo[0]))||'');
+  }
+  function notify(title,text,url){
+    var o={body:text,tag:'let-plan',icon:'/assets/icon-192.png',data:url?new URL(url,location.href).href:location.href};
+    if(SITE&&navigator.serviceWorker)return navigator.serviceWorker.register(up+'sw.js').then(function(){return navigator.serviceWorker.ready}).then(function(r){return r.showNotification(title,o)});
+    return Promise.resolve(new Notification(title,o));
+  }
+  if(store.get('notify')){remind();setInterval(remind,30000)}
+
+  // For the review tools (tools.js)
+  window.LET={planDone:planDone,$:$,all:all,el:el,btn:btn,json:json,store:store,practice:practice,qid:qid,missDel:missDel,missAdd:missAdd,ymd:ymd,itemUrl:itemUrl,ask:ask,notify:notify,remind:remind,SITE:SITE,up:up,onLeave:onLeave};
 
   // ---- Search
   var form=$('search-form'), box=$('search-box'), out=$('search-results'), index=null;

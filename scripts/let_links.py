@@ -7,7 +7,10 @@ LINKS = [("Aling exam ang para sa degree mo?", "which-let-exam-to-take/"),
          ("General Education", "general-education/"),
          ("Professional Education", "professional-education/"),
          ("Specialization", "specializations/"),
-         ("Mock exams", "let-mock-exams/")]
+         ("Mock exams", "let-mock-exams/"),
+         ("Flashcards", "let-flashcards/"),
+         ("Study planner na may calendar reminders", "let-study-planner/"),
+         ("Pre-test at post-review test", "let-pre-test-and-post-test/")]
 
 
 def let_box(title="📘 Magte-take ng LET sa 2027?", full=False):
