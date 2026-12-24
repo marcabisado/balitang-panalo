@@ -183,7 +183,7 @@
   }
   all('.set').forEach(function(box){
     var k=box.dataset.set, list=ITEMS[k]||[], opt={src:function(){return 'q:'+k}};
-    opt.onEnd=function(r,n){store.set('done:'+k,{r:r,n:n,d:Date.now()});opt.planned=planDone(box.closest('.view').id)};
+    opt.onEnd=function(r,n){store.set('done:'+k,{r:r,n:n,d:Date.now(),id:box.closest('.view').id});opt.planned=planDone(box.closest('.view').id)};
     if(list.length)practice(box,list,isFil(box),opt);
   });
 
@@ -378,6 +378,40 @@
     var a=el('a','mkbtn','Open my plan');a.href=plan;box.appendChild(a);
   }
   today();onLeave.push(function(){setTimeout(today)});
+
+  // ---- Invitations to the pre-test and the post-review test
+  // A small card at the bottom, never over the whole page: Google marks down pages whose pop-ups cover the content.
+  // It waits for a second page, so nobody meets it on arrival from a search. Each one is shown at most twice, a week apart.
+  function invite(){
+    var tests=store.get('test')||{}, pop=store.get('pop')||{}, plan=store.get('plan'), t=ymd(new Date()), n=0, seen={}, which='';
+    var tool=document.querySelector('.tool'), here=tool?tool.dataset.tool:'';
+    if(!SITE||store.get('trun')||document.querySelector('[id$="-exam"]')||(here&&here!=='planner'))return;
+    var pages=(store.get('pages')||0)+1;store.set('pages',pages);if(pages<2||store.get('pages')!==pages)return;
+    if(!tests.pre&&!tests.post){
+      try{for(var i=0;i<localStorage.length;i++)if(/^let:(done|last):/.test(localStorage.key(i)))n++}catch(e){}
+      if(n<5&&!here)which='pre';   // too late for a "before" score once much of the review is done
+    }else if(tests.pre&&!tests.post){
+      var end=plan&&plan.o&&plan.o.end, d=end&&new Date(end+'T12:00'), ls=plan&&plan.items?plan.items.filter(function(x){return x.t==='lesson'}):[];
+      if(d&&plan.o.exam)d.setDate(d.getDate()-2);
+      if(d&&plan.o.exam&&t>=end)return;   // the exam is here or over
+      try{for(var j=0;j<localStorage.length;j++){var k=localStorage.key(j);if(/^let:done:/.test(k))seen[(store.get(k.slice(4))||{}).id]=1}}catch(e){}
+      if(ls.length&&ls.every(function(x){return x.done})||d&&t>=ymd(d)||Object.keys(tests.pre.by).every(function(id){return seen[id]}))which='post';
+    }
+    var p=pop[which];if(!which||p&&(p.n>1||Date.now()-p.d<7*864e5))return;
+    setTimeout(function(){
+      if(document.querySelector('dialog[open],.opts .right,.opts .wrong')||menu.classList.contains('open'))return;
+      var T=which==='pre'?{h:'Where do you stand today?',p:'Take a short pre-test. It shows your weak lessons, so you know what to review first.',y:'Go to the test'}
+        :{h:'See how much you learned',p:'It is time for the post-review test. Compare your score with your pre-test.',y:'Go to the test'};
+      var c=el('section','invite'), h=el('h2',null,T.h), a=el('a','mkbtn',T.y), acts=el('div','acts');h.id='inv-t';c.setAttribute('aria-labelledby','inv-t');
+      var count=function(){pop[which]={n:(p?p.n:0)+1,d:Date.now()};store.set('pop',pop)};
+      var off=function(){c.remove();document.removeEventListener('keydown',key);document.removeEventListener('click',busy)};
+      var key=function(e){if(e.key==='Escape')off()}, busy=function(e){if(e.target.closest('.opts,#menu-btn'))off()};
+      a.href=up+'let-pre-test-and-post-test/';acts.appendChild(a);acts.appendChild(btn('mkbtn alt','Not now',off));
+      c.appendChild(h);c.appendChild(el('p',null,T.p));c.appendChild(acts);$('main').appendChild(c);count();
+      document.addEventListener('keydown',key);document.addEventListener('click',busy);
+    },4000);
+  }
+  invite();
 
   // ---- Browser reminder. It can only appear while the reviewer is open in a tab.
   function remind(){

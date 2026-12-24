@@ -350,6 +350,14 @@
 @media (max-width:600px){.let .tools-nav{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px 22px;padding:3px 16px 8px}
 .let .tools-nav a{flex:none}
 }
+.let .tool .res{position:static}
+.let .invite{position:fixed;z-index:6;right:16px;bottom:16px;width:min(380px,calc(100vw - 32px));box-sizing:border-box;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-top:4px solid var(--chalk);border-radius:12px;box-shadow:0 8px 30px rgba(10,20,40,.28);padding:14px 16px}
+.let .invite h2{margin:0 0 4px;font-size:1.12rem}
+.let .invite p{margin:0;font-size:.97rem;line-height:1.45}
+.let .invite .acts{margin:10px 0 0;gap:8px}
+.let .invite .mkbtn{padding:9px 14px;min-height:44px}
+@media print{.let .invite{display:none}
+}
 
 .let{font-size:17px;line-height:1.62}
 main.let{padding-top:26px;margin:0 auto}
