@@ -232,7 +232,17 @@
    "type": "Deadline",
    "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
    "url": "https://www.prc.gov.ph/2027-schedule-examination",
-   "note": "Tingnan ang board exam schedule: https://balita.dunong.org/board-exam-results/"
+   "note": "Tingnan ang board exam schedule: https://balita.dunong.org/board-exam-results/",
+   "more": [
+    {
+     "label": "Requirements at paano mag-file",
+     "url": "https://balita.dunong.org/let-reviewer/let-requirements-and-application/"
+    },
+    {
+     "label": "Libreng LET reviewer",
+     "url": "https://balita.dunong.org/let-reviewer/"
+    }
+   ]
   },
   {
    "date": "2027-02-06",
@@ -281,7 +291,17 @@
    "type": "Event",
    "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
    "url": "https://www.prc.gov.ph/2027-schedule-examination",
-   "note": "Tingnan ang board exam schedule: https://balita.dunong.org/board-exam-results/"
+   "note": "Tingnan ang board exam schedule: https://balita.dunong.org/board-exam-results/",
+   "more": [
+    {
+     "label": "Libreng LET reviewer",
+     "url": "https://balita.dunong.org/let-reviewer/"
+    },
+    {
+     "label": "LET schedule at resulta",
+     "url": "https://balita.dunong.org/board-exam-results/let.html"
+    }
+   ]
   },
   {
    "date": "2027-03-25",
@@ -344,6 +364,20 @@
    "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
   },
   {
+   "date": "2027-05-14",
+   "title": "Target na labas ng resulta: LET (Mar 2027)",
+   "type": "Paalala",
+   "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
+   "url": "https://www.prc.gov.ph/2027-schedule-examination",
+   "note": "Target ng PRC; puwedeng magbago ang petsa.",
+   "more": [
+    {
+     "label": "LET schedule at resulta",
+     "url": "https://balita.dunong.org/board-exam-results/let.html"
+    }
+   ]
+  },
+  {
    "date": "2027-05-17",
    "title": "Nursing board exam (NLE)",
    "type": "Event",
@@ -362,11 +396,45 @@
    "end": "2027-05-28"
   },
   {
+   "date": "2027-06-04",
+   "title": "Simula ng filing: LET para sa mga guro (Sept 2027)",
+   "type": "Paalala",
+   "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
+   "url": "https://www.prc.gov.ph/2027-schedule-examination",
+   "more": [
+    {
+     "label": "Requirements at paano mag-file",
+     "url": "https://balita.dunong.org/let-reviewer/let-requirements-and-application/"
+    },
+    {
+     "label": "Libreng LET reviewer",
+     "url": "https://balita.dunong.org/let-reviewer/"
+    }
+   ]
+  },
+  {
    "date": "2027-06-12",
    "title": "Independence Day (regular holiday)",
    "type": "Holiday",
    "source": "Proclamation No. 1427 via GMA News",
    "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-08-05",
+   "title": "Huling araw ng filing: LET para sa mga guro (Sept 2027)",
+   "type": "Deadline",
+   "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
+   "url": "https://www.prc.gov.ph/2027-schedule-examination",
+   "more": [
+    {
+     "label": "Requirements at paano mag-file",
+     "url": "https://balita.dunong.org/let-reviewer/let-requirements-and-application/"
+    },
+    {
+     "label": "Libreng LET reviewer",
+     "url": "https://balita.dunong.org/let-reviewer/"
+    }
+   ]
   },
   {
    "date": "2027-08-21",
@@ -383,6 +451,23 @@
    "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
   },
   {
+   "date": "2027-09-19",
+   "title": "LET (board exam para sa mga guro)",
+   "type": "Event",
+   "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
+   "url": "https://www.prc.gov.ph/2027-schedule-examination",
+   "more": [
+    {
+     "label": "Libreng LET reviewer",
+     "url": "https://balita.dunong.org/let-reviewer/"
+    },
+    {
+     "label": "LET schedule at resulta",
+     "url": "https://balita.dunong.org/board-exam-results/let.html"
+    }
+   ]
+  },
+  {
    "date": "2027-11-01",
    "title": "All Saints' Day (special non-working day)",
    "type": "Special day",
@@ -395,6 +480,20 @@
    "type": "Special day",
    "source": "Proclamation No. 1427 via GMA News",
    "url": "https://www.gmanetwork.com/news/topstories/nation/1001999/malaca-ang-bares-holidays-for-2027/story"
+  },
+  {
+   "date": "2027-11-29",
+   "title": "Target na labas ng resulta: LET (Sept 2027)",
+   "type": "Paalala",
+   "source": "PRC Resolution No. 2270 s. 2026 (2027 exam schedule)",
+   "url": "https://www.prc.gov.ph/2027-schedule-examination",
+   "note": "Target ng PRC; puwedeng magbago ang petsa.",
+   "more": [
+    {
+     "label": "LET schedule at resulta",
+     "url": "https://balita.dunong.org/board-exam-results/let.html"
+    }
+   ]
   },
   {
    "date": "2027-11-30",

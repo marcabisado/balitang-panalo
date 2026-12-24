@@ -20,6 +20,7 @@ guides.json
      "sections": [ SECTION, ... ],
      "faq": [{"q": "...", "a": "..."}],     shown on the page and as FAQPage structured data
      "links": [{"label": "...", "url": "https://..."}]   official pages
+     "letBox": "..."                        optional heading: shows the LET reviewer box under it
    }]}
 
 SECTION, any of these keys:
@@ -38,6 +39,7 @@ import json, os, html, sys
 from datetime import date, datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from let_links import let_box
 from site_chrome import head as site_head, header as site_header, footer as site_footer
 from share import JS as SHARE_JS, bar as share_bar
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -262,7 +264,7 @@ def guide_page(g, stories, cal, today, css):
             f'<p class="sum">{e(g.get("intro"))}</p>'
             f'<p class="checked">✅ Huling na-check ang lahat ng impormasyon: {e(checked_text(g.get("checked")))}. '
             f'Bawat detalye ay may link sa source. <a href="../tungkol.html#pagwawasto">May mali? Ipaalam sa amin.</a></p>'
-            f"{share_bar(SITE + '/' + DIR + '/' + g['slug'] + '.html', g['title'], 'I-share ang gabay na ito:')}{toc}{''.join(h for _, h in secs)}{news_html}{faq_html}{links_html}"
+            f"{share_bar(SITE + '/' + DIR + '/' + g['slug'] + '.html', g['title'], 'I-share ang gabay na ito:')}{toc}{''.join(h for _, h in secs)}{news_html}{faq_html}{links_html}{let_box(e(g["letBox"])) if g.get("letBox") else ""}"
             '<p class="note">Ang Balitang Panalo ay hindi ahensya ng gobyerno. Para sa sarili mong kaso, sundin ang '
             'opisyal na anunsyo at makipag-ugnayan sa ahensya. Hindi kami humihingi ng bayad o personal na impormasyon.</p>')
     url = f"{SITE}/{DIR}/{g['slug']}.html"
@@ -283,6 +285,7 @@ def index_page(guides, css):
     cards = "".join(f'<li><a href="{e(g["slug"])}.html">{e(g.get("icon", ""))} {e(g.get("short") or g["title"])}'
                     f'<small>{e(g.get("desc"))}</small><small>Na-check: {e(checked_text(g.get("checked")))}</small></a></li>' for g in guides)
     extra = ('<li><a href="../board-exam-results/">🎓 Board exams<small>Schedule, resulta at listahan ng pumasa sa lahat ng PRC board exam at Bar.</small></a></li>'
+             '<li><a href="/let-reviewer/">👩‍🏫 LET reviewer<small>Libreng lessons, 3,000+ practice questions at mock exams para sa LET 2027.</small></a></li>'
              '<li><a href="../kalendaryo/">📅 Kalendaryo<small>Lahat ng petsang dapat tandaan: holidays, payouts, deadlines at events.</small></a></li>')
     intro = ("Mga gabay na laging updated: kailan, sino ang qualified at paano mag-apply o mag-claim. "
              "Bawat impormasyon ay galing sa opisyal na source, may link, at regular naming chine-check.")

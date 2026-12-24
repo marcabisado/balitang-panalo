@@ -6,7 +6,8 @@ Sources of dates:
       {"events": [{"date": "YYYY-MM-DD", "end": "YYYY-MM-DD" (optional), "title": Taglish,
                    "type": "Holiday" | "Special day" | "Deadline" | "Payout" | "Benefits" | "Trabaho" | "Event" | "Festival" | "Sale" | "Paalala",
                    "region": optional, "note": optional one Taglish line,
-                   "source": outlet or office, "url": https URL}]}
+                   "source": outlet or office, "url": https URL,
+                   "more": optional [{"label": ..., "url": https URL}], extra links shown after the source}]}
   - stories.json: a story may carry "when": [{"date": ..., "end": optional, "what": short Taglish label,
     "type": optional, same values as above; default from the story's category}].
     Those dates link to the story page.
@@ -19,6 +20,7 @@ import re, json, os, sys, html, hashlib
 from datetime import date, datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from let_links import let_box
 from site_chrome import head as site_head, header as site_header, footer as site_footer
 from share import JS as SHARE_JS, bar as share_bar
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -58,7 +60,7 @@ def collect(stories):
     for ev in cal.get("events", []):
         out.append({"start": d(ev["date"]), "end": d(ev.get("end") or ev["date"]), "title": ev["title"],
                     "type": ev.get("type", "Paalala"), "region": ev.get("region"), "note": ev.get("note"),
-                    "link": ev.get("url"), "linktext": "Source: " + ev.get("source", "") if ev.get("source") else "Source",
+                    "more": ev.get("more") or [], "link": ev.get("url"), "linktext": "Source: " + ev.get("source", "") if ev.get("source") else "Source",
                     "uid": f"cal-{ev['date']}-{hashlib.md5(ev['title'].encode()).hexdigest()[:10]}@balita.dunong.org"})
     for s in stories:
         for i, w in enumerate(s.get("when") or []):
@@ -123,6 +125,7 @@ def page(events, lws, today):
         when = span_text(ev["start"], ev["end"] if ev["end"] != ev["start"] else None)
         link = (f'<a href="{e(ev["link"])}"{" rel=\"noopener\"" if not ev["link"].startswith(SITE) else ""}>{e(ev["linktext"])}</a>'
                 if ev.get("link") else "")
+        link = " · ".join([link] * bool(link) + [f'<a href="{e(m["url"])}">{e(m["label"])}</a>' for m in ev.get("more") or []])
         return (f'<li class="ev" data-g="{GROUP.get(t, "lahat")}" data-end="{ev["end"]}">'
                 f'<div class="dt"><b>{dd.day}</b><span>{lab}</span></div><div>'
                 f'<div class="meta"><span class="tag" style="background:{col}">{e(t)}</span><span>{e(when)}</span>'
@@ -152,7 +155,7 @@ def page(events, lws, today):
     for i, x in enumerate(gridev):
         x["_i"] = i
         data.append({"s": str(x["start"]), "e": str(x["end"]), "t": x["title"], "y": x["type"], "r": x.get("region") or "",
-                     "n": x.get("note") or "", "l": x.get("link") or "", "lt": x.get("linktext") or "",
+                     "n": x.get("note") or "", "l": x.get("link") or "", "lt": x.get("linktext") or "", "m": [[m["label"], m["url"]] for m in x.get("more") or []],
                      "h": 1 if x.get("howto") else 0, "g": GROUP.get(x["type"], "lahat"), "c": COLORS.get(x["type"], "#5b6b80")})
     for x in lws:
         data.append({"s": str(x["start"]), "e": str(x["end"]), "t": x["title"], "y": x["type"], "r": "", "n": x["note"], "l": "",
@@ -217,6 +220,7 @@ def page(events, lws, today):
         lwbox = ('<section class="box"><h2>Susunod na long weekends</h2><ul class="lw">' + "".join(
             f'<li><b>{e(span_text(x["start"], x["end"]))}</b> · {(x["end"] - x["start"]).days + 1} araw</li>' for x in nextlw)
             + '</ul><p class="note">Batay sa Proclamation ng Malacañang. Puwede pang madagdagan ng special holidays sa inyong lugar.</p></section>')
+    letbox = let_box() if any("LET" in x["title"] and x["start"] >= today for x in events) else ""
     chips = '<div class="chips" role="group" aria-label="Filter">' + "".join(
         f'<button type="button" data-f="{k}"{" aria-pressed=\"true\"" if k == "lahat" else ""}>{e(v)}</button>' for k, v in FILTERS) + "</div>"
     intro = ("Mga petsang dapat tandaan: holidays at long weekends, payout at deadline ng benefits, job fairs, "
@@ -269,6 +273,7 @@ def page(events, lws, today):
 {share_bar(SITE + "/kalendaryo/", "Kalendaryo ng Balitang Panalo: holidays, long weekends, payouts at events", "I-share ang kalendaryo:")}
 {lwbox}{chips}
 {calendar_html}
+{letbox}
 <h2 class="lst">Lahat ng petsa, isa-isa</h2>
 {''.join(body)}<p id="empty" class="note"{'' if not body else ' hidden'}>Wala pang nakalistang petsa dito sa ngayon. Bumalik ulit; araw-araw itong nadadagdagan.</p>
 <section class="nlbox"><script async data-uid="bd1ffc061b" src="https://balitang-panalo.kit.com/bd1ffc061b/index.js"></script></section>
@@ -289,7 +294,7 @@ var L=D.filter(function(x){{return x.s<=d&&d<=x.e&&(F==='lahat'||x.g===F)}}),p=d
 var h='<h3 class="dh">'+WD[dt.getDay()]+', '+(+p[2])+' '+MS[+p[1]-1]+' '+p[0]+'</h3>';
 if(!L.length)h+='<p class="note">Walang nakalistang petsa sa araw na ito'+(F!=='lahat'?' para sa filter na ito':'')+'.</p>';
 else h+='<ul class="cal">'+L.map(function(x){{var w=x.s===x.e?'':(md(x.s)+'–'+md(x.e));var ext=x.l&&x.l.indexOf('https://balita.dunong.org')!==0;
-return '<li class="ev"><div class="dt"><b>'+(+p[2])+'</b><span>'+WD[dt.getDay()].slice(0,3)+'</span></div><div><div class="meta"><span class="tag" style="background:'+x.c+'">'+esc(x.y)+'</span>'+(w?'<span>'+w+'</span>':'')+(x.r?'<span>'+esc(x.r)+'</span>':'')+(x.h?'<span class="how">May Paano i-claim</span>':'')+'</div><h3>'+esc(x.t)+'</h3>'+(x.n?'<p class="note">'+esc(x.n)+'</p>':'')+(x.l?'<p class="lnk"><a href="'+esc(x.l)+'"'+(ext?' rel="noopener"':'')+'>'+esc(x.lt||'Basahin')+'</a></p>':'')+'</div></li>'}}).join('')+'</ul>';
+return '<li class="ev"><div class="dt"><b>'+(+p[2])+'</b><span>'+WD[dt.getDay()].slice(0,3)+'</span></div><div><div class="meta"><span class="tag" style="background:'+x.c+'">'+esc(x.y)+'</span>'+(w?'<span>'+w+'</span>':'')+(x.r?'<span>'+esc(x.r)+'</span>':'')+(x.h?'<span class="how">May Paano i-claim</span>':'')+'</div><h3>'+esc(x.t)+'</h3>'+(x.n?'<p class="note">'+esc(x.n)+'</p>':'')+(x.l?'<p class="lnk"><a href="'+esc(x.l)+'"'+(ext?' rel="noopener"':'')+'>'+esc(x.lt||'Basahin')+'</a>'+(x.m||[]).map(function(m){{return ' · <a href="'+esc(m[1])+'">'+esc(m[0])+'</a>'}}).join('')+'</p>':'')+'</div></li>'}}).join('')+'</ul>';
 dp.innerHTML=h;dp.hidden=false}}
 document.querySelectorAll('.cd[data-d]').forEach(function(c){{if(c.dataset.d<T)c.classList.add('past');if(c.dataset.d===T)c.classList.add('today');
 function go(){{day(c.dataset.d);if(window.matchMedia('(max-width:640px)').matches)dp.scrollIntoView({{behavior:'smooth',block:'nearest'}})}}

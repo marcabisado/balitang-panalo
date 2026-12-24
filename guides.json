@@ -141,7 +141,8 @@
      "label": "DOLE (labor advisories sa holiday pay)",
      "url": "https://www.dole.gov.ph/"
     }
-   ]
+   ],
+   "letBox": "📘 Gamitin ang long weekend sa review para sa LET"
   },
   {
    "slug": "sss-gsis-pension",
@@ -1284,7 +1285,8 @@
      "label": "DOST-SEI E-Application",
      "url": "https://www.science-scholarships.ph/"
     }
-   ]
+   ],
+   "letBox": "📘 Education student o graduate? Maghanda para sa LET"
   }
  ]
 }

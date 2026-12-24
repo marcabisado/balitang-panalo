@@ -9,6 +9,7 @@ Returns the list of page paths for the sitemap.
 """
 import json, os, html, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from let_links import let_box
 from site_chrome import head as site_head, header as site_header, footer as site_footer
 from share import JS as SHARE_JS, bar as share_bar
 from datetime import datetime, timezone, timedelta
@@ -439,6 +440,7 @@ def build(stories, css):
                 + (f'<p class="note">{e(x.get("nextNote"))}{srcs}</p>' if x.get("nextNote") or srcs else "")
                 + (sch_note if x["board"] == "PRC" else "")
                 + f'<p>{official}</p>'
+                + (let_box(full=True) if x["slug"] == "let" else "")
                 + '<section class="box"><h2>🎉 Pasado ka na? Ano ang next?</h2><p>Oath-taking, registration at paano kunin ang PRC ID: <a href="pasado-ka-na.html">basahin ang step-by-step guide →</a></p></section>'
                 + faq_html + ((EMBED_JS + PAGBATI_JS) if has else ""))
         lab_en = en_label(lt.get("label"))
@@ -488,6 +490,7 @@ def build(stories, css):
             + pagbati_box()
             + (f'<h2>Pinakabagong balita sa board exams</h2>{story_list(srt[:6])}' if srt else "")
             + '<section class="box"><h2>🎉 Pasado ka na?</h2><p><a href="pasado-ka-na.html">Step-by-step: oath-taking, PRC registration at PRC ID →</a></p></section>'
+            + let_box()
             + results_table(exams, srt, today)
             + (f'<h2>Mga exam sa susunod na 75 araw</h2>{sched_table([r for _, r in soon], with_name=True)}' if soon else "")
             + "".join(secs) + sch_note +

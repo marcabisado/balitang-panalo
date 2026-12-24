@@ -17,6 +17,7 @@
 import json, os, re, sys, unicodedata, html, glob
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from share import CSS as SHARE_CSS, JS as SHARE_JS, bar as share_bar
+from let_links import let_box
 from site_chrome import head as site_head, header as site_header, footer as site_footer, chrome_all
 from datetime import datetime, timezone, timedelta
 from email.utils import format_datetime
@@ -133,7 +134,7 @@ def story_page(s, related, guide=None, newer=None, older=None):
 <h1>{e(s['title'])}</h1>
 <p class="lede">{e(s['summary'])}</p>
 <div class="acts"><a class="btn navy" href="{e(safe(s.get('url')))}" rel="noopener">Basahin ang buong report sa {e(s.get('source'))} ↗</a><button type="button" class="btn line savebtn" data-save="{e(s['id'])}" aria-pressed="false"><span aria-hidden="true">♥</span> I-save</button></div>
-{howto}{dates}{f'<section class="box"><h2>📘 Buong gabay</h2><p>Kailan, sino ang qualified at paano: <a href="../gabay/{e(guide[0])}.html"><b>{e(guide[1])}</b> →</a></p></section>' if guide else ""}
+{howto}{dates}{f'<section class="box"><h2>📘 Buong gabay</h2><p>Kailan, sino ang qualified at paano: <a href="../gabay/{e(guide[0])}.html"><b>{e(guide[1])}</b> →</a></p></section>' if guide else ""}{let_box("📘 Susunod na magte-take ng LET?") if s.get("exam") == "let" else ""}
 {share_bar(url, s['title'])}
 {pn}
 </article>
@@ -311,6 +312,11 @@ def main():
             rel = f"{kind}/{os.path.basename(f)}"
             if rel not in lists and not rel.endswith("/index.html"):
                 urls.append(f"<url><loc>{SITE}/{rel}</loc></url>")
+    # the LET reviewer (let-reviewer/, built by its own script); its search page stays out
+    for f in sorted(glob.glob(os.path.join(ROOT, "let-reviewer", "**", "index.html"), recursive=True)):
+        rel = os.path.relpath(os.path.dirname(f), ROOT).replace(os.sep, "/")
+        if rel != "let-reviewer/search":
+            urls.append(f"<url><loc>{SITE}/{rel}/</loc></url>")
     for f in sorted(glob.glob(os.path.join(ROOT, "kuwento", "*.html"))):
         sl = os.path.basename(f)[:-5]
         urls.append(f"<url><loc>{SITE}/kuwento/{sl}.html</loc>" + (f"<lastmod>{dates[sl]}</lastmod>" if sl in dates else "") + "</url>")

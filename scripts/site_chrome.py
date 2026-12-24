@@ -67,6 +67,7 @@ def make_thumbs():
 
 NAV = [("home", "/", "Balita"), ("top10", "/#top10", "Top 10"), ("gabay", "/gabay/", "Gabay"),
        ("kalendaryo", "/kalendaryo/", "Kalendaryo"), ("exams", "/board-exam-results/", "Board exams"),
+       ("let", "/let-reviewer/", "LET reviewer"),
        ("topics", "/kategorya/", "Topics")]
 
 
@@ -96,7 +97,7 @@ def footer():
             '<div><h2>Balita</h2><ul><li><a href="/#top10">Top 10 ngayong linggo</a></li><li><a href="/#lahat">Lahat ng balita</a></li>'
             '<li><a href="/kategorya/">Lahat ng topics</a></li><li><a href="/lugar/">Balita ayon sa lugar</a></li><li><a href="/feed.xml">RSS feed</a></li></ul></div>'
             '<div><h2>Gamitin</h2><ul><li><a href="/gabay/">Gabay sa benefits at ayuda</a></li><li><a href="/kalendaryo/">Kalendaryo ng holidays</a></li>'
-            '<li><a href="/board-exam-results/">Board exam results</a></li><li><a href="/#saved">Saved stories</a></li></ul></div>'
+            '<li><a href="/board-exam-results/">Board exam results</a></li><li><a href="/let-reviewer/">LET reviewer</a></li><li><a href="/#saved">Saved stories</a></li></ul></div>'
             '<div><h2>Tungkol</h2><ul><li><a href="/tungkol.html">Tungkol sa amin at pamantayan</a></li><li><a href="/tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a></li>'
             '<li><a href="/sundan/">Sundan kami</a></li><li><a href="/privacy.html">Privacy policy</a></li></ul></div>'
             '</div><p class="bp-fine">Bagong sulat ang summaries; ang buong kuwento ay nasa source. Ang saved stories ay nasa device mo lang.</p>'
@@ -332,7 +333,7 @@ def _swap(html_, start, end, new, old_rx=None, before=None):
     return html_
 
 
-ACTIVE = (("gabay/", "gabay"), ("kalendaryo/", "kalendaryo"), ("board-exam-results/", "exams"),
+ACTIVE = (("gabay/", "gabay"), ("kalendaryo/", "kalendaryo"), ("board-exam-results/", "exams"), ("let-reviewer/", "let"),
           ("kategorya/", "topics"), ("lugar/", "topics"))
 
 
