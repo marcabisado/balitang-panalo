@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:10:00+08:00",
+ "updated": "2026-12-24T13:30:00+08:00",
  "weekly": {
   "label": "Dec 21–27, 2026",
   "top": [
@@ -16,6 +16,80 @@
   ]
  },
  "stories": [
+  {
+   "id": "s268",
+   "date": "2026-12-24",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Inquirer",
+   "title": "DSWD: bago mag-donate ngayong Pasko, tingnan ang solicitation permit",
+   "summary": "Paalala ng DSWD sa mga magdo-donate ngayong Pasko: siguraduhing may valid na DSWD Public Solicitation Permit ang grupo o taong nangangalap ng donasyon. Kailangan ito ng lahat ng nag-so-solicit para sa charity o public welfare, para maiwasan ang illegal na fund drives.",
+   "url": "https://newsinfo.inquirer.net/2362865/dswd-urges-public-to-check-for-permit-before-donating",
+   "howto": {
+    "steps": [
+     "Bago magbigay, tanungin ang grupo o tao kung may valid na DSWD Public Solicitation Permit.",
+     "Mag-donate lang sa organizations na may permit, ayon sa DSWD.",
+     "Kung mangangalap ka mismo ng donasyon para sa charity, kumuha muna ng permit sa DSWD (PD 1564, Solicitation Permit Law)."
+    ],
+    "note": "Hindi sinabi sa report kung paano i-verify ang permit o paano mag-apply; alamin sa DSWD at sa official Facebook page nito.",
+    "links": [
+     {
+      "label": "Inquirer report",
+      "url": "https://newsinfo.inquirer.net/2362865/dswd-urges-public-to-check-for-permit-before-donating"
+     }
+    ]
+   },
+   "slug": "dswd-bago-mag-donate-ngayong-pasko-tingnan-ang-solicitation-s268",
+   "added": "2026-12-24T12:56:01+08:00",
+   "bg": "festival"
+  },
+  {
+   "id": "s269",
+   "date": "2026-12-24",
+   "category": "Jobs & Economy",
+   "sourceType": "gov",
+   "source": "PIA",
+   "region": "Cagayan Valley",
+   "title": "May hindi nabayarang sahod? 882 workers sa Cagayan Valley, nabawi ₱23.9-M",
+   "summary": "Sa tulong ng libreng SEnA ng DOLE Region 2, mahigit 882 workers sa Cagayan Valley ang nakabawi ng mahigit ₱23.9 milyon na unpaid wages at benefits ngayong 2026. Pwedeng mag-file ng Request for Assistance sa DOLE offices o online sa arms.dole.gov.ph.",
+   "url": "https://pia.gov.ph/news/882-workers-recover-%E2%82%B123-9m-in-benefits-through-doles-sena/",
+   "howto": {
+    "steps": [
+     "Para sa workers at employers na may labor concern, gaya ng hindi nabayarang sahod o benefits.",
+     "Mag-file ng Request for Assistance (RFA) sa DOLE Regional Office sa Tuguegarao City, sa Field Offices sa Cagayan, Isabela, Nueva Vizcaya at Quirino, o sa Batanes Satellite Office.",
+     "Pwede ring mag-file online sa arms.dole.gov.ph.",
+     "Libre ang SEnA; may 30-day conciliation-mediation na hahawakan ng SEADO ng DOLE."
+    ],
+    "note": "Ang mga detalye ay mula sa DOLE Region 2; sa ibang rehiyon, alamin sa pinakamalapit na DOLE office.",
+    "links": [
+     {
+      "label": "PIA report",
+      "url": "https://pia.gov.ph/news/882-workers-recover-%E2%82%B123-9m-in-benefits-through-doles-sena/"
+     },
+     {
+      "label": "DOLE online filing",
+      "url": "https://arms.dole.gov.ph"
+     }
+    ]
+   },
+   "slug": "may-hindi-nabayarang-sahod-882-workers-sa-cagayan-valley-s269",
+   "added": "2026-12-24T12:56:01+08:00",
+   "bg": "jobs"
+  },
+  {
+   "id": "s270",
+   "date": "2026-12-24",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "GMA News",
+   "region": "Baguio City",
+   "title": "DSWD Pag-abot center sa Baguio, para sa nasa lansangan",
+   "summary": "Bukas na ang bagong Pag-abot Program Processing Center ng DSWD at Baguio City sa Purok 15, Irisan: pansamantalang tirahan, assessment at referral para sa mga bata, pamilya at indibidwal na nasa lansangan. Ika-apat na ito, kasunod ng Pasay, Cebu at Pampanga.",
+   "url": "https://www.gmanetwork.com/news/topstories/regions/1013572/dswd-expands-aid-for-people-in-street-situations-with-new-baguio-center/story/",
+   "slug": "dswd-pag-abot-center-sa-baguio-para-sa-nasa-s270",
+   "added": "2026-12-24T12:56:01+08:00",
+   "bg": "festival"
+  },
   {
    "id": "s259",
    "date": "2026-12-23",
@@ -3089,125 +3163,6 @@
    ],
    "slug": "12-araw-ng-libreng-sakay-sa-mrt-3-lrt-s148",
    "added": "2026-12-12T12:55:58+08:00",
-   "bg": "benefits"
-  },
-  {
-   "id": "s149",
-   "date": "2026-12-12",
-   "category": "Health",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "PhilHealth YAKAP: puwede nang lumipat ng clinic; anti-TB drugs, dagdag",
-   "summary": "Puwede nang lumipat agad sa gustong YAKAP clinic ang members na wala pang First Patient Encounter; ang meron na, puwedeng mag-request ngayong Oktubre–Disyembre at epektibo sa Jan. 1. May dagdag na first-line anti-TB drugs sa GAMOT na hindi kasama sa ₱20,000 limit kada taon.",
-   "url": "https://tribune.net.ph/2026/12/12/doh-philhealth-expand-primary-care-medicine-and-zero-billing-coverage",
-   "howto": {
-    "steps": [
-     "Mag-register sa accredited YAKAP clinic gamit ang PhilHealth Identification Number (PIN); puwede ang registered Filipinos, qualified foreign nationals at dependents.",
-     "Wala pang First Patient Encounter? Puwede kayong lumipat sa gustong YAKAP clinic anytime, epektibo agad.",
-     "May First Patient Encounter na? Mag-request ng transfer ngayong Oktubre hanggang Disyembre; epektibo ito sa Jan. 1.",
-     "Para sa libreng gamot (hanggang ₱20,000 kada taon), kailangan ng reseta ng YAKAP doctor sa GAMOT App at kunin sa accredited GAMOT pharmacy."
-    ],
-    "note": "Walang nakasaad sa report na hotline o paraan ng pag-request ng transfer; i-confirm sa YAKAP clinic o PhilHealth office.",
-    "links": [
-     {
-      "label": "Daily Tribune report",
-      "url": "https://tribune.net.ph/2026/12/12/doh-philhealth-expand-primary-care-medicine-and-zero-billing-coverage"
-     }
-    ]
-   },
-   "when": [
-    {
-     "date": "2026-12-31",
-     "what": "Huling araw ng request ng YAKAP clinic transfer (epektibo Jan. 1)",
-     "type": "Deadline"
-    },
-    {
-     "date": "2027-01-01",
-     "what": "Epektibo na ang YAKAP clinic transfers na na-request ngayong Q4",
-     "type": "Paalala"
-    }
-   ],
-   "slug": "philhealth-yakap-puwede-nang-lumipat-ng-clinic-anti-tb-s149",
-   "added": "2026-12-12T12:55:58+08:00",
-   "bg": "health"
-  },
-  {
-   "id": "s150",
-   "date": "2026-12-12",
-   "category": "Infrastructure",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "Bagong bus terminal papuntang Cavite sa Ayala Malls Manila Bay, bukas na",
-   "summary": "Bukas na simula Dec. 12 ang transport terminal sa Ayala Malls Manila Bay sa Parañaque para sa buses papuntang Dasmariñas, Lancaster, Silang, GMA, Mendez at Indang. Kaya nito ang hanggang 30,000 pasahero kada araw, 4 AM hanggang 10 PM, para mabawasan ang siksikan sa PITX.",
-   "url": "https://tribune.net.ph/2026/12/12/cavite-bound-bus-terminal-opens-at-ayala-malls-manila-bay",
-   "region": "Parañaque",
-   "howto": {
-    "steps": [
-     "Pumunta sa Ayala Malls Manila Bay Transport Terminal sa Parañaque City.",
-     "May biyahe papuntang Dasmariñas, Lancaster, Silang, General Mariano Alvarez, Mendez at Indang sa Cavite.",
-     "Bukas ang terminal mula 4 AM hanggang 10 PM."
-    ],
-    "note": "Walang nakasaad sa report na pamasahe o bus operators; i-check sa terminal bago bumiyahe.",
-    "links": [
-     {
-      "label": "Daily Tribune report",
-      "url": "https://tribune.net.ph/2026/12/12/cavite-bound-bus-terminal-opens-at-ayala-malls-manila-bay"
-     }
-    ]
-   },
-   "when": [
-    {
-     "date": "2026-12-12",
-     "what": "Bukas na ang Cavite-bound bus terminal sa Ayala Malls Manila Bay",
-     "type": "Paalala"
-    }
-   ],
-   "slug": "bagong-bus-terminal-papuntang-cavite-sa-ayala-malls-manila-s150",
-   "added": "2026-12-12T12:55:58+08:00",
-   "bg": "infrastructure"
-  },
-  {
-   "id": "s140",
-   "date": "2026-12-12",
-   "category": "Benefits",
-   "sourceType": "news",
-   "source": "The Philippine Star",
-   "title": "Pag-IBIG MPL, may raffle hanggang ₱50,000; draw sa Dec. 14",
-   "summary": "Mahigit 3 million members ang nakakuha ng Pag-IBIG Multi-Purpose Loan mula Enero hanggang Nobyembre 2026, ₱89.68 billion ang kabuuang na-release. May 'Loan to Win!' raffle din para sa qualified MPL borrowers, may cash prizes hanggang ₱50,000.",
-   "url": "https://philstar.com/headlines/2026/12/12/2576256/pag-ibig-multi-purpose-loan-benefits-over-3-million-members",
-   "howto": {
-    "steps": [
-     "Puwedeng mag-apply ng Multi-Purpose Loan online sa Virtual Pag-IBIG o sa kahit anong Pag-IBIG Fund branch.",
-     "Ang unang raffle draw sa Dec. 14 ay para sa MPL loans na na-approve noong Nobyembre.",
-     "Ang ikalawang draw sa Feb. 14, 2027 ay para sa MPL applications na ma-approve mula Dec. 1, 2026 hanggang Jan. 31, 2027."
-    ],
-    "note": "Walang nakasaad sa report na eligibility rules o interest rate ng MPL; i-check ito sa Pag-IBIG Fund bago mag-apply.",
-    "links": [
-     {
-      "label": "Philstar report",
-      "url": "https://philstar.com/headlines/2026/12/12/2576256/pag-ibig-multi-purpose-loan-benefits-over-3-million-members"
-     }
-    ]
-   },
-   "when": [
-    {
-     "date": "2026-12-14",
-     "what": "Pag-IBIG 'Loan to Win!' raffle draw (MPL loans approved noong Nobyembre)",
-     "type": "Event"
-    },
-    {
-     "date": "2027-01-31",
-     "what": "Huling araw ng approval para sa ikalawang Pag-IBIG MPL raffle",
-     "type": "Deadline"
-    },
-    {
-     "date": "2027-02-14",
-     "what": "Ikalawang Pag-IBIG MPL raffle draw",
-     "type": "Event"
-    }
-   ],
-   "slug": "pag-ibig-mpl-may-raffle-hanggang-50-000-draw-s140",
-   "added": "2026-12-12T07:57:48+08:00",
    "bg": "benefits"
   }
  ]
