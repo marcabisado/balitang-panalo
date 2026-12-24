@@ -1,3 +1,4 @@
+/* (c) 2026 Balitang Panalo. All rights reserved. https://balita.dunong.org/tungkol.html#copyright */
 (function(){
   'use strict';
   var root=document.documentElement, SITE=root.hasAttribute('data-site');

@@ -100,7 +100,7 @@ def footer():
             '<li><a href="/board-exam-results/">Board exam results</a></li><li><a href="/let-reviewer/">LET reviewer</a></li><li><a href="/#saved">Saved stories</a></li></ul></div>'
             '<div><h2>Tungkol</h2><ul><li><a href="/tungkol.html">Tungkol sa amin at pamantayan</a></li><li><a href="/tungkol.html#pagwawasto">May mali? Ipaalam sa amin</a></li>'
             '<li><a href="/sundan/">Sundan kami</a></li><li><a href="/privacy.html">Privacy policy</a></li></ul></div>'
-            '</div><p class="bp-fine">Bagong sulat ang summaries; ang buong kuwento ay nasa source. Ang saved stories ay nasa device mo lang.</p>'
+            '</div><p class="bp-fine">Bagong sulat ang summaries; ang buong kuwento ay nasa source. Ang saved stories ay nasa device mo lang. © 2026 Balitang Panalo. <a href="/tungkol.html#copyright" style="color:inherit;text-decoration:underline">Copyright at paggamit</a></p>'
             f'</footer>{SAVED_JS}<!-- /bp-footer -->')
 
 
