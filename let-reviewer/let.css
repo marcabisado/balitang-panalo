@@ -272,6 +272,8 @@
 .let{font-size:17px;line-height:1.62}
 main.let{padding-top:26px;margin:0 auto}
 .let .share a{color:#fff}
+.let .rep{font-size:.88rem;font-weight:500;color:var(--muted)}
+.let dialog.report .acts{display:grid;gap:8px;margin:16px 0 10px}.let dialog.report .mkbtn{text-align:center;margin:0}.let dialog.report .rq{font-weight:600;margin-bottom:8px}.let dialog.report .src{text-align:center;overflow-wrap:anywhere}
 .let a:not([class]){color:inherit}
 .let-bar{background:#0d2649;color:#fff;padding:8px max(4vw,14px)}
 .let-bar .mast-top,.let-bar #menu{max-width:1240px;margin:0 auto}

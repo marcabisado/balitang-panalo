@@ -109,6 +109,29 @@
   // ---- Practice sets
   var ITEMS=json('items')||{};
   function isFil(node){return !!node.closest('[lang="fil"]')}
+
+  // ---- Report an error: only where the page's footer has the #report link, which also holds where reports go
+  var rep=$('report');
+  function report(fil,label,it){
+    var T=fil?{h:'Mag-ulat ng mali',p:'Isulat kung ano ang mali at, kung mayroon, ang source ng tamang sagot. Nakalagay na sa email ang page at ang aytem.',mail:'Mag-email',copy:'Kopyahin ang detalye',copied:'Nakopya na',fb:'I-message kami sa Facebook',no:'Isara',what:'Ano ang mali: ',src:'Source ng tamang sagot (kung mayroon): '}
+      :{h:'Report an error',p:'Tell us what is wrong and, if you have one, the source of the right answer. The email already names this page'+(it?' and question.':'.'),mail:'Send by email',copy:'Copy the details',copied:'Copied',fb:'Message us on Facebook',no:'Close',what:'What is wrong: ',src:'Source of the right answer (if you have one): '};
+    var url=document.querySelector('link[rel="canonical"]').href, q=it?(it.q.length>400?it.q.slice(0,400)+'…':it.q):'';
+    var text='Page: '+url+'\n'+(it?(label+': '+q+'\n'+(fil?'Nakasulat na sagot: ':'Answer shown: ')+it.o[it.a]+'\n'):'')+'\n';
+    var body=text+T.what+'\n\n'+T.src+'\n';
+    var d=el('dialog','report'), h=el('h2',null,T.h), acts=el('div','acts'); h.id='rep-t';d.setAttribute('aria-labelledby','rep-t');
+    d.appendChild(h);if(it)d.appendChild(el('p','rq',label+': '+(q.length>140?q.slice(0,140)+'…':q)));d.appendChild(el('p',null,T.p));
+    var m=el('a','mkbtn',T.mail);m.href='mailto:'+rep.dataset.mail+'?subject='+encodeURIComponent('LET reviewer: '+(it?label+', ':'')+document.querySelector('h1').textContent)+'&body='+encodeURIComponent(body.replace(/\n/g,'\r\n'));
+    var c=btn('mkbtn alt',T.copy,function(){
+      var a=el('textarea');a.value=body;d.appendChild(a);a.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();
+      if(!ok&&navigator.clipboard)navigator.clipboard.writeText(body);c.textContent=T.copied});
+    var f=el('a','mkbtn alt',T.fb);f.href=rep.dataset.fb;f.target='_blank';f.rel='noopener';
+    acts.appendChild(m);acts.appendChild(c);acts.appendChild(f);acts.appendChild(btn('mkbtn alt',T.no,function(){d.close()}));d.appendChild(acts);
+    d.appendChild(el('p','src',rep.dataset.mail));
+    d.addEventListener('close',function(){d.remove()});
+    ($('main')||document.body).appendChild(d);if(d.showModal)d.showModal();else d.setAttribute('open','');
+  }
+  function repBtn(fil,label,it){return btn('linkbtn rep',fil?'Mag-ulat ng mali':'Report an error',function(){report(fil,label,it)})}
+  if(rep)rep.addEventListener('click',function(e){e.preventDefault();report(!!document.querySelector('.view[lang="fil"]'))});
   all('.set').forEach(function(box){
     var list=ITEMS[box.dataset.set]||[], fil=isFil(box);
     if(!list.length)return;
@@ -139,7 +162,7 @@
         d.appendChild(el('summary',null,fil?'Paliwanag':'Explanation'));
         var p=el('p');p.appendChild(el('b',null,(fil?'Sagot: ':'Answer: ')+it.o[it.a]+(/[.?!]$/.test(it.o[it.a])?' ':'. ')));p.appendChild(document.createTextNode(it.x));
         if(it.t)p.appendChild(el('i',null,it.t));
-        d.appendChild(p);q.appendChild(d);box.appendChild(q);
+        d.appendChild(p);if(rep)d.appendChild(repBtn(fil,(fil?'Aytem ':'Item ')+(n+1),it));q.appendChild(d);box.appendChild(q);
       });
       upd();box.appendChild(bar);
     }
@@ -256,7 +279,7 @@
           var p=el('p');p.appendChild(el('b',null,(n+1)+'. '));p.appendChild(document.createTextNode(it.q));d.appendChild(p);
           if(!ok)d.appendChild(el('p','yours',L.yours+(i in ans?it.o[ans[i]]:L.none)));
           d.appendChild(el('p','key',(ok?L.correct:L.ans)+it.o[it.a]));
-          d.appendChild(el('p',null,it.x));box.appendChild(d)});
+          d.appendChild(el('p',null,it.x));if(rep)d.appendChild(repBtn(L===FI,L.item+' '+(n+1)+' ('+name(it.c)+')',it));box.appendChild(d)});
       };
       if(!miss.length)res.appendChild(el('p',null,L.perfect));
       else if(miss.length<sel.length){
