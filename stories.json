@@ -1,21 +1,333 @@
 {
- "updated": "2026-12-24T13:30:00+08:00",
+ "updated": "2026-12-25T08:20:00+08:00",
  "weekly": {
   "label": "Dec 21–27, 2026",
   "top": [
    "s259",
    "s249",
+   "s271",
    "s237",
    "s235",
    "s230",
    "s260",
    "s229",
    "s250",
-   "s262",
    "s251"
   ]
  },
  "stories": [
+  {
+   "id": "s277",
+   "date": "2026-12-25",
+   "category": "Infrastructure",
+   "sourceType": "news",
+   "source": "Philstar",
+   "region": "Manila",
+   "title": "LRT-2 West Extension hanggang Pier 4, inaprubahan ng PPA ang ruta",
+   "summary": "Nakakuha ang LRTA ng letter of no objection mula sa Philippine Ports Authority para sa ruta ng LRT-2 West Extension hanggang Pier 4 ng Port of Manila. May 3.02 km na riles mula Recto at bagong stations sa Tutuban, Divisoria at Pier 4, ang magiging unang railway na konektado sa pantalan.",
+   "url": "https://www.philstar.com/business/2026/12/25/2578935/ppa-oks-lrt-2-manila-port-line",
+   "slug": "lrt-2-west-extension-hanggang-pier-4-inaprubahan-ng-s277",
+   "added": "2026-12-25T07:58:15+08:00",
+   "bg": "infrastructure"
+  },
+  {
+   "id": "s278",
+   "date": "2026-12-25",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "region": "Iloilo City",
+   "title": "Iloilo City Batang Pinoy medalists: ₱2,000–₱5,000 bago mag-New Year",
+   "summary": "Bibigyan ng Iloilo City ng cash incentives ang mga atleta nito sa 2026 Batang Pinoy na humakot ng 70 medals (15 gold, 21 silver, 34 bronze): ₱5,000 sa gold, ₱3,000 sa silver at ₱2,000 sa bronze. Inaayos na ang papeles para mailabas bago matapos ang taon.",
+   "url": "https://tribune.net.ph/2026/12/24/batang-pinoy-winners-to-get-yuletide-windfall",
+   "slug": "iloilo-city-batang-pinoy-medalists-2-0005-000-bago-s278",
+   "added": "2026-12-25T07:58:15+08:00",
+   "bg": "sports"
+  },
+  {
+   "id": "s271",
+   "date": "2026-12-24",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "GMA News",
+   "title": "₱20 na bigas: walang bentahan ngayong Pasko, Dec. 25",
+   "summary": "Walang bentahan ng ₱20 kada kilong bigas ng 'Benteng Bigas, Meron Na!' sa araw ng Pasko, Dec. 25. Babalik ang bentahan sa susunod na operating day; para ito sa seniors, PWDs, solo parents, minimum wage earners, public transport workers, indigents at registered farmers at fisherfolk.",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013605/no-sale-of-p20-kilo-rice-on-istmas-day-2026/story/",
+   "when": [
+    {
+     "date": "2026-12-25",
+     "what": "Walang bentahan ng ₱20 na bigas ngayong Pasko",
+     "type": "Paalala"
+    }
+   ],
+   "howto": {
+    "steps": [
+     "Para sa seniors, PWDs, solo parents, minimum wage earners, public transport workers, indigents at registered farmers at fisherfolk.",
+     "Walang bentahan sa Dec. 25, Pasko; bumalik sa susunod na operating day ng outlet.",
+     "Galing sa NFA ang bigas at idinadaan sa Food Terminal Inc. (FTI)."
+    ],
+    "note": "Hindi sinabi sa report ang eksaktong petsa ng pagbabalik ng bentahan; alamin sa pinakamalapit na Benteng Bigas outlet.",
+    "links": [
+     {
+      "label": "GMA News report",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1013605/no-sale-of-p20-kilo-rice-on-istmas-day-2026/story/"
+     }
+    ]
+   },
+   "reel": {
+    "hook": "Bibili ka ba ng ₱20 na bigas ngayong Pasko?",
+    "beats": [
+     [
+      "Bukas ba ngayon?",
+      "Hindi. Walang bentahan ngayong Dec. 25, Pasko."
+     ],
+     [
+      "Kailan babalik?",
+      "Sa susunod na operating day ng outlet"
+     ],
+     [
+      "Sino ang pwedeng bumili?",
+      "Seniors, PWDs, solo parents, minimum wage earners at iba pa"
+     ],
+     [
+      "Magkano?",
+      "₱20 kada kilo, galing sa NFA"
+     ]
+    ]
+   },
+   "slug": "20-na-bigas-walang-bentahan-ngayong-pasko-dec-25-s271",
+   "added": "2026-12-25T07:58:15+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s272",
+   "date": "2026-12-24",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "PNA",
+   "title": "DOH: mag-donate ng dugo kahit holidays; 673 ang naghihintay ng organ",
+   "summary": "Hinikayat ng DOH ang publiko na mag-donate ng dugo at magparehistro bilang organ donor, dahil karaniwang bumababa ang blood supply tuwing holidays. Nasa 673 pasyente ang nasa national organ waiting list hanggang Nobyembre, karamihan naghihintay ng kidney.",
+   "url": "https://www.pna.gov.ph/article/doh-calls-for-year-round-blood-organ-donations",
+   "howto": {
+    "steps": [
+     "Pwedeng mag-donate ng dugo ang healthy na 18 taong gulang pataas at may timbang na 50 kg o higit pa.",
+     "Mag-donate sa Philippine Blood Center, DOH blood service facilities, Philippine Red Cross chapters o hospital blood banks.",
+     "Para maging organ o tissue donor: makipag-ugnayan sa Philippine Network for Organ Sharing (PhilNOS), sa Lifeline PHL sa Facebook, o sa coordinator ng 49 DOH-accredited transplant facilities."
+    ],
+    "note": "Tanungin ang blood center tungkol sa schedule nila ngayong holidays bago pumunta.",
+    "links": [
+     {
+      "label": "PNA report",
+      "url": "https://www.pna.gov.ph/article/doh-calls-for-year-round-blood-organ-donations"
+     }
+    ]
+   },
+   "slug": "doh-mag-donate-ng-dugo-kahit-holidays-673-ang-s272",
+   "added": "2026-12-25T07:58:15+08:00",
+   "bg": "holiday"
+  },
+  {
+   "id": "s273",
+   "date": "2026-12-24",
+   "category": "Benefits",
+   "sourceType": "gov",
+   "source": "PIA Ilocos Norte",
+   "region": "Ilocos Norte",
+   "title": "Ilocos Norte farmers: libreng manok, kambing at baboy sa AgriKaDito",
+   "summary": "Hinikayat ng Provincial Veterinary Office ng Ilocos Norte ang farmers na mag-request ng tulong sa AgriKaDito: baboy, kambing at free-range na manok para sa individuals, at baka at makinarya para sa farmer associations. Bukas buong taon ang applications, at sa Jan. 5, 2027 ang susunod na distribution.",
+   "url": "https://pia.gov.ph/news/ilocos-norte-vet-urges-farmers-to-claim-aid-as-agri-assistance-reaches-p25m/",
+   "when": [
+    {
+     "date": "2027-01-05",
+     "what": "AgriKaDito distribution sa Ilocos Norte: baka, poultry cages, manok, hog feeds",
+     "type": "Benefits"
+    }
+   ],
+   "howto": {
+    "steps": [
+     "Individual farmers: pwedeng mag-request ng baboy, kambing at free-range na manok. Farmer associations: baka at makinarya.",
+     "Kailangan ng RSBSA registration para sa baboy at kambing; hindi kailangan para sa free-range na manok.",
+     "Pumunta sa Provincial Veterinary Office sa office hours, o tumawag o mag-text sa AgriKaDito hotlines: 0916-441-9914, 0945-179-2610, 0936-350-6350.",
+     "Bukas buong taon ang applications; walang deadline."
+    ],
+    "note": "Iba-iba ang qualifications depende sa item; itanong sa PVO o sa hotlines.",
+    "links": [
+     {
+      "label": "PIA report",
+      "url": "https://pia.gov.ph/news/ilocos-norte-vet-urges-farmers-to-claim-aid-as-agri-assistance-reaches-p25m/"
+     }
+    ]
+   },
+   "slug": "ilocos-norte-farmers-libreng-manok-kambing-at-baboy-sa-s273",
+   "added": "2026-12-25T07:58:15+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s274",
+   "date": "2026-12-24",
+   "category": "Jobs & Economy",
+   "sourceType": "gov",
+   "source": "PIA Eastern Visayas",
+   "region": "Leyte",
+   "title": "TUPAD KaHanap sa Leyte: hanggang 90 araw na trabaho sa MSMEs",
+   "summary": "Sa ₱11.6-M na TUPAD KaHanap ng DOLE-8, may hanggang 90 araw ng may-bayad na trabaho, mentoring at skills training sa partner MSMEs ang unemployed at disadvantaged workers, sa prevailing regional minimum wage. Target ang 776 workers; 309 na ang sakop ng kasunduan sa 51 employers sa Ormoc at Northern Leyte.",
+   "url": "https://pia.gov.ph/news/p11-6-m-tupad-kahanap-drive-provides-work-opportunities-for-776-workers-in-e-visayas/",
+   "guide": "tupad",
+   "howto": {
+    "steps": [
+     "Para sa unemployed at disadvantaged workers sa Eastern Visayas.",
+     "Trabaho sa partner MSMEs na may documented vacancies, hanggang 90 araw, may mentoring at skills development.",
+     "Sahod: prevailing regional minimum wage."
+    ],
+    "note": "Walang sign-up steps sa report; magtanong sa DOLE Regional Office 8 o sa DOLE field office sa inyong lugar.",
+    "links": [
+     {
+      "label": "PIA report",
+      "url": "https://pia.gov.ph/news/p11-6-m-tupad-kahanap-drive-provides-work-opportunities-for-776-workers-in-e-visayas/"
+     }
+    ]
+   },
+   "slug": "tupad-kahanap-sa-leyte-hanggang-90-araw-na-trabaho-s274",
+   "added": "2026-12-25T07:58:15+08:00",
+   "bg": "jobs",
+   "reel": {
+    "hook": "Walang trabaho ka ba sa Leyte o Eastern Visayas?",
+    "beats": [
+     [
+      "Ano ito?",
+      "TUPAD KaHanap ng DOLE-8: trabaho sa partner MSMEs"
+     ],
+     [
+      "Gaano katagal at magkano?",
+      "Hanggang 90 araw, sa regional minimum wage"
+     ],
+     [
+      "Sino ang pwede?",
+      "Unemployed at disadvantaged workers"
+     ],
+     [
+      "Saan magtatanong?",
+      "Sa DOLE Regional Office 8 o DOLE field office"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s275",
+   "date": "2026-12-24",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Manila Bulletin",
+   "region": "Pasig",
+   "title": "Pasig Pamaskong Handog: hinahatid sa bahay, may PasigPass QR",
+   "summary": "House-to-house ang pamamahagi ng Pamaskong Handog food packs sa Pasig, na nagkakahalaga ng mga ₱600 hanggang ₱700. Isang pack kada pamilya na may verified na PasigPass QR code, at hindi mawawala ang allocation ng wala sa bahay.",
+   "url": "https://mb.com.ph/2026/12/24/pasig-residents-laud-door-to-door-distribution-of-pamaskong-handog",
+   "howto": {
+    "steps": [
+     "Ihanda ang verified na PasigPass QR code: isang pack kada pamilya, kaya tatlong QR code kung tatlong pamilya sa isang bahay.",
+     "Hintayin ang distribution team sa bahay; kung wala kayo, mag-iiwan sila ng form na may instructions kung paano kunin.",
+     "Sa condominium: may hiwalay na schedule, kasama ang condo administrator."
+    ],
+    "note": "Walang eksaktong schedule sa report; abangan ang anunsiyo ng Pasig City government at ng inyong barangay.",
+    "links": [
+     {
+      "label": "Manila Bulletin report",
+      "url": "https://mb.com.ph/2026/12/24/pasig-residents-laud-door-to-door-distribution-of-pamaskong-handog"
+     }
+    ]
+   },
+   "slug": "pasig-pamaskong-handog-hinahatid-sa-bahay-may-pasigpass-qr-s275",
+   "added": "2026-12-25T07:58:15+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s276",
+   "date": "2026-12-24",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Inquirer",
+   "region": "Makati",
+   "title": "Makati: sarado ang Ayala, Makati at Paseo de Roxas Ave., Dec. 27–30",
+   "summary": "Isasara sa traffic ang Ayala Avenue, Makati Avenue at Paseo de Roxas Avenue simula 12:01 AM ng Dec. 27 para sa stage ng New Year countdown, ayon sa Makati LGU. Asahan ang stop-and-go na traffic sa Makati CBD hanggang Dec. 30, at may rerouting para sa jeep, bus at P2P.",
+   "url": "https://newsinfo.inquirer.net/2362971/makati-govt-announces-road-closures-from-dec-27-to-30-for-new-year-preps",
+   "when": [
+    {
+     "date": "2026-12-27",
+     "end": "2026-12-30",
+     "what": "Road closures sa Ayala, Makati at Paseo de Roxas Ave.",
+     "type": "Paalala"
+    }
+   ],
+   "howto": {
+    "steps": [
+     "Iwasan ang Ayala Avenue, Makati Avenue at Paseo de Roxas Avenue mula 12:01 AM ng Dec. 27 hanggang Dec. 30.",
+     "Huwag mag-park sa apektadong kalsada at sundin ang traffic personnel.",
+     "Maglaan ng dagdag na oras sa biyahe; may rerouting ang Pateros-Ayala jeep, bus at P2P."
+    ],
+    "note": "Nasa report ang detalyadong detours; tingnan din ang traffic advisory ng Makati City government.",
+    "links": [
+     {
+      "label": "Inquirer report",
+      "url": "https://newsinfo.inquirer.net/2362971/makati-govt-announces-road-closures-from-dec-27-to-30-for-new-year-preps"
+     }
+    ]
+   },
+   "slug": "makati-sarado-ang-ayala-makati-at-paseo-de-roxas-s276",
+   "added": "2026-12-25T07:58:15+08:00",
+   "bg": "festival",
+   "reel": {
+    "hook": "Dadaan ka ba sa Makati bago mag-New Year?",
+    "beats": [
+     [
+      "Anong kalsada ang sarado?",
+      "Ayala Avenue, Makati Avenue at Paseo de Roxas Avenue"
+     ],
+     [
+      "Kailan?",
+      "Simula 12:01 AM ng Dec. 27 hanggang Dec. 30"
+     ],
+     [
+      "Bakit?",
+      "Itatayo ang stage para sa New Year countdown"
+     ],
+     [
+      "Ano ang gagawin?",
+      "Maglaan ng dagdag na oras at huwag mag-park sa apektadong kalsada"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s279",
+   "date": "2026-12-24",
+   "category": "Inspiring",
+   "sourceType": "gov",
+   "source": "PIA",
+   "region": "Bohol",
+   "title": "Shared garden sa Getafe, Bohol, nagpapakain sa mga pamilya kahit El Niño",
+   "summary": "Sa gitna ng El Niño, isang shared garden sa Barangay Sto. Niño, Getafe ang nagbibigay ng kalabasa, talong, okra at upo sa mga pamilya, kaya hindi na nila kailangang bumili sa palengke. Bahagi ito ng Project LAWA at BINHI ng DSWD, na may 20 araw na cash-for-work; may balak pa silang magbukas ng bagong site.",
+   "url": "https://pia.gov.ph/news/how-a-shared-garden-helped-feed-getafe-families/",
+   "reel": {
+    "hook": "Paano nakakakain nang sariwa ang isang barangay kahit El Niño?",
+    "beats": [
+     [
+      "Ano ang nangyari?",
+      "Nagtanim nang sama-sama ang residents sa isang shared garden sa Getafe, Bohol"
+     ],
+     [
+      "Ano ang tanim?",
+      "Kalabasa, talong, okra at upo, mula sa seedlings sa recycled cups"
+     ],
+     [
+      "Bakit panalo?",
+      "Hindi na sila bumibili ng gulay, at may bagong site pa silang bubuksan"
+     ]
+    ]
+   },
+   "slug": "shared-garden-sa-getafe-bohol-nagpapakain-sa-mga-pamilya-s279",
+   "added": "2026-12-25T07:58:15+08:00",
+   "bg": "inspiring"
+  },
   {
    "id": "s268",
    "date": "2026-12-24",
@@ -2893,277 +3205,6 @@
    "slug": "11-anyos-na-taga-laguna-unang-gold-ng-batang-s165",
    "added": "2026-12-14T08:03:33+08:00",
    "bg": "sports"
-  },
-  {
-   "id": "s157",
-   "date": "2026-12-13",
-   "category": "Benefits",
-   "sourceType": "news",
-   "source": "Manila Bulletin",
-   "title": "Christmas food boxes ng Maynila, para sa 750,000+ pamilya",
-   "summary": "Tuloy ang pamimigay ng Manila City ng Christmas food boxes sa mahigit 750,000 pamilya sa 896 barangay, na nagsimula noong Dec. 9. Nitong Dec. 13, 24,853 pamilya sa Barangay 20 at 275 sa Parola, Tondo ang nakatanggap, at nagsimula na rin ang Pamaskong Handog para sa senior citizens.",
-   "url": "https://mb.com.ph/2026/12/13/thousands-of-manila-families-receive-christmas-food-boxes-in-tondo",
-   "region": "Manila",
-   "slug": "christmas-food-boxes-ng-maynila-para-sa-750-000-s157",
-   "added": "2026-12-13T12:55:50+08:00",
-   "bg": "benefits"
-  },
-  {
-   "id": "s158",
-   "date": "2026-12-13",
-   "category": "Infrastructure",
-   "sourceType": "news",
-   "source": "GMA News",
-   "title": "Emergency cabinets na sa 15 EDSA Busway stations",
-   "summary": "Naglagay ang DOTr ng emergency at safety equipment sa 15 EDSA Busway stations, mula Monumento hanggang Roxas Boulevard: spine board, emergency go-bags, loud hailer, at wheelchair sa stations na may man-lift. May dagdag na sets din sa Kaingin, Monte de Piedad, Magallanes, Tramo at PITX.",
-   "url": "https://www.gmanetwork.com/news/topstories/metro/1012469/emergency-equipment-deployed-in-15-edsa-busway-stations/story/",
-   "region": "Metro Manila",
-   "slug": "emergency-cabinets-na-sa-15-edsa-busway-stations-s158",
-   "added": "2026-12-13T12:55:50+08:00",
-   "bg": "infrastructure"
-  },
-  {
-   "id": "s151",
-   "date": "2026-12-12",
-   "category": "Health",
-   "sourceType": "news",
-   "source": "GMA News",
-   "title": "PhilHealth: mas malaking coverage sa heart attack, hanggang ₱523,853",
-   "summary": "Pinalawak ng PhilHealth ang benefits para sa heart attack, mula emergency transport hanggang cardiac rehab. Hanggang ₱523,853 ang package para sa angioplasty (PCI), at sakop ang lahat ng Pilipino sa ilalim ng Universal Health Care.",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1012450/philhealth-expands-benefits-for-heart-attack-care/story/",
-   "howto": {
-    "steps": [
-     "Sakop ang lahat ng Pilipino ayon sa PhilHealth, kahit hindi updated ang contributions; seniors at may missed premiums, puwede pa rin.",
-     "Kailangan ng PhilHealth Identification Number (PIN). Mag-register sa local PhilHealth office o sa eGovPH app kung wala pa.",
-     "Packages: emergency transport hanggang ₱21,900; fibrinolysis hanggang ₱133,500; angioplasty (PCI) ₱523,853; cardiac rehab hanggang ₱66,140."
-    ],
-    "note": "Walang nakasaad na petsa kung kailan epektibo ang bagong packages; itanong sa PhilHealth desk ng ospital o sa hotline (02) 866-225-88.",
-    "links": [
-     {
-      "label": "GMA News report",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1012450/philhealth-expands-benefits-for-heart-attack-care/story/"
-     }
-    ]
-   },
-   "slug": "philhealth-mas-malaking-coverage-sa-heart-attack-hanggang-523-s151",
-   "added": "2026-12-13T07:58:25+08:00",
-   "bg": "health"
-  },
-  {
-   "id": "s152",
-   "date": "2026-12-12",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "Bombo Radyo Dagupan",
-   "title": "Dagdag-sahod sa Ilocos Region: ₱545 na ang minimum simula Dec. 14",
-   "summary": "Epektibo sa Dec. 14 ang bagong wage order sa Ilocos Region: ₱40 na dagdag para sa malalaking establishments (₱505 to ₱545 kada araw) at ₱35 para sa micro at small enterprises, hatiin sa dalawang bigay.",
-   "url": "https://dagupan.bomboradyo.com/umento-sa-sahod-sa-ilocos-region-na-ipapatupad-sa-december-14-sinuportahan-ng-mga-negosyante/",
-   "region": "Ilocos Region",
-   "howto": {
-    "steps": [
-     "Malalaking establishments sa Ilocos Region: mula ₱505, ₱545 na ang minimum daily wage simula Dec. 14.",
-     "Micro at small enterprises (wala pang 10 empleyado): mula ₱480, ₱515 na; ₱25 sa unang bigay at ₱10 sa May 20.",
-     "Kasambahay sa Region 1: mula ₱6,700, ₱7,150 na kada buwan, ayon sa DOLE noong Nov. 26.",
-     "Cagayan Valley: ₱30 hanggang ₱40 ang dagdag kada araw (dalawang bigay) at ₱7,000 na ang kasambahay, epektibo sa Dec. 16 ayon sa DOLE."
-    ],
-    "note": "Kung hindi pa naibibigay ng employer ang dagdag-sahod, magtanong sa DOLE regional office o sa Regional Wage Board (RTWPB).",
-    "links": [
-     {
-      "label": "Bombo Radyo Dagupan report",
-      "url": "https://dagupan.bomboradyo.com/umento-sa-sahod-sa-ilocos-region-na-ipapatupad-sa-december-14-sinuportahan-ng-mga-negosyante/"
-     },
-     {
-      "label": "Bombo Radyo Tuguegarao: Region 1 at 2",
-      "url": "https://tuguegarao.bomboradyo.com/dagdag-sahod-sa-mga-manggagawa-sa-region-1-at-2-inanunsyo-ng-dole/"
-     }
-    ]
-   },
-   "when": [
-    {
-     "date": "2026-12-14",
-     "what": "Dagdag-sahod sa Ilocos Region, epektibo na (₱545 minimum)",
-     "type": "Benefits"
-    },
-    {
-     "date": "2026-12-16",
-     "what": "Dagdag-sahod sa Cagayan Valley, epektibo na",
-     "type": "Benefits"
-    },
-    {
-     "date": "2027-05-20",
-     "what": "₱10 na 2nd tranche para sa micro at small enterprises sa Ilocos",
-     "type": "Benefits"
-    }
-   ],
-   "slug": "dagdag-sahod-sa-ilocos-region-545-na-ang-minimum-s152",
-   "added": "2026-12-13T07:58:25+08:00",
-   "bg": "jobs"
-  },
-  {
-   "id": "s153",
-   "date": "2026-12-11",
-   "category": "Community",
-   "sourceType": "news",
-   "source": "Manila Bulletin",
-   "title": "Walang Gutom Kitchen ng DSWD, bukas buong Disyembre",
-   "summary": "Tuloy ang libreng pagkain sa Walang Gutom Kitchen ng DSWD buong Disyembre. Inaanyayahan ang restaurants na i-donate ang ligtas at hindi nagalaw na surplus food, at puwedeng mag-volunteer ang kahit sino.",
-   "url": "https://mb.com.ph/2026/12/11/dswd-seeks-food-donors-volunteers-to-help-feed-hungry-filipinos-this-christmas",
-   "howto": {
-    "steps": [
-     "Bukas buong Disyembre ang Walang Gutom Kitchen ng DSWD para sa libreng pagkain.",
-     "Restaurants at food establishments: puwedeng mag-donate ng ligtas at hindi nagalaw na surplus food; tumawag sa 09472646975.",
-     "Gustong tumulong? Mag-register bilang volunteer sa online form ng DSWD."
-    ],
-    "note": "Hindi nakalista sa report ang mga lokasyon at oras ng kitchen; i-check ang official pages ng DSWD.",
-    "links": [
-     {
-      "label": "Manila Bulletin report",
-      "url": "https://mb.com.ph/2026/12/11/dswd-seeks-food-donors-volunteers-to-help-feed-hungry-filipinos-this-christmas"
-     }
-    ]
-   },
-   "slug": "walang-gutom-kitchen-bukas-buong-disyembre-dswd-naghahanap-ng-s153",
-   "added": "2026-12-13T07:58:25+08:00",
-   "bg": "festival"
-  },
-  {
-   "id": "s154",
-   "date": "2026-12-12",
-   "category": "Sports",
-   "sourceType": "gov",
-   "source": "Philippine News Agency",
-   "title": "NLEX, pasok sa unang PBA Finals vs TNT",
-   "summary": "Unang beses na papasok sa PBA Finals ang NLEX matapos talunin ang Converge, 108-107, sa Governors' Cup semis. Haharapin nila ang defending champion TNT simula Dec. 16 sa PhilSports Arena.",
-   "url": "https://www.pna.gov.ph/article/nlex-slips-past-converge-gains-first-ever-pba-finals-stint",
-   "when": [
-    {
-     "date": "2026-12-16",
-     "what": "PBA Governors' Cup Finals Game 1: NLEX vs TNT, PhilSports Arena",
-     "type": "Event"
-    }
-   ],
-   "slug": "nlex-pasok-sa-unang-pba-finals-game-1-vs-s154",
-   "added": "2026-12-13T07:58:25+08:00",
-   "bg": "sports"
-  },
-  {
-   "id": "s155",
-   "date": "2026-12-12",
-   "category": "Education",
-   "sourceType": "news",
-   "source": "Manila Bulletin",
-   "title": "Bagong classroom sa Albay para sa 100+ estudyante",
-   "summary": "May bagong fully furnished na classroom ang Inang Maharang Elementary School sa Albay, kasama ang laptops at school supplies. Mahigit 100 estudyante ang nagkaklase sa pansamantalang puwesto mula nang tumama ang Bagyong Uwan.",
-   "url": "https://mb.com.ph/2026/12/12/grab-hope-inaugurate-a-new-classroom-in-albay",
-   "region": "Albay",
-   "slug": "bagong-classroom-sa-albay-para-sa-100-estudyanteng-nasalanta-s155",
-   "added": "2026-12-13T07:58:25+08:00",
-   "bg": "education"
-  },
-  {
-   "id": "s156",
-   "date": "2026-12-13",
-   "category": "Community",
-   "sourceType": "news",
-   "source": "The Freeman",
-   "title": "LTO-7, naghatid ng libreng driving course sa Camotes, Cebu",
-   "summary": "Halos 200 aspiring drivers sa Camotes Island ang nakakuha ng libreng Theoretical Driving Course sa caravan ng LTO-7 sa Poro, kasama ang tulong sa student permit at mobile emission testing. Mas maraming malalayong lugar pa ang susunod, ayon sa LTO-7.",
-   "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/13/2576554/lto-7-brings-free-services-camotes",
-   "region": "Camotes, Cebu",
-   "slug": "lto-7-naghatid-ng-libreng-driving-course-sa-camotes-s156",
-   "added": "2026-12-13T07:58:25+08:00",
-   "bg": "festival"
-  },
-  {
-   "id": "s148",
-   "date": "2026-12-12",
-   "category": "Benefits",
-   "sourceType": "news",
-   "source": "GMA News",
-   "title": "12 araw ng libreng sakay sa MRT-3, LRT-1 at LRT-2, Dec. 14–25",
-   "summary": "May '12 Days of Christmas' free rides ang DOTr sa MRT-3, LRT-1 at LRT-2 mula Dec. 14 hanggang Dec. 25, 2026. Iba-ibang sector ang libre kada araw, mula seniors sa Dec. 14 hanggang lahat ng commuters sa Pasko.",
-   "url": "https://www.gmanetwork.com/news/topstories/metro/1012400/dotr-offers-12-days-of-free-train-rides-in-time-for-holidays/story/",
-   "region": "Metro Manila",
-   "howto": {
-    "steps": [
-     "Alamin kung anong araw ang para sa sector ninyo: Dec. 14 seniors, Dec. 15 students, Dec. 16 teachers at health workers, Dec. 17 PWDs at lalaking pasahero, Dec. 18 government employees.",
-     "Dec. 19 OFWs at pamilya nila, Dec. 20 pamilya, Dec. 21 babaeng pasahero, Dec. 22 solo parents at LGBTQIA+, Dec. 23 private sector employees at kasambahay.",
-     "Dec. 24 uniformed personnel, veterans at pamilya nila; Dec. 25 libre ang lahat ng commuters.",
-     "Sumakay sa MRT-3, LRT-1 o LRT-2 sa araw ng sector ninyo."
-    ],
-    "note": "Walang nakasaad sa report na oras o ID na kailangan; abangan ang advisory ng DOTr at ng bawat rail line bago sumakay.",
-    "links": [
-     {
-      "label": "GMA News report",
-      "url": "https://www.gmanetwork.com/news/topstories/metro/1012400/dotr-offers-12-days-of-free-train-rides-in-time-for-holidays/story/"
-     }
-    ]
-   },
-   "when": [
-    {
-     "date": "2026-12-14",
-     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: seniors",
-     "type": "Benefits"
-    },
-    {
-     "date": "2026-12-15",
-     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: students",
-     "type": "Benefits"
-    },
-    {
-     "date": "2026-12-16",
-     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: teachers at health workers",
-     "type": "Benefits"
-    },
-    {
-     "date": "2026-12-17",
-     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: PWDs at lalaking pasahero",
-     "type": "Benefits"
-    },
-    {
-     "date": "2026-12-18",
-     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: government employees",
-     "type": "Benefits"
-    },
-    {
-     "date": "2026-12-19",
-     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: OFWs at pamilya nila",
-     "type": "Benefits"
-    },
-    {
-     "date": "2026-12-20",
-     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: pamilya",
-     "type": "Benefits"
-    },
-    {
-     "date": "2026-12-21",
-     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: babaeng pasahero",
-     "type": "Benefits"
-    },
-    {
-     "date": "2026-12-22",
-     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: solo parents at LGBTQIA+",
-     "type": "Benefits"
-    },
-    {
-     "date": "2026-12-23",
-     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: private sector employees at kasambahay",
-     "type": "Benefits"
-    },
-    {
-     "date": "2026-12-24",
-     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: uniformed personnel, veterans at pamilya",
-     "type": "Benefits"
-    },
-    {
-     "date": "2026-12-25",
-     "what": "Libreng sakay sa MRT-3, LRT-1, LRT-2: lahat ng commuters",
-     "type": "Benefits"
-    }
-   ],
-   "slug": "12-araw-ng-libreng-sakay-sa-mrt-3-lrt-s148",
-   "added": "2026-12-12T12:55:58+08:00",
-   "bg": "benefits"
   }
  ]
 }
