@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:20:00+08:00",
+ "updated": "2026-12-25T13:30:00+08:00",
  "weekly": {
   "label": "Dec 21–27, 2026",
   "top": [
@@ -16,6 +16,75 @@
   ]
  },
  "stories": [
+  {
+   "id": "s280",
+   "date": "2026-12-25",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Philstar",
+   "title": "DTI: walang taas-presyo sa sardinas, gatas, noodles hanggang Dec. 31",
+   "summary": "Nangako ang manufacturers ng basic necessities at prime commodities na hindi magtataas ng presyo hanggang Dec. 31, ayon sa DTI. Sa 2027, kailangan muna nila ng clearance mula sa DTI bago magtaas; iaanunsyo ng DTI pagkatapos ng Pasko kung may magbabago sa Jan. 1.",
+   "url": "https://www.philstar.com/headlines/2026/12/25/2579049/dti-no-price-hikes-without-clearance",
+   "when": [
+    {
+     "date": "2026-12-31",
+     "what": "Huling araw ng walang taas-presyo sa basic goods (DTI)",
+     "type": "Paalala"
+    }
+   ],
+   "howto": {
+    "steps": [
+     "Sakop ang sardinas, gatas, kape, tinapay, instant noodles, asin, sabon, bottled water, kandila, corned beef, suka, patis, toyo at batteries.",
+     "Tingnan ang BNPC price guide sa website ng DTI bago mamili.",
+     "Hanapin ang PS (Philippine Standard) mark sa produkto.",
+     "May reklamo sa presyo? Tumawag sa DTI hotline 1-384."
+    ],
+    "note": "Pangako ito ng manufacturers hanggang Dec. 31; hindi pa sinabi ng DTI kung may taas-presyo sa Jan. 1, 2027. Sabi ng DTI, sapat ang supply kaya hindi kailangang mag-panic buying.",
+    "links": [
+     {
+      "label": "Philstar report",
+      "url": "https://www.philstar.com/headlines/2026/12/25/2579049/dti-no-price-hikes-without-clearance"
+     }
+    ]
+   },
+   "reel": {
+    "hook": "Bibili ka ba ng sardinas, gatas o noodles bago mag-New Year?",
+    "beats": [
+     [
+      "Hanggang kailan?",
+      "Walang taas-presyo hanggang Dec. 31, ayon sa DTI"
+     ],
+     [
+      "Anong produkto?",
+      "Sardinas, gatas, kape, tinapay, noodles, sabon at iba pa"
+     ],
+     [
+      "Paano sa 2027?",
+      "Kailangan muna ng DTI clearance bago magtaas"
+     ],
+     [
+      "Saan magrereklamo?",
+      "Sa DTI hotline 1-384"
+     ]
+    ]
+   },
+   "slug": "dti-walang-taas-presyo-sa-sardinas-gatas-noodles-hanggang-s280",
+   "added": "2026-12-25T13:01:24+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s281",
+   "date": "2026-12-24",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "Inquirer",
+   "title": "LPG at kerosene, walang excise tax ulit: tipid ₱36.90 kada 11-kg tangke",
+   "summary": "Sa EO 132, suspendido ulit ang excise tax sa LPG at kerosene, ikatlong beses ngayong 2026. Tipid itong ₱3.30 kada kilo ng LPG (₱36.90 kada 11-kg na tangke) at ₱5.60 kada litro ng kerosene, nang hanggang tatlong buwan o hanggang bumaba sa $80 kada bariles ang average ng Dubai crude.",
+   "url": "https://newsinfo.inquirer.net/2362796/marcos-suspends-lpg-kerosene-excise-taxes-for-3rd-time",
+   "slug": "lpg-at-kerosene-walang-excise-tax-ulit-tipid-36-s281",
+   "added": "2026-12-25T13:01:24+08:00",
+   "bg": "benefits"
+  },
   {
    "id": "s277",
    "date": "2026-12-25",
@@ -3178,33 +3247,6 @@
    "slug": "dole-xi-4-m-livelihood-aid-para-sa-davao-s163",
    "added": "2026-12-14T08:03:33+08:00",
    "bg": "jobs"
-  },
-  {
-   "id": "s164",
-   "date": "2026-12-14",
-   "category": "Sports",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "Hataw Pilipinas, pasok sa Asian Baseball Championship",
-   "summary": "Umabot sa finals ng 15th East Asia Cup ang Philippine men's baseball team matapos walisin ang limang preliminary games, kaya pasok na sila sa 2027 Asian Baseball Championship. Qualifier ito papunta sa 2028 Los Angeles Olympics, kung saan babalik ang baseball.",
-   "url": "https://tribune.net.ph/2026/12/13/hataw-pilipinas-gets-shot-at-olympic-berth",
-   "slug": "hataw-pilipinas-pasok-sa-2027-asian-baseball-championship-s164",
-   "added": "2026-12-14T08:03:33+08:00",
-   "bg": "sports"
-  },
-  {
-   "id": "s165",
-   "date": "2026-12-13",
-   "category": "Sports",
-   "sourceType": "news",
-   "source": "Manila Bulletin",
-   "title": "11-anyos na taga-Laguna, unang gold ng Batang Pinoy 2026",
-   "summary": "Kahit sumakit ang tiyan habang tumatakbo, nanalo ang 11-anyos na si Rich John Abustan ng Laguna sa boys' U12 1,500m (5:02.91) at nakuha ang unang gold ng Batang Pinoy 2026 sa Bacolod. Debut pa lang niya ito sa torneo.",
-   "url": "https://mb.com.ph/2026/12/13/laguna-trackster-overcomes-stomach-ache-to-bag-first-batang-pinoy-gold-gensan-pasig-bets-rule-cycling",
-   "region": "Bacolod City",
-   "slug": "11-anyos-na-taga-laguna-unang-gold-ng-batang-s165",
-   "added": "2026-12-14T08:03:33+08:00",
-   "bg": "sports"
   }
  ]
 }
