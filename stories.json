@@ -1,21 +1,265 @@
 {
- "updated": "2026-12-25T13:30:00+08:00",
+ "updated": "2026-12-26T08:20:00+08:00",
  "weekly": {
   "label": "Dec 21–27, 2026",
   "top": [
    "s259",
-   "s249",
-   "s271",
+   "s282",
+   "s281",
    "s237",
    "s235",
    "s230",
    "s260",
+   "s283",
    "s229",
-   "s250",
-   "s251"
+   "s250"
   ]
  },
  "stories": [
+  {
+   "id": "s283",
+   "date": "2026-12-26",
+   "category": "Jobs & Economy",
+   "sourceType": "gov",
+   "source": "PIA",
+   "title": "TUPAD Sagip-Trabaho: tulong sa sahod para walang layoff sa MSMEs",
+   "summary": "May wage assistance ang DOLE para sa qualified MSMEs na nahihirapan, para hindi na sila magtanggal ng workers. Sakop nito ang itinakdang wage increase nang hanggang 90 araw at hanggang 35 workers kada employer, sa ilalim ng DO 239-E, s. 2026.",
+   "url": "https://pia.gov.ph/news/tupad-sagip-trabaho-provides-wage-assistance-to-msmes-helps-preserve-jobs/",
+   "howto": {
+    "steps": [
+     "Para sa qualified MSMEs na may workers na nanganganib mawalan ng trabaho dahil may problema ang negosyo.",
+     "Maghanda ng Job Preservation and Business Continuity Plan (JPBCP).",
+     "Mag-apply sa pinakamalapit na DOLE Field Office.",
+     "Panatilihin ang assisted workers nang kahit 6 na buwan pagkatapos ng tulong, at sumunod sa minimum wage, labor standards at mandatory contributions."
+    ],
+    "note": "Ayon sa DOLE regional director, ₱20 o ₱30 kada araw ang halimbawang wage increase na sakop, subject sa implementing guidelines. Walang online application o hotline sa report; magtanong sa DOLE Field Office.",
+    "links": [
+     {
+      "label": "PIA report",
+      "url": "https://pia.gov.ph/news/tupad-sagip-trabaho-provides-wage-assistance-to-msmes-helps-preserve-jobs/"
+     }
+    ]
+   },
+   "reel": {
+    "hook": "May negosyo ka at hirap ibigay ang wage hike?",
+    "beats": [
+     [
+      "Ano ang tulong?",
+      "Wage assistance ng DOLE para sa itinakdang wage increase"
+     ],
+     [
+      "Gaano katagal?",
+      "Hanggang 90 araw, hanggang 35 workers kada employer"
+     ],
+     [
+      "Ano ang kailangan?",
+      "Continuity plan, at walang layoff nang 6 na buwan"
+     ],
+     [
+      "Saan mag-apply?",
+      "Sa pinakamalapit na DOLE Field Office"
+     ]
+    ]
+   },
+   "slug": "tupad-sagip-trabaho-tulong-sa-sahod-para-walang-layoff-s283",
+   "added": "2026-12-26T08:04:16+08:00",
+   "bg": "jobs"
+  },
+  {
+   "id": "s282",
+   "date": "2026-12-25",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "title": "PhilHealth GAMOT: ₱20,000 na libreng gamot, magre-reset sa Jan. 1",
+   "summary": "Paalala ng PhilHealth sa eligible members: gamitin ang taunang ₱20,000 na medicine benefit sa ilalim ng GAMOT bago ito mag-reset sa Jan. 1, 2027. Ang gustong lumipat ng YAKAP clinic ay dapat mag-file sa Local Health Insurance Office hanggang sa huling working day ng Disyembre.",
+   "url": "https://tribune.net.ph/2026/12/25/philhealths-p20000-medicine-benefit-resets-on-1-january",
+   "when": [
+    {
+     "date": "2027-01-01",
+     "what": "Magre-reset ang ₱20,000 na GAMOT medicine benefit ng PhilHealth",
+     "type": "Paalala"
+    }
+   ],
+   "howto": {
+    "steps": [
+     "Magpakonsulta sa YAKAP clinic na pinili ninyo at kunin ang reseta para sa kailangang gamot.",
+     "I-claim nang libre ang iniresetang essential medicines sa accredited GAMOT facility, ayon sa program guidelines.",
+     "Gustong lumipat ng YAKAP clinic? Mag-file sa kahit anong PhilHealth Local Health Insurance Office (LHIO) hanggang sa huling working day ng Disyembre 2026."
+    ],
+    "note": "Hindi sinabi ng report kung sino eksakto ang eligible; i-confirm sa philhealth.gov.ph o sa inyong YAKAP clinic.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/25/philhealths-p20000-medicine-benefit-resets-on-1-january"
+     },
+     {
+      "label": "PhilHealth",
+      "url": "https://www.philhealth.gov.ph"
+     }
+    ]
+   },
+   "reel": {
+    "hook": "May PhilHealth YAKAP clinic ka na ba?",
+    "beats": [
+     [
+      "Ano ang benefit?",
+      "Hanggang ₱20,000 na libreng gamot kada taon sa GAMOT"
+     ],
+     [
+      "Kailan magre-reset?",
+      "Sa Jan. 1, 2027"
+     ],
+     [
+      "Paano gamitin?",
+      "Magpareseta sa YAKAP clinic, i-claim sa accredited facility"
+     ],
+     [
+      "Lilipat ng clinic?",
+      "Mag-file sa PhilHealth LHIO bago matapos ang Disyembre"
+     ]
+    ],
+    "claim": {
+     "what": "Hanggang ₱20,000 na libreng gamot (GAMOT)",
+     "who": "Eligible PhilHealth members na may reseta",
+     "until": "Bago mag-reset sa Jan. 1"
+    }
+   },
+   "slug": "philhealth-gamot-20-000-na-libreng-gamot-magre-reset-s282",
+   "added": "2026-12-26T08:04:16+08:00",
+   "bg": "health"
+  },
+  {
+   "id": "s284",
+   "date": "2026-12-25",
+   "category": "Community",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "region": "Parañaque",
+   "title": "Okada Manila: libreng New Year's Eve concert at drone show sa Dec. 31",
+   "summary": "Libre ang concert at drone show sa The Fountain at ang live broadcast at tanaw sa midnight fireworks sa The Garden ng Okada Manila ngayong Dec. 31; bukas ang gates 7 PM. Libre rin ang pasok sa Magical Holiday Village hanggang Jan. 3, 2027.",
+   "url": "https://tribune.net.ph/2026/12/25/okada-manila-welcomes-2027-with-free-concert-drone-show-and-fireworks",
+   "when": [
+    {
+     "date": "2026-12-31",
+     "what": "Libreng NYE concert, drone show at fireworks sa Okada Manila",
+     "type": "Event"
+    }
+   ],
+   "howto": {
+    "steps": [
+     "Libre sa The Fountain: concert nina Carmelle, Kris Lawrence, Nina at Yes, My Love, saka drone show.",
+     "Libre sa The Garden: live broadcast ng concert at tanaw sa midnight fireworks.",
+     "Bukas ang gates 7 PM ng Dec. 31. May bayad ang countdown concert sa Cove Manila (18+) at sa Coral Lounge (21+).",
+     "Libreng pasok din sa Magical Holiday Village sa Crystal Pavilion, 3 PM hanggang 1 AM araw-araw hanggang Jan. 3, 2027."
+    ],
+    "note": "Walang detalye sa parking o registration sa report; tingnan ang website ng Okada Manila bago pumunta.",
+    "links": [
+     {
+      "label": "Daily Tribune report",
+      "url": "https://tribune.net.ph/2026/12/25/okada-manila-welcomes-2027-with-free-concert-drone-show-and-fireworks"
+     },
+     {
+      "label": "Okada Manila: Lights Up 2027",
+      "url": "https://www.okadamanila.com/deals/lights-up-2027/"
+     }
+    ]
+   },
+   "slug": "okada-manila-libreng-new-year-s-eve-concert-at-s284",
+   "added": "2026-12-26T08:04:16+08:00",
+   "bg": "festival"
+  },
+  {
+   "id": "s286",
+   "date": "2026-12-25",
+   "category": "Sports",
+   "sourceType": "news",
+   "source": "Daily Tribune",
+   "region": "Puerto Princesa",
+   "title": "Puerto Princesa Batang Pinoy medalists: hanggang ₱50,000 kada gold",
+   "summary": "19 medals (4 gold, 4 silver, 11 bronze) ang naiuwi ng Puerto Princesa athletes mula sa Batang Pinoy 2026 sa Bacolod. Sa City Ordinance No. 1207, ₱50,000 ang bawat individual gold, ₱30,000 ang silver at ₱20,000 ang bronze, may dagdag pa para sa multiple medalists, team events at coaches.",
+   "url": "https://tribune.net.ph/2026/12/24/puerto-princesa-pinarangalan-batang-pinoy-medalists",
+   "slug": "puerto-princesa-batang-pinoy-medalists-hanggang-50-000-kada-s286",
+   "added": "2026-12-26T08:04:16+08:00",
+   "bg": "sports"
+  },
+  {
+   "id": "s287",
+   "date": "2026-12-25",
+   "category": "Inspiring",
+   "sourceType": "gov",
+   "source": "PNA",
+   "region": "Ilocos Norte",
+   "title": "Banana chips mula ₱500 na puhunan sa Ilocos Norte, nasa malls na",
+   "summary": "Noong 2008, ₱500 lang ang puhunan nina Suerte Mia at Nelson Soriano ng Banna, Ilocos Norte sa pagbebenta ng banana chips sa malapit na school. Ngayon, multimillion-peso na ang Lucky Theo's Food Products, may camote, taro chips at cornick sa malls at airport shops, sa tulong ng MMSU, DOST at DTI.",
+   "url": "https://www.pna.gov.ph/article/from-p500-capital-to-multimillion-peso-ilokano-snack-enterprise",
+   "reel": {
+    "hook": "Kaya bang magsimula ng negosyo sa ₱500 lang?",
+    "beats": [
+     [
+      "Sino sila?",
+      "Mag-asawang Suerte Mia at Nelson Soriano ng Banna, Ilocos Norte"
+     ],
+     [
+      "Paano nagsimula?",
+      "Banana chips noong 2008, benta sa malapit na school"
+     ],
+     [
+      "Sino ang tumulong?",
+      "MMSU, DOST at DTI"
+     ],
+     [
+      "Nasaan na sila ngayon?",
+      "Multimillion na negosyo, nasa malls at airport shops sa buong bansa"
+     ]
+    ]
+   },
+   "slug": "banana-chips-mula-500-na-puhunan-sa-ilocos-norte-s287",
+   "added": "2026-12-26T08:04:16+08:00",
+   "bg": "inspiring"
+  },
+  {
+   "id": "s288",
+   "date": "2026-12-25",
+   "category": "Education",
+   "sourceType": "gov",
+   "source": "PIA",
+   "region": "Negros Occidental",
+   "title": "1,162 students at staff sa La Castellana, may libreng SIM na may data",
+   "summary": "Namigay ang DICT ng libreng SIM cards na may mobile data sa 1,162 students at school personnel ng La Castellana National High School sa Negros Occidental, sa ilalim ng Bayanihan SIM Project. Katuwang ang DepEd, LGU at Globe Telecom.",
+   "url": "https://pia.gov.ph/news/dicts-free-sim-reaches-over-1000-learners-staff-in-negocc-town/",
+   "slug": "1-162-students-at-staff-sa-la-castellana-may-s288",
+   "added": "2026-12-26T08:04:16+08:00",
+   "bg": "education"
+  },
+  {
+   "id": "s285",
+   "date": "2026-12-24",
+   "category": "Jobs & Economy",
+   "sourceType": "news",
+   "source": "The Freeman",
+   "region": "Cebu City",
+   "title": "Cebu City JobStart: may allowance at internship para sa edad 18–24",
+   "summary": "Nagtapos ang bagong batch ng JobStart Philippines sa Cebu City, programa ng city DMDP at DOLE-7 para sa kabataang walang trabaho. May training allowance, at ang internship stipend ay kahit 75% ng prevailing minimum wage.",
+   "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/24/2578843/young-cebuano-jobseekers-complete-employment-training",
+   "howto": {
+    "steps": [
+     "Para sa Pilipinong 18 hanggang 24 taong gulang, high school graduate man lang, wala o kulang sa 1 taon ang work experience, at hindi employed, nag-aaral o nagte-training.",
+     "Ang programa: 10 araw na life skills training, hanggang 3 buwang technical training, at internship nang hanggang 3 buwan (600 oras).",
+     "Makipag-ugnayan sa Cebu City Department of Manpower Development and Placement (DMDP) para sa susunod na batch."
+    ],
+    "note": "Walang petsa ng susunod na batch o contact details sa report. Puwede ring mag-register ang 17 taong gulang kung magiging 18 bago magsimula ang technical training.",
+    "links": [
+     {
+      "label": "The Freeman report",
+      "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/24/2578843/young-cebuano-jobseekers-complete-employment-training"
+     }
+    ]
+   },
+   "slug": "cebu-city-jobstart-may-allowance-at-internship-para-sa-s285",
+   "added": "2026-12-26T08:04:16+08:00",
+   "bg": "jobs"
+  },
   {
    "id": "s280",
    "date": "2026-12-25",
@@ -83,7 +327,28 @@
    "url": "https://newsinfo.inquirer.net/2362796/marcos-suspends-lpg-kerosene-excise-taxes-for-3rd-time",
    "slug": "lpg-at-kerosene-walang-excise-tax-ulit-tipid-36-s281",
    "added": "2026-12-25T13:01:24+08:00",
-   "bg": "benefits"
+   "bg": "benefits",
+   "reel": {
+    "hook": "Naka-LPG o kerosene ka ba sa bahay?",
+    "beats": [
+     [
+      "Ano ang tipid sa LPG?",
+      "₱3.30 kada kilo, o ₱36.90 sa 11-kg na tangke"
+     ],
+     [
+      "Sa kerosene?",
+      "₱5.60 kada litro"
+     ],
+     [
+      "Bakit?",
+      "Suspendido ulit ang excise tax sa LPG at kerosene"
+     ],
+     [
+      "Hanggang kailan?",
+      "Hanggang tatlong buwan, o hanggang bumaba ang presyo ng crude"
+     ]
+    ]
+   }
   },
   {
    "id": "s277",
@@ -526,7 +791,7 @@
     "claim": {
      "what": "Libreng toll sa expressways",
      "who": "May active na RFID account, 10 PM–6 AM",
-     "until": "Dec. 24–25 at Dec. 31"
+     "until": "Dec. 31, 10 PM hanggang 6 AM"
     }
    },
    "slug": "libreng-toll-sa-nlex-slex-at-iba-pa-10-s259",
@@ -3121,132 +3386,6 @@
    "slug": "philhealth-no-balance-billing-59-beds-sa-chinese-general-s167",
    "added": "2026-12-14T12:56:01+08:00",
    "bg": "health"
-  },
-  {
-   "id": "s168",
-   "date": "2026-12-14",
-   "category": "Health",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "Quezon Medical Center: bagong dialysis, oncology at human milk bank",
-   "summary": "May bagong Dialysis at Oncology Units, unang Human Milk Bank ng probinsya at surgical caravans ang Quezon Medical Center sa Lucena ngayong 2026, at sinimulan na ang radiation therapy facility. May mobile blood donation drive din sa Quezon Convention Center sa Dec. 16.",
-   "url": "https://tribune.net.ph/2026/12/14/quezon-medical-center-expands-health-services-opens-new-units-in-2026",
-   "region": "Quezon",
-   "when": [
-    {
-     "date": "2026-12-16",
-     "what": "Mobile blood donation drive sa Quezon Convention Center, Lucena",
-     "type": "Event"
-    }
-   ],
-   "slug": "quezon-medical-center-bagong-dialysis-oncology-at-human-milk-s168",
-   "added": "2026-12-14T12:56:01+08:00",
-   "bg": "health"
-  },
-  {
-   "id": "s169",
-   "date": "2026-12-14",
-   "category": "Achievers",
-   "sourceType": "news",
-   "source": "Philstar.com",
-   "title": "Team Philippines, kampeon sa Iron Chef Thailand vs Asia Season 2",
-   "summary": "Panalo ang apat na Pinoy chefs sa season 2 ng Netflix na \"Iron Chef Thailand vs. Asia,\" gamit ang bagong bersyon ng champorado, kinilaw, sinigang at kare-kare. Napapanood na sa Netflix ang lahat ng 10 episodes.",
-   "url": "https://www.philstar.com/entertainment/2026/12/14/2576792/filipino-chefs-win-2nd-season-iron-chef-thailand-vs-asia",
-   "slug": "team-philippines-kampeon-sa-iron-chef-thailand-vs-asia-s169",
-   "added": "2026-12-14T12:56:01+08:00",
-   "bg": "inspiring"
-  },
-  {
-   "id": "s159",
-   "date": "2026-12-14",
-   "category": "Benefits",
-   "sourceType": "news",
-   "source": "The Freeman (Philstar)",
-   "title": "Bigay Bigas sa Cebu City: tig-10 kilos para sa 5,000 pamilya",
-   "summary": "Mga 5,000 vulnerable households sa Cebu City ang nakatanggap ng tig-10 kilos ng bigas sa ikalawang wave ng Bigay Bigas Program sa Abellana Sports Complex. Galing ito sa ₱145-M LGSF financial assistance ng national government, kaya sampu-sampung libo pang low-income families ang posibleng makinabang.",
-   "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/14/2576776/5000-households-get-10-kilos-rice-each",
-   "region": "Cebu City",
-   "slug": "bigay-bigas-sa-cebu-city-tig-10-kilos-para-s159",
-   "added": "2026-12-14T08:03:33+08:00",
-   "bg": "benefits"
-  },
-  {
-   "id": "s160",
-   "date": "2026-12-13",
-   "category": "Benefits",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "Iloilo City: 60,000 Christmas aid packages para sa pamilyang Ilonggo",
-   "summary": "Mamimigay ang Iloilo City government ng 60,000 Christmas aid packages sa taunang Pamaskwa Para sa Pamilyang Ilonggo. Uunahin ang priority sectors at ang pamilyang pinaka-nangangailangan, at balak ng city na dagdagan pa ito sa susunod na taon.",
-   "url": "https://tribune.net.ph/2026/12/13/iloilo-city-to-distribute-60000-christmas-aid-packages",
-   "region": "Iloilo City",
-   "slug": "iloilo-city-60-000-christmas-aid-packages-para-sa-s160",
-   "added": "2026-12-14T08:03:33+08:00",
-   "bg": "benefits"
-  },
-  {
-   "id": "s161",
-   "date": "2026-12-13",
-   "category": "Community",
-   "sourceType": "news",
-   "source": "SunStar Superbalita Cebu",
-   "title": "Libre na ang caroling permit sa Cebu City; caroling mula Dec. 16",
-   "summary": "Wala nang ₱50 fee ang caroling permit sa Cebu City, kaya mag-register na lang nang libre. Halos 500 carolers sa 63 grupo na ang may permit, at puwede ang caroling mula Dec. 16 hanggang unang Linggo ng Enero 2027, 7 a.m. hanggang 10 p.m.",
-   "url": "https://www.sunstar.com.ph/superbalita-cebu/dul-an-500-ka-manaygonay-sa-cebu-city-nakaparehistro",
-   "region": "Cebu City",
-   "howto": {
-    "steps": [
-     "Mag-register sa Cebu City Government para sa caroling permit; libre na ito dahil tinanggal na ang ₱50 fee.",
-     "Kumuha ng permit bago mag-Dec. 16, ang simula ng caroling season.",
-     "Puwede ang caroling bahay-bahay o sa establishments, 7 a.m. hanggang 10 p.m., hanggang unang Linggo ng Enero 2027 (Ordinance No. 1931)."
-    ],
-    "note": "Bawal mag-caroling sa loob ng jeepney o ibang public vehicles at bawal manghingi sa kalsada o sa motorists; puwedeng hingin ng residents ang permit. Hindi sinabi ng report kung saang opisina mismo magre-register, kaya i-confirm muna sa Cebu City Hall.",
-    "links": [
-     {
-      "label": "SunStar Superbalita Cebu report",
-      "url": "https://www.sunstar.com.ph/superbalita-cebu/dul-an-500-ka-manaygonay-sa-cebu-city-nakaparehistro"
-     }
-    ]
-   },
-   "when": [
-    {
-     "date": "2026-12-16",
-     "end": "2027-01-03",
-     "what": "Caroling season sa Cebu City, may libreng permit (7 a.m.–10 p.m.)",
-     "type": "Event"
-    }
-   ],
-   "slug": "libre-na-ang-caroling-permit-sa-cebu-city-caroling-s161",
-   "added": "2026-12-14T08:03:33+08:00",
-   "bg": "festival"
-  },
-  {
-   "id": "s162",
-   "date": "2026-12-13",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "Philstar",
-   "title": "₱36-M na fishing boats at gamit para sa Quezon fisherfolk",
-   "summary": "Tig-₱12 million na livelihood package mula sa DA-BFAR CALABARZON ang natanggap ng 3 fisherfolk groups sa Alabat, Quezon at Infanta, na may 188 members. Kasama rito ang 62-foot na fishing vessel, anim na motorized boats, fishing gear at training para sa kapitan at crew.",
-   "url": "https://www.philstar.com/nation/2026/12/13/2576617/quezon-fisherfolk-receive-p36-million-worth-fisheries-assistance",
-   "region": "Quezon",
-   "slug": "36-m-na-fishing-boats-at-gamit-para-sa-s162",
-   "added": "2026-12-14T08:03:33+08:00",
-   "bg": "jobs"
-  },
-  {
-   "id": "s163",
-   "date": "2026-12-13",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "Mindanao Times",
-   "title": "DOLE XI: ₱4-M livelihood aid para sa Davao City at Samal",
-   "summary": "₱4.045 million na livelihood assistance ang ibinigay ng DOLE XI sa fisherfolk, cooperatives, parents of children with disabilities at maliliit na negosyo sa Davao City at Samal. Kasama rito ang ₱1-M fish cage project para sa 250 fisherfolk at puhunan para sa sari-sari store at iba pang small business.",
-   "url": "https://www.mindanaotimes.com.ph/davao-city-and-samal-island-cooperatives-get-p4-m-in-livelihood-aid/",
-   "region": "Davao City",
-   "slug": "dole-xi-4-m-livelihood-aid-para-sa-davao-s163",
-   "added": "2026-12-14T08:03:33+08:00",
-   "bg": "jobs"
   }
  ]
 }

@@ -709,7 +709,8 @@
       "Sahod: ang prevailing regional minimum wage sa lugar ng proyekto.",
       "Tagal: minimum na 10 araw ng trabaho; puwedeng mas mahaba depende sa uri ng trabaho.",
       "Mga halimbawang trabaho: community clean-up, paglilinis ng debris at rehabilitation ng public infrastructure.",
-      "TUPAD KaHanap (pilot ng DOLE Regional Office 8 sa Eastern Visayas, 2026): hanggang 90 araw ng may-bayad na trabaho, mentoring at skills development sa partner MSMEs na may documented vacancies, para sa unemployed at disadvantaged workers, sa prevailing regional minimum wage."
+      "TUPAD KaHanap (pilot ng DOLE Regional Office 8 sa Eastern Visayas, 2026): hanggang 90 araw ng may-bayad na trabaho, mentoring at skills development sa partner MSMEs na may documented vacancies, para sa unemployed at disadvantaged workers, sa prevailing regional minimum wage.",
+      "TUPAD Sagip-Trabaho (DO 239-E, s. 2026): wage assistance para sa qualified MSMEs na nahihirapan, para sa itinakdang wage increase, hanggang 90 araw at hanggang 35 workers kada employer. Kailangan ng Job Preservation and Business Continuity Plan at hindi puwedeng tanggalin ang assisted workers nang kahit 6 na buwan; mag-apply sa DOLE Field Office."
      ],
      "sources": [
       {
@@ -727,6 +728,10 @@
       {
        "label": "PIA: TUPAD KaHanap sa Eastern Visayas (Dis 2026)",
        "url": "https://pia.gov.ph/news/p11-6-m-tupad-kahanap-drive-provides-work-opportunities-for-776-workers-in-e-visayas/"
+      },
+      {
+       "label": "PIA: TUPAD Sagip-Trabaho para sa MSMEs (Dec 26, 2026)",
+       "url": "https://pia.gov.ph/news/tupad-sagip-trabaho-provides-wage-assistance-to-msmes-helps-preserve-jobs/"
       }
      ]
     },
@@ -813,7 +818,7 @@
       "Libreng primary care consultation sa accredited YAKAP clinic.",
       "13 lab tests, gaya ng CBC, fasting blood sugar, lipid profile, creatinine, urinalysis, chest X-ray, ECG at Pap smear.",
       "Cancer screening tests para sa breast, liver, lung at colorectal cancer, gaya ng mammography, ultrasound, colonoscopy at low-dose chest CT.",
-      "Libreng gamot (75 na gamot) sa ilalim ng GAMOT package, hanggang ₱20,000 kada tao kada taon, sa accredited GAMOT pharmacies.",
+      "Libreng gamot (75 na gamot) sa ilalim ng GAMOT package, hanggang ₱20,000 kada tao kada taon, sa accredited GAMOT pharmacies. Nagre-reset ang ₱20,000 tuwing Jan. 1 (susunod: Jan. 1, 2027).",
       "Dagdag sa GAMOT list ang ilang first-line anti-TB drugs (DS-TB), at hindi ito binabawas sa ₱20,000 na taunang limit (PhilHealth Circular 2026-0018).",
       "Simula Jan. 1, 2027, magiging 135 na ang libreng gamot sa YAKAP/GAMOT list, kasama ang anti-infectives, antithrombotics, gamot sa hypertension at puso, endocrine at metabolic drugs, family planning medicines at first-line anti-TB drugs (PhilHealth Circular 2026-0025).",
       "Kailangan ng rekomendasyon o reseta ng YAKAP doctor bago ang lab tests at gamot."
@@ -838,6 +843,10 @@
       {
        "label": "Daily Tribune: 135 libreng gamot simula Jan. 1, 2027 (Dec 15, 2026)",
        "url": "https://tribune.net.ph/2026/12/15/philhealth-expands-free-medicine-coverage-to-135-drugs-in-2027"
+      },
+      {
+       "label": "Daily Tribune: ₱20,000 GAMOT benefit, reset sa Jan. 1, 2027 (Dec 25, 2026)",
+       "url": "https://tribune.net.ph/2026/12/25/philhealths-p20000-medicine-benefit-resets-on-1-january"
       }
      ]
     },
@@ -869,7 +878,7 @@
       "Pumili at mag-register sa YAKAP clinic gamit ang eGovPH app, ang PhilHealth Member Portal, kahit anong PhilHealth office, o diretso sa YAKAP clinic.",
       "Pumunta sa clinic para sa First Patient Encounter: health assessment na magsasabi kung anong lab tests, screening o gamot ang kailangan ninyo.",
       "Kunin ang reseta at i-claim ang gamot sa accredited GAMOT pharmacy.",
-      "Gusto ninyong lumipat ng YAKAP clinic? Kung wala pang First Patient Encounter, puwede anytime at epektibo agad. Kung meron na, mag-request ng transfer sa Oktubre hanggang Disyembre; epektibo ito sa Jan. 1 (PhilHealth Circular 2026-0025)."
+      "Gusto ninyong lumipat ng YAKAP clinic? Kung wala pang First Patient Encounter, puwede anytime at epektibo agad. Kung meron na, mag-request ng transfer sa Oktubre hanggang Disyembre sa kahit anong LHIO, hanggang sa huling working day ng Disyembre; epektibo ito sa Jan. 1 (PhilHealth Circular 2026-0025)."
      ],
      "sources": [
       {
@@ -887,6 +896,10 @@
       {
        "label": "Daily Tribune: YAKAP transfers, GAMOT at No Balance Billing (Dec 2026)",
        "url": "https://tribune.net.ph/2026/12/12/doh-philhealth-expand-primary-care-medicine-and-zero-billing-coverage"
+      },
+      {
+       "label": "Daily Tribune: YAKAP transfer hanggang huling working day ng Disyembre (Dec 25, 2026)",
+       "url": "https://tribune.net.ph/2026/12/25/philhealths-p20000-medicine-benefit-resets-on-1-january"
       }
      ]
     },
