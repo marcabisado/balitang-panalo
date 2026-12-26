@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:20:00+08:00",
+ "updated": "2026-12-26T13:40:00+08:00",
  "weekly": {
   "label": "Dec 21–27, 2026",
   "top": [
@@ -16,6 +16,81 @@
   ]
  },
  "stories": [
+  {
+   "id": "s289",
+   "date": "2026-12-26",
+   "category": "Health",
+   "sourceType": "news",
+   "source": "The Philippine Star",
+   "title": "YAKAP ng PhilHealth, aabot na sa parish clinics at Catholic schools",
+   "summary": "Kasama na ng DOH ang CBCP para ma-accredit ang parish clinics sa YAKAP, kaya magagamit doon ng empleyado at komunidad ang libreng primary care. Palalawakin din ang YAKAP School Health and Protect Program sa Catholic schools para sa on-site clinic, screening, diagnostics at referral.",
+   "url": "https://www.philstar.com/nation/2026/12/26/2579107/doh-cbcp-expand-health-care-access-parish-school-clinics",
+   "howto": {
+    "steps": [
+     "Para sa PhilHealth members at dependents na malapit sa parish clinic o nag-aaral o nagtatrabaho sa Catholic school.",
+     "Alamin muna kung YAKAP-accredited na ang parish clinic o school clinic na malapit sa inyo.",
+     "Kapag accredited na, puwede itong piliin bilang YAKAP clinic sa eGovPH app, PhilHealth Member Portal o PhilHealth office."
+    ],
+    "note": "Walang petsa ng simula o listahan ng accredited clinics sa report; kumpirmahin muna sa PhilHealth o sa clinic mismo.",
+    "links": [
+     {
+      "label": "Philstar report",
+      "url": "https://www.philstar.com/nation/2026/12/26/2579107/doh-cbcp-expand-health-care-access-parish-school-clinics"
+     },
+     {
+      "label": "PhilHealth Online Services",
+      "url": "https://www.philhealth.gov.ph/services"
+     }
+    ]
+   },
+   "updated": "2026-12-26T13:40:00+08:00",
+   "slug": "yakap-ng-philhealth-aabot-na-sa-parish-clinics-at-s289",
+   "added": "2026-12-26T12:56:11+08:00",
+   "bg": "health"
+  },
+  {
+   "id": "s290",
+   "date": "2026-12-26",
+   "category": "Benefits",
+   "sourceType": "news",
+   "source": "The Philippine Star",
+   "title": "DOTr: walang taas-pasahe; tulong ang ibibigay sa drivers at operators",
+   "summary": "Walang fare hike ayon sa DOTr, dahil may taas-pasahe na noong Setyembre; tulong ang ibibigay sa drivers at operators imbes na dagdag-singil sa pasahero. Pero ayon sa oil industry, posibleng may dagdag na hanggang ₱1.30 kada litro sa gasolina at ₱0.50 sa diesel sa susunod na linggo.",
+   "url": "https://www.philstar.com/headlines/2026/12/26/2579131/no-fare-hikes-amid-falling-fuel-prices-trend",
+   "updated": "2026-12-26T13:40:00+08:00",
+   "slug": "dotr-walang-taas-pasahe-tulong-ang-ibibigay-sa-drivers-s290",
+   "added": "2026-12-26T12:56:11+08:00",
+   "bg": "benefits"
+  },
+  {
+   "id": "s291",
+   "date": "2026-12-26",
+   "category": "Benefits",
+   "sourceType": "gov",
+   "source": "PIA",
+   "region": "Tuguegarao City",
+   "title": "Tuguegarao 'Alagang OFW': tulong at training para sa OFW families",
+   "summary": "Sa 'Alagang OFW' ng Tuguegarao City, may welfare services, financial literacy at business training, tulong para sa anak ng OFWs at 'No Husbands Left Behind' para sa asawa ng OFWs. May 26 OFW Family Circle Associations na sa 49 na barangay ng lungsod.",
+   "url": "https://pia.gov.ph/news/luzon/cv/tuguegarao-city-strengthens-support-for-ofws-families-through-alagang-ofw/",
+   "howto": {
+    "steps": [
+     "Para sa OFWs at pamilya nila na taga-Tuguegarao City.",
+     "Pumunta sa barangay office para alamin kung nasa listahan ka ng profiled OFW beneficiaries.",
+     "Makipag-ugnayan sa barangay Migrant Affairs Officer o sa presidente ng OFW Family Circle Association ninyo para sa susunod na activities."
+    ],
+    "note": "Walang petsa, halaga o application form sa report; limitado ang slots kada activity, kaya magtanong muna sa barangay o sa Migrant Affairs Unit ng lungsod.",
+    "links": [
+     {
+      "label": "PIA report",
+      "url": "https://pia.gov.ph/news/luzon/cv/tuguegarao-city-strengthens-support-for-ofws-families-through-alagang-ofw/"
+     }
+    ]
+   },
+   "updated": "2026-12-26T13:40:00+08:00",
+   "slug": "tuguegarao-alagang-ofw-tulong-at-training-para-sa-ofw-s291",
+   "added": "2026-12-26T12:56:11+08:00",
+   "bg": "ofw"
+  },
   {
    "id": "s283",
    "date": "2026-12-26",
@@ -3281,111 +3356,6 @@
    "slug": "iloilo-athletes-may-5-gold-sa-batang-pinoy-9-s176",
    "added": "2026-12-15T07:58:43+08:00",
    "bg": "sports"
-  },
-  {
-   "id": "s177",
-   "date": "2026-12-13",
-   "category": "Inspiring",
-   "sourceType": "news",
-   "source": "Manila Bulletin",
-   "region": "Tuguegarao City",
-   "title": "Dating 'average' student, No. 1 sa Agricultural Engineers board exam",
-   "summary": "Ang 21-anyos na DOST scholar mula Tuguegarao City at graduate ng Cagayan State University-Carig ang nag-top sa November 2026 Agricultural and Biosystems Engineers board exam, sa rating na 94.36%. Pang-third din ang isa pang CSU-Carig graduate.",
-   "url": "https://mb.com.ph/2026/12/13/from-average-student-to-no-1-tuguegarao-lass-tops-agriculture-biosystems-licensure-exam-with-9436-rating",
-   "slug": "dating-average-student-no-1-sa-agricultural-engineers-board-s177",
-   "added": "2026-12-15T07:58:43+08:00",
-   "bg": "inspiring",
-   "exam": "agricultural-biosystems-engineering"
-  },
-  {
-   "id": "s166",
-   "date": "2026-12-14",
-   "category": "Jobs & Economy",
-   "sourceType": "news",
-   "source": "Daily Tribune",
-   "title": "Nag-resign o natanggal? May 13th month pay pa rin, ayon sa DOLE",
-   "summary": "Paalala batay sa Labor Advisory No. 21 ng DOLE: may prorated 13th month pay pa rin ang rank-and-file workers na nag-resign o natanggal ngayong 2026, basta nakapagtrabaho ng kahit isang buwan. Hanggang Dec. 24 ang deadline ng employers para ibigay ito.",
-   "url": "https://tribune.net.ph/2026/12/14/resigned-terminated-workers-still-entitled-to-13th-month-pay",
-   "when": [
-    {
-     "date": "2026-12-24",
-     "what": "Deadline ng employers sa pagbigay ng 13th month pay",
-     "type": "Deadline"
-    }
-   ],
-   "howto": {
-    "steps": [
-     "Qualified kayo kung rank-and-file employee sa private sector at nakapagtrabaho ng kahit isang buwan ngayong 2026, kahit nag-resign o natanggal na kayo.",
-     "Prorated ang makukuha: base ito sa kabuuang basic salary na kinita ninyo sa taon habang employed.",
-     "Kunin ito sa dati ninyong employer; hanggang Dec. 24 ang deadline nila para magbayad.",
-     "Kung hindi nabayaran, kulang o na-delay, tumawag sa DOLE hotline 1530 para humingi ng tulong o mag-file ng complaint."
-    ],
-    "note": "Galing ang detalye sa ulat tungkol sa Labor Advisory No. 21, Series of 2026; kung may tanong sa computation, kumpirmahin sa DOLE hotline 1530.",
-    "links": [
-     {
-      "label": "Daily Tribune: 13th month pay ng resigned at terminated workers",
-      "url": "https://tribune.net.ph/2026/12/14/resigned-terminated-workers-still-entitled-to-13th-month-pay"
-     }
-    ]
-   },
-   "slug": "nag-resign-o-natanggal-may-13th-month-pay-pa-s166",
-   "added": "2026-12-14T12:56:01+08:00",
-   "bg": "jobs",
-   "reel": {
-    "hook": "Wala pa rin ang 13th month pay mo?",
-    "beats": [
-     [
-      "Kailan ang deadline?",
-      "Bukas na, Dec. 24. Hanggang doon lang ang employer mo."
-     ],
-     [
-      "Sino ang dapat makatanggap?",
-      "Rank-and-file sa private sector na nakapagtrabaho ng kahit isang buwan"
-     ],
-     [
-      "Nag-resign o natanggal?",
-      "May makukuha ka pa rin: prorated, sa dati mong employer"
-     ],
-     [
-      "Hindi nabayaran o kulang?",
-      "Tumawag sa DOLE hotline 1530"
-     ]
-    ],
-    "claim": {
-     "what": "13th month pay",
-     "who": "Rank-and-file sa private sector, kahit nag-resign na",
-     "until": "Deadline ng employer: bukas, Dec. 24"
-    }
-   }
-  },
-  {
-   "id": "s167",
-   "date": "2026-12-14",
-   "category": "Health",
-   "sourceType": "news",
-   "source": "GMA News",
-   "title": "PhilHealth No Balance Billing: 59 beds sa Chinese General Hospital",
-   "summary": "Naglaan ang Chinese General Hospital sa Maynila ng 59 beds para sa PhilHealth members at dependents sa ilalim ng No Balance Billing, kung saan sagot ang buong hospital bill kasama ang professional fees. Isa ito sa 117 private hospitals na sumali, na may mga 900 NBB beds na sa buong bansa.",
-   "url": "https://www.gmanetwork.com/news/topstories/metro/1012551/chinese-general-hospital-allots-59-beds-for-philhealth-s-no-balance-billing-program/story/",
-   "region": "Manila",
-   "howto": {
-    "steps": [
-     "Para ito sa PhilHealth members at kanilang dependents.",
-     "Sa Chinese General Hospital and Medical Center sa Maynila, may 59 beds na nakalaan; kasali rin ang Our Lady of Lourdes Hospital, Parañaque Doctors Hospital, Antipolo Doctors Hospital, Prime Hospital (Pasig) at Cardinal Santos Medical Center.",
-     "Sa basic ward muna ilalagay ang pasyente; kung puno na, puwedeng ilipat sa susunod na mas mataas na ward category.",
-     "Sagot ng NBB ang buong hospitalization, kasama ang facility at professional fees."
-    ],
-    "note": "Walang binanggit na proseso ng pag-avail ang ulat; magtanong muna sa PhilHealth desk ng ospital kung may available na NBB bed.",
-    "links": [
-     {
-      "label": "GMA News: 59 NBB beds sa Chinese General Hospital",
-      "url": "https://www.gmanetwork.com/news/topstories/metro/1012551/chinese-general-hospital-allots-59-beds-for-philhealth-s-no-balance-billing-program/story/"
-     }
-    ]
-   },
-   "slug": "philhealth-no-balance-billing-59-beds-sa-chinese-general-s167",
-   "added": "2026-12-14T12:56:01+08:00",
-   "bg": "health"
   }
  ]
 }
